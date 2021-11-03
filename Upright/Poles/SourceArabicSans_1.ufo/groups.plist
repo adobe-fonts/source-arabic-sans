@@ -2,41 +2,6 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 	<dict>
-		<key>COMBINING_MARKS</key>
-		<array>
-			<string>acutecmb.cap</string>
-			<string>acutecmb</string>
-			<string>brevebelowcmb</string>
-			<string>brevecmb.cap</string>
-			<string>brevecmb</string>
-			<string>bridgebelowcmb</string>
-			<string>caroncmb.cap</string>
-			<string>caroncmb</string>
-			<string>cedillacmb.cap</string>
-			<string>cedillacmb</string>
-			<string>circumflexcmb.cap</string>
-			<string>circumflexcmb</string>
-			<string>dieresisbelowcmb</string>
-			<string>dieresiscmb.cap</string>
-			<string>dieresiscmb</string>
-			<string>dotaccentcmb.cap</string>
-			<string>dotaccentcmb</string>
-			<string>dotbelowcmb</string>
-			<string>gravecmb.cap</string>
-			<string>gravecmb</string>
-			<string>hungarumlautcmb.cap</string>
-			<string>hungarumlautcmb</string>
-			<string>macronbelowcmb</string>
-			<string>macroncmb.cap</string>
-			<string>macroncmb</string>
-			<string>ogonekcmb</string>
-			<string>ringcmb.cap</string>
-			<string>ringcmb</string>
-			<string>tildebelowcmb</string>
-			<string>tildecmb.cap</string>
-			<string>tildecmb</string>
-			<string>tildeoverlaycmb</string>
-		</array>
 		<key>public.kern1.GRK_DELTA_UC_LEFT</key>
 		<array>
 			<string>Delta</string>
@@ -56,24 +21,24 @@
 		<key>public.kern1.LAT_A_LC_LEFT</key>
 		<array>
 			<string>a</string>
+			<string>agrave</string>
 			<string>aacute</string>
 			<string>acircumflex</string>
-			<string>adieresis</string>
-			<string>agrave</string>
-			<string>amacron</string>
-			<string>aring</string>
 			<string>atilde</string>
+			<string>adieresis</string>
+			<string>aring</string>
+			<string>amacron</string>
 		</array>
 		<key>public.kern1.LAT_A_UC_LEFT</key>
 		<array>
 			<string>A</string>
+			<string>Agrave</string>
 			<string>Aacute</string>
 			<string>Acircumflex</string>
-			<string>Adieresis</string>
-			<string>Agrave</string>
-			<string>Amacron</string>
-			<string>Aring</string>
 			<string>Atilde</string>
+			<string>Adieresis</string>
+			<string>Aring</string>
+			<string>Amacron</string>
 		</array>
 		<key>public.kern1.LAT_B_UC_LEFT</key>
 		<array>
@@ -82,16 +47,16 @@
 		<key>public.kern1.LAT_C_LC_LEFT</key>
 		<array>
 			<string>c</string>
-			<string>ccaron</string>
 			<string>ccedilla</string>
+			<string>ccaron</string>
 			<string>eopen</string>
 			<string>gsmall</string>
 		</array>
 		<key>public.kern1.LAT_C_UC_LEFT</key>
 		<array>
 			<string>C</string>
-			<string>Ccaron</string>
 			<string>Ccedilla</string>
+			<string>Ccaron</string>
 		</array>
 		<key>public.kern1.LAT_DCROAT_LC_LEFT</key>
 		<array>
@@ -100,9 +65,9 @@
 		<key>public.kern1.LAT_D_LC_LEFT</key>
 		<array>
 			<string>d</string>
-			<string>dcedilla</string>
 			<string>ddotbelow</string>
 			<string>dlinebelow</string>
+			<string>dcedilla</string>
 		</array>
 		<key>public.kern1.LAT_ESH_LC_LEFT</key>
 		<array>
@@ -122,23 +87,23 @@
 		<array>
 			<string>e</string>
 			<string>ae</string>
+			<string>egrave</string>
 			<string>eacute</string>
 			<string>ecircumflex</string>
 			<string>edieresis</string>
-			<string>egrave</string>
-			<string>emacron</string>
 			<string>oe</string>
+			<string>emacron</string>
 		</array>
 		<key>public.kern1.LAT_E_UC_LEFT</key>
 		<array>
 			<string>E</string>
 			<string>AE</string>
+			<string>Egrave</string>
 			<string>Eacute</string>
 			<string>Ecircumflex</string>
 			<string>Edieresis</string>
-			<string>Egrave</string>
-			<string>Emacron</string>
 			<string>OE</string>
+			<string>Emacron</string>
 		</array>
 		<key>public.kern1.LAT_F_LC_LEFT</key>
 		<array>
@@ -157,16 +122,16 @@
 		<array>
 			<string>g</string>
 			<string>gbreve</string>
-			<string>gcaron</string>
 			<string>gdotaccent</string>
+			<string>gcaron</string>
 			<string>gmacron</string>
 		</array>
 		<key>public.kern1.LAT_G_UC_LEFT</key>
 		<array>
 			<string>G</string>
 			<string>Gbreve</string>
-			<string>Gcaron</string>
 			<string>Gdotaccent</string>
+			<string>Gcaron</string>
 			<string>Gmacron</string>
 		</array>
 		<key>public.kern1.LAT_HBAR_UC_LEFT</key>
@@ -176,32 +141,32 @@
 		<key>public.kern1.LAT_H_UC_LEFT</key>
 		<array>
 			<string>H</string>
-			<string>Hbrevebelow</string>
-			<string>Hcedilla</string>
-			<string>Hcircumflex</string>
-			<string>Hdotbelow</string>
 			<string>M</string>
 			<string>N</string>
-			<string>Ndotaccent</string>
 			<string>Ntilde</string>
+			<string>Hcircumflex</string>
+			<string>Hdotbelow</string>
+			<string>Hcedilla</string>
+			<string>Hbrevebelow</string>
+			<string>Ndotaccent</string>
 		</array>
 		<key>public.kern1.LAT_I_LC_LEFT</key>
 		<array>
 			<string>i</string>
-			<string>fi</string>
+			<string>igrave</string>
 			<string>iacute</string>
 			<string>icircumflex</string>
 			<string>idieresis</string>
-			<string>igrave</string>
 			<string>imacron</string>
+			<string>fi</string>
 		</array>
 		<key>public.kern1.LAT_I_UC_LEFT</key>
 		<array>
 			<string>I</string>
+			<string>Igrave</string>
 			<string>Iacute</string>
 			<string>Icircumflex</string>
 			<string>Idieresis</string>
-			<string>Igrave</string>
 			<string>Imacron</string>
 		</array>
 		<key>public.kern1.LAT_J_LC_LEFT</key>
@@ -241,18 +206,18 @@
 		</array>
 		<key>public.kern1.LAT_N_LC_LEFT</key>
 		<array>
-			<string>n</string>
-			<string>eng</string>
 			<string>h</string>
-			<string>hbar</string>
-			<string>hbrevebelow</string>
-			<string>hcedilla</string>
-			<string>hcircumflex</string>
-			<string>hdotbelow</string>
-			<string>hlinebelow</string>
 			<string>m</string>
-			<string>ndotaccent</string>
+			<string>n</string>
 			<string>ntilde</string>
+			<string>hcircumflex</string>
+			<string>hbar</string>
+			<string>hdotbelow</string>
+			<string>hcedilla</string>
+			<string>hbrevebelow</string>
+			<string>hlinebelow</string>
+			<string>ndotaccent</string>
+			<string>eng</string>
 		</array>
 		<key>public.kern1.LAT_ORDFEMININE_LEFT</key>
 		<array>
@@ -261,40 +226,40 @@
 		</array>
 		<key>public.kern1.LAT_O_LC_LEFT</key>
 		<array>
-			<string>o</string>
-			<string>alphalatinturned</string>
 			<string>b</string>
+			<string>o</string>
+			<string>p</string>
+			<string>ograve</string>
 			<string>oacute</string>
 			<string>ocircumflex</string>
-			<string>odieresis</string>
-			<string>ograve</string>
-			<string>omacron</string>
-			<string>oopen</string>
-			<string>oslash</string>
 			<string>otilde</string>
-			<string>p</string>
-			<string>philatin</string>
-			<string>schwa</string>
+			<string>odieresis</string>
+			<string>oslash</string>
 			<string>thorn</string>
+			<string>omacron</string>
+			<string>alphalatinturned</string>
+			<string>oopen</string>
+			<string>schwa</string>
+			<string>philatin</string>
 			<string>vhook</string>
 		</array>
 		<key>public.kern1.LAT_O_UC_LEFT</key>
 		<array>
-			<string>O</string>
 			<string>D</string>
-			<string>Dcedilla</string>
+			<string>O</string>
+			<string>Q</string>
+			<string>Ograve</string>
+			<string>Oacute</string>
+			<string>Ocircumflex</string>
+			<string>Otilde</string>
+			<string>Odieresis</string>
+			<string>Oslash</string>
+			<string>Eth</string>
 			<string>Dcroat</string>
 			<string>Ddotbelow</string>
 			<string>Dlinebelow</string>
-			<string>Eth</string>
-			<string>Oacute</string>
-			<string>Ocircumflex</string>
-			<string>Odieresis</string>
-			<string>Ograve</string>
+			<string>Dcedilla</string>
 			<string>Omacron</string>
-			<string>Oslash</string>
-			<string>Otilde</string>
-			<string>Q</string>
 		</array>
 		<key>public.kern1.LAT_P_UC_LEFT</key>
 		<array>
@@ -312,8 +277,8 @@
 		<array>
 			<string>r</string>
 			<string>rdotbelow</string>
-			<string>rfishhook</string>
 			<string>rtail</string>
+			<string>rfishhook</string>
 		</array>
 		<key>public.kern1.LAT_R_UC_LEFT</key>
 		<array>
@@ -323,8 +288,8 @@
 		<key>public.kern1.LAT_SUPS_N_LC_LEFT</key>
 		<array>
 			<string>h.sups</string>
-			<string>hhook.sups</string>
 			<string>n.sups</string>
+			<string>hhook.sups</string>
 		</array>
 		<key>public.kern1.LAT_SUPS_V_LC_LEFT</key>
 		<array>
@@ -333,16 +298,16 @@
 		<key>public.kern1.LAT_S_LC_LEFT</key>
 		<array>
 			<string>s</string>
-			<string>sacute</string>
 			<string>scaron</string>
+			<string>sacute</string>
 			<string>scedilla</string>
 			<string>sdotbelow</string>
 		</array>
 		<key>public.kern1.LAT_S_UC_LEFT</key>
 		<array>
 			<string>S</string>
-			<string>Sacute</string>
 			<string>Scaron</string>
+			<string>Sacute</string>
 			<string>Scedilla</string>
 			<string>Sdotbelow</string>
 		</array>
@@ -353,12 +318,12 @@
 		<key>public.kern1.LAT_T_LC_LEFT</key>
 		<array>
 			<string>t</string>
-			<string>ismall</string>
 			<string>tbar</string>
 			<string>tcedilla</string>
-			<string>tdieresis</string>
 			<string>tdotbelow</string>
 			<string>tlinebelow</string>
+			<string>tdieresis</string>
+			<string>ismall</string>
 			<string>tretroflex</string>
 		</array>
 		<key>public.kern1.LAT_T_UC_LEFT</key>
@@ -371,24 +336,24 @@
 		</array>
 		<key>public.kern1.LAT_U_LC_LEFT</key>
 		<array>
+			<string>q</string>
 			<string>u</string>
 			<string>dotlessi</string>
-			<string>gscript</string>
-			<string>nsmall</string>
-			<string>q</string>
+			<string>ugrave</string>
 			<string>uacute</string>
 			<string>ucircumflex</string>
 			<string>udieresis</string>
-			<string>ugrave</string>
 			<string>umacron</string>
+			<string>gscript</string>
+			<string>nsmall</string>
 		</array>
 		<key>public.kern1.LAT_U_UC_LEFT</key>
 		<array>
 			<string>U</string>
+			<string>Ugrave</string>
 			<string>Uacute</string>
 			<string>Ucircumflex</string>
 			<string>Udieresis</string>
-			<string>Ugrave</string>
 			<string>Umacron</string>
 		</array>
 		<key>public.kern1.LAT_V_LC_LEFT</key>
@@ -419,19 +384,19 @@
 		<key>public.kern1.LAT_Y_LC_LEFT</key>
 		<array>
 			<string>y</string>
-			<string>chilatin</string>
-			<string>gammalatin</string>
 			<string>yacute</string>
-			<string>ycircumflex</string>
 			<string>ydieresis</string>
+			<string>ycircumflex</string>
 			<string>ygrave</string>
+			<string>gammalatin</string>
+			<string>chilatin</string>
 		</array>
 		<key>public.kern1.LAT_Y_UC_LEFT</key>
 		<array>
 			<string>Y</string>
 			<string>Yacute</string>
-			<string>Ycircumflex</string>
 			<string>Ydieresis</string>
+			<string>Ycircumflex</string>
 			<string>Ygrave</string>
 		</array>
 		<key>public.kern1.LAT_Z_LC_LEFT</key>
@@ -439,18 +404,18 @@
 			<string>z</string>
 			<string>zcaron</string>
 			<string>zdotaccent</string>
+			<string>zcircumflex</string>
 			<string>zdotbelow</string>
 			<string>zlinebelow</string>
-			<string>zcircumflex</string>
 		</array>
 		<key>public.kern1.LAT_Z_UC_LEFT</key>
 		<array>
 			<string>Z</string>
 			<string>Zcaron</string>
 			<string>Zdotaccent</string>
+			<string>Zcircumflex</string>
 			<string>Zdotbelow</string>
 			<string>Zlinebelow</string>
-			<string>Zcircumflex</string>
 		</array>
 		<key>public.kern1.NUM_ZERO_LEFT</key>
 		<array>
@@ -459,9 +424,9 @@
 		</array>
 		<key>public.kern1.PCT_BRACELEFT_LEFT</key>
 		<array>
-			<string>braceleft</string>
-			<string>bracketleft</string>
 			<string>parenleft</string>
+			<string>bracketleft</string>
+			<string>braceleft</string>
 		</array>
 		<key>public.kern1.PCT_COLON_LEFT</key>
 		<array>
@@ -470,17 +435,17 @@
 		</array>
 		<key>public.kern1.PCT_COMMA_LEFT</key>
 		<array>
+			<string>period</string>
 			<string>comma</string>
 			<string>ellipsis</string>
-			<string>period</string>
-			<string>quotedblbase</string>
 			<string>quotesinglbase</string>
+			<string>quotedblbase</string>
 		</array>
 		<key>public.kern1.PCT_EMDASH_LEFT</key>
 		<array>
-			<string>emdash</string>
-			<string>endash</string>
 			<string>hyphen</string>
+			<string>endash</string>
+			<string>emdash</string>
 		</array>
 		<key>public.kern1.PCT_EXCLAM_LEFT</key>
 		<array>
@@ -488,13 +453,13 @@
 		</array>
 		<key>public.kern1.PCT_GUILLEFT_LEFT</key>
 		<array>
-			<string>guillemotleft</string>
 			<string>guilsinglleft</string>
+			<string>guillemotleft</string>
 		</array>
 		<key>public.kern1.PCT_GUILRIGHT_LEFT</key>
 		<array>
-			<string>guillemotright</string>
 			<string>guilsinglright</string>
+			<string>guillemotright</string>
 		</array>
 		<key>public.kern1.PCT_PERCENT_LEFT</key>
 		<array>
@@ -507,28 +472,28 @@
 		</array>
 		<key>public.kern1.PCT_QUOTELEFT_LEFT</key>
 		<array>
+			<string>commaturnedmod</string>
+			<string>ringhalfleftmod</string>
 			<string>quoteleft</string>
 			<string>quotedblleft</string>
-			<string>ringhalfleftmod</string>
-			<string>commaturnedmod</string>
 		</array>
 		<key>public.kern1.PCT_QUOTERIGHT_LEFT</key>
 		<array>
+			<string>apostrophemod</string>
+			<string>ringhalfrightmod</string>
 			<string>quoteright</string>
 			<string>quotedblright</string>
-			<string>ringhalfrightmod</string>
-			<string>apostrophemod</string>
 		</array>
 		<key>public.kern1.PCT_QUOTE_LEFT</key>
 		<array>
-			<string>quotedbl</string>
 			<string>quotesingle</string>
+			<string>quotedbl</string>
 		</array>
 		<key>public.kern1.PCT_SUPS_HYPHEN_LEFT</key>
 		<array>
-			<string>equal.sups</string>
-			<string>minus.sups</string>
 			<string>plus.sups</string>
+			<string>minus.sups</string>
+			<string>equal.sups</string>
 		</array>
 		<key>public.kern2.GRK_DELTA_UC_RIGHT</key>
 		<array>
@@ -553,30 +518,30 @@
 		<key>public.kern2.LAT_A_LC_RIGHT</key>
 		<array>
 			<string>a</string>
+			<string>agrave</string>
 			<string>aacute</string>
 			<string>acircumflex</string>
-			<string>adieresis</string>
-			<string>ae</string>
-			<string>agrave</string>
-			<string>amacron</string>
-			<string>aring</string>
 			<string>atilde</string>
+			<string>adieresis</string>
+			<string>aring</string>
+			<string>ae</string>
+			<string>amacron</string>
 		</array>
 		<key>public.kern2.LAT_A_UC_RIGHT</key>
 		<array>
 			<string>A</string>
+			<string>Agrave</string>
 			<string>Aacute</string>
 			<string>Acircumflex</string>
-			<string>Adieresis</string>
-			<string>Agrave</string>
-			<string>Amacron</string>
-			<string>Aring</string>
 			<string>Atilde</string>
+			<string>Adieresis</string>
+			<string>Aring</string>
+			<string>Amacron</string>
 		</array>
 		<key>public.kern2.LAT_DCROAT_UC_RIGHT</key>
 		<array>
-			<string>Dcroat</string>
 			<string>Eth</string>
+			<string>Dcroat</string>
 		</array>
 		<key>public.kern2.LAT_EOPEN_LC_RIGHT</key>
 		<array>
@@ -597,8 +562,8 @@
 		<array>
 			<string>g</string>
 			<string>gbreve</string>
-			<string>gcaron</string>
 			<string>gdotaccent</string>
+			<string>gcaron</string>
 			<string>gmacron</string>
 		</array>
 		<key>public.kern2.LAT_HBAR_LC_RIGHT</key>
@@ -611,35 +576,35 @@
 		</array>
 		<key>public.kern2.LAT_H_UC_RIGHT</key>
 		<array>
-			<string>H</string>
 			<string>B</string>
 			<string>D</string>
-			<string>Dcedilla</string>
-			<string>Ddotbelow</string>
-			<string>Dlinebelow</string>
 			<string>E</string>
-			<string>Eacute</string>
-			<string>Ecircumflex</string>
-			<string>Edieresis</string>
-			<string>Egrave</string>
-			<string>Emacron</string>
 			<string>F</string>
-			<string>Hbrevebelow</string>
-			<string>Hcedilla</string>
-			<string>Hcircumflex</string>
-			<string>Hdotbelow</string>
+			<string>H</string>
 			<string>K</string>
-			<string>Kdotbelow</string>
-			<string>Klinebelow</string>
 			<string>L</string>
 			<string>M</string>
 			<string>N</string>
-			<string>Ndotaccent</string>
-			<string>Ntilde</string>
 			<string>P</string>
 			<string>R</string>
-			<string>Rdotbelow</string>
+			<string>Egrave</string>
+			<string>Eacute</string>
+			<string>Ecircumflex</string>
+			<string>Edieresis</string>
+			<string>Ntilde</string>
 			<string>Thorn</string>
+			<string>Ddotbelow</string>
+			<string>Dlinebelow</string>
+			<string>Emacron</string>
+			<string>Dcedilla</string>
+			<string>Hcircumflex</string>
+			<string>Hdotbelow</string>
+			<string>Hcedilla</string>
+			<string>Hbrevebelow</string>
+			<string>Kdotbelow</string>
+			<string>Klinebelow</string>
+			<string>Ndotaccent</string>
+			<string>Rdotbelow</string>
 		</array>
 		<key>public.kern2.LAT_ISMALL_LC_RIGHT</key>
 		<array>
@@ -648,19 +613,19 @@
 		<key>public.kern2.LAT_I_LC_RIGHT</key>
 		<array>
 			<string>i</string>
+			<string>igrave</string>
 			<string>iacute</string>
 			<string>icircumflex</string>
 			<string>idieresis</string>
-			<string>igrave</string>
 			<string>imacron</string>
 		</array>
 		<key>public.kern2.LAT_I_UC_RIGHT</key>
 		<array>
 			<string>I</string>
+			<string>Igrave</string>
 			<string>Iacute</string>
 			<string>Icircumflex</string>
 			<string>Idieresis</string>
-			<string>Igrave</string>
 			<string>Imacron</string>
 		</array>
 		<key>public.kern2.LAT_J_LC_RIGHT</key>
@@ -682,29 +647,29 @@
 		</array>
 		<key>public.kern2.LAT_L_LC_RIGHT</key>
 		<array>
-			<string>l</string>
 			<string>b</string>
-			<string>germandbls</string>
 			<string>h</string>
-			<string>hbrevebelow</string>
+			<string>k</string>
+			<string>l</string>
+			<string>germandbls</string>
+			<string>thorn</string>
 			<string>hcircumflex</string>
 			<string>hdotbelow</string>
-			<string>k</string>
-			<string>klinebelow</string>
-			<string>thorn</string>
+			<string>hcedilla</string>
+			<string>hbrevebelow</string>
 			<string>hlinebelow</string>
 			<string>kdotbelow</string>
-			<string>hcedilla</string>
+			<string>klinebelow</string>
 		</array>
 		<key>public.kern2.LAT_N_LC_RIGHT</key>
 		<array>
-			<string>n</string>
-			<string>dotlessi</string>
 			<string>m</string>
-			<string>ndotaccent</string>
-			<string>ntilde</string>
+			<string>n</string>
 			<string>p</string>
 			<string>r</string>
+			<string>dotlessi</string>
+			<string>ntilde</string>
+			<string>ndotaccent</string>
 			<string>rdotbelow</string>
 			<string>eng</string>
 			<string>alphalatinturned</string>
@@ -723,57 +688,57 @@
 		</array>
 		<key>public.kern2.LAT_O_LC_RIGHT</key>
 		<array>
-			<string>o</string>
-			<string>alphalatin</string>
 			<string>c</string>
-			<string>ccaron</string>
-			<string>ccedilla</string>
 			<string>d</string>
-			<string>dcedilla</string>
-			<string>dcroat</string>
-			<string>ddotbelow</string>
-			<string>dezh</string>
-			<string>dlinebelow</string>
-			<string>dtail</string>
 			<string>e</string>
+			<string>o</string>
+			<string>q</string>
+			<string>ccedilla</string>
+			<string>egrave</string>
 			<string>eacute</string>
 			<string>ecircumflex</string>
 			<string>edieresis</string>
-			<string>egrave</string>
-			<string>emacron</string>
-			<string>gscript</string>
-			<string>gsmall</string>
+			<string>ograve</string>
 			<string>oacute</string>
 			<string>ocircumflex</string>
-			<string>odieresis</string>
-			<string>oe</string>
-			<string>ograve</string>
-			<string>omacron</string>
-			<string>oslash</string>
 			<string>otilde</string>
+			<string>odieresis</string>
+			<string>oslash</string>
+			<string>oe</string>
+			<string>ccaron</string>
+			<string>dcroat</string>
+			<string>ddotbelow</string>
+			<string>dlinebelow</string>
+			<string>dcedilla</string>
+			<string>emacron</string>
+			<string>omacron</string>
+			<string>alphalatin</string>
+			<string>dtail</string>
+			<string>gscript</string>
+			<string>gsmall</string>
 			<string>philatin</string>
-			<string>q</string>
+			<string>dezh</string>
 		</array>
 		<key>public.kern2.LAT_O_UC_RIGHT</key>
 		<array>
-			<string>O</string>
 			<string>C</string>
 			<string>G</string>
-			<string>Ccaron</string>
+			<string>O</string>
+			<string>Q</string>
 			<string>Ccedilla</string>
-			<string>Gbreve</string>
-			<string>Gcaron</string>
-			<string>Gdotaccent</string>
-			<string>Gmacron</string>
-			<string>OE</string>
+			<string>Ograve</string>
 			<string>Oacute</string>
 			<string>Ocircumflex</string>
-			<string>Odieresis</string>
-			<string>Ograve</string>
-			<string>Omacron</string>
-			<string>Oslash</string>
 			<string>Otilde</string>
-			<string>Q</string>
+			<string>Odieresis</string>
+			<string>Oslash</string>
+			<string>OE</string>
+			<string>Ccaron</string>
+			<string>Gbreve</string>
+			<string>Gdotaccent</string>
+			<string>Gcaron</string>
+			<string>Gmacron</string>
+			<string>Omacron</string>
 		</array>
 		<key>public.kern2.LAT_SCHWA_LC_RIGHT</key>
 		<array>
@@ -792,56 +757,56 @@
 		<key>public.kern2.LAT_S_LC_RIGHT</key>
 		<array>
 			<string>s</string>
-			<string>sacute</string>
 			<string>scaron</string>
+			<string>sacute</string>
 			<string>scedilla</string>
 			<string>sdotbelow</string>
 		</array>
 		<key>public.kern2.LAT_S_UC_RIGHT</key>
 		<array>
 			<string>S</string>
-			<string>Sacute</string>
 			<string>Scaron</string>
+			<string>Sacute</string>
 			<string>Scedilla</string>
 			<string>Sdotbelow</string>
 		</array>
 		<key>public.kern2.LAT_T_LC_RIGHT</key>
 		<array>
 			<string>t</string>
+			<string>tbar</string>
 			<string>tcedilla</string>
-			<string>tdieresis</string>
 			<string>tdotbelow</string>
 			<string>tlinebelow</string>
-			<string>tbar</string>
+			<string>tdieresis</string>
 			<string>tretroflex</string>
 			<string>tesh</string>
 		</array>
 		<key>public.kern2.LAT_T_UC_RIGHT</key>
 		<array>
 			<string>T</string>
+			<string>Tbar</string>
 			<string>Tcedilla</string>
 			<string>Tdotbelow</string>
 			<string>Tlinebelow</string>
-			<string>Tbar</string>
 		</array>
 		<key>public.kern2.LAT_U_LC_RIGHT</key>
 		<array>
 			<string>u</string>
+			<string>ugrave</string>
 			<string>uacute</string>
 			<string>ucircumflex</string>
 			<string>udieresis</string>
-			<string>ugrave</string>
 			<string>umacron</string>
-			<string>vhook</string>
 			<string>upsilonlatin</string>
+			<string>vhook</string>
 		</array>
 		<key>public.kern2.LAT_U_UC_RIGHT</key>
 		<array>
 			<string>U</string>
+			<string>Ugrave</string>
 			<string>Uacute</string>
 			<string>Ucircumflex</string>
 			<string>Udieresis</string>
-			<string>Ugrave</string>
 			<string>Umacron</string>
 		</array>
 		<key>public.kern2.LAT_V_LC_RIGHT</key>
@@ -873,8 +838,8 @@
 		<array>
 			<string>y</string>
 			<string>yacute</string>
-			<string>ycircumflex</string>
 			<string>ydieresis</string>
+			<string>ycircumflex</string>
 			<string>ygrave</string>
 			<string>gammalatin</string>
 			<string>chilatin</string>
@@ -883,8 +848,8 @@
 		<array>
 			<string>Y</string>
 			<string>Yacute</string>
-			<string>Ycircumflex</string>
 			<string>Ydieresis</string>
+			<string>Ycircumflex</string>
 			<string>Ygrave</string>
 		</array>
 		<key>public.kern2.LAT_Z_LC_RIGHT</key>
@@ -892,19 +857,19 @@
 			<string>z</string>
 			<string>zcaron</string>
 			<string>zdotaccent</string>
+			<string>zcircumflex</string>
 			<string>zdotbelow</string>
 			<string>zlinebelow</string>
 			<string>ezh</string>
-			<string>zcircumflex</string>
 		</array>
 		<key>public.kern2.LAT_Z_UC_RIGHT</key>
 		<array>
 			<string>Z</string>
 			<string>Zcaron</string>
 			<string>Zdotaccent</string>
+			<string>Zcircumflex</string>
 			<string>Zdotbelow</string>
 			<string>Zlinebelow</string>
-			<string>Zcircumflex</string>
 		</array>
 		<key>public.kern2.NUM_ZERO_RIGHT</key>
 		<array>
@@ -913,9 +878,9 @@
 		</array>
 		<key>public.kern2.PCT_BRACERIGHT_RIGHT</key>
 		<array>
-			<string>braceright</string>
-			<string>bracketright</string>
 			<string>parenright</string>
+			<string>bracketright</string>
+			<string>braceright</string>
 		</array>
 		<key>public.kern2.PCT_COLON_RIGHT</key>
 		<array>
@@ -924,17 +889,17 @@
 		</array>
 		<key>public.kern2.PCT_COMMA_RIGHT</key>
 		<array>
+			<string>period</string>
 			<string>comma</string>
 			<string>ellipsis</string>
-			<string>period</string>
-			<string>quotedblbase</string>
 			<string>quotesinglbase</string>
+			<string>quotedblbase</string>
 		</array>
 		<key>public.kern2.PCT_EMDASH_RIGHT</key>
 		<array>
-			<string>emdash</string>
-			<string>endash</string>
 			<string>hyphen</string>
+			<string>endash</string>
+			<string>emdash</string>
 		</array>
 		<key>public.kern2.PCT_EXCLAM_RIGHT</key>
 		<array>
@@ -942,13 +907,13 @@
 		</array>
 		<key>public.kern2.PCT_GUILLEFT_RIGHT</key>
 		<array>
-			<string>guillemotleft</string>
 			<string>guilsinglleft</string>
+			<string>guillemotleft</string>
 		</array>
 		<key>public.kern2.PCT_GUILRIGHT_RIGHT</key>
 		<array>
-			<string>guillemotright</string>
 			<string>guilsinglright</string>
+			<string>guillemotright</string>
 		</array>
 		<key>public.kern2.PCT_PERCENT_RIGHT</key>
 		<array>
@@ -961,22 +926,22 @@
 		</array>
 		<key>public.kern2.PCT_QUOTELEFT_RIGHT</key>
 		<array>
+			<string>commaturnedmod</string>
+			<string>ringhalfleftmod</string>
 			<string>quoteleft</string>
 			<string>quotedblleft</string>
-			<string>ringhalfleftmod</string>
-			<string>commaturnedmod</string>
 		</array>
 		<key>public.kern2.PCT_QUOTERIGHT_RIGHT</key>
 		<array>
+			<string>apostrophemod</string>
+			<string>ringhalfrightmod</string>
 			<string>quoteright</string>
 			<string>quotedblright</string>
-			<string>ringhalfrightmod</string>
-			<string>apostrophemod</string>
 		</array>
 		<key>public.kern2.PCT_QUOTE_RIGHT</key>
 		<array>
-			<string>quotedbl</string>
 			<string>quotesingle</string>
+			<string>quotedbl</string>
 		</array>
 		<key>public.kern2.PCT_SUPS_HYPHEN_RIGHT</key>
 		<array>

@@ -39,11 +39,11 @@
 			<point x="92" y="-278"/>
 		</contour>
 	</outline>
-	<anchor name="belowAR1ST" x="400" y="-380"/>
 	<anchor name="aboveAR1ST" x="370" y="830"/>
-	<anchor name="belowAR2ND" x="220" y="-380"/>
 	<anchor name="aboveAR2ND" x="110" y="360"/>
-	<guideline x="295" y="0" angle="90" identifier="etUp7FtPZb"/>
+	<anchor name="belowAR1ST" x="400" y="-380"/>
+	<anchor name="belowAR2ND" x="220" y="-380"/>
+	<guideline x="295"/>
 	<lib>
 		<dict>
 			<key>com.typemytype.robofont.guideline.magnetic.etUp7FtPZb</key>
@@ -56,7 +56,7 @@
 				<integer>1</integer>
 			</array>
 			<key>public.markColor</key>
-			<string>0.8,0.4001,0.999,1</string>
+			<string>0.8,0.4,1,1</string>
 		</dict>
 	</lib>
 </glyph>

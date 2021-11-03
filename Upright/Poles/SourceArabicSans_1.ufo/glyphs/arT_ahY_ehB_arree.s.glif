@@ -67,11 +67,11 @@
 			<point x="30" y="-106" type="curve" smooth="yes"/>
 		</contour>
 	</outline>
-	<anchor name="belowAR1ST" x="620" y="-380"/>
 	<anchor name="aboveAR1ST" x="385" y="830"/>
 	<anchor name="aboveAR1STCXT-TAH" x="680" y="585"/>
-	<anchor name="belowAR2ND" x="220" y="-380"/>
 	<anchor name="aboveAR2ND" x="130" y="360"/>
+	<anchor name="belowAR1ST" x="620" y="-380"/>
+	<anchor name="belowAR2ND" x="220" y="-380"/>
 	<lib>
 		<dict>
 			<key>com.typemytype.robofont.mark</key>
@@ -82,7 +82,7 @@
 				<integer>1</integer>
 			</array>
 			<key>public.markColor</key>
-			<string>0.8,0.4001,0.999,1</string>
+			<string>0.8,0.4,1,1</string>
 		</dict>
 	</lib>
 </glyph>
