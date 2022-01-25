@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arAlefMaksura.i" format="2">
+	<unicode hex="FBE8"/>
+	<advance width="320"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="0" y="0" type="curve"/>
+			<point x="102" y="0"/>
+			<point x="178" y="34"/>
+			<point x="228" y="86" type="curve"/>
+			<point x="258" y="118"/>
+			<point x="278" y="178"/>
+			<point x="278" y="239" type="curve"/>
+			<point x="278" y="317"/>
+			<point x="251" y="422"/>
+			<point x="228" y="484" type="curve"/>
+			<point x="76" y="464" type="line"/>
+			<point x="114" y="378"/>
+			<point x="150" y="260"/>
+			<point x="150" y="192" type="curve"/>
+			<point x="123" y="185"/>
+			<point x="80" y="176"/>
+			<point x="0" y="176" type="curve"/>
+			<point x="-53" y="176"/>
+			<point x="-70" y="127"/>
+			<point x="-70" y="96" type="curve"/>
+			<point x="-70" y="57"/>
+			<point x="-55" y="0"/>
+		</contour>
+	</outline>
+	<anchor name="aboveAR" x="90" y="635"/>
+	<anchor name="belowAR" x="130" y="-180"/>
+	<anchor name="belowARCXT-YEHBREE" x="130" y="-380"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 176</string>
+							<string>vstem 150 128</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>0714ba90d20c365e4cefa94fd8ad92a547eaf99ffc214211ab04da0b8474316bde5f3cf21b8873fa5c3d62820f5caa0deb6a9a38c4ccbc739ab217afdd582e4c</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

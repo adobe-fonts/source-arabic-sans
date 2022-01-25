@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arAlefBelow" format="2">
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="23" y="-24" type="line"/>
+			<point x="-28" y="-28" type="line"/>
+			<point x="-12" y="-266" type="line"/>
+			<point x="33" y="-263" type="line"/>
+		</contour>
+	</outline>
+	<anchor name="_belowAR" x="0" y="0"/>
+	<anchor name="belowAR" x="10" y="-292"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -266 242</string>
+							<string>vstem -20 48</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>w0l23-24l-28-28l-12-266l33-263</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

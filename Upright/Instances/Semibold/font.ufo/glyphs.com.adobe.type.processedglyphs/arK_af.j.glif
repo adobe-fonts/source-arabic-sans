@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arKaf.j" format="2">
+	<advance width="1504"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="77" y="30" type="line"/>
+			<point x="140" y="5"/>
+			<point x="377" y="-13"/>
+			<point x="666" y="-13" type="curve"/>
+			<point x="1072" y="-13"/>
+			<point x="1313" y="16"/>
+			<point x="1410" y="64" type="curve"/>
+			<point x="1423" y="100"/>
+			<point x="1423" y="171"/>
+			<point x="1421" y="222" type="curve"/>
+			<point x="1401" y="731" type="line"/>
+			<point x="1297" y="723" type="line"/>
+			<point x="1317" y="248" type="line"/>
+			<point x="1319" y="193"/>
+			<point x="1318" y="157"/>
+			<point x="1316" y="147" type="curve"/>
+			<point x="1191" y="119"/>
+			<point x="943" y="114"/>
+			<point x="674" y="114" type="curve"/>
+			<point x="365" y="115"/>
+			<point x="109" y="133"/>
+			<point x="19" y="157" type="curve"/>
+			<point x="16" y="154" type="line"/>
+		</contour>
+		<contour>
+			<point x="681" y="284" type="line"/>
+			<point x="688" y="283"/>
+			<point x="695" y="282"/>
+			<point x="713" y="282" type="curve"/>
+			<point x="774" y="282"/>
+			<point x="869" y="318"/>
+			<point x="869" y="399" type="curve"/>
+			<point x="869" y="430"/>
+			<point x="856" y="450"/>
+			<point x="791" y="457" type="curve"/>
+			<point x="758" y="460"/>
+			<point x="747" y="464"/>
+			<point x="747" y="470" type="curve"/>
+			<point name="hintSet0016" x="747" y="484"/>
+			<point x="769" y="504"/>
+			<point x="839" y="510" type="curve"/>
+			<point x="839" y="589" type="line"/>
+			<point name="hintSet0018" x="746" y="581"/>
+			<point x="686" y="512"/>
+			<point x="686" y="450" type="curve"/>
+			<point x="686" y="419"/>
+			<point x="699" y="399"/>
+			<point x="752" y="395" type="curve"/>
+			<point x="791" y="392"/>
+			<point x="807" y="390"/>
+			<point x="807" y="382" type="curve"/>
+			<point x="807" y="367"/>
+			<point x="739" y="341"/>
+			<point x="660" y="339" type="curve"/>
+		</contour>
+	</outline>
+	<anchor name="aboveAR" x="772" y="770"/>
+	<anchor name="belowAR" x="962" y="-180"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -13 127</string>
+							<string>hstem 282 57</string>
+							<string>hstem 510 79</string>
+							<string>vstem 686 61</string>
+							<string>vstem 807 62</string>
+							<string>vstem 1307 104</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0016</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -13 127</string>
+							<string>hstem 282 57</string>
+							<string>hstem 510 79</string>
+							<string>vstem 686 153</string>
+							<string>vstem 1307 104</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0018</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -13 127</string>
+							<string>hstem 282 57</string>
+							<string>hstem 510 79</string>
+							<string>vstem 686 61</string>
+							<string>vstem 807 62</string>
+							<string>vstem 1307 104</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>1bb6ae9d5da3c94996a54e909a772b2cc660ed9b685f7ae9173e60446c5147163ce1fe397096c70e1710cddaeb0becbf207860d76c8e8d53f89392b74ccea1fb</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

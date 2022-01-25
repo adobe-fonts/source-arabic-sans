@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arHamzaHigh" format="2">
+	<unicode hex="0674"/>
+	<advance width="296"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="44" y="730" type="line"/>
+			<point x="84" y="746"/>
+			<point x="152" y="746"/>
+			<point x="177" y="746" type="curve"/>
+			<point x="231" y="746" type="line"/>
+			<point x="246" y="783" type="line"/>
+			<point x="189" y="783" type="line"/>
+			<point x="137" y="783"/>
+			<point x="94" y="805"/>
+			<point x="94" y="842" type="curve"/>
+			<point x="94" y="859"/>
+			<point x="111" y="882"/>
+			<point x="148" y="882" type="curve"/>
+			<point x="177" y="882"/>
+			<point x="202" y="872"/>
+			<point x="218" y="860" type="curve"/>
+			<point x="231" y="894" type="line"/>
+			<point x="219" y="906"/>
+			<point x="194" y="919"/>
+			<point x="155" y="919" type="curve"/>
+			<point x="102" y="919"/>
+			<point x="60" y="887"/>
+			<point x="60" y="839" type="curve"/>
+			<point x="60" y="805"/>
+			<point x="84" y="785"/>
+			<point x="97" y="776" type="curve"/>
+			<point x="81" y="776"/>
+			<point x="57" y="769"/>
+			<point x="50" y="765" type="curve"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 746 37</string>
+							<string>hstem 882 37</string>
+							<string>vstem 60 34</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>a137d9bc0cfe5894164c4e5530a82b22bf8b1f255ff9e5074ef30bcd8bd302f73bb4c3e14d9078e7d0a7b9948d3151f41fdac671a1e72f69845e33a48c52c282</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

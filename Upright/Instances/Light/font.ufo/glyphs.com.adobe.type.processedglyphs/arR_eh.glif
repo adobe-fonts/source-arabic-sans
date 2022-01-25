@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arReh" format="2">
+	<advance width="455"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="156" y="-192" type="line"/>
+			<point x="283" y="-117"/>
+			<point x="351" y="4"/>
+			<point x="351" y="123" type="curve"/>
+			<point x="351" y="202"/>
+			<point x="337" y="274"/>
+			<point x="309" y="361" type="curve"/>
+			<point x="268" y="353" type="line"/>
+			<point x="299" y="270"/>
+			<point x="313" y="195"/>
+			<point x="314" y="112" type="curve"/>
+			<point x="312" y="26"/>
+			<point x="256" y="-92"/>
+			<point x="77" y="-183" type="curve"/>
+			<point x="79" y="-187" type="line"/>
+		</contour>
+	</outline>
+	<anchor name="aboveAR" x="248" y="535"/>
+	<anchor name="belowAR" x="197" y="-332"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -192 553</string>
+							<string>vstem 314 37</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>w455l156-192283-1173514c351123351202337274c309361l268353299270313195c31411231226256-92c77-183l79-187</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

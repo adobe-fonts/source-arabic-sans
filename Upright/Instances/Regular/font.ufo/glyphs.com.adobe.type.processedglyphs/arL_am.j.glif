@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arLam.j" format="2">
+	<advance width="1711"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="18" y="55" type="line"/>
+			<point x="68" y="-52" type="line"/>
+			<point x="144" y="-103"/>
+			<point x="436" y="-173"/>
+			<point x="738" y="-173" type="curve"/>
+			<point name="hintSet0003" x="1158" y="-173"/>
+			<point x="1490" y="-58"/>
+			<point x="1612" y="12" type="curve"/>
+			<point x="1620" y="37"/>
+			<point x="1620" y="104"/>
+			<point x="1619" y="146" type="curve"/>
+			<point name="hintSet0005" x="1597" y="727" type="line"/>
+			<point x="1515" y="720" type="line"/>
+			<point x="1536" y="170" type="line"/>
+			<point name="hintSet0008" x="1539" y="114"/>
+			<point x="1537" y="79"/>
+			<point x="1536" y="69" type="curve"/>
+			<point x="1421" y="5"/>
+			<point x="1069" y="-74"/>
+			<point x="754" y="-74" type="curve"/>
+			<point name="hintSet0010" x="421" y="-74"/>
+			<point x="125" y="6"/>
+			<point x="21" y="58" type="curve"/>
+		</contour>
+	</outline>
+	<anchor name="aboveAR" x="700" y="507"/>
+	<anchor name="belowAR" x="1063" y="-307"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -173 99</string>
+							<string>vstem 1525.5 82.5</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0003</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -173 99</string>
+							<string>vstem 1536 83</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0005</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -173 99</string>
+							<string>vstem 1525.5 82.5</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0008</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -173 99</string>
+							<string>vstem 1536 83</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0010</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -173 99</string>
+							<string>vstem 1525.5 82.5</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>bbbba8d4a5c709056826af93315ca9ebe233975fd9e5e1fb20ae2241e2d79d5fd1a0b95493d24c4502fed630cb5184d1baf9be871a7dff71b8684276e404ef3c</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

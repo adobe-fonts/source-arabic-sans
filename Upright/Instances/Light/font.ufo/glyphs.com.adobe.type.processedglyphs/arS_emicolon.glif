@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arSemicolon" format="2">
+	<unicode hex="061B"/>
+	<advance width="319"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="164" y="295" type="curve"/>
+			<point x="201" y="295"/>
+			<point x="231" y="321"/>
+			<point x="231" y="362" type="curve"/>
+			<point x="231" y="404"/>
+			<point x="202" y="433"/>
+			<point x="149" y="426" type="curve"/>
+			<point x="157" y="472"/>
+			<point x="202" y="518"/>
+			<point x="266" y="543" type="curve"/>
+			<point x="231" y="575" type="line"/>
+			<point x="175" y="554"/>
+			<point x="93" y="485"/>
+			<point x="93" y="384" type="curve"/>
+			<point x="93" y="330"/>
+			<point x="126" y="295"/>
+		</contour>
+		<contour>
+			<point name="hintSet0007" x="91" y="60" type="curve"/>
+			<point x="91" y="20"/>
+			<point x="120" y="-12"/>
+			<point x="158" y="-12" type="curve"/>
+			<point x="201" y="-12"/>
+			<point x="227" y="20"/>
+			<point x="227" y="60" type="curve"/>
+			<point x="227" y="101"/>
+			<point x="201" y="132"/>
+			<point x="159" y="132" type="curve"/>
+			<point x="122" y="132"/>
+			<point x="91" y="102"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -12 144</string>
+							<string>hstem 295 131</string>
+							<string>vstem 93 56</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0007</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -12 144</string>
+							<string>hstem 295 131</string>
+							<string>vstem 91 136</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>c54b04027e5c910e4849f5648286ac3961e63ba43ed45a15a68e0908c65e6ccd90098bb42f1cee2f0f2224585d7dd0bd695294e51f2a442d7fcd2d094e22a3e5</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

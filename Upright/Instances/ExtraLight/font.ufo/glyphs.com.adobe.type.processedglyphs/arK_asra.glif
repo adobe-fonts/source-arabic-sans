@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arKasra" format="2">
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="114" y="-12" type="line"/>
+			<point x="47" y="-42"/>
+			<point x="-43" y="-70"/>
+			<point x="-133" y="-100" type="curve"/>
+			<point x="-123" y="-142" type="line"/>
+			<point x="-35" y="-115"/>
+			<point x="61" y="-84"/>
+			<point x="124" y="-56" type="curve"/>
+		</contour>
+	</outline>
+	<anchor name="_belowAR" x="0" y="0"/>
+	<anchor name="belowAR" x="5" y="-120"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -142 130</string>
+							<string>vstem -133 257</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>w0l114-1247-42-43-70c-133-100l-123-142-35-11561-84c124-56</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

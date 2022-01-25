@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arAlefHamzaBelow" format="2">
+	<advance width="238"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="82" y="-2" type="line"/>
+			<point x="86" y="-2" type="line"/>
+			<point x="120" y="0" type="line"/>
+			<point x="120" y="727" type="line"/>
+			<point x="116" y="727" type="line"/>
+			<point x="79" y="725" type="line"/>
+		</contour>
+		<contour>
+			<point name="hintSet0006" x="147" y="-76" type="curve"/>
+			<point x="94" y="-76"/>
+			<point x="50" y="-107"/>
+			<point x="50" y="-157" type="curve"/>
+			<point x="50" y="-191"/>
+			<point x="73" y="-211"/>
+			<point x="86" y="-220" type="curve"/>
+			<point x="71" y="-220"/>
+			<point x="48" y="-227"/>
+			<point x="40" y="-231" type="curve"/>
+			<point x="34" y="-270" type="line"/>
+			<point x="73" y="-254"/>
+			<point x="138" y="-254"/>
+			<point x="167" y="-254" type="curve"/>
+			<point x="225" y="-254" type="line"/>
+			<point x="242" y="-212" type="line"/>
+			<point x="182" y="-212" type="line"/>
+			<point x="130" y="-212"/>
+			<point x="89" y="-191"/>
+			<point x="89" y="-156" type="curve"/>
+			<point x="89" y="-139"/>
+			<point x="106" y="-117"/>
+			<point x="142" y="-117" type="curve"/>
+			<point x="170" y="-117"/>
+			<point x="196" y="-127"/>
+			<point x="213" y="-139" type="curve"/>
+			<point x="226" y="-101" type="line"/>
+			<point x="214" y="-89"/>
+			<point x="188" y="-76"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -254 42</string>
+							<string>hstem -117 41</string>
+							<string>vstem 80.5 39.5</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0006</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -254 42</string>
+							<string>hstem -117 41</string>
+							<string>vstem 50 39</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>3f2f0be7363836c3a42eeefe9582162986d6b552087d1cf0d5cc35c897e12dd3afaf96461a4583183c673002dbe67e266e50b5606eff7b04976fa5791ff0d4f7</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

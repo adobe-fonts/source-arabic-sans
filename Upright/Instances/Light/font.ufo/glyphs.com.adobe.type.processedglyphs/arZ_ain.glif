@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arZain" format="2">
+	<advance width="455"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="156" y="-192" type="line"/>
+			<point x="283" y="-117"/>
+			<point x="351" y="4"/>
+			<point x="351" y="123" type="curve"/>
+			<point x="351" y="202"/>
+			<point x="337" y="274"/>
+			<point x="309" y="361" type="curve"/>
+			<point x="268" y="353" type="line"/>
+			<point x="299" y="270"/>
+			<point x="313" y="195"/>
+			<point x="314" y="112" type="curve"/>
+			<point x="312" y="26"/>
+			<point x="256" y="-92"/>
+			<point x="77" y="-183" type="curve"/>
+			<point x="79" y="-187" type="line"/>
+		</contour>
+		<contour>
+			<point name="hintSet0007" x="249" y="477" type="curve"/>
+			<point x="268" y="477"/>
+			<point x="288" y="503"/>
+			<point x="288" y="521" type="curve"/>
+			<point x="288" y="544"/>
+			<point x="264" y="564"/>
+			<point x="243" y="564" type="curve"/>
+			<point x="225" y="564"/>
+			<point x="205" y="539"/>
+			<point x="205" y="518" type="curve"/>
+			<point x="205" y="496"/>
+			<point x="232" y="477"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -192 756</string>
+							<string>vstem 314 37</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0007</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -192 756</string>
+							<string>vstem 205 83</string>
+							<string>vstem 314 37</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>7315a53eb73da15106f875646daac5dd6737adb16a4829f33b9f4ef5e056f2dc8cf8c6f08535dd89fc0b2d752346974486d92bb3264cb3c880e23298759cd4f0</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

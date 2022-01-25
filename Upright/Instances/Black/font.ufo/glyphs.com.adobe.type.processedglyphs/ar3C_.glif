@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="ar3C" format="2">
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="-7" y="-22" type="curve"/>
+			<point x="-35" y="-22"/>
+			<point x="-65" y="-58"/>
+			<point x="-65" y="-93" type="curve"/>
+			<point x="-65" y="-122"/>
+			<point x="-21" y="-152"/>
+			<point x="8" y="-152" type="curve"/>
+			<point x="39" y="-152"/>
+			<point x="66" y="-111"/>
+			<point x="66" y="-84" type="curve"/>
+			<point x="66" y="-52"/>
+			<point x="25" y="-22"/>
+		</contour>
+		<contour>
+			<point name="hintSet0005" x="-82" y="112" type="curve"/>
+			<point x="-111" y="112"/>
+			<point x="-140" y="76"/>
+			<point x="-140" y="42" type="curve"/>
+			<point x="-140" y="12"/>
+			<point x="-97" y="-17"/>
+			<point x="-67" y="-17" type="curve"/>
+			<point x="-37" y="-17"/>
+			<point x="-9" y="23"/>
+			<point x="-9" y="50" type="curve"/>
+			<point x="-9" y="83"/>
+			<point x="-50" y="112"/>
+		</contour>
+		<contour>
+			<point name="hintSet0010" x="69" y="112" type="curve"/>
+			<point x="40" y="112"/>
+			<point x="11" y="76"/>
+			<point x="11" y="42" type="curve"/>
+			<point x="11" y="12"/>
+			<point x="55" y="-17"/>
+			<point x="84" y="-17" type="curve"/>
+			<point x="114" y="-17"/>
+			<point x="142" y="23"/>
+			<point x="142" y="50" type="curve"/>
+			<point x="142" y="83"/>
+			<point x="101" y="112"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -152 130</string>
+							<string>vstem -65 131</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0005</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -17 129</string>
+							<string>vstem -140 131</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0010</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -17 129</string>
+							<string>vstem 11 131</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>c1a25fa2d025e26111a8bad6612184ca72902fcc2e600ae7a0889de2ea80a5af2f5bd8b85a534acfd46fc1aa0f3ffc9986637596ef5a6a5288fd37b5d77e3c2b</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arKasratan" format="2">
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="127" y="-128" type="line"/>
+			<point x="58" y="-158"/>
+			<point x="-45" y="-190"/>
+			<point x="-137" y="-218" type="curve"/>
+			<point x="-126" y="-287" type="line"/>
+			<point x="-47" y="-265"/>
+			<point x="61" y="-233"/>
+			<point x="138" y="-200" type="curve"/>
+		</contour>
+		<contour>
+			<point x="122" y="4" type="line"/>
+			<point x="53" y="-26"/>
+			<point x="-50" y="-58"/>
+			<point x="-142" y="-86" type="curve"/>
+			<point x="-131" y="-155" type="line"/>
+			<point x="-52" y="-133"/>
+			<point x="56" y="-101"/>
+			<point x="133" y="-68" type="curve"/>
+		</contour>
+	</outline>
+	<anchor name="_belowAR" x="0" y="0"/>
+	<anchor name="belowAR" x="10" y="-264"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -287 291</string>
+							<string>vstem -142 280</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>w0l127-12858-158-45-190c-137-218l-126-287-47-26561-233c138-200l122453-26-50-58c-142-86l-131-155-52-13356-101c133-68</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

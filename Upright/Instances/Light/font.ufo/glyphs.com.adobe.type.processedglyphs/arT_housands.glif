@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arThousands" format="2">
+	<unicode hex="066C"/>
+	<advance width="366"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="85" y="88" type="curve"/>
+			<point x="85" y="18"/>
+			<point x="121" y="-12"/>
+			<point x="162" y="-12" type="curve"/>
+			<point x="202" y="-12"/>
+			<point x="232" y="16"/>
+			<point x="232" y="60" type="curve"/>
+			<point x="232" y="104"/>
+			<point x="193" y="132"/>
+			<point x="140" y="118" type="curve"/>
+			<point x="145" y="178"/>
+			<point x="201" y="247"/>
+			<point x="277" y="287" type="curve"/>
+			<point x="242" y="320" type="line"/>
+			<point x="174" y="289"/>
+			<point x="85" y="198"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -12 133</string>
+							<string>vstem 85 55</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>w366c85888518121-12c162-12202-1223216c23260232104193132c140118145178201247c277287l24232017428985198</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

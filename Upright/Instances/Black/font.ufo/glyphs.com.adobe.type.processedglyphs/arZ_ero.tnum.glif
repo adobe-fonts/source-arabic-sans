@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arZero.tnum" format="2">
+	<unicode hex="0660"/>
+	<advance width="560"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="279" y="175" type="curve"/>
+			<point x="280" y="175" type="line"/>
+			<point x="358" y="175"/>
+			<point x="416" y="227"/>
+			<point x="416" y="314" type="curve"/>
+			<point x="416" y="402"/>
+			<point x="358" y="456"/>
+			<point x="280" y="456" type="curve"/>
+			<point x="200" y="456"/>
+			<point x="143" y="402"/>
+			<point x="143" y="314" type="curve"/>
+			<point x="143" y="228"/>
+			<point x="200" y="175"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 175 281</string>
+							<string>vstem 143 273</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>w560c279175l280175358175416227c416314416402358456c280456200456143402c143314143228200175</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

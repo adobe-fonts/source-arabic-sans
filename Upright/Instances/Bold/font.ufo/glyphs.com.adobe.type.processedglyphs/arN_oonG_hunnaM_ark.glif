@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arNoonGhunnaMark" format="2">
+	<unicode hex="0658"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="110" y="795" type="curve"/>
+			<point x="188" y="795"/>
+			<point x="241" y="853"/>
+			<point x="252" y="969" type="curve"/>
+			<point x="189" y="974" type="line"/>
+			<point x="176" y="921"/>
+			<point x="163" y="885"/>
+			<point x="116" y="885" type="curve"/>
+			<point x="70" y="885"/>
+			<point x="54" y="915"/>
+			<point x="45" y="964" type="curve"/>
+			<point x="-18" y="949" type="line"/>
+			<point x="-10" y="834"/>
+			<point x="44" y="795"/>
+		</contour>
+	</outline>
+	<anchor name="_aboveAR" x="118" y="770"/>
+	<anchor name="aboveAR" x="108" y="988"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 795 90</string>
+							<string>vstem -18 270</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>w0c110795188795241853c252969l189974176921163885c1168857088554915c45964l-18949-1083444795</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

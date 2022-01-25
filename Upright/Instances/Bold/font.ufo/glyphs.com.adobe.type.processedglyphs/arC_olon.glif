@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arColon" format="2">
+	<advance width="412"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="102" y="97" type="curve"/>
+			<point x="102" y="32"/>
+			<point x="143" y="-11"/>
+			<point x="205" y="-11" type="curve"/>
+			<point x="270" y="-11"/>
+			<point x="310" y="32"/>
+			<point x="310" y="97" type="curve"/>
+			<point x="310" y="161"/>
+			<point x="270" y="205"/>
+			<point x="206" y="205" type="curve"/>
+			<point x="144" y="205"/>
+			<point x="102" y="161"/>
+		</contour>
+		<contour>
+			<point x="205" y="306" type="curve"/>
+			<point x="270" y="306"/>
+			<point x="310" y="349"/>
+			<point x="310" y="415" type="curve"/>
+			<point x="310" y="478"/>
+			<point x="270" y="523"/>
+			<point x="206" y="523" type="curve"/>
+			<point x="144" y="523"/>
+			<point x="102" y="478"/>
+			<point x="102" y="415" type="curve"/>
+			<point x="102" y="349"/>
+			<point x="143" y="306"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -11 216</string>
+							<string>vstem 102 208</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>bb7191e0f9f941ba12b90a6ee7a087d3202461515a74a04ba9e83919509f5ab14ceef143834ebb18205941ddcc3d1402f9bf4c6705c880bcd8329a231f5935be</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

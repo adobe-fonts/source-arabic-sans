@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arYehHamzaAbove" format="2">
+	<unicode hex="0678"/>
 	<advance width="886"/>
 	<outline>
 		<component base="arAlefMaksura"/>
-		<component base="arHamzaAboveCCMP" xOffset="750" yOffset="540"/>
+		<component base="arHamzaA" xOffset="750" yOffset="540"/>
 	</outline>
 	<lib>
 		<dict>
@@ -34,7 +35,7 @@
 				<integer>1</integer>
 			</array>
 			<key>public.markColor</key>
-			<string>0.8,0.4,1,1</string>
+			<string>0,0,1,1</string>
 		</dict>
 	</lib>
 </glyph>

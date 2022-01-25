@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arFatha" format="2">
+	<unicode hex="064E"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="-43" y="765" type="line"/>
+			<point x="42" y="791"/>
+			<point x="139" y="823"/>
+			<point x="204" y="851" type="curve"/>
+			<point x="194" y="895" type="line"/>
+			<point x="127" y="867"/>
+			<point x="32" y="833"/>
+			<point x="-53" y="807" type="curve"/>
+		</contour>
+	</outline>
+	<anchor name="_aboveAR" x="85" y="770"/>
+	<anchor name="aboveAR" x="80" y="830"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 765 130</string>
+							<string>vstem -53 257</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>w0l-4376542791139823c204851l19489512786732833c-53807</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

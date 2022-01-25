@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="ar3C.s" format="2">
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="-6" y="-32" type="curve"/>
+			<point x="-26" y="-32"/>
+			<point x="-50" y="-62"/>
+			<point x="-50" y="-86" type="curve"/>
+			<point x="-50" y="-108"/>
+			<point x="-15" y="-131"/>
+			<point x="6" y="-131" type="curve"/>
+			<point x="26" y="-131"/>
+			<point x="49" y="-99"/>
+			<point x="49" y="-80" type="curve"/>
+			<point x="49" y="-56"/>
+			<point x="17" y="-32"/>
+		</contour>
+		<contour>
+			<point name="hintSet0005" x="-68" y="79" type="curve"/>
+			<point x="-88" y="79"/>
+			<point x="-112" y="50"/>
+			<point x="-112" y="25" type="curve"/>
+			<point x="-112" y="4"/>
+			<point x="-77" y="-20"/>
+			<point x="-56" y="-20" type="curve"/>
+			<point x="-35" y="-20"/>
+			<point x="-12" y="12"/>
+			<point x="-12" y="32" type="curve"/>
+			<point x="-12" y="56"/>
+			<point x="-44" y="79"/>
+		</contour>
+		<contour>
+			<point name="hintSet0010" x="56" y="79" type="curve"/>
+			<point x="36" y="79"/>
+			<point x="12" y="50"/>
+			<point x="12" y="25" type="curve"/>
+			<point x="12" y="4"/>
+			<point x="47" y="-20"/>
+			<point x="68" y="-20" type="curve"/>
+			<point x="89" y="-20"/>
+			<point x="112" y="12"/>
+			<point x="112" y="32" type="curve"/>
+			<point x="112" y="56"/>
+			<point x="80" y="79"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -131 99</string>
+							<string>hstem -20 99</string>
+							<string>vstem -50 99</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0005</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -20 99</string>
+							<string>vstem -112 100</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0010</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -20 99</string>
+							<string>vstem 12 100</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>22a8aff946c77ba542b13cee649b1838de5248062e098c9ea5289f4df7cc0e33498b91d0bb626435266f2b7c21419ecd7e993563b48429f04729f4d56e6fa87f</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>
