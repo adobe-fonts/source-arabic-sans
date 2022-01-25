@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <designspace format="3">
 	<axes>
+        <axis default="8" maximum="8" minimum="0" name="modulation" tag="modl" />
 		<axis default="0.0" maximum="1000.0" minimum="0.0" name="weight" tag="wght"/>
 	</axes>
 	<sources>
@@ -10,18 +11,35 @@
 			<info copy="1"/>
 			<location>
 				<dimension name="weight" xvalue="0"/>
+				<dimension name="modulation" xvalue="0"/>
 			</location>
 		</source>
 		<source filename="SourceArabicSans_1.ufo" name="master_1">
 			<location>
 				<dimension name="weight" xvalue="1000"/>
+				<dimension name="modulation" xvalue="0"/>
 			</location>
 		</source>
+
+		<source filename="SourceArabicSans_2.ufo" name="master_0">
+			<location>
+				<dimension name="weight" xvalue="0"/>
+				<dimension name="modulation" xvalue="8"/>
+			</location>
+		</source>
+		<source filename="SourceArabicSans_3.ufo" name="master_1">
+			<location>
+				<dimension name="weight" xvalue="1000"/>
+				<dimension name="modulation" xvalue="8"/>
+			</location>
+		</source>
+
 	</sources>
 	<instances>
 		<instance familyname="Source Arabic Sans" filename="../Instances/ExtraLight/font.ufo" postscriptfontname="SourceArabicSans-ExtraLight" stylename="ExtraLight">
 			<location>
 				<dimension name="weight" xvalue="0"/>
+				<dimension name="modulation" xvalue="0"/>
 			</location>
 			<kerning/>
 			<info/>
@@ -29,6 +47,7 @@
 		<instance familyname="Source Arabic Sans" filename="../Instances/Light/font.ufo" postscriptfontname="SourceArabicSans-Light" stylename="Light">
 			<location>
 				<dimension name="weight" xvalue="100"/>
+				<dimension name="modulation" xvalue="0"/>
 			</location>
 			<kerning/>
 			<info/>
@@ -36,6 +55,7 @@
 		<instance familyname="Source Arabic Sans" filename="../Instances/Regular/font.ufo" postscriptfontname="SourceArabicSans-Regular" stylename="Regular">
 			<location>
 				<dimension name="weight" xvalue="368"/>
+				<dimension name="modulation" xvalue="0"/>
 			</location>
 			<kerning/>
 			<info/>
@@ -43,6 +63,7 @@
 		<instance familyname="Source Arabic Sans" filename="../Instances/Semibold/font.ufo" postscriptfontname="SourceArabicSans-Semibold" stylename="Semibold">
 			<location>
 				<dimension name="weight" xvalue="600"/>
+				<dimension name="modulation" xvalue="0"/>
 			</location>
 			<kerning/>
 			<info/>
@@ -50,6 +71,7 @@
 		<instance familyname="Source Arabic Sans" filename="../Instances/Bold/font.ufo" postscriptfontname="SourceArabicSans-Bold" stylename="Bold">
 			<location>
 				<dimension name="weight" xvalue="824"/>
+				<dimension name="modulation" xvalue="0"/>
 			</location>
 			<kerning/>
 			<info/>
@@ -57,6 +79,7 @@
 		<instance familyname="Source Arabic Sans" filename="../Instances/Black/font.ufo" postscriptfontname="SourceArabicSans-Black" stylename="Black">
 			<location>
 				<dimension name="weight" xvalue="1000"/>
+				<dimension name="modulation" xvalue="0"/>
 			</location>
 			<kerning/>
 			<info/>
