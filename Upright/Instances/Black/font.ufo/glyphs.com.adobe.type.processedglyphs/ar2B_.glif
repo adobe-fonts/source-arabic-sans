@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="ar2B" format="2">
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="91" y="-168" type="curve"/>
+			<point x="136" y="-168"/>
+			<point x="167" y="-138"/>
+			<point x="167" y="-90" type="curve"/>
+			<point x="167" y="-40"/>
+			<point x="136" y="-10"/>
+			<point x="91" y="-10" type="curve"/>
+			<point x="47" y="-10"/>
+			<point x="16" y="-40"/>
+			<point x="16" y="-90" type="curve"/>
+			<point x="16" y="-140"/>
+			<point x="47" y="-168"/>
+		</contour>
+		<contour>
+			<point name="hintSet0005" x="-89" y="-168" type="curve"/>
+			<point x="-44" y="-168"/>
+			<point x="-13" y="-138"/>
+			<point x="-13" y="-90" type="curve"/>
+			<point x="-13" y="-40"/>
+			<point x="-44" y="-10"/>
+			<point x="-89" y="-10" type="curve"/>
+			<point x="-133" y="-10"/>
+			<point x="-166" y="-40"/>
+			<point x="-166" y="-90" type="curve"/>
+			<point x="-166" y="-140"/>
+			<point x="-133" y="-168"/>
+		</contour>
+	</outline>
+	<anchor name="_belowAR" x="0" y="-60"/>
+	<anchor name="belowAR" x="10" y="-180"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -168 158</string>
+							<string>vstem 16 151</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0005</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -168 158</string>
+							<string>vstem -166 153</string>
+							<string>vstem 16 151</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>4ccad3a70a3239b3ee81be526fd4aac0489a7ca1494158d070e8ad16cee164e3a50e269f0af64eb82802a6f0f8bfe2cc332cc61d1dcfa22c05bb8c4f335787a3</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

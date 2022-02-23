@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arSemicolon" format="2">
+	<unicode hex="061B"/>
+	<advance width="353"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="181" y="299" type="curve"/>
+			<point x="226" y="299"/>
+			<point x="262" y="331"/>
+			<point x="262" y="378" type="curve"/>
+			<point x="262" y="428"/>
+			<point x="225" y="457"/>
+			<point x="172" y="453" type="curve"/>
+			<point x="183" y="496"/>
+			<point x="228" y="541"/>
+			<point x="298" y="566" type="curve"/>
+			<point x="252" y="607" type="line"/>
+			<point x="181" y="582"/>
+			<point x="97" y="503"/>
+			<point x="97" y="401" type="curve"/>
+			<point x="97" y="340"/>
+			<point x="135" y="299"/>
+		</contour>
+		<contour>
+			<point name="hintSet0007" x="95" y="74" type="curve"/>
+			<point x="95" y="24"/>
+			<point x="128" y="-12"/>
+			<point x="175" y="-12" type="curve"/>
+			<point x="226" y="-12"/>
+			<point x="258" y="24"/>
+			<point x="258" y="74" type="curve"/>
+			<point x="258" y="123"/>
+			<point x="226" y="159"/>
+			<point x="177" y="159" type="curve"/>
+			<point x="130" y="159"/>
+			<point x="95" y="124"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -12 171</string>
+							<string>hstem 299 154</string>
+							<string>vstem 97 165</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0007</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -12 171</string>
+							<string>hstem 299 154</string>
+							<string>vstem 95 163</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>792884487fa18f5c55fd49bca78fce4fce1e2b4150182f295377541717c0c9bef5029b726c23de3d70f0b66d6274663cb08db100b3ac34d88f811d9778e8d8b8</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

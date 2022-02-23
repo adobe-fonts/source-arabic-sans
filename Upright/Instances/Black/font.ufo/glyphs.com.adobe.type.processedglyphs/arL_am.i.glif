@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arLam.i" format="2">
+	<advance width="322"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="0" y="0" type="curve"/>
+			<point x="180" y="0"/>
+			<point x="282" y="108"/>
+			<point x="282" y="354" type="curve"/>
+			<point x="282" y="732" type="line"/>
+			<point x="278" y="732" type="line"/>
+			<point x="132" y="730" type="line"/>
+			<point x="138" y="372" type="line"/>
+			<point x="138" y="252"/>
+			<point x="89" y="176"/>
+			<point x="0" y="176" type="curve"/>
+			<point x="-53" y="176"/>
+			<point x="-92" y="142"/>
+			<point x="-92" y="91" type="curve"/>
+			<point x="-92" y="41"/>
+			<point x="-53" y="0"/>
+		</contour>
+	</outline>
+	<anchor name="aboveAR" x="145" y="830"/>
+	<anchor name="belowAR" x="145" y="-180"/>
+	<anchor name="belowARCXT-YEHBREE" x="145" y="-380"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 176</string>
+							<string>vstem 138 144</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>w322c001800282108c282354l282732l278732l132730l13837213825289176c0176-53176-92142c-9291-9241-530</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

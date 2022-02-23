@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="schwa" format="2">
+	<unicode hex="0259"/>
+	<advance width="518"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="249" y="-12" type="curve"/>
+			<point x="369" y="-12"/>
+			<point x="482" y="87"/>
+			<point x="482" y="248" type="curve"/>
+			<point x="482" y="412"/>
+			<point x="382" y="508"/>
+			<point x="249" y="508" type="curve"/>
+			<point x="182" y="508"/>
+			<point x="120" y="488"/>
+			<point x="70" y="452" type="curve"/>
+			<point x="117" y="364" type="line"/>
+			<point x="152" y="385"/>
+			<point x="186" y="396"/>
+			<point x="229" y="396" type="curve"/>
+			<point x="278" y="396"/>
+			<point x="327" y="371"/>
+			<point x="341" y="293" type="curve"/>
+			<point x="42" y="293" type="line"/>
+			<point x="40" y="281"/>
+			<point x="36" y="255"/>
+			<point x="36" y="228" type="curve"/>
+			<point x="36" y="93"/>
+			<point x="107" y="-12"/>
+		</contour>
+		<contour>
+			<point x="246" y="100" type="curve"/>
+			<point x="187" y="100"/>
+			<point x="162" y="141"/>
+			<point x="162" y="196" type="curve"/>
+			<point x="343" y="196" type="line"/>
+			<point x="330" y="126"/>
+			<point x="287" y="100"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -12 112</string>
+							<string>hstem 196 97</string>
+							<string>hstem 396 112</string>
+							<string>vstem 36 126</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>31e00d9f4805b2bbb06a624b0f915863d4000fa13f739c74adc4cf870659c7612893e7ddc7cbf385d15a018d05f285f388192642fed9048d359bab08959d4740</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

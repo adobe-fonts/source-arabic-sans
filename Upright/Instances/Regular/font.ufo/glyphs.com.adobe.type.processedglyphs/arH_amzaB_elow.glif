@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arHamzaBelow" format="2">
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="21" y="-25" type="curve"/>
+			<point x="-33" y="-25"/>
+			<point x="-83" y="-54"/>
+			<point x="-83" y="-111" type="curve"/>
+			<point x="-83" y="-144"/>
+			<point x="-62" y="-162"/>
+			<point x="-47" y="-173" type="curve"/>
+			<point x="-62" y="-173"/>
+			<point x="-84" y="-179"/>
+			<point x="-92" y="-185" type="curve"/>
+			<point x="-99" y="-235" type="line"/>
+			<point x="-61" y="-219"/>
+			<point x="-4" y="-217"/>
+			<point x="35" y="-217" type="curve"/>
+			<point x="103" y="-217" type="line"/>
+			<point x="124" y="-164" type="line"/>
+			<point x="57" y="-164" type="line"/>
+			<point x="5" y="-164"/>
+			<point x="-30" y="-144"/>
+			<point x="-30" y="-113" type="curve"/>
+			<point x="-30" y="-96"/>
+			<point x="-13" y="-78"/>
+			<point x="20" y="-78" type="curve"/>
+			<point x="46" y="-78"/>
+			<point x="75" y="-87"/>
+			<point x="93" y="-100" type="curve"/>
+			<point x="109" y="-52" type="line"/>
+			<point x="95" y="-39"/>
+			<point x="66" y="-25"/>
+		</contour>
+	</outline>
+	<anchor name="_belowAR" x="0" y="0"/>
+	<anchor name="belowAR" x="14" y="-257"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -217 53</string>
+							<string>hstem -78 53</string>
+							<string>vstem -83 53</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>9971f73ca29be24f95abfafd6283311d337816123b9701eb4455493ee6054d314679ab7371bb152f1941c1fb5316940637cf1ce159336f2ba33264f61f621829</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

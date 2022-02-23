@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arDotBelow" format="2">
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="1" y="-19" type="curve"/>
+			<point x="-25" y="-19"/>
+			<point x="-43" y="-38"/>
+			<point x="-43" y="-64" type="curve"/>
+			<point x="-43" y="-93"/>
+			<point x="-25" y="-111"/>
+			<point x="0" y="-111" type="curve"/>
+			<point x="26" y="-111"/>
+			<point x="44" y="-93"/>
+			<point x="44" y="-64" type="curve"/>
+			<point x="44" y="-38"/>
+			<point x="26" y="-19"/>
+		</contour>
+	</outline>
+	<anchor name="_belowAR" x="0" y="0"/>
+	<anchor name="belowAR" x="5" y="-130"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -111 92</string>
+							<string>vstem -43 87</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>w0c1-19-25-19-43-38c-43-64-43-93-25-111c0-11126-11144-93c44-6444-3826-19</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

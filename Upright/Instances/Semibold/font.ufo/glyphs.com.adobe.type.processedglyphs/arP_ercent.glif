@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arPercent" format="2">
+	<unicode hex="066A"/>
+	<advance width="575"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="35" y="28" type="curve"/>
+			<point x="109" y="-21" type="line"/>
+			<point x="221" y="194"/>
+			<point x="385" y="456"/>
+			<point x="501" y="631" type="curve"/>
+			<point x="433" y="684" type="line"/>
+			<point x="325" y="521"/>
+			<point x="123" y="196"/>
+		</contour>
+		<contour>
+			<point x="123" y="504" type="curve"/>
+			<point x="168" y="504"/>
+			<point x="200" y="533"/>
+			<point x="200" y="583" type="curve"/>
+			<point x="200" y="630"/>
+			<point x="168" y="662"/>
+			<point x="123" y="662" type="curve"/>
+			<point x="80" y="662"/>
+			<point x="47" y="630"/>
+			<point x="47" y="583" type="curve"/>
+			<point x="47" y="533"/>
+			<point x="80" y="504"/>
+		</contour>
+		<contour>
+			<point x="330" y="79" type="curve"/>
+			<point x="330" y="30"/>
+			<point x="362" y="0"/>
+			<point x="405" y="0" type="curve"/>
+			<point x="451" y="0"/>
+			<point x="482" y="30"/>
+			<point x="482" y="79" type="curve"/>
+			<point x="482" y="126"/>
+			<point x="451" y="158"/>
+			<point x="406" y="158" type="curve"/>
+			<point x="362" y="158"/>
+			<point x="330" y="126"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 158</string>
+							<string>hstem 504 158</string>
+							<string>vstem 47 153</string>
+							<string>vstem 330 152</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>9830688182c9c3b228f128f46e8ac99198caf4e518e3a86cc95c8a6c283162dae77bb44ecbf195a9837b29e539ba2d124321a8575f10703af09985f12d4bd816</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

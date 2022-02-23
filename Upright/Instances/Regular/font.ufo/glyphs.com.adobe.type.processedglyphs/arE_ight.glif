@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arEight" format="2">
+	<advance width="540"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="22" y="0" type="curve"/>
+			<point x="115" y="0" type="line"/>
+			<point name="hintSet0002" x="176" y="166"/>
+			<point x="236" y="398"/>
+			<point x="254" y="523" type="curve"/>
+			<point x="257" y="523" type="line"/>
+			<point x="279" y="390"/>
+			<point x="353" y="136"/>
+			<point x="417" y="0" type="curve"/>
+			<point x="519" y="0" type="line"/>
+			<point x="415" y="203"/>
+			<point x="342" y="502"/>
+			<point x="308" y="656" type="curve"/>
+			<point x="209" y="650" type="line"/>
+			<point name="hintSet0008" x="170" y="451"/>
+			<point x="81" y="140"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 656</string>
+							<string>vstem 22 497</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0002</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 523 130</string>
+							<string>vstem 22 497</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0008</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 656</string>
+							<string>vstem 22 497</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>w540c220l1150176166236398c254523l257523279390353136c4170l5190415203342502c308656l20965017045181140</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

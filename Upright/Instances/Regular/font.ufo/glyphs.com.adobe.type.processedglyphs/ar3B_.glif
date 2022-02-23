@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="ar3B" format="2">
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="-7" y="-134" type="curve"/>
+			<point x="-26" y="-134"/>
+			<point x="-51" y="-167"/>
+			<point x="-51" y="-191" type="curve"/>
+			<point x="-51" y="-211"/>
+			<point x="-14" y="-237"/>
+			<point x="6" y="-237" type="curve"/>
+			<point x="25" y="-237"/>
+			<point x="49" y="-203"/>
+			<point x="49" y="-183" type="curve"/>
+			<point x="49" y="-160"/>
+			<point x="16" y="-134"/>
+		</contour>
+		<contour>
+			<point name="hintSet0005" x="-74" y="-12" type="curve"/>
+			<point x="-93" y="-12"/>
+			<point x="-118" y="-45"/>
+			<point x="-118" y="-69" type="curve"/>
+			<point x="-118" y="-89"/>
+			<point x="-82" y="-115"/>
+			<point x="-62" y="-115" type="curve"/>
+			<point x="-43" y="-115"/>
+			<point x="-18" y="-80"/>
+			<point x="-18" y="-61" type="curve"/>
+			<point x="-18" y="-38"/>
+			<point x="-51" y="-12"/>
+		</contour>
+		<contour>
+			<point x="61" y="-12" type="curve"/>
+			<point x="42" y="-12"/>
+			<point x="16" y="-45"/>
+			<point x="16" y="-69" type="curve"/>
+			<point x="16" y="-89"/>
+			<point x="53" y="-115"/>
+			<point x="73" y="-115" type="curve"/>
+			<point x="92" y="-115"/>
+			<point x="117" y="-80"/>
+			<point x="117" y="-61" type="curve"/>
+			<point x="117" y="-38"/>
+			<point x="83" y="-12"/>
+		</contour>
+	</outline>
+	<anchor name="_belowAR" x="0" y="-54"/>
+	<anchor name="belowAR" x="7" y="-275"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -237 103</string>
+							<string>vstem -51 100</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0005</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -115 103</string>
+							<string>vstem -118 100</string>
+							<string>vstem 16 101</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>40a52f286aeb0b45f2faf39aad09f240e6bdfef778fffde10ba1f15ce10ae97398198f25ae65973609fca8d94a98394c5330a677df6b50d514fa7c6506614a42</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

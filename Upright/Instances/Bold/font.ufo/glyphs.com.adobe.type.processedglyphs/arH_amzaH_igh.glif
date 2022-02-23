@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arHamzaHigh" format="2">
+	<unicode hex="0674"/>
+	<advance width="296"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="18" y="730" type="line"/>
+			<point x="54" y="745"/>
+			<point x="97" y="749"/>
+			<point x="153" y="749" type="curve"/>
+			<point x="238" y="749" type="line"/>
+			<point x="267" y="823" type="line"/>
+			<point x="186" y="823" type="line"/>
+			<point x="136" y="823"/>
+			<point x="110" y="840"/>
+			<point x="110" y="864" type="curve"/>
+			<point x="110" y="880"/>
+			<point x="128" y="894"/>
+			<point x="156" y="894" type="curve"/>
+			<point x="178" y="894"/>
+			<point x="213" y="884"/>
+			<point x="232" y="870" type="curve"/>
+			<point x="252" y="937" type="line"/>
+			<point x="236" y="950"/>
+			<point x="201" y="966"/>
+			<point x="149" y="966" type="curve"/>
+			<point x="94" y="966"/>
+			<point x="34" y="939"/>
+			<point x="34" y="873" type="curve"/>
+			<point name="hintSet0011" x="34" y="840"/>
+			<point x="52" y="824"/>
+			<point x="68" y="811" type="curve"/>
+			<point x="55" y="811"/>
+			<point x="36" y="805"/>
+			<point x="25" y="799" type="curve"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 749 74</string>
+							<string>hstem 894 72</string>
+							<string>vstem 34 76</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0011</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 749 62</string>
+							<string>hstem 894 72</string>
+							<string>vstem 34 76</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>b7eab3e932e073038c38d37d8b5e0aee4cd22916699462df96fdb4e330a25875a61ca9c0302a009312fa5740d7efdf2b4d7148efabaf40c44ce1b6d6496cb3c5</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

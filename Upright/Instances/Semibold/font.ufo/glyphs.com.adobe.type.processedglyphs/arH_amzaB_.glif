@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arHamzaB" format="2">
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="16" y="-10" type="curve"/>
+			<point x="-39" y="-10"/>
+			<point x="-94" y="-38"/>
+			<point x="-94" y="-99" type="curve"/>
+			<point name="hintSet0002" x="-94" y="-133"/>
+			<point x="-74" y="-150"/>
+			<point x="-59" y="-161" type="curve"/>
+			<point x="-73" y="-162"/>
+			<point x="-93" y="-167"/>
+			<point x="-103" y="-173" type="curve"/>
+			<point name="hintSet0004" x="-110" y="-233" type="line"/>
+			<point x="-73" y="-217"/>
+			<point x="-23" y="-214"/>
+			<point x="25" y="-214" type="curve"/>
+			<point x="101" y="-214" type="line"/>
+			<point x="127" y="-150" type="line"/>
+			<point x="52" y="-150" type="line"/>
+			<point x="1" y="-150"/>
+			<point x="-30" y="-133"/>
+			<point x="-30" y="-105" type="curve"/>
+			<point x="-30" y="-88"/>
+			<point x="-11" y="-72"/>
+			<point x="19" y="-72" type="curve"/>
+			<point x="43" y="-72"/>
+			<point x="75" y="-82"/>
+			<point x="93" y="-96" type="curve"/>
+			<point x="111" y="-38" type="line"/>
+			<point x="97" y="-24"/>
+			<point x="64" y="-10"/>
+		</contour>
+	</outline>
+	<anchor name="_belowAR" x="0" y="-56"/>
+	<anchor name="belowAR" x="10" y="-254"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -214 64</string>
+							<string>hstem -72 62</string>
+							<string>vstem -94 64</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0002</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -214 53</string>
+							<string>hstem -72 62</string>
+							<string>vstem -94 64</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0004</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -214 64</string>
+							<string>hstem -72 62</string>
+							<string>vstem -94 64</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>9fea19761f4934c7d34f093f393b39dfc3e29357c8f4a26614d489a9e07268601240f8e99029c8a1ea5bf87458c212b3266c3fe1f51f72d6ea599d1d12ee6666</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arSemicolon" format="2">
+	<unicode hex="061B"/>
+	<advance width="383"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="195" y="303" type="curve"/>
+			<point x="249" y="303"/>
+			<point x="288" y="338"/>
+			<point x="288" y="391" type="curve"/>
+			<point x="288" y="450"/>
+			<point x="246" y="479"/>
+			<point x="192" y="477" type="curve"/>
+			<point x="204" y="518"/>
+			<point x="250" y="561"/>
+			<point x="326" y="585" type="curve"/>
+			<point x="271" y="634" type="line"/>
+			<point x="186" y="606"/>
+			<point x="101" y="519"/>
+			<point x="101" y="417" type="curve"/>
+			<point x="101" y="349"/>
+			<point x="142" y="303"/>
+		</contour>
+		<contour>
+			<point name="hintSet0007" x="99" y="86" type="curve"/>
+			<point x="99" y="28"/>
+			<point x="136" y="-11"/>
+			<point x="190" y="-11" type="curve"/>
+			<point x="249" y="-11"/>
+			<point x="284" y="28"/>
+			<point x="284" y="86" type="curve"/>
+			<point x="284" y="142"/>
+			<point x="249" y="183"/>
+			<point x="191" y="183" type="curve"/>
+			<point x="137" y="183"/>
+			<point x="99" y="143"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -11 194</string>
+							<string>hstem 303 174</string>
+							<string>vstem 101 187</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0007</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -11 194</string>
+							<string>hstem 303 174</string>
+							<string>vstem 99 185</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>d56bac66294e8381b5465e2f92632c406c5f071ee9c115ed70f596cb2c47be8d19dbf0885283d091eb61a27a47b0005d038d8b2784dec4ecf6993d8f21a40966</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arAlefHamzaBelow.f" format="2">
+	<advance width="305"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="316" y="0" type="curve"/>
+			<point x="366" y="0"/>
+			<point x="406" y="37"/>
+			<point x="406" y="88" type="curve"/>
+			<point x="406" y="138"/>
+			<point x="366" y="176"/>
+			<point x="316" y="176" type="curve"/>
+			<point x="252" y="176"/>
+			<point x="206" y="199"/>
+			<point x="206" y="282" type="curve"/>
+			<point x="206" y="732" type="line"/>
+			<point x="202" y="732" type="line"/>
+			<point x="56" y="730" type="line"/>
+			<point x="62" y="260" type="line"/>
+			<point x="64" y="94"/>
+			<point x="164" y="0"/>
+		</contour>
+		<contour>
+			<point x="203" y="-54" type="curve"/>
+			<point name="hintSet0010" x="147" y="-54"/>
+			<point x="84" y="-80"/>
+			<point x="84" y="-150" type="curve"/>
+			<point x="84" y="-183"/>
+			<point x="100" y="-198"/>
+			<point x="117" y="-211" type="curve"/>
+			<point x="105" y="-212"/>
+			<point x="87" y="-217"/>
+			<point x="75" y="-224" type="curve"/>
+			<point name="hintSet0013" x="68" y="-300" type="line"/>
+			<point x="103" y="-285"/>
+			<point x="140" y="-280"/>
+			<point x="203" y="-280" type="curve"/>
+			<point x="294" y="-280" type="line"/>
+			<point x="327" y="-198" type="line"/>
+			<point x="241" y="-198" type="line"/>
+			<point x="191" y="-198"/>
+			<point x="168" y="-183"/>
+			<point x="168" y="-161" type="curve"/>
+			<point x="168" y="-145"/>
+			<point x="187" y="-134"/>
+			<point x="213" y="-134" type="curve"/>
+			<point x="233" y="-134"/>
+			<point x="270" y="-143"/>
+			<point x="290" y="-158" type="curve"/>
+			<point x="311" y="-84" type="line"/>
+			<point name="hintSet0022" x="295" y="-70"/>
+			<point x="258" y="-54"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -280 82</string>
+							<string>hstem -134 80</string>
+							<string>hstem 0 176</string>
+							<string>vstem 59 147</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0010</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -280 69</string>
+							<string>hstem -134 80</string>
+							<string>hstem 0 176</string>
+							<string>vstem 84 84</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0013</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -280 82</string>
+							<string>hstem -134 80</string>
+							<string>hstem 0 176</string>
+							<string>vstem 84 84</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0022</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -280 82</string>
+							<string>hstem -134 80</string>
+							<string>hstem 0 176</string>
+							<string>vstem 59 147</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>e77ca04294f883849d3b42706e591cdb9178af9331f391c4bab129a81085b1e8536035bdcb5d65ec520e003cba4172a830026cb8e0aa18ed5bac214a0adb69d4</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

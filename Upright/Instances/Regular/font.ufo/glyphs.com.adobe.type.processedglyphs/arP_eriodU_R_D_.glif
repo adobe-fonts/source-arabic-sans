@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arPeriodURD" format="2">
+	<unicode hex="06D4"/>
+	<advance width="421"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="33" y="38" type="line"/>
+			<point name="hintSet0001" x="73" y="11"/>
+			<point x="152" y="0"/>
+			<point x="234" y="0" type="curve"/>
+			<point x="292" y="0"/>
+			<point x="341" y="6"/>
+			<point x="367" y="20" type="curve"/>
+			<point x="388" y="118" type="line"/>
+			<point x="337" y="105"/>
+			<point x="266" y="100"/>
+			<point x="166" y="100" type="curve"/>
+			<point x="45" y="100" type="line"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 38 62</string>
+							<string>vstem 33 355</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 100</string>
+							<string>vstem 33 355</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>w421l333873111520c234029203416c36720l388118337105266100c166100l45100</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>
