@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arTcheh" format="2">
+	<unicode hex="0686"/>
 	<advance width="700"/>
 	<outline>
 		<component base="arHah"/>
-		<component base="ar3C" xOffset="460"/>
+		<component base="ar3C" xOffset="420" yOffset="20"/>
 	</outline>
 	<lib>
 		<dict>
@@ -34,7 +35,7 @@
 				<integer>1</integer>
 			</array>
 			<key>public.markColor</key>
-			<string>0.8,0.4,1,1</string>
+			<string>0.4,0.8,0.9989,1</string>
 		</dict>
 	</lib>
 </glyph>
