@@ -3,12 +3,6 @@
 	<advance width="500"/>
 	<outline>
 		<contour>
-			<point x="0" y="50" type="line" smooth="yes"/>
-			<point x="-24" y="50"/>
-			<point x="-30" y="35"/>
-			<point x="-30" y="25" type="curve" smooth="yes"/>
-			<point x="-30" y="12"/>
-			<point x="-24" y="0"/>
 			<point x="0" y="0" type="curve" smooth="yes"/>
 			<point x="500" y="0" type="line" smooth="yes"/>
 			<point x="524" y="0"/>
@@ -16,12 +10,18 @@
 			<point x="530" y="25" type="curve" smooth="yes"/>
 			<point x="530" y="38"/>
 			<point x="524" y="50"/>
-			<point x="500" y="50" type="curve"/>
+			<point x="500" y="50" type="curve" smooth="yes"/>
+			<point x="0" y="50" type="line" smooth="yes"/>
+			<point x="-24" y="50"/>
+			<point x="-30" y="35"/>
+			<point x="-30" y="25" type="curve" smooth="yes"/>
+			<point x="-30" y="12"/>
+			<point x="-24" y="0"/>
 		</contour>
 	</outline>
 	<anchor name="aboveAR" x="250" y="480"/>
 	<anchor name="belowAR" x="250" y="-180"/>
-	<guideline x="200"/>
+	<guideline x="200" identifier="jGN4jxw5Rt"/>
 	<lib>
 		<dict>
 			<key>com.typemytype.robofont.guideline.magnetic.Ox6txwlpBG</key>
@@ -34,7 +34,7 @@
 				<integer>1</integer>
 			</array>
 			<key>public.markColor</key>
-			<string>1,0,0,1</string>
+			<string>1,1,0.4,1</string>
 		</dict>
 	</lib>
 </glyph>

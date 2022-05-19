@@ -80,3 +80,18 @@ script arab;
 		sub arHeh' by arHeh.fUYG;
 
 } fina;
+
+
+#--------------------------------------
+feature rlig {
+
+#lookup DECOMPOSE_RLIG;
+
+lookup COMPOSE_RLIG {
+	lookupflag IgnoreMarks;
+	sub arLam.m arAlef.f by arLamAlef.f;
+	sub arLam.i arAlef.f by arLamAlef;
+} COMPOSE_RLIG;
+
+} rlig;
+

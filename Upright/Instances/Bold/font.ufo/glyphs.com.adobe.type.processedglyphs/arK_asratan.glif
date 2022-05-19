@@ -2,28 +2,28 @@
 <glyph name="arKasratan" format="2">
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="130" y="-126" type="line"/>
-			<point x="60" y="-156"/>
-			<point x="-48" y="-190"/>
-			<point x="-140" y="-218" type="curve"/>
-			<point x="-130" y="-296" type="line"/>
-			<point x="-54" y="-277"/>
-			<point x="60" y="-244"/>
-			<point x="141" y="-209" type="curve"/>
+			<point name="hintSet0000" x="-129" y="-277" type="line"/>
+			<point x="-79" y="-273"/>
+			<point x="79" y="-239"/>
+			<point x="141" y="-215" type="curve"/>
+			<point x="123" y="-141" type="line"/>
+			<point x="59" y="-163"/>
+			<point x="-94" y="-198"/>
+			<point x="-146" y="-204" type="curve"/>
 		</contour>
 		<contour>
-			<point x="125" y="10" type="line"/>
-			<point x="55" y="-20"/>
-			<point x="-53" y="-54"/>
-			<point x="-145" y="-81" type="curve"/>
-			<point x="-135" y="-159" type="line"/>
-			<point x="-59" y="-140"/>
-			<point x="55" y="-107"/>
-			<point x="136" y="-72" type="curve"/>
+			<point x="-123" y="-141" type="line"/>
+			<point x="-73" y="-137"/>
+			<point x="84" y="-102"/>
+			<point x="146" y="-78" type="curve"/>
+			<point x="129" y="-5" type="line"/>
+			<point x="65" y="-27"/>
+			<point x="-89" y="-61"/>
+			<point x="-141" y="-67" type="curve"/>
 		</contour>
 	</outline>
 	<anchor name="_belowAR" x="0" y="0"/>
-	<anchor name="belowAR" x="10" y="-273"/>
+	<anchor name="belowAR" x="0" y="-273"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -35,13 +35,13 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -296 306</string>
-							<string>vstem -145 286</string>
+							<string>hstem -277 272</string>
+							<string>vstem -146 292</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w0l130-12660-156-48-190c-140-218l-130-296-54-27760-244c141-209l1251055-20-53-54c-145-81l-135-159-59-14055-107c136-72</string>
+				<string>w0l-129-277-79-27379-239c141-215l123-14159-163-94-198c-146-204l-123-141-73-13784-102c146-78l129-565-27-89-61c-141-67</string>
 			</dict>
 		</dict>
 	</lib>

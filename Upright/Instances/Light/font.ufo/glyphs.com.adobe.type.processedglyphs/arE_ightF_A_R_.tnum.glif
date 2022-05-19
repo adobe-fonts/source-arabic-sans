@@ -4,22 +4,22 @@
 	<advance width="524"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="23" y="0" type="curve"/>
-			<point x="86" y="0" type="line"/>
-			<point name="hintSet0002" x="155" y="172"/>
-			<point x="229" y="448"/>
-			<point x="248" y="573" type="curve"/>
-			<point x="251" y="573" type="line"/>
-			<point x="274" y="421"/>
-			<point x="360" y="146"/>
-			<point x="432" y="0" type="curve"/>
-			<point x="501" y="0" type="line"/>
-			<point x="393" y="199"/>
-			<point x="322" y="490"/>
-			<point x="284" y="656" type="curve"/>
-			<point x="216" y="650" type="line"/>
-			<point name="hintSet0008" x="178" y="448"/>
-			<point x="85" y="138"/>
+			<point name="hintSet0000" x="78" y="-5" type="line"/>
+			<point x="154" y="193"/>
+			<point x="224" y="436"/>
+			<point x="250" y="583" type="curve"/>
+			<point x="252" y="583" type="line"/>
+			<point x="279" y="427"/>
+			<point x="362" y="189"/>
+			<point x="447" y="-5" type="curve"/>
+			<point x="490" y="2" type="line"/>
+			<point x="395" y="211"/>
+			<point x="309" y="469"/>
+			<point x="268" y="660" type="curve"/>
+			<point x="230" y="655" type="line"/>
+			<point x="192" y="454"/>
+			<point x="117" y="197"/>
+			<point x="37" y="2" type="curve"/>
 		</contour>
 	</outline>
 	<lib>
@@ -33,31 +33,13 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 0 656</string>
-							<string>vstem 23 478</string>
-						</array>
-					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintSet0002</string>
-						<key>stems</key>
-						<array>
-							<string>hstem 573 80</string>
-							<string>vstem 23 478</string>
-						</array>
-					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintSet0008</string>
-						<key>stems</key>
-						<array>
-							<string>hstem 0 656</string>
-							<string>vstem 23 478</string>
+							<string>hstem -5 665</string>
+							<string>vstem 37 453</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w524c230l860155172229448c248573l251573274421360146c4320l5010393199322490c284656l21665017844885138</string>
+				<string>w524l78-5154193224436c250583l252583279427362189c447-5l4902395211309469c268660l230655192454117197c372</string>
 			</dict>
 		</dict>
 	</lib>

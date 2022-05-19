@@ -3,28 +3,28 @@
 	<unicode hex="064B"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="-40" y="765" type="line"/>
-			<point x="44" y="790"/>
-			<point x="142" y="822"/>
-			<point x="210" y="851" type="curve"/>
-			<point x="199" y="900" type="line"/>
-			<point x="132" y="870"/>
-			<point x="31" y="838"/>
-			<point x="-50" y="812" type="curve"/>
+			<point name="hintSet0000" x="-116" y="772" type="line"/>
+			<point x="-66" y="776"/>
+			<point x="66" y="803"/>
+			<point x="128" y="827" type="curve"/>
+			<point x="120" y="857" type="line"/>
+			<point x="56" y="835"/>
+			<point x="-71" y="808"/>
+			<point x="-123" y="802" type="curve"/>
 		</contour>
 		<contour>
-			<point x="-45" y="887" type="line"/>
-			<point x="36" y="911"/>
-			<point x="138" y="944"/>
-			<point x="204" y="973" type="curve"/>
-			<point x="194" y="1022" type="line"/>
-			<point x="127" y="992"/>
-			<point x="31" y="962"/>
-			<point x="-56" y="934" type="curve"/>
+			<point x="-120" y="894" type="line"/>
+			<point x="-70" y="898"/>
+			<point x="61" y="925"/>
+			<point x="123" y="949" type="curve"/>
+			<point x="116" y="979" type="line"/>
+			<point x="52" y="957"/>
+			<point x="-76" y="930"/>
+			<point x="-128" y="924" type="curve"/>
 		</contour>
 	</outline>
-	<anchor name="_aboveAR" x="89" y="770"/>
-	<anchor name="aboveAR" x="79" y="1014"/>
+	<anchor name="_aboveAR" x="0" y="770"/>
+	<anchor name="aboveAR" x="0" y="1014"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -36,13 +36,14 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 765 257</string>
-							<string>vstem -56 266</string>
+							<string>hstem 772 30</string>
+							<string>hstem 894 30</string>
+							<string>vstem -128 256</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w0l-4076544790142822c210851l19990013287031838c-50812l-4588736911138944c204973l194102212799231962c-56934</string>
+				<string>w0l-116772-6677666803c128827l12085756835-71808c-123802l-120894-7089861925c123949l11697952957-76930c-128924</string>
 			</dict>
 		</dict>
 	</lib>

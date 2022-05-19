@@ -3,25 +3,25 @@
 	<advance width="150"/>
 	<outline>
 		<contour>
-			<point x="150" y="0" type="line" smooth="yes"/>
-			<point x="223" y="0"/>
-			<point x="246" y="53"/>
-			<point x="246" y="90" type="curve" smooth="yes"/>
-			<point x="246" y="131"/>
-			<point x="229" y="187"/>
-			<point x="150" y="187" type="curve"/>
-			<point x="0" y="187" type="line" smooth="yes"/>
-			<point x="-73" y="187"/>
-			<point x="-96" y="134"/>
-			<point x="-96" y="97" type="curve" smooth="yes"/>
-			<point x="-96" y="56"/>
-			<point x="-79" y="0"/>
 			<point x="0" y="0" type="curve" smooth="yes"/>
+			<point x="150" y="0" type="line" smooth="yes"/>
+			<point x="204" y="0"/>
+			<point x="246" y="36"/>
+			<point x="246" y="88" type="curve" smooth="yes"/>
+			<point x="246" y="142"/>
+			<point x="204" y="176"/>
+			<point x="150" y="176" type="curve" smooth="yes"/>
+			<point x="0" y="176" type="line" smooth="yes"/>
+			<point x="-54" y="176"/>
+			<point x="-96" y="142"/>
+			<point x="-96" y="88" type="curve" smooth="yes"/>
+			<point x="-96" y="36"/>
+			<point x="-54" y="0"/>
 		</contour>
 	</outline>
 	<anchor name="aboveAR" x="75" y="540"/>
 	<anchor name="belowAR" x="75" y="-180"/>
-	<guideline x="100"/>
+	<guideline x="100" identifier="VoLsCRVsfg"/>
 	<lib>
 		<dict>
 			<key>com.typemytype.robofont.guideline.magnetic.1PNepaiIk9</key>
@@ -34,7 +34,7 @@
 				<integer>1</integer>
 			</array>
 			<key>public.markColor</key>
-			<string>1,0,0,1</string>
+			<string>1,1,0.4,1</string>
 		</dict>
 	</lib>
 </glyph>

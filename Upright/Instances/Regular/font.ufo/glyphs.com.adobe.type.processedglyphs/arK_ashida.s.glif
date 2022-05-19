@@ -3,25 +3,25 @@
 	<advance width="131"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="131" y="0" type="line"/>
-			<point x="173" y="0"/>
-			<point x="185" y="29"/>
-			<point x="185" y="49" type="curve"/>
-			<point x="185" y="72"/>
-			<point x="175" y="100"/>
-			<point x="131" y="100" type="curve"/>
-			<point x="0" y="100" type="line"/>
-			<point x="-42" y="100"/>
-			<point x="-54" y="71"/>
-			<point x="-54" y="51" type="curve"/>
-			<point x="-54" y="28"/>
-			<point x="-44" y="0"/>
-			<point x="0" y="0" type="curve"/>
+			<point name="hintSet0000" x="0" y="0" type="curve"/>
+			<point x="131" y="0" type="line"/>
+			<point x="157" y="0"/>
+			<point x="176" y="17"/>
+			<point x="176" y="42" type="curve"/>
+			<point x="176" y="67"/>
+			<point x="157" y="84"/>
+			<point x="131" y="84" type="curve"/>
+			<point x="0" y="84" type="line"/>
+			<point x="-26" y="84"/>
+			<point x="-45" y="67"/>
+			<point x="-45" y="41" type="curve"/>
+			<point x="-45" y="17"/>
+			<point x="-26" y="0"/>
 		</contour>
 	</outline>
 	<anchor name="aboveAR" x="66" y="502"/>
 	<anchor name="belowAR" x="66" y="-180"/>
-	<guideline x="100"/>
+	<guideline x="100" identifier="WN0B28HdYF"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -33,13 +33,13 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 0 100</string>
-							<string>vstem -54 239</string>
+							<string>hstem 0 84</string>
+							<string>vstem -45 221</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w131l1310173018529c1854918572175100c131100l0100-42100-5471c-5451-5428-440c00</string>
+				<string>w131c00l1310157017617c176421766715784c13184l084-2684-4567c-4541-4517-260</string>
 			</dict>
 		</dict>
 	</lib>

@@ -1,27 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arKasratan" format="2">
 	<outline>
-		<contour>
-			<point x="130" y="-126" type="line"/>
-			<point x="60" y="-156"/>
-			<point x="-48" y="-190"/>
-			<point x="-140" y="-218" type="curve"/>
-			<point x="-130" y="-296" type="line"/>
-			<point x="-54" y="-277"/>
-			<point x="60" y="-244"/>
-			<point x="141" y="-209" type="curve"/>
-		</contour>
-		<contour>
-			<point x="125" y="10" type="line"/>
-			<point x="55" y="-20"/>
-			<point x="-53" y="-54"/>
-			<point x="-145" y="-81" type="curve"/>
-			<point x="-135" y="-159" type="line"/>
-			<point x="-59" y="-140"/>
-			<point x="55" y="-107"/>
-			<point x="136" y="-72" type="curve"/>
-		</contour>
+		<component base="arFathatan" yOffset="-1049"/>
 	</outline>
 	<anchor name="_belowAR" x="0" y="0"/>
-	<anchor name="belowAR" x="10" y="-273"/>
+	<anchor name="belowAR" x="0" y="-273"/>
 </glyph>

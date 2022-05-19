@@ -1,55 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arLamAlef.f" format="2">
-	<advance width="642"/>
+	<advance width="626"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="24" y="96" type="curve"/>
-			<point x="73" y="-23" type="line"/>
-			<point x="85" y="-23" type="line"/>
-			<point x="251" y="-23"/>
-			<point x="383" y="65"/>
-			<point x="430" y="174" type="curve"/>
-			<point x="458" y="48"/>
-			<point x="536" y="0"/>
-			<point x="642" y="0" type="curve"/>
-			<point x="721" y="0"/>
-			<point x="737" y="45"/>
-			<point x="737" y="82" type="curve"/>
-			<point x="737" y="144"/>
-			<point x="683" y="163"/>
-			<point x="643" y="163" type="curve"/>
-			<point x="567" y="167"/>
-			<point x="547" y="201"/>
-			<point x="542" y="328" type="curve"/>
-			<point x="528" y="734" type="line"/>
-			<point x="401" y="725" type="line"/>
-			<point x="413" y="392" type="line"/>
-			<point x="416" y="316"/>
-			<point x="385" y="264"/>
-			<point x="360" y="246" type="curve"/>
-			<point x="353" y="280"/>
-			<point x="330" y="334"/>
-			<point x="268" y="427" type="curve"/>
-			<point x="210" y="517"/>
-			<point x="156" y="586"/>
-			<point x="110" y="639" type="curve"/>
-			<point x="-1" y="544" type="line"/>
-			<point x="70" y="467"/>
-			<point x="146" y="382"/>
-			<point x="212" y="278" type="curve"/>
-			<point x="246" y="225"/>
-			<point x="261" y="194"/>
-			<point x="266" y="180" type="curve"/>
-			<point x="207" y="137"/>
-			<point x="98" y="108"/>
+			<point name="hintSet0000" x="623" y="0" type="curve"/>
+			<point x="666" y="0"/>
+			<point x="700" y="31"/>
+			<point x="700" y="75" type="curve"/>
+			<point x="700" y="118"/>
+			<point x="666" y="150"/>
+			<point x="623" y="150" type="curve"/>
+			<point x="564" y="150"/>
+			<point x="521" y="173"/>
+			<point x="521" y="263" type="curve"/>
+			<point x="521" y="731" type="line"/>
+			<point x="391" y="714" type="line"/>
+			<point x="399" y="344" type="line"/>
+			<point x="397" y="289"/>
+			<point x="381" y="245"/>
+			<point x="351" y="212" type="curve"/>
+			<point x="322" y="344"/>
+			<point x="208" y="504"/>
+			<point x="120" y="629" type="curve"/>
+			<point x="14" y="548" type="line"/>
+			<point name="hintSet0010" x="113" y="418"/>
+			<point x="237" y="268"/>
+			<point x="247" y="146" type="curve"/>
+			<point x="192" y="126"/>
+			<point x="123" y="117"/>
+			<point x="43" y="117" type="curve"/>
+			<point x="84" y="-12" type="line"/>
+			<point x="295" y="-12"/>
+			<point x="382" y="48"/>
+			<point x="418" y="138" type="curve"/>
+			<point name="hintSet0014" x="450" y="47"/>
+			<point x="523" y="0"/>
 		</contour>
 	</outline>
-	<anchor name="aboveAR1ST" x="449" y="828"/>
-	<anchor name="aboveAR2ND" x="41" y="716"/>
-	<anchor name="belowAR1ST" x="534" y="-110"/>
-	<anchor name="belowAR1STCXT-YEHBREE" x="534" y="-376"/>
-	<anchor name="belowAR2ND" x="131" y="-110"/>
-	<anchor name="belowAR2NDCXT-YEHBREE" x="131" y="-376"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -61,13 +48,31 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 0 163</string>
-							<string>vstem 407 128</string>
+							<string>hstem 0 150</string>
+							<string>vstem 395 126</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0010</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -12 129</string>
+							<string>vstem 395 126</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0014</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 150</string>
+							<string>vstem 395 126</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>72ba98e042b1a2f69394e5c5d59f47114cfdc0391cf56fa04ad9b4b0c82abfec5ca66b4262be282df36306c60fd8da8aa00e3b38461827cec9b8387a7670f790</string>
+				<string>2efe45f78d701e471e999b99a55e42cc9712ccd48265f0652706b65cd95222db5c73ac93655386973471545f915123dc361c8219451d39cd80594e0d211384d9</string>
 			</dict>
 		</dict>
 	</lib>

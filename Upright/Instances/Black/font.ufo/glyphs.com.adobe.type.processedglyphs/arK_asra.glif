@@ -2,18 +2,18 @@
 <glyph name="arKasra" format="2">
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="127" y="15" type="line"/>
-			<point x="57" y="-15"/>
-			<point x="-55" y="-50"/>
-			<point x="-148" y="-77" type="curve"/>
-			<point x="-137" y="-163" type="line"/>
-			<point x="-64" y="-146"/>
-			<point x="54" y="-112"/>
-			<point x="139" y="-76" type="curve"/>
+			<point name="hintSet0000" x="-128" y="-148" type="line"/>
+			<point x="-78" y="-144"/>
+			<point x="86" y="-108"/>
+			<point x="148" y="-84" type="curve"/>
+			<point x="128" y="0" type="line"/>
+			<point x="64" y="-22"/>
+			<point x="-96" y="-58"/>
+			<point x="-148" y="-64" type="curve"/>
 		</contour>
 	</outline>
 	<anchor name="_belowAR" x="0" y="0"/>
-	<anchor name="belowAR" x="5" y="-140"/>
+	<anchor name="belowAR" x="0" y="-140"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -25,13 +25,13 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -163 178</string>
-							<string>vstem -148 287</string>
+							<string>hstem -148 148</string>
+							<string>vstem -148 296</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w0l1271557-15-55-50c-148-77l-137-163-64-14654-112c139-76</string>
+				<string>w0l-128-148-78-14486-108c148-84l128064-22-96-58c-148-64</string>
 			</dict>
 		</dict>
 	</lib>

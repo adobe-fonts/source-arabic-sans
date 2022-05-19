@@ -4,19 +4,32 @@
 	<advance width="524"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="261" y="236" type="curve"/>
-			<point x="262" y="236" type="line"/>
-			<point x="300" y="236"/>
-			<point x="329" y="264"/>
-			<point x="329" y="307" type="curve"/>
-			<point x="329" y="348"/>
-			<point x="300" y="378"/>
-			<point x="262" y="378" type="curve"/>
-			<point x="222" y="378"/>
-			<point x="194" y="348"/>
-			<point x="194" y="307" type="curve"/>
-			<point x="194" y="264"/>
-			<point x="222" y="236"/>
+			<point name="hintSet0000" x="256" y="128" type="curve"/>
+			<point x="352" y="128"/>
+			<point x="428" y="193"/>
+			<point x="428" y="306" type="curve"/>
+			<point x="428" y="411"/>
+			<point x="351" y="490"/>
+			<point x="258" y="490" type="curve"/>
+			<point x="169" y="490"/>
+			<point x="95" y="409"/>
+			<point x="95" y="297" type="curve"/>
+			<point x="95" y="192"/>
+			<point x="167" y="128"/>
+		</contour>
+		<contour>
+			<point x="262" y="171" type="curve"/>
+			<point x="194" y="171"/>
+			<point x="128" y="213"/>
+			<point x="128" y="305" type="curve"/>
+			<point x="128" y="390"/>
+			<point x="190" y="447"/>
+			<point x="256" y="447" type="curve"/>
+			<point x="324" y="447"/>
+			<point x="394" y="395"/>
+			<point x="394" y="300" type="curve"/>
+			<point x="394" y="220"/>
+			<point x="338" y="171"/>
 		</contour>
 	</outline>
 	<lib>
@@ -30,13 +43,15 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 236 142</string>
-							<string>vstem 194 135</string>
+							<string>hstem 128 43</string>
+							<string>hstem 447 43</string>
+							<string>vstem 95 33</string>
+							<string>vstem 394 34</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w524c261236l262236300236329264c329307329348300378c262378222378194348c194307194264222236</string>
+				<string>058a0fbe63caf8c3badfa103771c8caf6c00fe17789d50da30682e921fb275efcc241f31d60e5af4f85a00aa25b3db6373907d2c4a68727e39ea4271a6907157</string>
 			</dict>
 		</dict>
 	</lib>
