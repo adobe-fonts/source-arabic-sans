@@ -1,28 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arKashida" format="2">
 	<unicode hex="0640"/>
-	<advance width="280"/>
+	<advance width="276"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="0" y="132" type="line"/>
-			<point x="-53" y="132"/>
-			<point x="-70" y="94"/>
-			<point x="-70" y="68" type="curve"/>
-			<point x="-70" y="38"/>
-			<point x="-57" y="0"/>
-			<point x="0" y="0" type="curve"/>
-			<point x="280" y="0" type="line"/>
-			<point x="333" y="0"/>
-			<point x="350" y="38"/>
-			<point x="350" y="64" type="curve"/>
-			<point x="350" y="94"/>
-			<point x="337" y="132"/>
-			<point x="280" y="132" type="curve"/>
+			<point name="hintSet0000" x="0" y="0" type="curve"/>
+			<point x="276" y="0" type="line"/>
+			<point x="312" y="0"/>
+			<point x="340" y="24"/>
+			<point x="340" y="59" type="curve"/>
+			<point x="340" y="95"/>
+			<point x="312" y="118"/>
+			<point x="276" y="118" type="curve"/>
+			<point x="0" y="118" type="line"/>
+			<point x="-36" y="118"/>
+			<point x="-64" y="95"/>
+			<point x="-64" y="58" type="curve"/>
+			<point x="-64" y="24"/>
+			<point x="-36" y="0"/>
 		</contour>
 	</outline>
 	<anchor name="aboveAR" x="25" y="516"/>
 	<anchor name="belowAR" x="25" y="-180"/>
-	<guideline x="25"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -34,13 +33,13 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 0 132</string>
-							<string>vstem -70 420</string>
+							<string>hstem 0 118</string>
+							<string>vstem -64 404</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w280l0132-53132-7094c-7068-7038-570c00l2800333035038c3506435094337132c280132</string>
+				<string>w276c00l2760312034024c3405934095312118c276118l0118-36118-6495c-6458-6424-360</string>
 			</dict>
 		</dict>
 	</lib>

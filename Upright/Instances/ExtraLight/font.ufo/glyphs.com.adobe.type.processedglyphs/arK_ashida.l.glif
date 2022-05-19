@@ -3,13 +3,7 @@
 	<advance width="500"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="0" y="50" type="line"/>
-			<point x="-24" y="50"/>
-			<point x="-30" y="35"/>
-			<point x="-30" y="25" type="curve"/>
-			<point x="-30" y="12"/>
-			<point x="-24" y="0"/>
-			<point x="0" y="0" type="curve"/>
+			<point name="hintSet0000" x="0" y="0" type="curve"/>
 			<point x="500" y="0" type="line"/>
 			<point x="524" y="0"/>
 			<point x="530" y="15"/>
@@ -17,11 +11,17 @@
 			<point x="530" y="38"/>
 			<point x="524" y="50"/>
 			<point x="500" y="50" type="curve"/>
+			<point x="0" y="50" type="line"/>
+			<point x="-24" y="50"/>
+			<point x="-30" y="35"/>
+			<point x="-30" y="25" type="curve"/>
+			<point x="-30" y="12"/>
+			<point x="-24" y="0"/>
 		</contour>
 	</outline>
 	<anchor name="aboveAR" x="250" y="480"/>
 	<anchor name="belowAR" x="250" y="-180"/>
-	<guideline x="200"/>
+	<guideline x="200" identifier="jGN4jxw5Rt"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -39,7 +39,7 @@
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w500l050-2450-3035c-3025-3012-240c00l5000524053015c530255303852450c50050</string>
+				<string>w500c00l5000524053015c530255303852450c50050l050-2450-3035c-3025-3012-240</string>
 			</dict>
 		</dict>
 	</lib>

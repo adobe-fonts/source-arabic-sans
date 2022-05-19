@@ -1,15 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arAlef" format="2">
 	<unicode hex="0627"/>
-	<advance width="212"/>
+	<advance width="219"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="76" y="-1" type="line"/>
-			<point x="80" y="-1" type="line"/>
-			<point x="145" y="0" type="line"/>
-			<point x="145" y="728" type="line"/>
-			<point x="141" y="728" type="line"/>
-			<point x="72" y="726" type="line"/>
+			<point name="hintSet0000" x="80" y="-8" type="line"/>
+			<point x="145" y="2" type="line"/>
+			<point x="145" y="729" type="line"/>
+			<point x="72" y="718" type="line"/>
 		</contour>
 	</outline>
 	<anchor name="aboveAR" x="85" y="824"/>
@@ -26,13 +24,13 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -1 729</string>
-							<string>vstem 74 71</string>
+							<string>hstem -8 737</string>
+							<string>vstem 76 69</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w212l76-1l80-1l1450l145728l141728l72726</string>
+				<string>w219l80-8l1452l145729l72718</string>
 			</dict>
 		</dict>
 	</lib>

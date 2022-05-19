@@ -4,34 +4,37 @@
 	<advance width="435"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="83" y="169" type="curve"/>
-			<point x="84" y="253"/>
-			<point x="140" y="349"/>
-			<point x="211" y="349" type="curve"/>
-			<point x="284" y="349"/>
-			<point x="351" y="262"/>
-			<point x="352" y="162" type="curve"/>
-			<point x="351" y="91"/>
-			<point x="297" y="34"/>
-			<point x="217" y="34" type="curve"/>
-			<point x="152" y="34"/>
-			<point x="84" y="77"/>
-		</contour>
-		<contour>
-			<point x="211" y="-8" type="curve"/>
+			<point name="hintSet0000" x="211" y="-8" type="curve"/>
 			<point x="313" y="-8"/>
 			<point x="386" y="65"/>
 			<point x="386" y="168" type="curve"/>
 			<point x="386" y="273"/>
-			<point x="312" y="392"/>
+			<point x="311" y="392"/>
 			<point x="213" y="392" type="curve"/>
-			<point x="130" y="393"/>
+			<point x="129" y="392"/>
 			<point x="49" y="276"/>
 			<point x="49" y="162" type="curve"/>
 			<point x="49" y="76"/>
 			<point x="107" y="-8"/>
 		</contour>
+		<contour>
+			<point x="217" y="35" type="curve"/>
+			<point x="152" y="35"/>
+			<point x="83" y="79"/>
+			<point x="83" y="169" type="curve"/>
+			<point x="83" y="252"/>
+			<point x="140" y="349"/>
+			<point x="211" y="349" type="curve"/>
+			<point x="284" y="349"/>
+			<point x="352" y="260"/>
+			<point x="352" y="162" type="curve"/>
+			<point x="352" y="92"/>
+			<point x="298" y="35"/>
+		</contour>
 	</outline>
+	<anchor name="aboveAR" x="190" y="630"/>
+	<anchor name="belowAR" x="220" y="-180"/>
+	<anchor name="belowARCXT-YEHBREE" x="220" y="-362"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -43,7 +46,7 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -8 42</string>
+							<string>hstem -8 43</string>
 							<string>hstem 349 43</string>
 							<string>vstem 49 34</string>
 							<string>vstem 352 34</string>
@@ -51,7 +54,7 @@
 					</dict>
 				</array>
 				<key>id</key>
-				<string>fab447fd973c8d6381fbf450eb497e82f6897ca794774c2baba74a4f985a886677d59f0db46dc80d3320e088129faf75a0bcf560d19372dfff3170e59edbb970</string>
+				<string>7873bfed568b84d4934ae86331d4a99c130e1c619e716f04088fc28c5fef72b2a9df7b5f82c5f33d0d797ea289c0fda7056ad81fa6f878da22a2943c9f0c32ae</string>
 			</dict>
 		</dict>
 	</lib>
