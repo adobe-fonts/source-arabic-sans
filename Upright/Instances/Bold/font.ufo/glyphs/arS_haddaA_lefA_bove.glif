@@ -1,15 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arShaddaAlefAbove" format="2">
-	<unicode hex="FC63"/>
 	<outline>
-		<contour>
-			<point x="-14" y="989" type="line"/>
-			<point x="57" y="1003" type="line"/>
-			<point x="46" y="1175" type="line"/>
-			<point x="-37" y="1160" type="line"/>
-		</contour>
 		<component base="arShadda" xScale="0.9176" yScale="0.9176" yOffset="66"/>
+		<component base="arAlefAbove" xScale="0.7" yScale="0.7" xOffset="-66" yOffset="425"/>
 	</outline>
-	<anchor name="_aboveAR" x="15" y="770"/>
-	<anchor name="aboveAR" x="11" y="1192"/>
+	<anchor name="_aboveAR" x="0" y="765"/>
+	<anchor name="aboveAR" x="0" y="1174"/>
 </glyph>

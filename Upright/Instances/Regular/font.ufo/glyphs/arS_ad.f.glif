@@ -1,23 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arSad.f" format="2">
-	<advance width="1167"/>
+	<advance width="1137"/>
 	<outline>
-		<contour>
-			<point x="1167" y="0" type="curve" smooth="yes"/>
-			<point x="1192" y="0"/>
-			<point x="1211" y="17"/>
-			<point x="1211" y="42" type="curve" smooth="yes"/>
-			<point x="1211" y="66"/>
-			<point x="1192" y="84"/>
-			<point x="1167" y="84" type="curve" smooth="yes"/>
-			<point x="1116" y="84"/>
-			<point x="1077" y="92"/>
-			<point x="1056" y="102" type="curve"/>
-			<point x="1001" y="42" type="line"/>
-			<point x="1040" y="17"/>
-			<point x="1093" y="0"/>
-		</contour>
 		<component base="arSad"/>
+		<component base="arKashida" xOffset="875"/>
 	</outline>
 	<anchor name="aboveAR" x="820" y="541"/>
 	<anchor name="belowAR" x="877" y="-180"/>

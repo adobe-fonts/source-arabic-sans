@@ -2,36 +2,36 @@
 <glyph name="arHamzaA" format="2">
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="-94" y="20" type="line"/>
-			<point x="-40" y="42"/>
-			<point x="74" y="66"/>
-			<point x="116" y="74" type="curve"/>
-			<point x="114" y="98" type="line"/>
-			<point x="92" y="94"/>
-			<point x="49" y="85"/>
-			<point x="5" y="74" type="curve"/>
-			<point x="-37" y="89"/>
-			<point x="-54" y="113"/>
-			<point x="-54" y="140" type="curve"/>
-			<point x="-54" y="164"/>
+			<point name="hintSet0000" x="-96" y="20" type="line"/>
+			<point x="-52" y="36"/>
+			<point x="32" y="50"/>
+			<point x="96" y="50" type="curve"/>
+			<point x="98" y="76" type="line"/>
+			<point x="60" y="76"/>
+			<point x="38" y="70"/>
+			<point x="18" y="70" type="curve"/>
+			<point x="-30" y="70"/>
+			<point x="-58" y="97"/>
+			<point x="-58" y="130" type="curve"/>
+			<point x="-58" y="164"/>
 			<point x="-26" y="186"/>
-			<point x="8" y="186" type="curve"/>
-			<point x="26" y="186"/>
-			<point x="46" y="180"/>
-			<point x="64" y="170" type="curve"/>
-			<point x="76" y="188" type="line"/>
-			<point x="54" y="204"/>
-			<point x="32" y="212"/>
-			<point x="8" y="212" type="curve"/>
+			<point x="10" y="186" type="curve"/>
+			<point x="30" y="186"/>
+			<point x="52" y="180"/>
+			<point x="66" y="170" type="curve"/>
+			<point x="78" y="189" type="line"/>
+			<point x="56" y="206"/>
+			<point x="36" y="212"/>
+			<point x="10" y="212" type="curve"/>
 			<point x="-38" y="212"/>
-			<point x="-76" y="178"/>
-			<point x="-76" y="136" type="curve"/>
-			<point x="-76" y="110"/>
-			<point x="-61" y="82"/>
-			<point x="-29" y="66" type="curve"/>
-			<point x="-57" y="58"/>
-			<point x="-82" y="51"/>
-			<point x="-100" y="44" type="curve"/>
+			<point x="-80" y="178"/>
+			<point x="-80" y="128" type="curve"/>
+			<point x="-80" y="103"/>
+			<point x="-65" y="77"/>
+			<point x="-35" y="62" type="curve"/>
+			<point x="-64" y="58"/>
+			<point x="-78" y="52"/>
+			<point x="-94" y="46" type="curve"/>
 		</contour>
 	</outline>
 	<lib>
@@ -45,13 +45,14 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
+							<string>hstem 50 20</string>
 							<string>hstem 186 26</string>
-							<string>vstem -76 22</string>
+							<string>vstem -80 22</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>b1b7e1b09f2d374d025595f4e15249e21f2cade648e929353192219e7c2085207778f69f2963591ec8ec61bba622c483711bc657ccf5c9f3129c5fc6937581a2</string>
+				<string>cb780901b5212b60ef8340d6bb114af4b420e2b452ec075a7b97e7ba29aa8eca9f4a4076253b469e20ecd4e555542c1cd334618549068fab24fe24c10d4a0d09</string>
 			</dict>
 		</dict>
 	</lib>

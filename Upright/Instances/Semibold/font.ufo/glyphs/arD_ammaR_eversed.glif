@@ -2,41 +2,7 @@
 <glyph name="arDammaReversed" format="2">
 	<unicode hex="065D"/>
 	<outline>
-		<contour>
-			<point x="147" y="785" type="curve" smooth="yes"/>
-			<point x="171" y="785"/>
-			<point x="193" y="789"/>
-			<point x="206" y="796" type="curve"/>
-			<point x="211" y="845" type="line"/>
-			<point x="157" y="839"/>
-			<point x="106" y="848"/>
-			<point x="75" y="871" type="curve"/>
-			<point x="137" y="876"/>
-			<point x="174" y="914"/>
-			<point x="174" y="962" type="curve" smooth="yes"/>
-			<point x="174" y="1014"/>
-			<point x="136" y="1058"/>
-			<point x="79" y="1058" type="curve" smooth="yes"/>
-			<point x="34" y="1058"/>
-			<point x="-22" y="1018"/>
-			<point x="-22" y="942" type="curve" smooth="yes"/>
-			<point x="-22" y="829"/>
-			<point x="71" y="785"/>
-		</contour>
-		<contour>
-			<point x="37" y="919" type="curve"/>
-			<point x="36" y="922"/>
-			<point x="35" y="935"/>
-			<point x="35" y="941" type="curve" smooth="yes"/>
-			<point x="36" y="984"/>
-			<point x="61" y="1001"/>
-			<point x="84" y="1001" type="curve" smooth="yes"/>
-			<point x="104" y="1001"/>
-			<point x="119" y="986"/>
-			<point x="119" y="967" type="curve" smooth="yes"/>
-			<point x="119" y="939"/>
-			<point x="90" y="922"/>
-		</contour>
+		<component base="arDamma" xScale="-1" xOffset="158"/>
 	</outline>
 	<anchor name="_aboveAR" x="109" y="770"/>
 	<anchor name="aboveAR" x="99" y="1078"/>

@@ -1,20 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arZero" format="2">
-	<advance width="338"/>
+	<unicode hex="0660"/>
+	<advance width="335"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="183" y="210" type="curve"/>
-			<point x="229" y="210"/>
-			<point x="274" y="275"/>
-			<point x="274" y="318" type="curve"/>
-			<point x="274" y="369"/>
-			<point x="210" y="417"/>
-			<point x="159" y="417" type="curve"/>
-			<point x="114" y="417"/>
-			<point x="67" y="359"/>
-			<point x="67" y="306" type="curve"/>
-			<point x="67" y="258"/>
-			<point x="136" y="210"/>
+			<point name="hintSet0000" x="197" y="180" type="line"/>
+			<point x="304" y="309" type="line"/>
+			<point x="175" y="426" type="line"/>
+			<point x="68" y="294" type="line"/>
 		</contour>
 	</outline>
 	<lib>
@@ -28,13 +21,13 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 210 207</string>
-							<string>vstem 67 207</string>
+							<string>hstem 180 246</string>
+							<string>vstem 68 236</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w338c183210229210274275c274318274369210417c15941711441767359c6730667258136210</string>
+				<string>w335l197180l304309l175426l68294</string>
 			</dict>
 		</dict>
 	</lib>

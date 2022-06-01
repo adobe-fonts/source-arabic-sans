@@ -2,22 +2,8 @@
 <glyph name="arTah.f" format="2">
 	<advance width="798"/>
 	<outline>
-		<contour>
-			<point x="798" y="0" type="curve" smooth="yes"/>
-			<point x="848" y="0"/>
-			<point x="888" y="36"/>
-			<point x="888" y="88" type="curve" smooth="yes"/>
-			<point x="888" y="138"/>
-			<point x="848" y="176"/>
-			<point x="798" y="176" type="curve" smooth="yes"/>
-			<point x="778" y="176"/>
-			<point x="744" y="178"/>
-			<point x="728" y="188" type="curve"/>
-			<point x="628" y="56" type="line"/>
-			<point x="676" y="18"/>
-			<point x="734" y="0"/>
-		</contour>
 		<component base="arTah"/>
+		<component base="arKashida" xOffset="498"/>
 	</outline>
 	<anchor name="aboveAR" x="235" y="830"/>
 	<anchor name="belowAR" x="465" y="-180"/>

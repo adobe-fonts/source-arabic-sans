@@ -2,36 +2,20 @@
 <glyph name="ar2A" format="2">
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="-82" y="31" type="curve"/>
-			<point x="-46" y="31"/>
-			<point x="-13" y="79"/>
-			<point x="-13" y="111" type="curve"/>
-			<point x="-13" y="150"/>
-			<point x="-62" y="185"/>
-			<point x="-100" y="185" type="curve"/>
-			<point x="-134" y="185"/>
-			<point x="-169" y="142"/>
-			<point x="-169" y="101" type="curve"/>
-			<point x="-169" y="66"/>
-			<point x="-117" y="31"/>
+			<point name="hintSet0000" x="-91" y="-10" type="line"/>
+			<point x="-5" y="95" type="line"/>
+			<point x="-109" y="188" type="line"/>
+			<point x="-195" y="82" type="line"/>
 		</contour>
 		<contour>
-			<point name="hintSet0005" x="101" y="31" type="curve"/>
-			<point x="137" y="31"/>
-			<point x="170" y="79"/>
-			<point x="170" y="111" type="curve"/>
-			<point x="170" y="150"/>
-			<point x="121" y="185"/>
-			<point x="83" y="185" type="curve"/>
-			<point x="49" y="185"/>
-			<point x="14" y="142"/>
-			<point x="14" y="101" type="curve"/>
-			<point x="14" y="66"/>
-			<point x="66" y="31"/>
+			<point x="109" y="-10" type="line"/>
+			<point x="195" y="95" type="line"/>
+			<point x="91" y="188" type="line"/>
+			<point x="5" y="82" type="line"/>
 		</contour>
 	</outline>
-	<anchor name="_aboveAR" x="0" y="60"/>
-	<anchor name="aboveAR" x="-10" y="260"/>
+	<anchor name="_aboveAR" x="0" y="40"/>
+	<anchor name="aboveAR" x="0" y="240"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -43,22 +27,13 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 31 154</string>
-							<string>vstem -169 156</string>
-						</array>
-					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintSet0005</string>
-						<key>stems</key>
-						<array>
-							<string>hstem 31 154</string>
-							<string>vstem 14 156</string>
+							<string>hstem -10 198</string>
+							<string>vstem -195 390</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>93ee724792b72a5be7aefca2483d605d216e8d11cf6f8340a81fb4ec3828fa1281151f9a54169518392374fb0bcd4053f353037e3ad6fcf646b79e542cf371c1</string>
+				<string>w0l-91-10l-595l-109188l-19582l109-10l19595l91188l582</string>
 			</dict>
 		</dict>
 	</lib>

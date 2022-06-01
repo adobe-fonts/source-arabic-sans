@@ -2,36 +2,20 @@
 <glyph name="ar2V" format="2">
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="1" y="-163" type="curve"/>
-			<point x="-36" y="-163"/>
-			<point x="-61" y="-189"/>
-			<point x="-61" y="-228" type="curve"/>
-			<point x="-61" y="-268"/>
-			<point x="-35" y="-292"/>
-			<point x="1" y="-292" type="curve"/>
-			<point x="36" y="-292"/>
-			<point x="62" y="-267"/>
-			<point x="62" y="-228" type="curve"/>
-			<point x="62" y="-189"/>
-			<point x="36" y="-163"/>
+			<point name="hintSet0000" x="6" y="-140" type="line"/>
+			<point x="72" y="-63" type="line"/>
+			<point x="-6" y="8" type="line"/>
+			<point x="-72" y="-71" type="line"/>
 		</contour>
 		<contour>
-			<point name="hintSet0005" x="-1" y="-8" type="curve"/>
-			<point x="-36" y="-8"/>
-			<point x="-62" y="-33"/>
-			<point x="-62" y="-73" type="curve"/>
-			<point x="-62" y="-112"/>
-			<point x="-36" y="-137"/>
-			<point x="-1" y="-137" type="curve"/>
-			<point x="35" y="-137"/>
-			<point x="62" y="-112"/>
-			<point x="62" y="-73" type="curve"/>
-			<point x="62" y="-33"/>
-			<point x="36" y="-8"/>
+			<point x="6" y="-295" type="line"/>
+			<point x="72" y="-218" type="line"/>
+			<point x="-6" y="-146" type="line"/>
+			<point x="-72" y="-226" type="line"/>
 		</contour>
 	</outline>
-	<anchor name="_belowAR" x="0" y="-56"/>
-	<anchor name="belowAR" x="8" y="-312"/>
+	<anchor name="_belowAR" x="0" y="-36"/>
+	<anchor name="belowAR" x="6" y="-294"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -43,23 +27,13 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -292 129</string>
-							<string>hstem -137 129</string>
-							<string>vstem -61 123</string>
-						</array>
-					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintSet0005</string>
-						<key>stems</key>
-						<array>
-							<string>hstem -137 129</string>
-							<string>vstem -62 124</string>
+							<string>hstem -295 303</string>
+							<string>vstem -72 144</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>25d6a50baf8d2ff2a0fc1cebe5c31cd61f85f8c386025c411a0a9f2376a38a5f6394d4d77ba8a12ba33ff9b3f67b901b86f6939fbaaed7fba21906fbc989b439</string>
+				<string>w0l6-140l72-63l-68l-72-71l6-295l72-218l-6-146l-72-226</string>
 			</dict>
 		</dict>
 	</lib>

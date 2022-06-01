@@ -1,22 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arKashida.l" format="2">
-	<advance width="500"/>
+	<advance width="480"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="0" y="0" type="curve"/>
-			<point x="500" y="0" type="line"/>
-			<point x="524" y="0"/>
-			<point x="530" y="15"/>
-			<point x="530" y="25" type="curve"/>
-			<point x="530" y="38"/>
-			<point x="524" y="50"/>
-			<point x="500" y="50" type="curve"/>
-			<point x="0" y="50" type="line"/>
-			<point x="-24" y="50"/>
-			<point x="-30" y="35"/>
-			<point x="-30" y="25" type="curve"/>
-			<point x="-30" y="12"/>
-			<point x="-24" y="0"/>
+			<point name="hintSet0000" x="0" y="0" type="line"/>
+			<point x="480" y="0" type="line"/>
+			<point x="490" y="0"/>
+			<point x="496" y="6"/>
+			<point x="496" y="16" type="curve"/>
+			<point x="496" y="24"/>
+			<point x="490" y="30"/>
+			<point x="480" y="30" type="curve"/>
+			<point x="-2" y="30" type="line"/>
 		</contour>
 	</outline>
 	<anchor name="aboveAR" x="250" y="480"/>
@@ -33,13 +28,13 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 0 50</string>
-							<string>vstem -30 560</string>
+							<string>hstem 0 30</string>
+							<string>vstem -2 498</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w500c00l5000524053015c530255303852450c50050l050-2450-3035c-3025-3012-240</string>
+				<string>w480l00l480049004966c496164962449030c48030l-230</string>
 			</dict>
 		</dict>
 	</lib>

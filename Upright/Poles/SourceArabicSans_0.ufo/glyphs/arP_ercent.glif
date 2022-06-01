@@ -1,19 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arPercent" format="2">
 	<unicode hex="066A"/>
-	<advance width="530"/>
+	<advance width="472"/>
 	<outline>
 		<contour>
-			<point x="40" y="6" type="curve"/>
-			<point x="79" y="-21" type="line"/>
-			<point x="203" y="223"/>
-			<point x="346" y="475"/>
-			<point x="456" y="653" type="curve"/>
-			<point x="420" y="683" type="line"/>
-			<point x="297" y="485"/>
-			<point x="123" y="168"/>
+			<point x="50" y="-8" type="line"/>
+			<point x="430" y="656" type="line"/>
+			<point x="412" y="668" type="line"/>
+			<point x="32" y="4" type="line"/>
 		</contour>
-		<component base="arZero.tnum" xScale="0.8" yScale="0.8" xOffset="-100" yOffset="370"/>
+		<component base="arZero.tnum" xScale="0.8" yScale="0.8" xOffset="-100" yOffset="360"/>
 		<component base="arZero.tnum" xScale="0.8" yScale="0.8" xOffset="180" yOffset="-200"/>
 	</outline>
 	<lib>
@@ -26,7 +22,7 @@
 				<integer>1</integer>
 			</array>
 			<key>public.markColor</key>
-			<string>1,0,0,1</string>
+			<string>0.0595,0.5019,0.9985,1</string>
 		</dict>
 	</lib>
 </glyph>

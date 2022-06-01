@@ -3,25 +3,22 @@
 	<unicode hex="065B"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="30" y="782" type="line"/>
-			<point x="75" y="830"/>
-			<point x="104" y="866"/>
-			<point x="125" y="896" type="curve"/>
-			<point x="141" y="869"/>
-			<point x="177" y="824"/>
-			<point x="218" y="786" type="curve"/>
-			<point x="297" y="846" type="line"/>
-			<point x="241" y="907"/>
-			<point x="195" y="967"/>
-			<point x="178" y="1006" type="curve"/>
-			<point x="81" y="1006" type="line"/>
-			<point x="63" y="969"/>
-			<point x="11" y="899"/>
-			<point x="-40" y="840" type="curve"/>
+			<point name="hintSet0000" x="-138" y="758" type="line"/>
+			<point x="-34" y="758" type="line"/>
+			<point name="hintSet0002" x="-2" y="908" type="line"/>
+			<point x="0" y="908" type="line"/>
+			<point x="10" y="866"/>
+			<point x="23" y="812"/>
+			<point x="42" y="754" type="curve"/>
+			<point x="144" y="760" type="line"/>
+			<point name="hintSet0006" x="112" y="822"/>
+			<point x="74" y="918"/>
+			<point x="46" y="994" type="curve"/>
+			<point x="-50" y="988" type="line"/>
 		</contour>
 	</outline>
-	<anchor name="_aboveAR" x="125" y="770"/>
-	<anchor name="aboveAR" x="120" y="1030"/>
+	<anchor name="_aboveAR" x="0" y="770"/>
+	<anchor name="aboveAR" x="0" y="1030"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -33,13 +30,31 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 782 224</string>
-							<string>vstem -40 337</string>
+							<string>hstem 758 233</string>
+							<string>vstem -138 282</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0002</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 908 83</string>
+							<string>vstem -138 282</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0006</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 758 233</string>
+							<string>vstem -138 282</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w0l3078275830104866c125896141869177824c218786l297846241907195967c1781006l8110066396911899c-40840</string>
+				<string>w0l-138758l-34758l-2908l09081086623812c42754l14476011282274918c46994l-50988</string>
 			</dict>
 		</dict>
 	</lib>

@@ -3,42 +3,26 @@
 	<unicode hex="065E"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="-8" y="794" type="line"/>
-			<point x="202" y="988" type="line"/>
-			<point x="178" y="1015" type="line"/>
-			<point x="-29" y="822" type="line"/>
+			<point name="hintSet0000" x="-82" y="808" type="line"/>
+			<point x="100" y="976" type="line"/>
+			<point x="82" y="994" type="line"/>
+			<point x="-100" y="826" type="line"/>
 		</contour>
 		<contour>
-			<point x="8" y="947" type="curve"/>
-			<point x="29" y="947"/>
-			<point x="41" y="959"/>
-			<point x="41" y="980" type="curve"/>
-			<point x="41" y="999"/>
-			<point x="29" y="1013"/>
-			<point x="8" y="1013" type="curve"/>
-			<point x="-11" y="1013"/>
-			<point x="-23" y="999"/>
-			<point x="-23" y="980" type="curve"/>
-			<point x="-23" y="959"/>
-			<point x="-11" y="947"/>
+			<point x="-78" y="938" type="line"/>
+			<point x="-40" y="980" type="line"/>
+			<point x="-82" y="1020" type="line"/>
+			<point x="-120" y="978" type="line"/>
 		</contour>
 		<contour>
-			<point x="160" y="790" type="curve"/>
-			<point x="181" y="790"/>
-			<point x="194" y="804"/>
-			<point x="194" y="824" type="curve"/>
-			<point x="194" y="844"/>
-			<point x="181" y="858"/>
-			<point x="162" y="858" type="curve"/>
-			<point x="144" y="858"/>
-			<point x="130" y="844"/>
-			<point x="130" y="824" type="curve"/>
-			<point x="130" y="804"/>
-			<point x="143" y="790"/>
+			<point x="82" y="778" type="line"/>
+			<point x="120" y="820" type="line"/>
+			<point x="78" y="860" type="line"/>
+			<point x="40" y="818" type="line"/>
 		</contour>
 	</outline>
-	<anchor name="_aboveAR" x="85" y="770"/>
-	<anchor name="aboveAR" x="75" y="1030"/>
+	<anchor name="_aboveAR" x="0" y="770"/>
+	<anchor name="aboveAR" x="0" y="1030"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -50,15 +34,13 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 790 68</string>
-							<string>hstem 947 66</string>
-							<string>vstem -23 64</string>
-							<string>vstem 130 64</string>
+							<string>hstem 778 242</string>
+							<string>vstem -120 240</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>ca6ac02112505918496978b5f14950e00b9e4058511e18ea46f29eee3167143028e3ce3de0b08cee6ce9db4a473889f24fb86680a47fe09f910c291da90d07dc</string>
+				<string>w0l-82808l100976l82994l-100826l-78938l-40980l-821020l-120978l82778l120820l78860l40818</string>
 			</dict>
 		</dict>
 	</lib>

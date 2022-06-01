@@ -1,55 +1,55 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arAlefHamzaBelow.f" format="2">
-	<advance width="274"/>
+	<advance width="251"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="274" y="0" type="curve"/>
-			<point x="308" y="0"/>
-			<point x="334" y="24"/>
-			<point x="334" y="59" type="curve"/>
-			<point x="334" y="92"/>
-			<point x="308" y="118"/>
-			<point x="274" y="118" type="curve"/>
-			<point x="213" y="118"/>
-			<point x="168" y="139"/>
-			<point x="168" y="239" type="curve"/>
-			<point x="168" y="730" type="line"/>
-			<point x="65" y="716" type="line"/>
-			<point x="73" y="224" type="line"/>
-			<point x="76" y="72"/>
-			<point x="156" y="0"/>
+			<point name="hintSet0000" x="251" y="0" type="curve"/>
+			<point x="285" y="0"/>
+			<point x="312" y="24"/>
+			<point x="312" y="59" type="curve"/>
+			<point x="312" y="92"/>
+			<point x="285" y="118"/>
+			<point x="251" y="118" type="curve"/>
+			<point x="205" y="118"/>
+			<point x="168" y="137"/>
+			<point x="168" y="206" type="curve"/>
+			<point x="168" y="714" type="line"/>
+			<point x="65" y="708" type="line"/>
+			<point x="73" y="192" type="line"/>
+			<point x="76" y="67"/>
+			<point x="148" y="0"/>
 		</contour>
 		<contour>
-			<point x="71" y="-285" type="line"/>
-			<point x="124" y="-265"/>
-			<point x="246" y="-237"/>
-			<point x="287" y="-230" type="curve"/>
-			<point x="277" y="-176" type="line"/>
-			<point name="hintSet0011" x="256" y="-179"/>
-			<point x="214" y="-188"/>
-			<point x="170" y="-199" type="curve"/>
-			<point x="138" y="-191"/>
-			<point x="128" y="-172"/>
-			<point x="128" y="-155" type="curve"/>
-			<point x="128" y="-138"/>
-			<point x="149" y="-122"/>
-			<point x="174" y="-122" type="curve"/>
-			<point x="192" y="-122"/>
-			<point x="211" y="-127"/>
-			<point x="229" y="-137" type="curve"/>
-			<point x="253" y="-92" type="line"/>
-			<point x="228" y="-73"/>
-			<point x="206" y="-65"/>
-			<point x="174" y="-65" type="curve"/>
-			<point x="124" y="-65"/>
-			<point x="82" y="-100"/>
-			<point x="82" y="-149" type="curve"/>
-			<point x="82" y="-174"/>
-			<point x="94" y="-198"/>
-			<point x="116" y="-213" type="curve"/>
-			<point x="93" y="-219"/>
-			<point x="73" y="-226"/>
-			<point x="59" y="-231" type="curve"/>
+			<point x="55" y="-258" type="line"/>
+			<point x="94" y="-244"/>
+			<point x="202" y="-230"/>
+			<point x="264" y="-230" type="curve"/>
+			<point x="268" y="-173" type="line"/>
+			<point name="hintSet0011" x="235" y="-173"/>
+			<point x="207" y="-178"/>
+			<point x="183" y="-178" type="curve"/>
+			<point x="142" y="-178"/>
+			<point x="125" y="-158"/>
+			<point x="125" y="-136" type="curve"/>
+			<point x="125" y="-112"/>
+			<point x="148" y="-98"/>
+			<point x="175" y="-98" type="curve"/>
+			<point x="193" y="-98"/>
+			<point x="211" y="-102"/>
+			<point x="226" y="-112" type="curve"/>
+			<point x="251" y="-67" type="line"/>
+			<point x="228" y="-49"/>
+			<point x="206" y="-41"/>
+			<point x="175" y="-41" type="curve"/>
+			<point x="119" y="-41"/>
+			<point x="74" y="-77"/>
+			<point x="74" y="-126" type="curve"/>
+			<point x="74" y="-149"/>
+			<point x="86" y="-172"/>
+			<point x="108" y="-187" type="curve"/>
+			<point x="83" y="-191"/>
+			<point x="69" y="-195"/>
+			<point x="59" y="-200" type="curve"/>
 		</contour>
 	</outline>
 	<lib>
@@ -63,7 +63,8 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -122 57</string>
+							<string>hstem -230 52</string>
+							<string>hstem -98 57</string>
 							<string>hstem 0 118</string>
 							<string>vstem 69 99</string>
 						</array>
@@ -73,14 +74,15 @@
 						<string>hintSet0011</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -122 57</string>
+							<string>hstem -230 52</string>
+							<string>hstem -98 57</string>
 							<string>hstem 0 118</string>
-							<string>vstem 82 46</string>
+							<string>vstem 74 51</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>c00f924adc6f4403081c9379ce6f1a87410a6485cfa5163b35f100838fd57ea2137614a3bb75c8b4340076c79c406c19bfb6d1eb3a46b21d3988c779f35a4a72</string>
+				<string>1cea9a722d395b02ee4f8633e5bf87bd5ec57af2395c96abdc17d33afc7ca04de17d058601fd51356360455224ab1c5262639d29b761654cd0273f99cff4c2d9</string>
 			</dict>
 		</dict>
 	</lib>

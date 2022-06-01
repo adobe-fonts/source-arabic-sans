@@ -1,24 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arEight" format="2">
-	<advance width="540"/>
+	<unicode hex="0668"/>
+	<advance width="497"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="106" y="-7" type="line"/>
-			<point x="173" y="180"/>
-			<point x="234" y="404"/>
-			<point x="257" y="542" type="curve"/>
-			<point x="260" y="542" type="line"/>
-			<point x="285" y="397"/>
-			<point x="355" y="177"/>
-			<point x="431" y="-7" type="curve"/>
-			<point x="510" y="1" type="line"/>
-			<point x="415" y="213"/>
-			<point x="329" y="477"/>
-			<point x="292" y="661" type="curve"/>
-			<point x="224" y="652" type="line"/>
-			<point x="186" y="459"/>
-			<point x="106" y="187"/>
-			<point x="33" y="1" type="curve"/>
+			<point name="hintSet0000" x="40" y="0" type="line"/>
+			<point x="108" y="0" type="line"/>
+			<point x="259" y="545" type="line"/>
+			<point x="261" y="545" type="line"/>
+			<point x="312" y="343"/>
+			<point x="373" y="161"/>
+			<point x="432" y="-5" type="curve"/>
+			<point x="504" y="1" type="line"/>
+			<point x="430" y="195"/>
+			<point x="356" y="409"/>
+			<point x="291" y="645" type="curve"/>
+			<point x="225" y="636" type="line"/>
 		</contour>
 	</outline>
 	<lib>
@@ -32,13 +29,13 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -7 668</string>
-							<string>vstem 33 477</string>
+							<string>hstem -5 650</string>
+							<string>vstem 40 464</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w540l106-7173180234404c257542l260542285397355177c431-7l5101415213329477c292661l224652186459106187c331</string>
+				<string>w497l400l1080l259545l261545312343373161c432-5l5041430195356409c291645l225636</string>
 			</dict>
 		</dict>
 	</lib>

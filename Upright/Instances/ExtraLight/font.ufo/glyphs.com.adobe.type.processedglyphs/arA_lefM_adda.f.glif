@@ -1,45 +1,45 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arAlefMadda.f" format="2">
-	<advance width="228"/>
+	<advance width="208"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="228" y="0" type="curve"/>
-			<point x="238" y="0"/>
-			<point x="244" y="6"/>
-			<point x="244" y="16" type="curve"/>
-			<point x="244" y="24"/>
-			<point x="238" y="30"/>
-			<point x="228" y="30" type="curve"/>
-			<point x="164" y="30"/>
-			<point x="110" y="50"/>
-			<point x="110" y="174" type="curve"/>
-			<point x="110" y="728" type="line"/>
+			<point name="hintSet0000" x="208" y="0" type="curve"/>
+			<point x="218" y="0"/>
+			<point x="224" y="6"/>
+			<point x="224" y="16" type="curve"/>
+			<point x="224" y="24"/>
+			<point x="218" y="30"/>
+			<point x="208" y="30" type="curve"/>
+			<point x="155" y="30"/>
+			<point x="110" y="48"/>
+			<point x="110" y="138" type="curve"/>
+			<point x="110" y="724" type="line"/>
 			<point x="82" y="722" type="line"/>
-			<point x="84" y="170" type="line"/>
-			<point x="84" y="40"/>
-			<point x="150" y="0"/>
+			<point x="84" y="134" type="line"/>
+			<point x="84" y="35"/>
+			<point x="141" y="0"/>
 		</contour>
 		<contour>
-			<point x="127" y="816" type="curve"/>
-			<point x="163" y="816"/>
-			<point x="195" y="827"/>
-			<point x="210" y="854" type="curve"/>
-			<point x="203" y="889" type="line"/>
-			<point x="176" y="864"/>
-			<point x="157" y="857"/>
-			<point x="136" y="857" type="curve"/>
-			<point name="hintSet0012" x="96" y="857"/>
-			<point x="59" y="884"/>
-			<point x="13" y="884" type="curve"/>
-			<point x="-37" y="884"/>
-			<point x="-58" y="848"/>
-			<point x="-60" y="806" type="curve"/>
-			<point x="-26" y="795" type="line"/>
-			<point x="-19" y="838"/>
-			<point x="0" y="843"/>
-			<point x="10" y="843" type="curve"/>
-			<point name="hintSet0016" x="43" y="843"/>
-			<point x="83" y="816"/>
+			<point x="-8" y="796" type="line"/>
+			<point x="-4" y="822"/>
+			<point x="10" y="832"/>
+			<point x="36" y="832" type="curve"/>
+			<point name="hintSet0010" x="66" y="832"/>
+			<point x="104" y="816"/>
+			<point x="140" y="816" type="curve"/>
+			<point x="176" y="816"/>
+			<point x="190" y="831"/>
+			<point x="192" y="862" type="curve"/>
+			<point x="174" y="864" type="line"/>
+			<point x="172" y="848"/>
+			<point x="162" y="842"/>
+			<point x="144" y="842" type="curve"/>
+			<point name="hintSet0014" x="116" y="842"/>
+			<point x="69" y="858"/>
+			<point x="30" y="858" type="curve"/>
+			<point x="-4" y="858"/>
+			<point x="-26" y="838"/>
+			<point x="-30" y="800" type="curve"/>
 		</contour>
 	</outline>
 	<lib>
@@ -54,34 +54,37 @@
 						<key>stems</key>
 						<array>
 							<string>hstem 0 30</string>
-							<string>hstem 816 41</string>
+							<string>hstem 832 26</string>
+							<string>vstem -30 22</string>
 							<string>vstem 84 26</string>
 						</array>
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0012</string>
+						<string>hintSet0010</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 0 30</string>
-							<string>hstem 843 41</string>
-							<string>vstem -60 34</string>
+							<string>hstem 816 26</string>
+							<string>vstem -30 22</string>
 							<string>vstem 84 26</string>
+							<string>vstem 174 18</string>
 						</array>
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0016</string>
+						<string>hintSet0014</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 0 30</string>
-							<string>hstem 816 41</string>
+							<string>hstem 832 26</string>
+							<string>vstem -30 22</string>
 							<string>vstem 84 26</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>3d038c92c22ccb99e88a82e602ddedfaf6a344502a8ceb02a195984deac2a5029369b9389d0c89d4eec72fbfeaaf975458d60fc45add2b8e498f96a9f8e52f56</string>
+				<string>d972b9a0e225fbfda47956727dad2a36deadfe6fa10ddd485a9c27e45060f2c71cd8aab1993712b9037ad88b91d7f2d436d26c6e4f56b762f80e49439714ddef</string>
 			</dict>
 		</dict>
 	</lib>

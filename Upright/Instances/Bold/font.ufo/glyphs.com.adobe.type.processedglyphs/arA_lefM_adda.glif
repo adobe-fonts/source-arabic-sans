@@ -1,34 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arAlefMadda" format="2">
+	<unicode hex="0622"/>
 	<advance width="236"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="74" y="-11" type="line"/>
-			<point x="189" y="5" type="line"/>
-			<point x="189" y="731" type="line"/>
-			<point x="59" y="714" type="line"/>
+			<point name="hintSet0000" x="74" y="-4" type="line"/>
+			<point x="189" y="0" type="line"/>
+			<point x="189" y="711" type="line"/>
+			<point x="59" y="702" type="line"/>
 		</contour>
 		<contour>
-			<point x="152" y="811" type="curve"/>
-			<point x="192" y="811"/>
-			<point x="230" y="829"/>
-			<point x="250" y="865" type="curve"/>
-			<point x="236" y="935" type="line"/>
-			<point x="211" y="912"/>
-			<point x="187" y="899"/>
-			<point x="161" y="899" type="curve"/>
-			<point name="hintSet0008" x="116" y="899"/>
-			<point x="81" y="924"/>
-			<point x="30" y="924" type="curve"/>
-			<point x="-31" y="924"/>
-			<point x="-64" y="876"/>
-			<point x="-65" y="810" type="curve"/>
-			<point x="6" y="785" type="line"/>
-			<point x="11" y="827"/>
-			<point x="30" y="831"/>
-			<point x="43" y="831" type="curve"/>
-			<point name="hintSet0012" x="79" y="831"/>
-			<point x="106" y="811"/>
+			<point name="hintSet0004" x="18" y="760" type="line"/>
+			<point x="22" y="786"/>
+			<point x="36" y="794"/>
+			<point x="62" y="794" type="curve"/>
+			<point name="hintSet0006" x="94" y="794"/>
+			<point x="134" y="780"/>
+			<point x="171" y="780" type="curve"/>
+			<point name="hintSet0007" x="229" y="780"/>
+			<point x="254" y="811"/>
+			<point x="258" y="877" type="curve"/>
+			<point x="200" y="886" type="line"/>
+			<point name="hintSet0009" x="198" y="870"/>
+			<point x="190" y="862"/>
+			<point x="175" y="862" type="curve"/>
+			<point name="hintSet0010" x="144" y="862"/>
+			<point x="91" y="880"/>
+			<point x="48" y="880" type="curve"/>
+			<point x="-9" y="880"/>
+			<point x="-44" y="848"/>
+			<point x="-48" y="772" type="curve"/>
 		</contour>
 	</outline>
 	<lib>
@@ -42,32 +43,61 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 811 88</string>
+							<string>hstem 780 82</string>
 							<string>vstem 66.5 122.5</string>
 						</array>
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0008</string>
+						<string>hintSet0004</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 831 93</string>
-							<string>vstem -65 71</string>
+							<string>hstem 794 86</string>
 							<string>vstem 66.5 122.5</string>
 						</array>
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0012</string>
+						<string>hintSet0006</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 811 88</string>
+							<string>hstem 780 82</string>
+							<string>vstem 66.5 122.5</string>
+							<string>vstem 200 58</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0007</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 794 86</string>
+							<string>vstem 66.5 122.5</string>
+							<string>vstem 200 58</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0009</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 780 82</string>
+							<string>vstem 66.5 122.5</string>
+							<string>vstem 200 58</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0010</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 794 86</string>
 							<string>vstem 66.5 122.5</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>252c75d8b2e0f24f0f1bb72d09df387ebba6db704283578c7b927b38e5730fff282546c3fd7ec8fe7c85535ca38ad9ed4d203d27c6f36e7a4508543b06090446</string>
+				<string>20589f270a057031d77b3fa22f0e8a5053fb46e8a1f94a701098d896ce5b77ad29b84fa72a1759dcad55994b49d12d2b5c27be172ae26760ada96423276591ea</string>
 			</dict>
 		</dict>
 	</lib>

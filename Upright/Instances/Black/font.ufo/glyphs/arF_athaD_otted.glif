@@ -3,40 +3,14 @@
 	<unicode hex="065E"/>
 	<outline>
 		<contour>
-			<point x="30" y="789" type="line"/>
-			<point x="260" y="996" type="line"/>
-			<point x="223" y="1039" type="line"/>
-			<point x="-6" y="833" type="line"/>
+			<point x="-95" y="759" type="line"/>
+			<point x="135" y="966" type="line"/>
+			<point x="98" y="1009" type="line"/>
+			<point x="-131" y="803" type="line"/>
 		</contour>
-		<contour>
-			<point x="43" y="949" type="curve" smooth="yes"/>
-			<point x="69" y="949"/>
-			<point x="87" y="969"/>
-			<point x="87" y="997" type="curve" smooth="yes"/>
-			<point x="87" y="1025"/>
-			<point x="69" y="1046"/>
-			<point x="43" y="1046" type="curve" smooth="yes"/>
-			<point x="16" y="1046"/>
-			<point x="-3" y="1025"/>
-			<point x="-3" y="997" type="curve" smooth="yes"/>
-			<point x="-3" y="969"/>
-			<point x="16" y="949"/>
-		</contour>
-		<contour>
-			<point x="209" y="776" type="curve" smooth="yes"/>
-			<point x="238" y="776"/>
-			<point x="254" y="798"/>
-			<point x="254" y="826" type="curve" smooth="yes"/>
-			<point x="254" y="853"/>
-			<point x="236" y="873"/>
-			<point x="210" y="873" type="curve" smooth="yes"/>
-			<point x="183" y="873"/>
-			<point x="164" y="853"/>
-			<point x="164" y="826" type="curve" smooth="yes"/>
-			<point x="164" y="798"/>
-			<point x="183" y="776"/>
-		</contour>
+		<component base="ar1A" xScale="0.5" yScale="0.5" xOffset="90" yOffset="740"/>
+		<component base="ar1A" xScale="0.5" yScale="0.5" xOffset="-90" yOffset="920"/>
 	</outline>
-	<anchor name="_aboveAR" x="125" y="770"/>
-	<anchor name="aboveAR" x="115" y="1050"/>
+	<anchor name="_aboveAR" x="0" y="720"/>
+	<anchor name="aboveAR" x="-10" y="1000"/>
 </glyph>

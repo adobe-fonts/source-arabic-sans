@@ -4,20 +4,15 @@
 	<advance width="246"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="0" y="0" type="curve"/>
+			<point name="hintSet0000" x="0" y="0" type="line"/>
 			<point x="246" y="0" type="line"/>
 			<point x="260" y="0"/>
-			<point x="270" y="9"/>
-			<point x="270" y="23" type="curve"/>
-			<point x="270" y="36"/>
+			<point x="269" y="9"/>
+			<point x="269" y="23" type="curve"/>
+			<point x="269" y="35"/>
 			<point x="260" y="45"/>
 			<point x="246" y="45" type="curve"/>
-			<point x="0" y="45" type="line"/>
-			<point x="-14" y="45"/>
-			<point x="-24" y="36"/>
-			<point x="-24" y="21" type="curve"/>
-			<point x="-24" y="9"/>
-			<point x="-14" y="0"/>
+			<point x="-4" y="45" type="line"/>
 		</contour>
 	</outline>
 	<anchor name="aboveAR" x="25" y="486"/>
@@ -34,12 +29,12 @@
 						<key>stems</key>
 						<array>
 							<string>hstem 0 45</string>
-							<string>vstem -24 294</string>
+							<string>vstem -4 273</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w246c00l246026002709c270232703626045c24645l045-1445-2436c-2421-249-140</string>
+				<string>w246l00l246026002699c269232693526045c24645l-445</string>
 			</dict>
 		</dict>
 	</lib>

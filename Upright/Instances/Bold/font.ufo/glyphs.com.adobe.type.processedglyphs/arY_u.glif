@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arYu" format="2">
+	<unicode hex="06C8"/>
 	<advance width="475"/>
 	<outline>
 		<contour>
@@ -7,42 +8,41 @@
 			<point x="141" y="270"/>
 			<point x="178" y="303"/>
 			<point x="217" y="303" type="curve"/>
-			<point x="266" y="303"/>
-			<point x="317" y="261"/>
-			<point x="330" y="187" type="curve"/>
-			<point x="303" y="183"/>
-			<point x="273" y="180"/>
-			<point x="242" y="180" type="curve"/>
-			<point x="185" y="180"/>
-			<point x="141" y="198"/>
+			<point x="267" y="303"/>
+			<point x="318" y="260"/>
+			<point x="330" y="185" type="curve"/>
+			<point x="303" y="181"/>
+			<point x="273" y="178"/>
+			<point x="242" y="178" type="curve"/>
+			<point x="185" y="178"/>
+			<point x="141" y="195"/>
 		</contour>
 		<contour>
-			<point x="151" y="-221" type="line"/>
-			<point x="314" y="-159"/>
-			<point x="422" y="-20"/>
-			<point x="422" y="182" type="curve"/>
-			<point x="422" y="329"/>
+			<point x="67" y="-224" type="line"/>
+			<point x="289" y="-198"/>
+			<point x="422" y="-67"/>
+			<point x="422" y="180" type="curve"/>
+			<point x="422" y="328"/>
 			<point x="339" y="436"/>
 			<point x="234" y="436" type="curve"/>
 			<point x="142" y="436"/>
-			<point x="52" y="325"/>
+			<point x="52" y="324"/>
 			<point x="52" y="199" type="curve"/>
-			<point x="52" y="106"/>
-			<point x="115" y="48"/>
-			<point x="211" y="48" type="curve"/>
-			<point x="260" y="48"/>
-			<point x="287" y="54"/>
-			<point x="316" y="65" type="curve"/>
-			<point x="283" y="-11"/>
-			<point x="200" y="-68"/>
-			<point x="40" y="-125" type="curve"/>
-			<point x="42" y="-129" type="line"/>
+			<point x="52" y="103"/>
+			<point x="115" y="46"/>
+			<point x="211" y="46" type="curve"/>
+			<point x="263" y="46"/>
+			<point x="290" y="53"/>
+			<point x="321" y="64" type="curve"/>
+			<point x="292" y="-22"/>
+			<point x="207" y="-72"/>
+			<point x="24" y="-94" type="curve"/>
 		</contour>
 		<contour>
-			<point x="232" y="544" type="line"/>
-			<point x="331" y="551" type="line"/>
-			<point x="324" y="802" type="line"/>
-			<point x="212" y="793" type="line"/>
+			<point name="hintSet0012" x="176" y="502" type="line"/>
+			<point x="272" y="505" type="line"/>
+			<point x="272" y="751" type="line"/>
+			<point x="164" y="744" type="line"/>
 		</contour>
 	</outline>
 	<lib>
@@ -56,15 +56,26 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 48 132</string>
+							<string>hstem 46 132</string>
 							<string>hstem 303 133</string>
 							<string>vstem 52 89</string>
+							<string>vstem 170 102</string>
 							<string>vstem 330 92</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0012</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 46 132</string>
+							<string>hstem 303 133</string>
+							<string>vstem 170 102</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>b2b546b13f9dca094631f2865216d9ac273bd3217eb2b6675f3a22b7eeb4a3b05d45e0d747278c5659900aabfb4d9012c8f11b8695d7da1a142039e114039807</string>
+				<string>7df710282da71e261df36b368f9894fcfc336868ad85695988763ce0e1b0b4c6239ad54476f401414d2b0085e27c0c0838775fbe4ded0afda4067ed106e4c104</string>
 			</dict>
 		</dict>
 	</lib>

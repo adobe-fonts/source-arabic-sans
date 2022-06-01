@@ -1,25 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arKasratan" format="2">
+	<unicode hex="064D"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="-116" y="-234" type="line"/>
-			<point x="-66" y="-230"/>
-			<point x="66" y="-203"/>
-			<point x="128" y="-179" type="curve"/>
-			<point x="120" y="-149" type="line"/>
-			<point x="56" y="-171"/>
-			<point x="-71" y="-198"/>
-			<point x="-123" y="-204" type="curve"/>
+			<point name="hintSet0000" x="-116" y="-233" type="line"/>
+			<point x="-111" y="-233"/>
+			<point x="122" y="-180"/>
+			<point x="128" y="-178" type="curve"/>
+			<point x="120" y="-148" type="line"/>
+			<point x="114" y="-150"/>
+			<point x="-118" y="-202"/>
+			<point x="-123" y="-203" type="curve"/>
 		</contour>
 		<contour>
-			<point x="-120" y="-112" type="line"/>
-			<point x="-70" y="-108"/>
-			<point x="61" y="-81"/>
-			<point x="123" y="-57" type="curve"/>
-			<point x="116" y="-27" type="line"/>
-			<point x="52" y="-49"/>
-			<point x="-76" y="-76"/>
-			<point x="-128" y="-82" type="curve"/>
+			<point x="-120" y="-111" type="line"/>
+			<point x="-115" y="-111"/>
+			<point x="117" y="-58"/>
+			<point x="123" y="-56" type="curve"/>
+			<point x="116" y="-26" type="line"/>
+			<point x="109" y="-28"/>
+			<point x="-123" y="-80"/>
+			<point x="-128" y="-81" type="curve"/>
 		</contour>
 	</outline>
 	<anchor name="_belowAR" x="0" y="0"/>
@@ -35,14 +36,13 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -234 30</string>
-							<string>hstem -112 30</string>
+							<string>hstem -233 207</string>
 							<string>vstem -128 256</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w0l-116-234-66-23066-203c128-179l120-14956-171-71-198c-123-204l-120-112-70-10861-81c123-57l116-2752-49-76-76c-128-82</string>
+				<string>w0l-116-233-111-233122-180c128-178l120-148114-150-118-202c-123-203l-120-111-115-111117-58c123-56l116-26109-28-123-80c-128-81</string>
 			</dict>
 		</dict>
 	</lib>
