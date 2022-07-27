@@ -1,28 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arSix" format="2">
+	<unicode hex="0666"/>
 	<advance width="487"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="281" y="-12" type="curve"/>
-			<point x="433" y="8" type="line"/>
-			<point x="389" y="168"/>
-			<point x="381" y="382"/>
-			<point x="381" y="662" type="curve"/>
-			<point x="315" y="656"/>
-			<point x="251" y="654"/>
-			<point x="185" y="652" type="curve"/>
-			<point x="117" y="650"/>
-			<point x="65" y="654"/>
-			<point x="35" y="658" type="curve"/>
-			<point x="15" y="490" type="line"/>
-			<point x="41" y="484"/>
-			<point x="99" y="480"/>
-			<point x="141" y="480" type="curve"/>
-			<point x="175" y="480"/>
-			<point x="211" y="482"/>
-			<point x="247" y="486" type="curve"/>
-			<point x="249" y="284"/>
-			<point x="255" y="113"/>
+			<point name="hintSet0000" x="285" y="-2" type="line"/>
+			<point x="419" y="6" type="line"/>
+			<point x="381" y="650" type="line"/>
+			<point x="19" y="650" type="line"/>
+			<point x="33" y="478" type="line"/>
+			<point x="247" y="478" type="line"/>
 		</contour>
 	</outline>
 	<lib>
@@ -36,13 +23,13 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 480 172</string>
-							<string>vstem 247 134</string>
+							<string>hstem 478 172</string>
+							<string>vstem 19 400</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w487c281-12l4338389168381382c381662315656251654c18565211765065654c35658l154904148499480c141480175480211482c247486249284255113</string>
+				<string>w487l285-2l4196l381650l19650l33478l247478</string>
 			</dict>
 		</dict>
 	</lib>

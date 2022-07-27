@@ -4,47 +4,40 @@
 	<advance width="544"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="91" y="-10" type="curve"/>
+			<point name="hintSet0000" x="92" y="-2" type="line"/>
 			<point x="182" y="4" type="line"/>
-			<point name="hintSet0002" x="182" y="174"/>
-			<point x="180" y="303"/>
-			<point x="174" y="410" type="curve"/>
-			<point x="184" y="406"/>
-			<point x="195" y="404"/>
-			<point x="207" y="404" type="curve"/>
-			<point x="257" y="404"/>
-			<point x="289" y="436"/>
-			<point x="308" y="486" type="curve"/>
-			<point name="hintSet0005" x="320" y="441"/>
-			<point x="355" y="418"/>
-			<point x="391" y="418" type="curve"/>
-			<point x="465" y="418"/>
-			<point x="513" y="496"/>
-			<point x="513" y="661" type="curve"/>
-			<point x="440" y="653" type="line"/>
-			<point x="440" y="571"/>
-			<point x="414" y="536"/>
-			<point x="382" y="536" type="curve"/>
-			<point x="356" y="536"/>
-			<point x="336" y="558"/>
-			<point x="336" y="606" type="curve"/>
-			<point x="336" y="620"/>
-			<point x="338" y="640"/>
-			<point x="341" y="656" type="curve"/>
-			<point x="277" y="649" type="line"/>
-			<point name="hintSet0012" x="272" y="579"/>
-			<point x="246" y="522"/>
-			<point x="205" y="522" type="curve"/>
-			<point x="182" y="522"/>
-			<point x="165" y="536"/>
-			<point x="158" y="577" type="curve"/>
-			<point x="157" y="577" type="line"/>
-			<point x="153" y="606"/>
-			<point x="148" y="634"/>
-			<point x="142" y="661" type="curve"/>
-			<point x="40" y="647" type="line"/>
-			<point name="hintSet0017" x="81" y="483"/>
-			<point x="91" y="315"/>
+			<point name="hintSet0002" x="157" y="416" type="line"/>
+			<point x="169" y="411"/>
+			<point x="183" y="408"/>
+			<point x="197" y="408" type="curve"/>
+			<point x="246" y="408"/>
+			<point x="279" y="438"/>
+			<point x="297" y="485" type="curve"/>
+			<point name="hintSet0005" x="309" y="444"/>
+			<point x="344" y="422"/>
+			<point x="382" y="422" type="curve"/>
+			<point x="455" y="422"/>
+			<point x="501" y="474"/>
+			<point x="501" y="658" type="curve"/>
+			<point x="428" y="653" type="line"/>
+			<point x="428" y="568"/>
+			<point x="404" y="540"/>
+			<point x="373" y="540" type="curve"/>
+			<point x="343" y="540"/>
+			<point x="324" y="560"/>
+			<point x="324" y="606" type="curve"/>
+			<point x="324" y="619"/>
+			<point x="325" y="637"/>
+			<point x="326" y="652" type="curve"/>
+			<point x="264" y="649" type="line"/>
+			<point name="hintSet0012" x="259" y="561"/>
+			<point x="237" y="526"/>
+			<point x="194" y="526" type="curve"/>
+			<point x="173" y="526"/>
+			<point x="155" y="537"/>
+			<point x="148" y="569" type="curve"/>
+			<point x="142" y="660" type="line"/>
+			<point x="40" y="653" type="line"/>
 		</contour>
 	</outline>
 	<lib>
@@ -58,10 +51,9 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 418 118</string>
-							<string>vstem 91 91</string>
-							<string>vstem 277 59</string>
-							<string>vstem 440 73</string>
+							<string>hstem 422 118</string>
+							<string>vstem 264 60</string>
+							<string>vstem 428 73</string>
 						</array>
 					</dict>
 					<dict>
@@ -69,10 +61,9 @@
 						<string>hintSet0002</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 404 118</string>
-							<string>vstem 91 91</string>
-							<string>vstem 277 59</string>
-							<string>vstem 440 73</string>
+							<string>hstem 408 118</string>
+							<string>vstem 264 60</string>
+							<string>vstem 428 73</string>
 						</array>
 					</dict>
 					<dict>
@@ -80,10 +71,9 @@
 						<string>hintSet0005</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 418 118</string>
-							<string>vstem 91 91</string>
-							<string>vstem 277 59</string>
-							<string>vstem 440 73</string>
+							<string>hstem 422 118</string>
+							<string>vstem 264 60</string>
+							<string>vstem 428 73</string>
 						</array>
 					</dict>
 					<dict>
@@ -91,26 +81,14 @@
 						<string>hintSet0012</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 404 118</string>
-							<string>vstem 91 91</string>
-							<string>vstem 277 59</string>
-							<string>vstem 440 73</string>
-						</array>
-					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintSet0017</string>
-						<key>stems</key>
-						<array>
-							<string>hstem 418 118</string>
-							<string>vstem 91 91</string>
-							<string>vstem 277 59</string>
-							<string>vstem 440 73</string>
+							<string>hstem 408 118</string>
+							<string>vstem 264 60</string>
+							<string>vstem 428 73</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>19fc483d904436b72046653dbbc1c09184836da7a45587ade21117d78c8740286aa6b33e692eeec0d7ae7b97615d79bc33f44c7ed23fa808de96f91993fa389f</string>
+				<string>17a8c0a81d8e40334080d94faf2f142dc21e69e4723587bc7a15867c83a03df96faa05fc9349e5e7dd32e77614ef353a7cdd257ced9135c24b52793cb7a9b2d5</string>
 			</dict>
 		</dict>
 	</lib>

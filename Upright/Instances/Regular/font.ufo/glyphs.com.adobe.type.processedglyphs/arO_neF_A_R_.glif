@@ -1,16 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arOneFAR" format="2">
+	<unicode hex="06F1"/>
 	<advance width="289"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="127" y="-8" type="curve"/>
+			<point name="hintSet0000" x="128" y="-2" type="line"/>
 			<point x="192" y="2" type="line"/>
-			<point x="192" y="354"/>
-			<point x="185" y="499"/>
-			<point x="149" y="661" type="curve"/>
-			<point x="76" y="650" type="line"/>
-			<point x="116" y="483"/>
-			<point x="127" y="343"/>
+			<point x="149" y="658" type="line"/>
+			<point x="77" y="653" type="line"/>
 		</contour>
 	</outline>
 	<lib>
@@ -24,13 +21,13 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -8 669</string>
-							<string>vstem 127 65</string>
+							<string>hstem -2 660</string>
+							<string>vstem 77 115</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w289c127-8l1922192354185499c149661l76650116483127343</string>
+				<string>w289l128-2l1922l149658l77653</string>
 			</dict>
 		</dict>
 	</lib>

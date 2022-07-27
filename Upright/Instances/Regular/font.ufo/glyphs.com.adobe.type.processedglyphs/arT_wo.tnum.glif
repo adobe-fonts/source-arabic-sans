@@ -3,30 +3,24 @@
 	<advance width="535"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="123" y="-8" type="curve"/>
+			<point name="hintSet0000" x="281" y="424" type="curve"/>
+			<point x="395" y="424"/>
+			<point x="465" y="493"/>
+			<point x="465" y="661" type="curve"/>
+			<point x="403" y="655" type="line"/>
+			<point x="402" y="550"/>
+			<point x="354" y="508"/>
+			<point x="274" y="508" type="curve"/>
+			<point x="218" y="508"/>
+			<point x="166" y="527"/>
+			<point x="150" y="586" type="curve"/>
+			<point x="145" y="658" type="line"/>
+			<point x="73" y="653" type="line"/>
+			<point x="124" y="-2" type="line"/>
 			<point x="188" y="2" type="line"/>
-			<point x="188" y="210"/>
-			<point x="186" y="346"/>
-			<point x="176" y="455" type="curve"/>
-			<point x="206" y="431"/>
-			<point x="244" y="418"/>
-			<point x="284" y="418" type="curve"/>
-			<point x="405" y="418"/>
-			<point x="476" y="509"/>
-			<point x="476" y="661" type="curve"/>
-			<point x="415" y="655" type="line"/>
-			<point x="413" y="562"/>
-			<point x="364" y="502"/>
-			<point x="280" y="502" type="curve"/>
-			<point x="224" y="502"/>
-			<point x="176" y="527"/>
-			<point x="161" y="580" type="curve"/>
-			<point x="156" y="607"/>
-			<point x="151" y="634"/>
-			<point x="145" y="661" type="curve"/>
-			<point x="72" y="650" type="line"/>
-			<point x="112" y="483"/>
-			<point x="123" y="343"/>
+			<point x="157" y="470" type="line"/>
+			<point x="189" y="439"/>
+			<point x="235" y="424"/>
 		</contour>
 	</outline>
 	<lib>
@@ -40,14 +34,13 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 418 84</string>
-							<string>vstem 123 65</string>
-							<string>vstem 415 61</string>
+							<string>hstem 424 84</string>
+							<string>vstem 403 62</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>66d43c390fc588274dfbc9840b9a3dbd613a5859b1d0c63540cd5703371420f2dc7672a2673b73185020ab5e575e70fbcc4283800f60a544c92fd83579490095</string>
+				<string>w535c281424395424465493c465661l403655402550354508c274508218508166527c150586l145658l73653l124-2l1882l157470189439235424</string>
 			</dict>
 		</dict>
 	</lib>

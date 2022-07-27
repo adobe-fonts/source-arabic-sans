@@ -4,30 +4,24 @@
 	<advance width="520"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="134" y="-6" type="curve"/>
+			<point name="hintSet0000" x="262" y="450" type="curve"/>
+			<point x="373" y="450"/>
+			<point x="436" y="517"/>
+			<point x="436" y="660" type="curve"/>
+			<point x="412" y="658" type="line"/>
+			<point x="412" y="531"/>
+			<point x="355" y="480"/>
+			<point x="264" y="480" type="curve"/>
+			<point x="200" y="480"/>
+			<point x="138" y="502"/>
+			<point x="118" y="576" type="curve"/>
+			<point x="112" y="656" type="line"/>
+			<point x="86" y="654" type="line"/>
+			<point x="136" y="-2" type="line"/>
 			<point x="160" y="0" type="line"/>
-			<point x="160" y="258"/>
-			<point x="156" y="390"/>
-			<point x="143" y="495" type="curve"/>
-			<point x="171" y="460"/>
-			<point x="218" y="440"/>
-			<point x="268" y="440" type="curve"/>
-			<point x="384" y="440"/>
-			<point x="450" y="530"/>
-			<point x="450" y="660" type="curve"/>
-			<point x="426" y="658" type="line"/>
-			<point x="426" y="544"/>
-			<point x="366" y="470"/>
-			<point x="270" y="470" type="curve"/>
-			<point x="208" y="470"/>
-			<point x="150" y="502"/>
-			<point x="132" y="566" type="curve"/>
-			<point x="126" y="597"/>
-			<point x="120" y="627"/>
-			<point x="112" y="660" type="curve"/>
-			<point x="84" y="654" type="line"/>
-			<point x="122" y="484"/>
-			<point x="134" y="386"/>
+			<point x="123" y="509" type="line"/>
+			<point x="152" y="470"/>
+			<point x="206" y="450"/>
 		</contour>
 	</outline>
 	<lib>
@@ -41,14 +35,13 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 440 30</string>
-							<string>vstem 134 26</string>
-							<string>vstem 426 24</string>
+							<string>hstem 450 30</string>
+							<string>vstem 412 24</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>28aee4d6fad563ee78d583664daafc885799c0ad0bae663cd2d1418c641aa8b1d9eab0593de909ec8bf90501712229fb537915b0a5f803bcd1c66cc9d3ca9316</string>
+				<string>w520c262450373450436517c436660l412658412531355480c264480200480138502c118576l112656l86654l136-2l1600l123509152470206450</string>
 			</dict>
 		</dict>
 	</lib>

@@ -4,7 +4,7 @@
 	<outline>
 		<contour>
 			<point name="hintSet0000" x="202" y="0" type="line"/>
-			<point x="299" y="0"/>
+			<point name="hintSet0001" x="299" y="0"/>
 			<point x="342" y="-29"/>
 			<point x="342" y="-60" type="curve"/>
 			<point x="342" y="-79"/>
@@ -18,9 +18,9 @@
 			<point name="hintSet0004" x="276" y="350" type="curve"/>
 			<point x="302" y="350"/>
 			<point x="328" y="326"/>
-			<point x="328" y="286" type="curve"/>
-			<point x="310" y="248"/>
-			<point x="262" y="206"/>
+			<point x="328" y="289" type="curve"/>
+			<point x="328" y="262"/>
+			<point x="262" y="204"/>
 			<point x="159" y="176" type="curve"/>
 			<point x="178" y="287"/>
 			<point x="229" y="350"/>
@@ -51,11 +51,11 @@
 			<point x="81" y="366"/>
 			<point x="54" y="176" type="curve"/>
 			<point x="0" y="176" type="line"/>
-			<point x="-53" y="176"/>
+			<point x="-54" y="176"/>
 			<point x="-92" y="142"/>
-			<point x="-92" y="91" type="curve"/>
-			<point x="-92" y="41"/>
-			<point x="-53" y="0"/>
+			<point x="-92" y="88" type="curve"/>
+			<point x="-92" y="40"/>
+			<point x="-54" y="0"/>
 			<point x="0" y="0" type="curve"/>
 			<point x="56" y="0" type="line"/>
 			<point x="82" y="-130"/>
@@ -71,6 +71,17 @@
 					<dict>
 						<key>pointTag</key>
 						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -230 138</string>
+							<string>hstem 0 176</string>
+							<string>hstem 350 160</string>
+							<string>vstem 328 112</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0001</string>
 						<key>stems</key>
 						<array>
 							<string>hstem -230 138</string>
@@ -114,7 +125,7 @@
 					</dict>
 				</array>
 				<key>id</key>
-				<string>d380a1073697f30c9251942166d453dec7fd43d0e80690ad4642d8d7cafdb0ccf9f2268bf001ddcb2d4f592a0cf58dbc55faa4349d2b2f5d87956a89262d5254</string>
+				<string>55bd9a768079938b3a8bd05fcb50b5ed3b7fd32a4d6863b3bb59a0ccc8f7427ac914df935bc57c53c343ccc4bde6d19f3ded35e37f8b734c15ac6dc4bd4ab762</string>
 			</dict>
 		</dict>
 	</lib>

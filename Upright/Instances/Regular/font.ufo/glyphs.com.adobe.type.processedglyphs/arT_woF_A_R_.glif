@@ -1,32 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arTwoFAR" format="2">
+	<unicode hex="06F2"/>
 	<advance width="487"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="98" y="-8" type="curve"/>
+			<point name="hintSet0000" x="256" y="424" type="curve"/>
+			<point x="370" y="424"/>
+			<point x="440" y="493"/>
+			<point x="440" y="661" type="curve"/>
+			<point x="378" y="655" type="line"/>
+			<point x="377" y="550"/>
+			<point x="329" y="508"/>
+			<point x="249" y="508" type="curve"/>
+			<point x="193" y="508"/>
+			<point x="141" y="527"/>
+			<point x="125" y="586" type="curve"/>
+			<point x="120" y="658" type="line"/>
+			<point x="48" y="653" type="line"/>
+			<point x="99" y="-2" type="line"/>
 			<point x="163" y="2" type="line"/>
-			<point x="163" y="210"/>
-			<point x="161" y="346"/>
-			<point x="151" y="455" type="curve"/>
-			<point x="181" y="431"/>
-			<point x="219" y="418"/>
-			<point x="259" y="418" type="curve"/>
-			<point x="380" y="418"/>
-			<point x="451" y="509"/>
-			<point x="451" y="661" type="curve"/>
-			<point x="390" y="655" type="line"/>
-			<point x="388" y="562"/>
-			<point x="339" y="502"/>
-			<point x="255" y="502" type="curve"/>
-			<point x="199" y="502"/>
-			<point x="151" y="527"/>
-			<point x="136" y="580" type="curve"/>
-			<point x="131" y="607"/>
-			<point x="126" y="634"/>
-			<point x="120" y="661" type="curve"/>
-			<point x="47" y="650" type="line"/>
-			<point x="87" y="483"/>
-			<point x="98" y="343"/>
+			<point x="132" y="470" type="line"/>
+			<point x="164" y="439"/>
+			<point x="210" y="424"/>
 		</contour>
 	</outline>
 	<lib>
@@ -40,14 +35,13 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 418 84</string>
-							<string>vstem 98 65</string>
-							<string>vstem 390 61</string>
+							<string>hstem 424 84</string>
+							<string>vstem 378 62</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>acfc63b12f019e20e1e2496258626a14f0a8aec05d1eeeb5b2af0c1ffa9da0663b885025cd27f5d5b4ca8c221c4c43c08373577b1eb605ca70af6cc6906550fa</string>
+				<string>w487c256424370424440493c440661l378655377550329508c249508193508141527c125586l120658l48653l99-2l1632l132470164439210424</string>
 			</dict>
 		</dict>
 	</lib>

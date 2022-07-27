@@ -1,24 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arEightFAR" format="2">
+	<unicode hex="06F8"/>
 	<advance width="540"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="106" y="-7" type="line"/>
-			<point x="173" y="180"/>
-			<point x="234" y="404"/>
-			<point x="257" y="542" type="curve"/>
-			<point x="260" y="542" type="line"/>
-			<point x="285" y="397"/>
-			<point x="355" y="177"/>
-			<point x="431" y="-7" type="curve"/>
-			<point x="510" y="1" type="line"/>
-			<point x="415" y="213"/>
-			<point x="329" y="477"/>
-			<point x="292" y="661" type="curve"/>
+			<point name="hintSet0000" x="111" y="-7" type="line"/>
+			<point x="258" y="551" type="line"/>
+			<point x="261" y="551" type="line"/>
+			<point x="428" y="-7" type="line"/>
+			<point x="505" y="-1" type="line"/>
+			<point x="292" y="661" type="line"/>
 			<point x="224" y="652" type="line"/>
-			<point x="186" y="459"/>
-			<point x="106" y="187"/>
-			<point x="33" y="1" type="curve"/>
+			<point x="38" y="-1" type="line"/>
 		</contour>
 	</outline>
 	<lib>
@@ -33,12 +26,12 @@
 						<key>stems</key>
 						<array>
 							<string>hstem -7 668</string>
-							<string>vstem 33 477</string>
+							<string>vstem 38 467</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w540l106-7173180234404c257542l260542285397355177c431-7l5101415213329477c292661l224652186459106187c331</string>
+				<string>w540l111-7l258551l261551l428-7l505-1l292661l224652l38-1</string>
 			</dict>
 		</dict>
 	</lib>

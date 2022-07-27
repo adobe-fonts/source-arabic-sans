@@ -1,32 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arTwoFAR" format="2">
+	<unicode hex="06F2"/>
 	<advance width="505"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="83" y="-11" type="curve"/>
+			<point name="hintSet0000" x="281" y="392" type="curve"/>
+			<point x="399" y="392"/>
+			<point x="476" y="463"/>
+			<point x="476" y="662" type="curve"/>
+			<point x="368" y="651" type="line"/>
+			<point x="365" y="573"/>
+			<point x="329" y="543"/>
+			<point x="261" y="543" type="curve"/>
+			<point x="217" y="543"/>
+			<point x="178" y="558"/>
+			<point x="165" y="597" type="curve"/>
+			<point x="162" y="661" type="line"/>
+			<point x="32" y="652" type="line"/>
+			<point x="84" y="-2" type="line"/>
 			<point x="198" y="5" type="line"/>
-			<point x="198" y="166"/>
-			<point x="197" y="300"/>
-			<point x="191" y="415" type="curve"/>
-			<point x="218" y="399"/>
-			<point x="248" y="391"/>
-			<point x="280" y="391" type="curve"/>
-			<point x="408" y="391"/>
-			<point x="485" y="482"/>
-			<point x="485" y="662" type="curve"/>
-			<point x="377" y="651" type="line"/>
-			<point x="374" y="584"/>
-			<point x="337" y="541"/>
-			<point x="269" y="541" type="curve"/>
-			<point x="220" y="541"/>
-			<point x="185" y="558"/>
-			<point x="174" y="597" type="curve"/>
-			<point x="170" y="619"/>
-			<point x="166" y="641"/>
-			<point x="162" y="662" type="curve"/>
-			<point x="32" y="644" type="line"/>
-			<point x="75" y="482"/>
-			<point x="83" y="289"/>
+			<point x="175" y="427" type="line"/>
+			<point x="206" y="404"/>
+			<point x="243" y="392"/>
 		</contour>
 	</outline>
 	<lib>
@@ -40,13 +35,13 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 391 150</string>
-							<string>vstem 83 115</string>
+							<string>hstem 392 151</string>
+							<string>vstem 32 444</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>b46823b10739307e6a1eb176066f6ec845aab9b9c9344d03568d8084c83d9519a8f7e058dee6972e4c440ca506857fdd0fbf007cb54dae352cb3769962ba5dd8</string>
+				<string>w505c281392399392476463c476662l368651365573329543c261543217543178558c165597l162661l32652l84-2l1985l175427206404243392</string>
 			</dict>
 		</dict>
 	</lib>

@@ -1,24 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arSevenFAR" format="2">
+	<unicode hex="06F7"/>
 	<advance width="573"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="229" y="-12" type="curve"/>
+			<point name="hintSet0000" x="229" y="-12" type="line"/>
 			<point x="369" y="6" type="line"/>
-			<point x="407" y="180"/>
-			<point x="497" y="484"/>
-			<point x="553" y="650" type="curve"/>
-			<point x="403" y="662" type="line"/>
-			<point x="359" y="500"/>
-			<point x="321" y="322"/>
-			<point x="303" y="204" type="curve"/>
-			<point x="299" y="204" type="line"/>
-			<point x="279" y="324"/>
-			<point x="239" y="502"/>
-			<point x="183" y="662" type="curve"/>
+			<point x="553" y="650" type="line"/>
+			<point x="401" y="662" type="line"/>
+			<point x="299" y="194" type="line"/>
+			<point x="295" y="194" type="line"/>
+			<point x="181" y="662" type="line"/>
 			<point x="21" y="650" type="line"/>
-			<point x="113" y="432"/>
-			<point x="199" y="154"/>
 		</contour>
 	</outline>
 	<lib>
@@ -38,7 +31,7 @@
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w573c229-12l3696407180497484c553650l403662359500321322c303204l299204279324239502c183662l21650113432199154</string>
+				<string>w573l229-12l3696l553650l401662l299194l295194l181662l21650</string>
 			</dict>
 		</dict>
 	</lib>
