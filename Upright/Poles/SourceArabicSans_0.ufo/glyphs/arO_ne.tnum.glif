@@ -1,12 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arOne.tnum" format="2">
-	<advance width="520"/>
+	<advance width="472"/>
 	<outline>
 		<contour>
-			<point x="266" y="-2" type="line"/>
-			<point x="290" y="0" type="line"/>
-			<point x="242" y="656" type="line"/>
-			<point x="216" y="654" type="line"/>
+			<point x="252" y="-2" type="curve"/>
+			<point x="276" y="0" type="line"/>
+			<point x="262" y="218"/>
+			<point x="246" y="454"/>
+			<point x="228" y="642" type="curve"/>
+			<point x="202" y="640" type="line"/>
+			<point x="222" y="452"/>
+			<point x="238" y="216"/>
 		</contour>
 	</outline>
 	<lib>
@@ -18,8 +22,6 @@
 				<integer>1</integer>
 				<integer>1</integer>
 			</array>
-			<key>public.markColor</key>
-			<string>0.9904,0.5022,0.0329,1</string>
 		</dict>
 	</lib>
 </glyph>

@@ -1,16 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arSeven.tnum" format="2">
-	<advance width="520"/>
+	<advance width="472"/>
 	<outline>
 		<contour>
-			<point x="264" y="-4" type="line"/>
-			<point x="290" y="0" type="line"/>
-			<point x="476" y="658" type="line"/>
-			<point x="450" y="660" type="line"/>
-			<point x="276" y="50" type="line"/>
-			<point x="274" y="50" type="line"/>
-			<point x="76" y="660" type="line"/>
-			<point x="48" y="658" type="line"/>
+			<point x="222" y="-4" type="curve"/>
+			<point x="244" y="0" type="line"/>
+			<point x="430" y="640" type="line"/>
+			<point x="406" y="642" type="line"/>
+			<point x="232" y="46" type="line"/>
+			<point x="230" y="46" type="line"/>
+			<point x="170" y="270"/>
+			<point x="104" y="456"/>
+			<point x="32" y="642" type="curve"/>
+			<point x="6" y="640" type="line"/>
+			<point x="82" y="446"/>
+			<point x="156" y="236"/>
 		</contour>
 	</outline>
 	<lib>
@@ -22,8 +26,6 @@
 				<integer>1</integer>
 				<integer>1</integer>
 			</array>
-			<key>public.markColor</key>
-			<string>0.9904,0.5022,0.0329,1</string>
 		</dict>
 	</lib>
 </glyph>
