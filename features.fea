@@ -93,5 +93,15 @@ lookup COMPOSE_RLIG {
 	sub arLam.i arAlef.f by arLamAlef;
 } COMPOSE_RLIG;
 
+		lookup THEOGRAPH {
+			lookupflag 0;
+			sub arAlef arFatha arLam.i arKasra arLam.m [arHeh.f arHehGoal.f] by arAllah;
+#			sub arAlef arLam.i arLam.m arShadda arAlefAbove [arHeh.f arHehGoal.f] by arAllah;
+			sub arAlef arLam.i arLam.m arShaddaAlefAbove [arHeh.f arHehGoal.f] by arAllah;
+			sub arAlef arLam.i arLam.m [arHeh.f arHehGoal.f] by arAllah;
+
+			sub arLam.i arLam.m [arHeh.f arHehGoal.f] by arLamLamHeh;
+		} THEOGRAPH;
+
 } rlig;
 
