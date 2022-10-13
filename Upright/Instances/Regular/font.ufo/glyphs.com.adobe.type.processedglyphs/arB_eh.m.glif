@@ -19,12 +19,12 @@
 			<point x="244" y="84"/>
 			<point x="196" y="118"/>
 			<point x="196" y="200" type="curve"/>
-			<point x="196" y="218"/>
-			<point x="197" y="240"/>
-			<point x="199" y="264" type="curve"/>
-			<point x="139" y="267" type="line"/>
-			<point x="135" y="232"/>
-			<point x="133" y="211"/>
+			<point x="196" y="219"/>
+			<point x="197" y="244"/>
+			<point x="199" y="270" type="curve"/>
+			<point x="139" y="273" type="line"/>
+			<point x="135" y="235"/>
+			<point x="133" y="213"/>
 			<point x="120" y="174" type="curve"/>
 			<point x="97" y="109"/>
 			<point x="48" y="84"/>
@@ -36,18 +36,18 @@
 			<point x="-25" y="0"/>
 		</contour>
 		<contour>
-			<point name="hintSet0012" x="137" y="-242" type="curve"/>
-			<point x="163" y="-242"/>
-			<point x="189" y="-207"/>
-			<point x="189" y="-183" type="curve"/>
-			<point x="189" y="-153"/>
-			<point x="155" y="-126"/>
-			<point x="127" y="-126" type="curve"/>
-			<point x="102" y="-126"/>
-			<point x="75" y="-159"/>
-			<point x="75" y="-188" type="curve"/>
-			<point x="75" y="-216"/>
-			<point x="113" y="-242"/>
+			<point name="hintSet0012" x="137" y="-240" type="curve"/>
+			<point x="161" y="-240"/>
+			<point x="187" y="-204"/>
+			<point x="187" y="-181" type="curve"/>
+			<point x="187" y="-154"/>
+			<point x="154" y="-128"/>
+			<point x="127" y="-128" type="curve"/>
+			<point x="103" y="-128"/>
+			<point x="76" y="-160"/>
+			<point x="76" y="-187" type="curve"/>
+			<point x="76" y="-214"/>
+			<point x="113" y="-240"/>
 		</contour>
 	</outline>
 	<lib>
@@ -70,13 +70,14 @@
 						<string>hintSet0012</string>
 						<key>stems</key>
 						<array>
+							<string>hstem -240 112</string>
 							<string>hstem 0 84</string>
-							<string>vstem 75 114</string>
+							<string>vstem 76 111</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>16b7735e9fdbe67d3446100c36b7436b3f3b6fb3880f5e76f823804373a03f992b4eae53a21d2579f6b68d34217631e602606cbbb1b35a46b001071c0d99f8cf</string>
+				<string>249ee1cc846e53961a925def8b80d86e675241a53b5ed8d0e63c32ceab5f66fdb7c5ce8984a41ec51ddcf4be5de7c025bf6e5f3be7db54ac17af5c6d1d46f9dd</string>
 			</dict>
 		</dict>
 	</lib>

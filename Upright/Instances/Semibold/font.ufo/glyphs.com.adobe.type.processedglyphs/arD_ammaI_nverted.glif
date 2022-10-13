@@ -1,29 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arDammaInverted" format="2">
-	<unicode hex="0657"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="82" y="791" type="curve"/>
-			<point x="125" y="791"/>
-			<point x="155" y="816"/>
-			<point x="155" y="863" type="curve"/>
-			<point x="155" y="907"/>
-			<point x="126" y="933"/>
-			<point x="79" y="931" type="curve"/>
-			<point x="95" y="979"/>
-			<point x="155" y="1003"/>
-			<point x="205" y="1004" type="curve"/>
-			<point x="194" y="1059" type="line"/>
-			<point x="104" y="1061"/>
-			<point x="5" y="993"/>
-			<point x="6" y="889" type="curve"/>
-			<point x="6" y="817"/>
-			<point x="50" y="791"/>
+			<point name="hintSet0000" x="109" y="891" type="curve"/>
+			<point x="109" y="893" type="line"/>
+			<point x="120" y="896"/>
+			<point x="134" y="898"/>
+			<point x="154" y="898" type="curve"/>
+			<point x="184" y="898"/>
+			<point x="201" y="887"/>
+			<point x="201" y="868" type="curve"/>
+			<point x="201" y="848"/>
+			<point x="184" y="831"/>
+			<point x="160" y="831" type="curve"/>
+			<point x="136" y="831"/>
+			<point x="109" y="853"/>
+		</contour>
+		<contour>
+			<point x="235" y="1057" type="line"/>
+			<point x="121" y="1044"/>
+			<point x="63" y="989"/>
+			<point x="63" y="884" type="curve"/>
+			<point x="63" y="820"/>
+			<point x="107" y="774"/>
+			<point x="156" y="774" type="curve"/>
+			<point x="200" y="774"/>
+			<point x="247" y="822"/>
+			<point x="247" y="878" type="curve"/>
+			<point x="247" y="924"/>
+			<point x="211" y="947"/>
+			<point x="164" y="947" type="curve"/>
+			<point x="143" y="947"/>
+			<point x="131" y="944"/>
+			<point x="118" y="940" type="curve"/>
+			<point x="135" y="977"/>
+			<point x="176" y="997"/>
+			<point x="252" y="1002" type="curve"/>
 		</contour>
 	</outline>
-	<anchor name="_aboveAR" x="109" y="770"/>
-	<anchor name="aboveAR" x="99" y="1078"/>
-	<guideline y="924"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -35,14 +49,15 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 791 140</string>
-							<string>hstem 1004 55</string>
-							<string>vstem 6 149</string>
+							<string>hstem 774 57</string>
+							<string>hstem 898 49</string>
+							<string>vstem 63 46</string>
+							<string>vstem 201 46</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w0c82791125791155816c155863155907126933c79931959791551003c2051004l194105910410615993c6889681750791</string>
+				<string>65574d26c03fca3b5c90f17e94e6966ea6120854e2a473b3cab2507b3a6b89c051e8d5c36e022dd978c98d75c2a495ae991db4ed78012be52441691c9c4851f0</string>
 			</dict>
 		</dict>
 	</lib>

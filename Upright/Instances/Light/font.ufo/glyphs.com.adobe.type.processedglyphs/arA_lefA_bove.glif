@@ -1,16 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arAlefAbove" format="2">
-	<unicode hex="0670"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="67" y="796" type="line"/>
-			<point x="112" y="799" type="line"/>
-			<point x="102" y="1038" type="line"/>
-			<point x="52" y="1034" type="line"/>
+			<point name="hintSet0000" x="-5" y="799" type="line"/>
+			<point x="30" y="801" type="line"/>
+			<point x="30" y="1037" type="line"/>
+			<point x="-8" y="1034" type="line"/>
 		</contour>
 	</outline>
-	<anchor name="_aboveAR" x="89" y="770"/>
-	<anchor name="aboveAR" x="79" y="1062"/>
+	<anchor name="_aboveAR" x="12" y="770"/>
+	<anchor name="aboveAR" x="12" y="1062"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -22,13 +21,13 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 796 242</string>
-							<string>vstem 59.5 47.5</string>
+							<string>hstem 799 238</string>
+							<string>vstem -6.5 36.5</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w0l67796l112799l1021038l521034</string>
+				<string>w0l-5799l30801l301037l-81034</string>
 			</dict>
 		</dict>
 	</lib>

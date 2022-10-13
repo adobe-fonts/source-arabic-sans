@@ -1,15 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arSix" format="2">
-	<unicode hex="0666"/>
-	<advance width="480"/>
+	<advance width="498"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="292" y="-2" type="line"/>
-			<point x="407" y="5" type="line"/>
-			<point x="367" y="650" type="line"/>
-			<point x="18" y="650" type="line"/>
-			<point x="30" y="503" type="line"/>
-			<point x="253" y="503" type="line"/>
+			<point name="hintSet0000" x="306" y="-5" type="curve"/>
+			<point x="436" y="3" type="line"/>
+			<point x="417" y="180"/>
+			<point x="395" y="432"/>
+			<point x="388" y="635" type="curve"/>
+			<point x="39" y="635" type="line"/>
+			<point x="51" y="499" type="line"/>
+			<point x="275" y="499" type="line"/>
+			<point x="282" y="344"/>
+			<point x="292" y="171"/>
 		</contour>
 	</outline>
 	<lib>
@@ -23,13 +26,13 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 503 147</string>
-							<string>vstem 18 389</string>
+							<string>hstem 499 136</string>
+							<string>vstem 275 113</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w480l292-2l4075l367650l18650l30503l253503</string>
+				<string>w498c306-5l4363417180395432c388635l39635l51499l275499282344292171</string>
 			</dict>
 		</dict>
 	</lib>

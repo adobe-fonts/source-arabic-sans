@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arParenLeft.c" format="2">
+	<advance width="474"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="400" y="-336" type="curve"/>
+			<point x="451" y="-312" type="line"/>
+			<point x="345" y="-141"/>
+			<point x="302" y="62"/>
+			<point x="302" y="278" type="curve"/>
+			<point x="302" y="494"/>
+			<point x="345" y="697"/>
+			<point x="451" y="868" type="curve"/>
+			<point x="400" y="892" type="line"/>
+			<point x="297" y="732"/>
+			<point x="243" y="557"/>
+			<point x="234" y="342" type="curve"/>
+			<point x="147" y="441" type="line"/>
+			<point x="109" y="418" type="line"/>
+			<point x="208" y="278" type="line"/>
+			<point x="109" y="138" type="line"/>
+			<point x="147" y="115" type="line"/>
+			<point x="234" y="214" type="line"/>
+			<point x="243" y="-1"/>
+			<point x="297" y="-176"/>
+		</contour>
+		<contour>
+			<point name="hintSet0013" x="75" y="222" type="curve"/>
+			<point x="99" y="222"/>
+			<point x="125" y="258"/>
+			<point x="125" y="281" type="curve"/>
+			<point x="125" y="308"/>
+			<point x="92" y="334"/>
+			<point x="65" y="334" type="curve"/>
+			<point x="41" y="334"/>
+			<point x="14" y="302"/>
+			<point x="14" y="275" type="curve"/>
+			<point x="14" y="248"/>
+			<point x="51" y="222"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -336 1228</string>
+							<string>vstem 234 68</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0013</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 222 112</string>
+							<string>vstem 14 111</string>
+							<string>vstem 234 68</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>26f74c1d2a083e9cefa4db7d5a332174d24737bff196d721fdd7953b105b16fee5ab66ba6d6da4b7ce0162c8002432f5f796f5ec16237ac44ab4baf5eb73744b</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

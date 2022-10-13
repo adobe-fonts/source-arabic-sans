@@ -1,25 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="guillemotleft" format="2">
-	<unicode hex="00AB"/>
 	<advance width="388"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="180" y="74" type="line"/>
-			<point x="200" y="90" type="line"/>
-			<point x="76" y="252" type="line"/>
-			<point x="200" y="412" type="line"/>
-			<point x="180" y="430" type="line"/>
-			<point x="42" y="266" type="line"/>
-			<point x="42" y="238" type="line"/>
+			<point name="hintSet0000" x="178" y="50" type="curve"/>
+			<point x="190" y="72" type="line"/>
+			<point x="124" y="100"/>
+			<point x="76" y="168"/>
+			<point x="76" y="252" type="curve"/>
+			<point x="76" y="336"/>
+			<point x="124" y="404"/>
+			<point x="190" y="432" type="curve"/>
+			<point x="178" y="454" type="line"/>
+			<point x="108" y="428"/>
+			<point x="46" y="360"/>
+			<point x="46" y="252" type="curve"/>
+			<point x="46" y="144"/>
+			<point x="108" y="76"/>
 		</contour>
 		<contour>
-			<point x="314" y="74" type="line"/>
-			<point x="334" y="90" type="line"/>
-			<point x="210" y="252" type="line"/>
-			<point x="334" y="412" type="line"/>
-			<point x="314" y="430" type="line"/>
-			<point x="176" y="266" type="line"/>
-			<point x="176" y="238" type="line"/>
+			<point x="312" y="50" type="curve"/>
+			<point x="324" y="72" type="line"/>
+			<point x="258" y="100"/>
+			<point x="210" y="168"/>
+			<point x="210" y="252" type="curve"/>
+			<point x="210" y="336"/>
+			<point x="258" y="404"/>
+			<point x="324" y="432" type="curve"/>
+			<point x="312" y="454" type="line"/>
+			<point x="242" y="428"/>
+			<point x="180" y="360"/>
+			<point x="180" y="252" type="curve"/>
+			<point x="180" y="144"/>
+			<point x="242" y="76"/>
 		</contour>
 	</outline>
 	<lib>
@@ -33,14 +46,14 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 74 356</string>
-							<string>vstem 42 34</string>
-							<string>vstem 176 34</string>
+							<string>hstem 50 404</string>
+							<string>vstem 46 30</string>
+							<string>vstem 180 30</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w388l18074l20090l76252l200412l180430l42266l42238l31474l33490l210252l334412l314430l176266l176238</string>
+				<string>09e299cee86b4ee141bfa3a335d70af2b60dcdb7370ccb192836f57e1d7d2a3b3c284a2ab82bd83585b9beb942f9285d9007e9267f66c5a26b138738a9e73bdd</string>
 			</dict>
 		</dict>
 	</lib>

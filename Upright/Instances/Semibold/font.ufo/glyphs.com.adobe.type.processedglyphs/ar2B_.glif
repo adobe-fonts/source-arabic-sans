@@ -2,32 +2,32 @@
 <glyph name="ar2B" format="2">
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="-70" y="-134" type="curve"/>
-			<point x="-44" y="-134"/>
-			<point x="-17" y="-95"/>
-			<point x="-17" y="-71" type="curve"/>
-			<point x="-17" y="-42"/>
-			<point x="-56" y="-13"/>
-			<point x="-84" y="-13" type="curve"/>
-			<point x="-108" y="-13"/>
-			<point x="-137" y="-49"/>
-			<point x="-137" y="-79" type="curve"/>
-			<point x="-137" y="-105"/>
-			<point x="-95" y="-134"/>
+			<point name="hintSet0000" x="-70" y="-137" type="curve"/>
+			<point x="-43" y="-137"/>
+			<point x="-15" y="-95"/>
+			<point x="-15" y="-70" type="curve"/>
+			<point x="-15" y="-40"/>
+			<point x="-56" y="-10"/>
+			<point x="-84" y="-10" type="curve"/>
+			<point x="-110" y="-10"/>
+			<point x="-140" y="-48"/>
+			<point x="-140" y="-78" type="curve"/>
+			<point x="-140" y="-106"/>
+			<point x="-96" y="-137"/>
 		</contour>
 		<contour>
-			<point x="83" y="-134" type="curve"/>
-			<point x="109" y="-134"/>
-			<point x="136" y="-95"/>
-			<point x="136" y="-71" type="curve"/>
-			<point x="136" y="-42"/>
-			<point x="97" y="-13"/>
-			<point x="69" y="-13" type="curve"/>
-			<point x="45" y="-13"/>
-			<point x="16" y="-49"/>
-			<point x="16" y="-79" type="curve"/>
-			<point x="16" y="-105"/>
-			<point x="58" y="-134"/>
+			<point name="hintSet0005" x="84" y="-137" type="curve"/>
+			<point x="110" y="-137"/>
+			<point x="139" y="-95"/>
+			<point x="139" y="-70" type="curve"/>
+			<point x="139" y="-40"/>
+			<point x="98" y="-10"/>
+			<point x="70" y="-10" type="curve"/>
+			<point x="44" y="-10"/>
+			<point x="13" y="-48"/>
+			<point x="13" y="-78" type="curve"/>
+			<point x="13" y="-106"/>
+			<point x="58" y="-137"/>
 		</contour>
 	</outline>
 	<anchor name="_belowAR" x="0" y="-56"/>
@@ -43,14 +43,22 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -134 121</string>
-							<string>vstem -137 120</string>
-							<string>vstem 16 120</string>
+							<string>hstem -137 127</string>
+							<string>vstem -140 125</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0005</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -137 127</string>
+							<string>vstem 13 126</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>89de127bc5727bc2c6cc4ebb59b7053b2cbcd5734537749a403ee9ad25d5e6d7637e7399db05fc4273d5171af6f11abf84ff8cfa753a8877d0db974c35760441</string>
+				<string>7e185385a961cdb07a72ec162dc87a883bbf6c8e5a24a27457de771333a065f8d5d79a4074a19f37c408cf97cce0ea0ab58b0726e78976bb98ddc193fe7def26</string>
 			</dict>
 		</dict>
 	</lib>

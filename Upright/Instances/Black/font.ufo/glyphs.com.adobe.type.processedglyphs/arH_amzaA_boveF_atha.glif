@@ -2,49 +2,48 @@
 <glyph name="arHamzaAboveFatha" format="2">
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="-14" y="1046" type="line"/>
-			<point x="61" y="1063"/>
-			<point x="160" y="1089"/>
-			<point x="236" y="1122" type="curve"/>
-			<point x="224" y="1207" type="line"/>
-			<point x="166" y="1183"/>
-			<point x="49" y="1147"/>
-			<point x="-26" y="1127" type="curve"/>
+			<point name="hintSet0000" x="-124" y="800" type="line"/>
+			<point x="-88" y="812"/>
+			<point x="36" y="826"/>
+			<point x="96" y="826" type="curve"/>
+			<point x="102" y="904" type="line"/>
+			<point name="hintSet0003" x="73" y="904"/>
+			<point x="40" y="900"/>
+			<point x="13" y="900" type="curve"/>
+			<point x="-22" y="900"/>
+			<point x="-32" y="916"/>
+			<point x="-32" y="930" type="curve"/>
+			<point x="-32" y="948"/>
+			<point x="-16" y="956"/>
+			<point x="6" y="956" type="curve"/>
+			<point x="22" y="956"/>
+			<point x="38" y="953"/>
+			<point x="54" y="944" type="curve"/>
+			<point x="87" y="1006" type="line"/>
+			<point x="63" y="1025"/>
+			<point x="40" y="1034"/>
+			<point x="6" y="1034" type="curve"/>
+			<point x="-56" y="1034"/>
+			<point x="-102" y="997"/>
+			<point x="-102" y="948" type="curve"/>
+			<point x="-102" y="925"/>
+			<point x="-92" y="905"/>
+			<point x="-76" y="890" type="curve"/>
+			<point name="hintSet0011" x="-98" y="887"/>
+			<point x="-112" y="883"/>
+			<point x="-119" y="880" type="curve"/>
 		</contour>
 		<contour>
-			<point x="-7" y="790" type="line"/>
-			<point x="28" y="805"/>
-			<point x="65" y="810"/>
-			<point x="128" y="810" type="curve"/>
-			<point x="219" y="810" type="line"/>
-			<point x="252" y="892" type="line"/>
-			<point x="166" y="892" type="line"/>
-			<point x="116" y="892"/>
-			<point x="93" y="907"/>
-			<point x="93" y="929" type="curve"/>
-			<point x="93" y="945"/>
-			<point x="112" y="956"/>
-			<point x="138" y="956" type="curve"/>
-			<point x="158" y="956"/>
-			<point x="195" y="947"/>
-			<point x="215" y="932" type="curve"/>
-			<point x="236" y="1006" type="line"/>
-			<point x="220" y="1020"/>
-			<point x="183" y="1036"/>
-			<point x="128" y="1036" type="curve"/>
-			<point x="72" y="1036"/>
-			<point x="9" y="1010"/>
-			<point x="9" y="940" type="curve"/>
-			<point name="hintSet0015" x="9" y="907"/>
-			<point x="25" y="892"/>
-			<point x="42" y="879" type="curve"/>
-			<point x="30" y="878"/>
-			<point x="12" y="873"/>
-			<point x="0" y="866" type="curve"/>
+			<point x="-128" y="1052" type="line"/>
+			<point x="-78" y="1056"/>
+			<point x="86" y="1092"/>
+			<point x="148" y="1116" type="curve"/>
+			<point x="128" y="1200" type="line"/>
+			<point x="64" y="1178"/>
+			<point x="-96" y="1142"/>
+			<point x="-148" y="1136" type="curve"/>
 		</contour>
 	</outline>
-	<anchor name="_aboveAR" x="125" y="770"/>
-	<anchor name="aboveAR" x="110" y="1175"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -56,24 +55,34 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 810 82</string>
-							<string>hstem 956 80</string>
-							<string>vstem 9 84</string>
+							<string>hstem 826 74</string>
+							<string>hstem 956 78</string>
+							<string>vstem -121.5 220.5</string>
 						</array>
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0015</string>
+						<string>hintSet0003</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 810 69</string>
-							<string>hstem 956 80</string>
-							<string>vstem 9 84</string>
+							<string>hstem 826 74</string>
+							<string>hstem 956 78</string>
+							<string>vstem -102 70</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0011</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 826 74</string>
+							<string>hstem 956 78</string>
+							<string>vstem -121.5 220.5</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>06363883ab31530994a253c402ac5570335640a59aee850cd90fa7bf66b2fab4a0901dc092a3a95bf3456a3adc4d97e1100392a0162bfd3317077e5549b11f2d</string>
+				<string>9c05ec333af15acd883fe31249da28e7afc0c8f5204c339a5eb8dbd3e95c4550c0f776666021db3de71373bd8215d58ef9f97a2bdb02fac0bca245037c2ea3ec</string>
 			</dict>
 		</dict>
 	</lib>

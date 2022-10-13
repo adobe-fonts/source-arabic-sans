@@ -1,26 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arShaddaKasratan" format="2">
-	<unicode hex="FC5F"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="-12" y="768" type="line"/>
-			<point x="64" y="785"/>
-			<point x="162" y="811"/>
-			<point x="238" y="844" type="curve"/>
-			<point x="226" y="920" type="line"/>
-			<point x="168" y="895"/>
-			<point x="51" y="860"/>
-			<point x="-24" y="840" type="curve"/>
+			<point name="hintSet0000" x="-132" y="772" type="line"/>
+			<point x="-82" y="776"/>
+			<point x="82" y="812"/>
+			<point x="144" y="836" type="curve"/>
+			<point x="128" y="900" type="line"/>
+			<point x="64" y="878"/>
+			<point x="-96" y="842"/>
+			<point x="-148" y="836" type="curve"/>
 		</contour>
 		<contour>
-			<point x="-12" y="891" type="line"/>
-			<point x="56" y="907"/>
-			<point x="162" y="937"/>
-			<point x="238" y="970" type="curve"/>
-			<point x="226" y="1045" type="line"/>
-			<point x="161" y="1017"/>
-			<point x="68" y="988"/>
-			<point x="-22" y="962" type="curve"/>
+			<point x="-124" y="872" type="line"/>
+			<point x="-74" y="876"/>
+			<point x="90" y="912"/>
+			<point x="152" y="936" type="curve"/>
+			<point x="136" y="1000" type="line"/>
+			<point x="72" y="978"/>
+			<point x="-88" y="942"/>
+			<point x="-140" y="936" type="curve"/>
 		</contour>
 		<contour>
 			<point x="-65" y="1004" type="curve"/>
@@ -81,6 +80,7 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
+							<string>hstem 772 64</string>
 							<string>hstem 1004 74</string>
 							<string>vstem -140 55</string>
 							<string>vstem -20 49</string>
@@ -92,6 +92,7 @@
 						<string>hintSet0010</string>
 						<key>stems</key>
 						<array>
+							<string>hstem 772 64</string>
 							<string>hstem 1015 73</string>
 							<string>vstem -140 55</string>
 							<string>vstem -20 49</string>
@@ -103,6 +104,7 @@
 						<string>hintSet0018</string>
 						<key>stems</key>
 						<array>
+							<string>hstem 772 64</string>
 							<string>hstem 1004 74</string>
 							<string>vstem -140 55</string>
 							<string>vstem -20 49</string>
@@ -111,7 +113,7 @@
 					</dict>
 				</array>
 				<key>id</key>
-				<string>68e3d382702b5c76a0c7de3f4c004b36104699eb87021acab358bca6b7dc808971309e7649ee74649ba9eb592641c9f8e1211658ad9265becd19e74fd546b8b9</string>
+				<string>3a6a6cef7c6f7757a8c123d65f76c2aa656584ad516a0bbcdf0899c8dbcf1115e807bb9d7ff6fff2301364439aa01224831970366b3c12b006a0c4c34ac99b06</string>
 			</dict>
 		</dict>
 	</lib>

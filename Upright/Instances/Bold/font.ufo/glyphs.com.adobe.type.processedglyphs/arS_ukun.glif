@@ -1,38 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arSukun" format="2">
-	<unicode hex="0652"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="110" y="798" type="curve"/>
-			<point x="166" y="798"/>
-			<point x="214" y="838"/>
-			<point x="214" y="905" type="curve"/>
-			<point x="214" y="959"/>
-			<point x="171" y="1032"/>
-			<point x="113" y="1032" type="curve"/>
-			<point x="53" y="1032"/>
-			<point x="9" y="958"/>
-			<point x="9" y="899" type="curve"/>
-			<point x="9" y="838"/>
-			<point x="50" y="798"/>
+			<point name="hintSet0000" x="-1" y="798" type="curve"/>
+			<point x="55" y="798"/>
+			<point x="102" y="838"/>
+			<point x="102" y="905" type="curve"/>
+			<point x="102" y="959"/>
+			<point x="60" y="1032"/>
+			<point x="2" y="1032" type="curve"/>
+			<point x="-58" y="1032"/>
+			<point x="-102" y="958"/>
+			<point x="-102" y="899" type="curve"/>
+			<point x="-102" y="838"/>
+			<point x="-61" y="798"/>
 		</contour>
 		<contour>
-			<point x="112" y="867" type="curve"/>
-			<point x="80" y="867"/>
-			<point x="64" y="888"/>
-			<point x="64" y="909" type="curve"/>
-			<point x="64" y="932"/>
-			<point x="86" y="960"/>
-			<point x="110" y="960" type="curve"/>
-			<point x="136" y="960"/>
-			<point x="158" y="929"/>
-			<point x="159" y="909" type="curve"/>
-			<point x="159" y="889"/>
-			<point x="139" y="867"/>
+			<point x="0" y="867" type="curve"/>
+			<point x="-31" y="867"/>
+			<point x="-47" y="888"/>
+			<point x="-47" y="909" type="curve"/>
+			<point x="-47" y="932"/>
+			<point x="-26" y="960"/>
+			<point x="-2" y="960" type="curve"/>
+			<point x="25" y="960"/>
+			<point x="47" y="929"/>
+			<point x="48" y="909" type="curve"/>
+			<point x="48" y="889"/>
+			<point x="28" y="867"/>
 		</contour>
 	</outline>
-	<anchor name="_aboveAR" x="118" y="770"/>
-	<anchor name="aboveAR" x="108" y="1046"/>
+	<anchor name="_aboveAR" x="0" y="770"/>
+	<anchor name="aboveAR" x="0" y="1046"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -46,13 +45,13 @@
 						<array>
 							<string>hstem 798 69</string>
 							<string>hstem 960 72</string>
-							<string>vstem 9 55</string>
-							<string>vstem 159 55</string>
+							<string>vstem -102 55</string>
+							<string>vstem 48 54</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>40e0129e5f93c39f4ef3718db8d06ae74d0e7cc44b22a8e83f68c32c3fcc6c5c0d6a2d16d9f126b103320133a2372847bbc21c02a5b7fd68e70b0ba6be176585</string>
+				<string>64831fd8fc5c0087a59177b40fafa6e692fda8cf941e847c0e2c34a383ab10681023b0f1e72ae5421f959c594f316c5f9ca96b222fb1e0e257088833768025a2</string>
 			</dict>
 		</dict>
 	</lib>

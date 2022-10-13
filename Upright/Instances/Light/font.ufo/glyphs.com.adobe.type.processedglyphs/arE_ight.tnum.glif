@@ -1,16 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arEight.tnum" format="2">
-	<advance width="524"/>
+	<advance width="479"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="83" y="-5" type="line"/>
-			<point x="250" y="591" type="line"/>
-			<point x="252" y="591" type="line"/>
-			<point x="442" y="-5" type="line"/>
-			<point x="483" y="-2" type="line"/>
-			<point x="268" y="660" type="line"/>
-			<point x="230" y="655" type="line"/>
-			<point x="45" y="-2" type="line"/>
+			<point name="hintSet0000" x="80" y="-5" type="line"/>
+			<point x="248" y="579" type="line"/>
+			<point x="250" y="579" type="line"/>
+			<point x="308" y="361"/>
+			<point x="372" y="176"/>
+			<point x="441" y="-5" type="curve"/>
+			<point x="479" y="-2" type="line"/>
+			<point x="404" y="192"/>
+			<point x="330" y="403"/>
+			<point x="264" y="642" type="curve"/>
+			<point x="230" y="637" type="line"/>
+			<point x="44" y="-2" type="line"/>
 		</contour>
 	</outline>
 	<lib>
@@ -24,13 +28,13 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -5 665</string>
-							<string>vstem 45 438</string>
+							<string>hstem -5 647</string>
+							<string>vstem 44 435</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w524l83-5l250591l252591l442-5l483-2l268660l230655l45-2</string>
+				<string>w479l80-5l248579l250579308361372176c441-5l479-2404192330403c264642l230637l44-2</string>
 			</dict>
 		</dict>
 	</lib>

@@ -1,48 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arHamzaAboveFatha" format="2">
 	<outline>
-		<contour>
-			<point x="-30" y="1016" type="line"/>
-			<point x="50" y="1038"/>
-			<point x="122" y="1060"/>
-			<point x="201" y="1093" type="curve"/>
-			<point x="192" y="1151" type="line"/>
-			<point x="131" y="1124"/>
-			<point x="46" y="1096"/>
-			<point x="-39" y="1069" type="curve"/>
-		</contour>
-		<contour>
-			<point x="-12" y="790" type="line"/>
-			<point x="26" y="806"/>
-			<point x="83" y="807"/>
-			<point x="122" y="807" type="curve" smooth="yes"/>
-			<point x="189" y="807" type="line"/>
-			<point x="211" y="862" type="line"/>
-			<point x="143" y="862" type="line" smooth="yes"/>
-			<point x="92" y="862"/>
-			<point x="56" y="880"/>
-			<point x="56" y="912" type="curve" smooth="yes"/>
-			<point x="56" y="929"/>
-			<point x="75" y="948"/>
-			<point x="108" y="948" type="curve" smooth="yes"/>
-			<point x="134" y="948"/>
-			<point x="162" y="938"/>
-			<point x="180" y="924" type="curve"/>
-			<point x="196" y="975" type="line"/>
-			<point x="182" y="988"/>
-			<point x="154" y="1002"/>
-			<point x="109" y="1002" type="curve" smooth="yes"/>
-			<point x="55" y="1002"/>
-			<point x="4" y="970"/>
-			<point x="4" y="914" type="curve" smooth="yes"/>
-			<point x="4" y="880"/>
-			<point x="25" y="864"/>
-			<point x="39" y="854" type="curve"/>
-			<point x="25" y="853"/>
-			<point x="3" y="847"/>
-			<point x="-6" y="842" type="curve"/>
-		</contour>
+		<component base="arHamzaA" yOffset="770"/>
+		<component base="arFatha" yOffset="255"/>
 	</outline>
-	<anchor name="_aboveAR" x="100" y="770"/>
-	<anchor name="aboveAR" x="88" y="1128"/>
+	<anchor name="_aboveAR" x="54" y="770"/>
+	<anchor name="aboveAR" x="47" y="1128"/>
 </glyph>

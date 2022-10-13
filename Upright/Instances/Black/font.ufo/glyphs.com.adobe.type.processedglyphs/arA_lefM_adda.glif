@@ -1,35 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arAlefMadda" format="2">
-	<unicode hex="0622"/>
 	<advance width="245"/>
 	<outline>
 		<contour>
 			<point name="hintSet0000" x="72" y="-4" type="line"/>
 			<point x="206" y="0" type="line"/>
-			<point x="206" y="732" type="line"/>
-			<point x="54" y="722" type="line"/>
+			<point x="206" y="708" type="line"/>
+			<point x="54" y="698" type="line"/>
 		</contour>
 		<contour>
-			<point x="160" y="810" type="curve"/>
-			<point x="201" y="810"/>
-			<point x="240" y="830"/>
-			<point x="261" y="867" type="curve"/>
-			<point x="246" y="945" type="line"/>
-			<point x="221" y="922"/>
-			<point x="196" y="908"/>
-			<point x="169" y="908" type="curve"/>
-			<point name="hintSet0008" x="123" y="908"/>
-			<point x="89" y="932"/>
-			<point x="37" y="932" type="curve"/>
-			<point x="-27" y="932"/>
-			<point x="-63" y="882"/>
-			<point x="-63" y="811" type="curve"/>
-			<point x="16" y="783" type="line"/>
-			<point x="20" y="825"/>
-			<point x="39" y="828"/>
-			<point x="53" y="828" type="curve"/>
-			<point name="hintSet0012" x="90" y="828"/>
-			<point x="114" y="810"/>
+			<point x="162" y="760" type="curve"/>
+			<point x="203" y="760"/>
+			<point x="242" y="780"/>
+			<point x="263" y="817" type="curve"/>
+			<point x="248" y="895" type="line"/>
+			<point x="223" y="872"/>
+			<point x="198" y="858"/>
+			<point x="171" y="858" type="curve"/>
+			<point name="hintSet0008" x="125" y="858"/>
+			<point x="91" y="882"/>
+			<point x="39" y="882" type="curve"/>
+			<point x="-25" y="882"/>
+			<point x="-61" y="832"/>
+			<point x="-61" y="761" type="curve"/>
+			<point x="18" y="733" type="line"/>
+			<point x="22" y="775"/>
+			<point x="41" y="778"/>
+			<point x="55" y="778" type="curve"/>
+			<point name="hintSet0012" x="92" y="778"/>
+			<point x="116" y="760"/>
 		</contour>
 	</outline>
 	<lib>
@@ -43,7 +42,7 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 810 98</string>
+							<string>hstem 760 98</string>
 							<string>vstem 63 143</string>
 						</array>
 					</dict>
@@ -52,8 +51,8 @@
 						<string>hintSet0008</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 828 104</string>
-							<string>vstem -63 79</string>
+							<string>hstem 778 104</string>
+							<string>vstem -61 79</string>
 							<string>vstem 63 143</string>
 						</array>
 					</dict>
@@ -62,13 +61,13 @@
 						<string>hintSet0012</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 810 98</string>
+							<string>hstem 760 98</string>
 							<string>vstem 63 143</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>0c588f3404e78e7e84b8894b031ec7fadb239729ce2736536526b6effbed5773cccc28d99ddb983bcbd2751b7284797fe26e734c7d58ed98348d757542aecd77</string>
+				<string>21fb9cd4330758b98456414c5f69d7ed52cdd1e15c2ea4ab17bf8ae5119ca5e97e3fe1925106edde2728567b4f2ac5117285bab287095f89fb780f8ae95662a7</string>
 			</dict>
 		</dict>
 	</lib>

@@ -1,38 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arSukun" format="2">
-	<unicode hex="0652"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="102" y="802" type="curve"/>
-			<point x="156" y="802"/>
-			<point x="201" y="839"/>
-			<point x="201" y="902" type="curve"/>
-			<point x="201" y="956"/>
-			<point x="160" y="1024"/>
-			<point x="104" y="1024" type="curve"/>
-			<point x="47" y="1024"/>
-			<point x="6" y="954"/>
-			<point x="6" y="898" type="curve"/>
-			<point x="6" y="839"/>
-			<point x="46" y="802"/>
+			<point name="hintSet0000" x="0" y="802" type="curve"/>
+			<point x="53" y="802"/>
+			<point x="98" y="839"/>
+			<point x="98" y="902" type="curve"/>
+			<point x="98" y="956"/>
+			<point x="57" y="1024"/>
+			<point x="1" y="1024" type="curve"/>
+			<point x="-56" y="1024"/>
+			<point x="-97" y="954"/>
+			<point x="-97" y="898" type="curve"/>
+			<point x="-97" y="839"/>
+			<point x="-57" y="802"/>
 		</contour>
 		<contour>
-			<point x="104" y="859" type="curve"/>
-			<point x="71" y="859"/>
-			<point x="52" y="880"/>
+			<point x="1" y="859" type="curve"/>
+			<point x="-32" y="859"/>
+			<point x="-51" y="880"/>
+			<point x="-51" y="905" type="curve"/>
+			<point x="-51" y="933"/>
+			<point x="-28" y="964"/>
+			<point x="-1" y="964" type="curve"/>
+			<point x="28" y="964"/>
+			<point x="51" y="930"/>
 			<point x="52" y="905" type="curve"/>
-			<point x="52" y="933"/>
-			<point x="75" y="964"/>
-			<point x="102" y="964" type="curve"/>
-			<point x="131" y="964"/>
-			<point x="154" y="930"/>
-			<point x="155" y="905" type="curve"/>
-			<point x="155" y="881"/>
-			<point x="133" y="859"/>
+			<point x="52" y="881"/>
+			<point x="30" y="859"/>
 		</contour>
 	</outline>
-	<anchor name="_aboveAR" x="109" y="770"/>
-	<anchor name="aboveAR" x="99" y="1042"/>
+	<anchor name="_aboveAR" x="0" y="770"/>
+	<anchor name="aboveAR" x="0" y="1042"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -46,13 +45,13 @@
 						<array>
 							<string>hstem 802 57</string>
 							<string>hstem 964 60</string>
-							<string>vstem 6 46</string>
-							<string>vstem 155 46</string>
+							<string>vstem -97 46</string>
+							<string>vstem 52 46</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>e87904f144b4276a9d46bc7b44b1a95f8bd9d8077a6fcd9e5350d8276526180729e21072416d848b937a2089862f1283d292ab3711a60e1861e5fbbe77288bbd</string>
+				<string>b97b1347c637739cd218b582a988c22b752a7931094dfb5d090c456fa5c95b3a98ccdb1f648ddff907158b1fa162f855e6976800ffc8d40d8b1b46635cf974b4</string>
 			</dict>
 		</dict>
 	</lib>
