@@ -1,10 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="ar1A" format="2">
 	<outline>
-		<component base="ar1B" yOffset="100"/>
+		<contour>
+			<point x="2" y="-12" type="line"/>
+			<point x="40" y="30" type="line"/>
+			<point x="-2" y="70" type="line"/>
+			<point x="-40" y="28" type="line"/>
+		</contour>
 	</outline>
-	<anchor name="_aboveAR" x="0" y="50"/>
-	<anchor name="aboveAR" x="-5" y="195"/>
+	<anchor name="_aboveAR" x="0" y="-50"/>
+	<anchor name="aboveAR" x="-5" y="95"/>
 	<lib>
 		<dict>
 			<key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
@@ -25,8 +30,6 @@
 				<integer>1</integer>
 				<integer>1</integer>
 			</array>
-			<key>public.markColor</key>
-			<string>0.4,0.8,0.9989,1</string>
 		</dict>
 	</lib>
 </glyph>

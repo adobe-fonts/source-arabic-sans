@@ -1,44 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arTahA" format="2">
 	<outline>
-		<contour>
-			<point x="-72" y="73" type="line"/>
-			<point x="-52" y="92" type="line"/>
-			<point x="-50" y="138" type="line"/>
-			<point x="-50" y="302" type="line"/>
-			<point x="-74" y="299" type="line"/>
-		</contour>
-		<contour>
-			<point x="4" y="24" type="curve" smooth="yes"/>
-			<point x="61" y="24"/>
-			<point x="98" y="47"/>
-			<point x="112" y="64" type="curve" smooth="yes"/>
-			<point x="128" y="84"/>
-			<point x="130" y="92"/>
-			<point x="130" y="110" type="curve" smooth="yes"/>
-			<point x="130" y="143"/>
-			<point x="99" y="182"/>
-			<point x="57" y="182" type="curve" smooth="yes"/>
-			<point x="9" y="182"/>
-			<point x="-28" y="160"/>
-			<point x="-89" y="48" type="curve"/>
-			<point x="-68" y="42" type="line"/>
-			<point x="-17" y="129"/>
-			<point x="15" y="155"/>
-			<point x="56" y="155" type="curve" smooth="yes"/>
-			<point x="86" y="155"/>
-			<point x="108" y="129"/>
-			<point x="108" y="108" type="curve" smooth="yes"/>
-			<point x="108" y="75"/>
-			<point x="68" y="50"/>
-			<point x="6" y="50" type="curve" smooth="yes"/>
-			<point x="-46" y="50"/>
-			<point x="-83" y="54"/>
-			<point x="-122" y="60" type="curve"/>
-			<point x="-120" y="36" type="line"/>
-			<point x="-87" y="29"/>
-			<point x="-48" y="24"/>
-		</contour>
+		<component base="arTah" xScale="0.34" yScale="0.32" xOffset="-120" yOffset="40"/>
 	</outline>
 	<anchor name="_aboveAR" x="0" y="50"/>
 	<anchor name="aboveAR" x="-10" y="340"/>

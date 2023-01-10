@@ -91,6 +91,8 @@ lookup COMPOSE_RLIG {
 	lookupflag IgnoreMarks;
 	sub arLam.m arAlef.f by arLamAlef.f;
 	sub arLam.i arAlef.f by arLamAlef;
+	sub arLam.m [arAlefMadda.f arAlefHamza.f arAlefHamzaBelow.f arAlefWasla.f] by arLamAlef.f; # HACK! PLEASE FIX!
+	sub arLam.i [arAlefMadda.f arAlefHamza.f arAlefHamzaBelow.f arAlefWasla.f] by arLamAlef; # HACK! PLEASE FIX!
 } COMPOSE_RLIG;
 
 		lookup THEOGRAPH {
