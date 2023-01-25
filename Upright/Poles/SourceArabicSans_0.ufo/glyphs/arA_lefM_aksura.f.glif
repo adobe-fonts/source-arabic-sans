@@ -7,31 +7,11 @@
 			<point x="496" y="-232"/>
 			<point x="602" y="-164"/>
 			<point x="602" y="-56" type="curve" smooth="yes"/>
-			<point x="602" y="-12"/>
-			<point x="566" y="16"/>
-			<point x="518" y="26" type="curve"/>
-			<point x="508" y="10" type="line"/>
-			<point x="546" y="2"/>
-			<point x="576" y="-20"/>
-			<point x="576" y="-60" type="curve" smooth="yes"/>
-			<point x="576" y="-148"/>
-			<point x="484" y="-202"/>
-			<point x="300" y="-202" type="curve" smooth="yes"/>
-			<point x="162" y="-202"/>
-			<point x="88" y="-156"/>
-			<point x="88" y="-46" type="curve" smooth="yes"/>
-			<point x="88" y="-2"/>
-			<point x="98" y="38"/>
-			<point x="110" y="70" type="curve"/>
-			<point x="88" y="74" type="line"/>
-			<point x="74" y="36"/>
-			<point x="60" y="-4"/>
-			<point x="60" y="-50" type="curve" smooth="yes"/>
-			<point x="60" y="-178"/>
-			<point x="148" y="-232"/>
-		</contour>
-		<contour>
-			<point x="578" y="0" type="curve" smooth="yes"/>
+			<point x="602" y="-30"/>
+			<point x="592" y="-14"/>
+			<point x="568" y="6" type="curve"/>
+			<point x="566" y="0" type="line"/>
+			<point x="578" y="0" type="line" smooth="yes"/>
 			<point x="588" y="0"/>
 			<point x="594" y="6"/>
 			<point x="594" y="16" type="curve" smooth="yes"/>
@@ -42,8 +22,27 @@
 			<point x="496" y="38"/>
 			<point x="464" y="51" type="curve"/>
 			<point x="454" y="26" type="line"/>
-			<point x="488" y="13"/>
-			<point x="546" y="0"/>
+			<point x="469" y="20"/>
+			<point x="488" y="15"/>
+			<point x="508" y="10" type="curve" smooth="yes"/>
+			<point x="546" y="2"/>
+			<point x="576" y="-20"/>
+			<point x="576" y="-60" type="curve" smooth="yes"/>
+			<point x="576" y="-148"/>
+			<point x="484" y="-202"/>
+			<point x="300" y="-202" type="curve" smooth="yes"/>
+			<point x="162" y="-202"/>
+			<point x="88" y="-146"/>
+			<point x="88" y="-46" type="curve" smooth="yes"/>
+			<point x="88" y="10"/>
+			<point x="96" y="44"/>
+			<point x="118" y="90" type="curve"/>
+			<point x="98" y="98" type="line"/>
+			<point x="74" y="54"/>
+			<point x="60" y="12"/>
+			<point x="60" y="-50" type="curve" smooth="yes"/>
+			<point x="60" y="-168"/>
+			<point x="148" y="-232"/>
 		</contour>
 	</outline>
 	<anchor name="aboveAR" x="340" y="340"/>
@@ -57,6 +56,8 @@
 				<integer>1</integer>
 				<integer>1</integer>
 			</array>
+			<key>public.markColor</key>
+			<string>1,1,0,1</string>
 		</dict>
 	</lib>
 </glyph>

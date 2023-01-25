@@ -3,22 +3,6 @@
 	<advance width="797"/>
 	<outline>
 		<contour>
-			<point x="556" y="-310" type="line"/>
-			<point x="514" y="-353"/>
-			<point x="493" y="-410"/>
-			<point x="493" y="-454" type="curve" smooth="yes"/>
-			<point x="493" y="-507"/>
-			<point x="514" y="-567"/>
-			<point x="548" y="-600" type="curve"/>
-			<point x="670" y="-550" type="line"/>
-			<point x="644" y="-517"/>
-			<point x="631" y="-487"/>
-			<point x="631" y="-450" type="curve" smooth="yes"/>
-			<point x="631" y="-407"/>
-			<point x="651" y="-374"/>
-			<point x="670" y="-347" type="curve"/>
-		</contour>
-		<contour>
 			<point x="283" y="-278" type="curve" smooth="yes"/>
 			<point x="575" y="-278"/>
 			<point x="987" y="-263"/>
@@ -74,6 +58,7 @@
 			<point x="30" y="-215"/>
 			<point x="106" y="-278"/>
 		</contour>
+		<component base="arGoal" xOffset="570" yOffset="-240"/>
 	</outline>
 	<anchor name="aboveAR1ST" x="560" y="520"/>
 	<anchor name="aboveAR2ND" x="70" y="360"/>
@@ -89,7 +74,7 @@
 				<integer>1</integer>
 			</array>
 			<key>public.markColor</key>
-			<string>0.8,0.4001,0.999,1</string>
+			<string>0.0001,0.0018,0.9982,1</string>
 		</dict>
 	</lib>
 </glyph>

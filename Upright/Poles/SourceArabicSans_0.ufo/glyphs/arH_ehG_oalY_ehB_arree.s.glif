@@ -3,22 +3,6 @@
 	<advance width="755"/>
 	<outline>
 		<contour>
-			<point x="596" y="-261" type="line"/>
-			<point x="563" y="-301"/>
-			<point x="540" y="-339"/>
-			<point x="540" y="-394" type="curve" smooth="yes"/>
-			<point x="540" y="-451"/>
-			<point x="573" y="-503"/>
-			<point x="594" y="-521" type="curve"/>
-			<point x="630" y="-498" type="line"/>
-			<point x="600" y="-467"/>
-			<point x="583" y="-426"/>
-			<point x="583" y="-391" type="curve" smooth="yes"/>
-			<point x="583" y="-344"/>
-			<point x="604" y="-313"/>
-			<point x="630" y="-279" type="curve"/>
-		</contour>
-		<contour>
 			<point x="243" y="-238" type="curve" smooth="yes"/>
 			<point x="463" y="-238"/>
 			<point x="784" y="-219"/>
@@ -74,6 +58,7 @@
 			<point x="20" y="-212"/>
 			<point x="96" y="-238"/>
 		</contour>
+		<component base="arGoal" xOffset="570" yOffset="-180"/>
 	</outline>
 	<anchor name="aboveAR1ST" x="560" y="440"/>
 	<anchor name="aboveAR2ND" x="110" y="250"/>
