@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arYu" format="2">
+	<unicode hex="06C8"/>
 	<advance width="492"/>
 	<outline>
 		<contour>
@@ -38,10 +39,10 @@
 			<point x="24" y="-76" type="curve"/>
 		</contour>
 		<contour>
-			<point x="227" y="554" type="line"/>
-			<point x="339" y="558" type="line"/>
-			<point x="339" y="812" type="line"/>
-			<point x="213" y="804" type="line"/>
+			<point name="hintSet0012" x="177" y="514" type="line"/>
+			<point x="289" y="518" type="line"/>
+			<point x="289" y="772" type="line"/>
+			<point x="163" y="764" type="line"/>
 		</contour>
 	</outline>
 	<lib>
@@ -58,12 +59,22 @@
 							<string>hstem 44 154</string>
 							<string>hstem 298 156</string>
 							<string>vstem 52 102</string>
-							<string>vstem 220 119</string>
+							<string>vstem 170 119</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0012</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 44 154</string>
+							<string>hstem 298 156</string>
+							<string>vstem 170 119</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>864b51e64ddb6ae56ef8a9b5cb9d94c07fe997a21eee4d8d6fb07110ab5af7fabd7b5a2c35e45eccfc27f0fcf2bc8deefb5738be176c071d7f28f4019c54487c</string>
+				<string>4794e1dec8ffb4256d6fb326eb320394d2ef52ec44b77009fbde123e037843f4139ef3757d9f5b66bf71e01396a02241f24f8fd577d69c6f38ec1b01b2db4561</string>
 			</dict>
 		</dict>
 	</lib>

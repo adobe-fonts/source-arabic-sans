@@ -2,17 +2,11 @@
 <glyph name="arShaddaAlefAbove" format="2">
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="-37" y="993" type="line"/>
-			<point x="42" y="996" type="line"/>
-			<point x="42" y="1173" type="line"/>
-			<point x="-46" y="1168" type="line"/>
-		</contour>
-		<contour>
-			<point x="-65" y="784" type="curve"/>
+			<point name="hintSet0000" x="-65" y="784" type="curve"/>
 			<point x="-31" y="784"/>
 			<point x="-10" y="804"/>
 			<point x="0" y="830" type="curve"/>
-			<point name="hintSet0006" x="11" y="807"/>
+			<point name="hintSet0002" x="11" y="807"/>
 			<point x="33" y="795"/>
 			<point x="56" y="795" type="curve"/>
 			<point x="94" y="795"/>
@@ -31,13 +25,13 @@
 			<point x="79" y="879"/>
 			<point x="70" y="868"/>
 			<point x="54" y="868" type="curve"/>
-			<point name="hintSet0013" x="42" y="868"/>
+			<point x="42" y="868"/>
 			<point x="29" y="877"/>
 			<point x="29" y="901" type="curve"/>
-			<point name="hintSet0014" x="29" y="916"/>
+			<point name="hintSet0010" x="29" y="916"/>
 			<point x="31" y="931"/>
 			<point x="34" y="948" type="curve"/>
-			<point name="hintSet0015" x="-20" y="951" type="line"/>
+			<point x="-20" y="951" type="line"/>
 			<point x="-23" y="895"/>
 			<point x="-38" y="858"/>
 			<point x="-61" y="858" type="curve"/>
@@ -47,11 +41,16 @@
 			<point x="-85" y="906"/>
 			<point x="-83" y="922"/>
 			<point x="-77" y="944" type="curve"/>
-			<point x="-133" y="948" type="line"/>
+			<point name="hintSet0015" x="-90" y="945" type="line"/>
+			<point x="-39" y="947" type="line"/>
+			<point x="-39" y="1124" type="line"/>
+			<point x="-127" y="1119" type="line"/>
+			<point x="-117" y="947" type="line"/>
+			<point name="hintSet0020" x="-133" y="948" type="line"/>
 			<point x="-139" y="926"/>
 			<point x="-140" y="912"/>
 			<point x="-140" y="886" type="curve"/>
-			<point name="hintSet0021" x="-140" y="815"/>
+			<point x="-140" y="815"/>
 			<point x="-106" y="784"/>
 		</contour>
 	</outline>
@@ -67,43 +66,30 @@
 						<key>stems</key>
 						<array>
 							<string>hstem 784 74</string>
-							<string>hstem 994.5 176</string>
+							<string>hstem 946 175.5</string>
 							<string>vstem -140 55</string>
-							<string>vstem -41.5 83.5</string>
 							<string>vstem 83 57</string>
 						</array>
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0006</string>
+						<string>hintSet0002</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 795 73</string>
-							<string>hstem 994.5 176</string>
-							<string>vstem -140 55</string>
-							<string>vstem -41.5 83.5</string>
-							<string>vstem 83 57</string>
-						</array>
-					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintSet0013</string>
-						<key>stems</key>
-						<array>
-							<string>hstem 795 73</string>
-							<string>hstem 994.5 176</string>
-							<string>vstem -140 55</string>
+							<string>hstem 946 175.5</string>
+							<string>vstem -122 83</string>
 							<string>vstem -20 49</string>
 							<string>vstem 83 57</string>
 						</array>
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0014</string>
+						<string>hintSet0010</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 784 74</string>
-							<string>hstem 994.5 176</string>
+							<string>hstem 946 175.5</string>
 							<string>vstem -140 55</string>
 							<string>vstem -20 49</string>
 							<string>vstem 83 57</string>
@@ -115,27 +101,25 @@
 						<key>stems</key>
 						<array>
 							<string>hstem 784 74</string>
-							<string>hstem 994.5 176</string>
-							<string>vstem -140 55</string>
-							<string>vstem -20 62</string>
+							<string>hstem 946 175.5</string>
+							<string>vstem -122 83</string>
 							<string>vstem 83 57</string>
 						</array>
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0021</string>
+						<string>hintSet0020</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 784 74</string>
-							<string>hstem 994.5 176</string>
+							<string>hstem 946 175.5</string>
 							<string>vstem -140 55</string>
-							<string>vstem -41.5 83.5</string>
 							<string>vstem 83 57</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>cfe8c96ce6afc9cda3dac72b36527aecf9b95d51e241cdc37fcf5b92b949d7fbb7e8c7f23e0f27d2035e7bbc4d6e7ba05f7cb28aa2d22369d228797df94857ee</string>
+				<string>26262726e63c350ef2c0b404656ba06014c557da80e4b99a94bad6af2725347ed1a6383332d7a1d27a21fac2650f1287a3d2f139a7543fcdc7deb36323f3f90f</string>
 			</dict>
 		</dict>
 	</lib>

@@ -1,23 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arDotBelow" format="2">
+	<unicode hex="065C"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="1" y="-16" type="curve"/>
-			<point x="-31" y="-16"/>
-			<point x="-54" y="-40"/>
-			<point x="-54" y="-74" type="curve"/>
-			<point x="-54" y="-109"/>
-			<point x="-31" y="-131"/>
-			<point x="0" y="-131" type="curve"/>
-			<point x="33" y="-131"/>
-			<point x="55" y="-109"/>
-			<point x="55" y="-74" type="curve"/>
-			<point x="55" y="-40"/>
-			<point x="33" y="-16"/>
+			<point name="hintSet0000" x="5" y="-152" type="line"/>
+			<point x="64" y="-83" type="line"/>
+			<point x="-5" y="-19" type="line"/>
+			<point x="-64" y="-89" type="line"/>
 		</contour>
 	</outline>
 	<anchor name="_belowAR" x="0" y="0"/>
-	<anchor name="belowAR" x="5" y="-145"/>
+	<anchor name="belowAR" x="2" y="-123"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -29,13 +22,13 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -131 115</string>
-							<string>vstem -54 109</string>
+							<string>hstem -152 133</string>
+							<string>vstem -64 128</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w0c1-16-31-16-54-40c-54-74-54-109-31-131c0-13133-13155-109c55-7455-4033-16</string>
+				<string>w0l5-152l64-83l-5-19l-64-89</string>
 			</dict>
 		</dict>
 	</lib>

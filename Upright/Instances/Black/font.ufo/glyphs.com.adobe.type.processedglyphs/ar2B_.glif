@@ -2,32 +2,16 @@
 <glyph name="ar2B" format="2">
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="-82" y="-172" type="curve"/>
-			<point x="-44" y="-172"/>
-			<point x="-10" y="-120"/>
-			<point x="-10" y="-86" type="curve"/>
-			<point x="-10" y="-46"/>
-			<point x="-62" y="-8"/>
-			<point x="-100" y="-8" type="curve"/>
-			<point x="-136" y="-8"/>
-			<point x="-174" y="-54"/>
-			<point x="-174" y="-96" type="curve"/>
-			<point x="-174" y="-134"/>
-			<point x="-118" y="-172"/>
+			<point name="hintSet0000" x="-91" y="-200" type="line"/>
+			<point x="-5" y="-95" type="line"/>
+			<point x="-109" y="-2" type="line"/>
+			<point x="-195" y="-108" type="line"/>
 		</contour>
 		<contour>
-			<point name="hintSet0005" x="102" y="-172" type="curve"/>
-			<point x="140" y="-172"/>
-			<point x="174" y="-120"/>
-			<point x="174" y="-86" type="curve"/>
-			<point x="174" y="-46"/>
-			<point x="122" y="-8"/>
-			<point x="84" y="-8" type="curve"/>
-			<point x="48" y="-8"/>
-			<point x="10" y="-54"/>
-			<point x="10" y="-96" type="curve"/>
-			<point x="10" y="-134"/>
-			<point x="66" y="-172"/>
+			<point x="109" y="-200" type="line"/>
+			<point x="195" y="-95" type="line"/>
+			<point x="91" y="-2" type="line"/>
+			<point x="5" y="-108" type="line"/>
 		</contour>
 	</outline>
 	<anchor name="_belowAR" x="0" y="-60"/>
@@ -43,22 +27,13 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -172 164</string>
-							<string>vstem -174 164</string>
-						</array>
-					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintSet0005</string>
-						<key>stems</key>
-						<array>
-							<string>hstem -172 164</string>
-							<string>vstem 10 164</string>
+							<string>hstem -200 198</string>
+							<string>vstem -195 390</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>ba05f99648e10b29f095516ad77c16c6a5607901a3de9853ff6f5a9dc9d8375bd25faca113e1a09ca7a7a3a9a18d020b7d3663dcad5d91878ae4ad870bc4deb9</string>
+				<string>w0l-91-200l-5-95l-109-2l-195-108l109-200l195-95l91-2l5-108</string>
 			</dict>
 		</dict>
 	</lib>

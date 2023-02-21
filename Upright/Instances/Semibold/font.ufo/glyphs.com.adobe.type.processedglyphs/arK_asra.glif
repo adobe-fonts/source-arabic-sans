@@ -1,15 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arKasra" format="2">
+	<unicode hex="0650"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="-124" y="-132" type="line"/>
-			<point x="-74" y="-128"/>
-			<point x="76" y="-96"/>
-			<point x="138" y="-72" type="curve"/>
-			<point x="123" y="-12" type="line"/>
-			<point x="59" y="-34"/>
-			<point x="-86" y="-66"/>
-			<point x="-138" y="-72" type="curve"/>
+			<point name="hintSet0000" x="-124" y="-126" type="line"/>
+			<point x="-94" y="-124"/>
+			<point x="100" y="-80"/>
+			<point x="138" y="-66" type="curve"/>
+			<point x="123" y="-6" type="line"/>
+			<point x="85" y="-19"/>
+			<point x="-107" y="-62"/>
+			<point x="-138" y="-66" type="curve"/>
 		</contour>
 	</outline>
 	<anchor name="_belowAR" x="0" y="0"/>
@@ -25,13 +26,13 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -132 60</string>
+							<string>hstem -126 120</string>
 							<string>vstem -138 276</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w0l-124-132-74-12876-96c138-72l123-1259-34-86-66c-138-72</string>
+				<string>w0l-124-126-94-124100-80c138-66l123-685-19-107-62c-138-66</string>
 			</dict>
 		</dict>
 	</lib>

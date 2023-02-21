@@ -1,20 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arPeriodURD" format="2">
-	<advance width="444"/>
+	<unicode hex="06D4"/>
+	<advance width="438"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="31" y="64" type="line"/>
-			<point x="92" y="18"/>
-			<point x="164" y="0"/>
-			<point x="247" y="0" type="curve"/>
-			<point x="304" y="0"/>
-			<point x="355" y="6"/>
-			<point x="387" y="22" type="curve"/>
-			<point x="413" y="178" type="line"/>
-			<point x="352" y="165"/>
-			<point x="278" y="163"/>
-			<point x="159" y="163" type="curve"/>
-			<point x="51" y="163" type="line"/>
+			<point name="hintSet0000" x="376" y="0" type="curve"/>
+			<point x="376" y="150" type="line"/>
+			<point x="207" y="150"/>
+			<point x="141" y="151"/>
+			<point x="44" y="164" type="curve"/>
+			<point x="60" y="35" type="line"/>
+			<point x="138" y="2"/>
+			<point x="233" y="0"/>
 		</contour>
 	</outline>
 	<lib>
@@ -28,13 +25,13 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 0 163</string>
-							<string>vstem 31 382</string>
+							<string>hstem 0 150</string>
+							<string>vstem 44 332</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w444l316492181640c247030403556c38722l413178352165278163c159163l51163</string>
+				<string>w438c3760l376150207150141151c44164l603513822330</string>
 			</dict>
 		</dict>
 	</lib>

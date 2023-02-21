@@ -2,36 +2,20 @@
 <glyph name="ar2B" format="2">
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="-70" y="-137" type="curve"/>
-			<point x="-43" y="-137"/>
-			<point x="-15" y="-95"/>
-			<point x="-15" y="-70" type="curve"/>
-			<point x="-15" y="-40"/>
-			<point x="-56" y="-10"/>
-			<point x="-84" y="-10" type="curve"/>
-			<point x="-110" y="-10"/>
-			<point x="-140" y="-48"/>
-			<point x="-140" y="-78" type="curve"/>
-			<point x="-140" y="-106"/>
-			<point x="-96" y="-137"/>
+			<point name="hintSet0000" x="-74" y="-161" type="line"/>
+			<point x="-8" y="-84" type="line"/>
+			<point x="-86" y="-12" type="line"/>
+			<point x="-152" y="-92" type="line"/>
 		</contour>
 		<contour>
-			<point name="hintSet0005" x="84" y="-137" type="curve"/>
-			<point x="110" y="-137"/>
-			<point x="139" y="-95"/>
-			<point x="139" y="-70" type="curve"/>
-			<point x="139" y="-40"/>
-			<point x="98" y="-10"/>
-			<point x="70" y="-10" type="curve"/>
-			<point x="44" y="-10"/>
-			<point x="13" y="-48"/>
-			<point x="13" y="-78" type="curve"/>
-			<point x="13" y="-106"/>
-			<point x="58" y="-137"/>
+			<point x="86" y="-161" type="line"/>
+			<point x="152" y="-84" type="line"/>
+			<point x="74" y="-12" type="line"/>
+			<point x="8" y="-92" type="line"/>
 		</contour>
 	</outline>
-	<anchor name="_belowAR" x="0" y="-56"/>
-	<anchor name="belowAR" x="8" y="-182"/>
+	<anchor name="_belowAR" x="0" y="-36"/>
+	<anchor name="belowAR" x="6" y="-144"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -43,22 +27,13 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -137 127</string>
-							<string>vstem -140 125</string>
-						</array>
-					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintSet0005</string>
-						<key>stems</key>
-						<array>
-							<string>hstem -137 127</string>
-							<string>vstem 13 126</string>
+							<string>hstem -161 149</string>
+							<string>vstem -152 304</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>7e185385a961cdb07a72ec162dc87a883bbf6c8e5a24a27457de771333a065f8d5d79a4074a19f37c408cf97cce0ea0ab58b0726e78976bb98ddc193fe7def26</string>
+				<string>w0l-74-161l-8-84l-86-12l-152-92l86-161l152-84l74-12l8-92</string>
 			</dict>
 		</dict>
 	</lib>

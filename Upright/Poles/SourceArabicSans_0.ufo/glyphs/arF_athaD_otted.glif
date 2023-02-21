@@ -3,42 +3,16 @@
 	<unicode hex="065E"/>
 	<outline>
 		<contour>
-			<point x="-8" y="794" type="line"/>
-			<point x="202" y="988" type="line"/>
-			<point x="178" y="1015" type="line"/>
-			<point x="-29" y="822" type="line"/>
+			<point x="-82" y="808" type="line"/>
+			<point x="100" y="976" type="line"/>
+			<point x="82" y="994" type="line"/>
+			<point x="-100" y="826" type="line"/>
 		</contour>
-		<contour>
-			<point x="8" y="947" type="curve" smooth="yes"/>
-			<point x="29" y="947"/>
-			<point x="41" y="959"/>
-			<point x="41" y="980" type="curve" smooth="yes"/>
-			<point x="41" y="999"/>
-			<point x="29" y="1013"/>
-			<point x="8" y="1013" type="curve" smooth="yes"/>
-			<point x="-11" y="1013"/>
-			<point x="-23" y="999"/>
-			<point x="-23" y="980" type="curve" smooth="yes"/>
-			<point x="-23" y="959"/>
-			<point x="-11" y="947"/>
-		</contour>
-		<contour>
-			<point x="160" y="790" type="curve" smooth="yes"/>
-			<point x="181" y="790"/>
-			<point x="194" y="804"/>
-			<point x="194" y="824" type="curve" smooth="yes"/>
-			<point x="194" y="844"/>
-			<point x="181" y="858"/>
-			<point x="162" y="858" type="curve" smooth="yes"/>
-			<point x="144" y="858"/>
-			<point x="130" y="844"/>
-			<point x="130" y="824" type="curve" smooth="yes"/>
-			<point x="130" y="804"/>
-			<point x="143" y="790"/>
-		</contour>
+		<component base="ar1A" xOffset="-80" yOffset="920"/>
+		<component base="ar1A" xOffset="80" yOffset="760"/>
 	</outline>
-	<anchor name="_aboveAR" x="85" y="770"/>
-	<anchor name="aboveAR" x="75" y="1030"/>
+	<anchor name="_aboveAR" x="0" y="770"/>
+	<anchor name="aboveAR" x="0" y="1030"/>
 	<lib>
 		<dict>
 			<key>com.typemytype.robofont.mark</key>
@@ -49,7 +23,7 @@
 				<integer>1</integer>
 			</array>
 			<key>public.markColor</key>
-			<string>1,0,0,1</string>
+			<string>0.1303,0.9997,0.502,1</string>
 		</dict>
 	</lib>
 </glyph>

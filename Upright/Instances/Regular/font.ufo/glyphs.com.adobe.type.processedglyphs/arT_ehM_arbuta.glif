@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arTehMarbuta" format="2">
+	<unicode hex="0629"/>
 	<advance width="440"/>
 	<outline>
 		<contour>
@@ -12,7 +13,7 @@
 			<point x="219" y="413" type="curve"/>
 			<point x="126" y="413"/>
 			<point x="50" y="286"/>
-			<point x="50" y="171" type="curve"/>
+			<point x="50" y="172" type="curve"/>
 			<point x="50" y="71"/>
 			<point x="111" y="-9"/>
 		</contour>
@@ -31,32 +32,16 @@
 			<point x="293" y="68"/>
 		</contour>
 		<contour>
-			<point name="hintSet0010" x="153" y="568" type="curve"/>
-			<point x="172" y="568"/>
-			<point x="197" y="603"/>
-			<point x="197" y="623" type="curve"/>
-			<point x="197" y="647"/>
-			<point x="163" y="673"/>
-			<point x="140" y="673" type="curve"/>
-			<point x="121" y="673"/>
-			<point x="94" y="640"/>
-			<point x="94" y="616" type="curve"/>
-			<point x="94" y="594"/>
-			<point x="132" y="568"/>
+			<point x="152" y="485" type="line"/>
+			<point x="205" y="547" type="line"/>
+			<point x="142" y="605" type="line"/>
+			<point x="89" y="542" type="line"/>
 		</contour>
 		<contour>
-			<point x="289" y="568" type="curve"/>
-			<point x="308" y="568"/>
-			<point x="333" y="603"/>
-			<point x="333" y="623" type="curve"/>
-			<point x="333" y="647"/>
-			<point x="299" y="673"/>
-			<point x="276" y="673" type="curve"/>
-			<point x="257" y="673"/>
-			<point x="230" y="640"/>
-			<point x="230" y="616" type="curve"/>
-			<point x="230" y="594"/>
-			<point x="268" y="568"/>
+			<point x="288" y="485" type="line"/>
+			<point x="341" y="547" type="line"/>
+			<point x="278" y="605" type="line"/>
+			<point x="225" y="542" type="line"/>
 		</contour>
 	</outline>
 	<lib>
@@ -76,21 +61,9 @@
 							<string>vstem 338 54</string>
 						</array>
 					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintSet0010</string>
-						<key>stems</key>
-						<array>
-							<string>hstem -9 77</string>
-							<string>hstem 336 77</string>
-							<string>hstem 568 105</string>
-							<string>vstem 94 103</string>
-							<string>vstem 230 103</string>
-						</array>
-					</dict>
 				</array>
 				<key>id</key>
-				<string>9f02de5dfe9b051c822777a2ebe7c9000ffa60d669c248b6a9b4cc8150cfe5f6fa0b9193ded6a4d891ccbf7f83fc505eb139fabe335cbdae4296a3b6abaf097c</string>
+				<string>80f71d753f426bfb531600ecc01ae3d52d096505b9ea018c29eb0367c688e797c486068d305d6e29a9772c47addb6e1053c71dd6ac28a8fe8f23ea91949c5547</string>
 			</dict>
 		</dict>
 	</lib>

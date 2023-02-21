@@ -1,29 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arFathatan" format="2">
+	<unicode hex="064B"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="-129" y="772" type="line"/>
-			<point x="-79" y="776"/>
-			<point x="79" y="810"/>
-			<point x="141" y="834" type="curve"/>
-			<point x="123" y="908" type="line"/>
-			<point x="59" y="886"/>
-			<point x="-94" y="851"/>
-			<point x="-146" y="845" type="curve"/>
+			<point name="hintSet0000" x="-129" y="747" type="line"/>
+			<point x="-88" y="751"/>
+			<point x="90" y="790"/>
+			<point x="141" y="810" type="curve"/>
+			<point x="123" y="883" type="line"/>
+			<point x="71" y="865"/>
+			<point x="-104" y="826"/>
+			<point x="-146" y="821" type="curve"/>
 		</contour>
 		<contour>
-			<point x="-123" y="908" type="line"/>
-			<point x="-73" y="912"/>
-			<point x="84" y="947"/>
-			<point x="146" y="971" type="curve"/>
-			<point x="129" y="1044" type="line"/>
-			<point x="65" y="1022"/>
-			<point x="-89" y="988"/>
-			<point x="-141" y="982" type="curve"/>
+			<point x="-123" y="884" type="line"/>
+			<point x="-82" y="887"/>
+			<point x="95" y="926"/>
+			<point x="146" y="946" type="curve"/>
+			<point x="129" y="1019" type="line"/>
+			<point x="76" y="1001"/>
+			<point x="-98" y="962"/>
+			<point x="-141" y="957" type="curve"/>
 		</contour>
 	</outline>
-	<anchor name="_aboveAR" x="0" y="770"/>
-	<anchor name="aboveAR" x="0" y="1043"/>
+	<anchor name="_aboveAR" x="0" y="724"/>
+	<anchor name="aboveAR" x="0" y="1013"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -35,13 +36,13 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 772 272</string>
+							<string>hstem 747 272</string>
 							<string>vstem -146 292</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w0l-129772-7977679810c141834l12390859886-94851c-146845l-123908-7391284947c146971l1291044651022-89988c-141982</string>
+				<string>w0l-129747-8875190790c141810l12388371865-104826c-146821l-123884-8288795926c146946l1291019761001-98962c-141957</string>
 			</dict>
 		</dict>
 	</lib>

@@ -1,9 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arFeh.i" format="2">
-	<advance width="473"/>
+	<advance width="474"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="0" y="0" type="curve"/>
+			<point name="hintSet0000" x="144" y="396" type="curve"/>
+			<point x="144" y="422"/>
+			<point x="178" y="448"/>
+			<point x="212" y="448" type="curve"/>
+			<point x="255" y="448"/>
+			<point x="300" y="418"/>
+			<point x="319" y="362" type="curve"/>
+			<point x="290" y="360"/>
+			<point x="254" y="358"/>
+			<point x="242" y="358" type="curve"/>
+			<point x="182" y="358"/>
+			<point x="144" y="372"/>
+		</contour>
+		<contour>
+			<point x="0" y="0" type="curve"/>
 			<point x="186" y="0"/>
 			<point x="306" y="30"/>
 			<point x="344" y="56" type="curve"/>
@@ -35,32 +49,10 @@
 			<point x="-52" y="0"/>
 		</contour>
 		<contour>
-			<point x="144" y="396" type="curve"/>
-			<point x="144" y="422"/>
-			<point x="178" y="448"/>
-			<point x="212" y="448" type="curve"/>
-			<point x="255" y="448"/>
-			<point x="300" y="418"/>
-			<point x="319" y="362" type="curve"/>
-			<point x="290" y="360"/>
-			<point x="254" y="358"/>
-			<point x="242" y="358" type="curve"/>
-			<point x="182" y="358"/>
-			<point x="144" y="372"/>
-		</contour>
-		<contour>
-			<point name="hintSet0016" x="230" y="678" type="curve"/>
-			<point x="270" y="678"/>
-			<point x="312" y="738"/>
-			<point x="312" y="774" type="curve"/>
-			<point x="312" y="818"/>
-			<point x="254" y="862"/>
-			<point x="210" y="862" type="curve"/>
-			<point x="172" y="862"/>
-			<point x="128" y="808"/>
-			<point x="128" y="762" type="curve"/>
-			<point x="128" y="722"/>
-			<point x="190" y="678"/>
+			<point x="230" y="648" type="line"/>
+			<point x="326" y="764" type="line"/>
+			<point x="210" y="868" type="line"/>
+			<point x="114" y="750" type="line"/>
 		</contour>
 	</outline>
 	<lib>
@@ -80,20 +72,9 @@
 							<string>vstem 42 102</string>
 						</array>
 					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintSet0016</string>
-						<key>stems</key>
-						<array>
-							<string>hstem 0 176</string>
-							<string>hstem 214 144</string>
-							<string>hstem 448 156</string>
-							<string>vstem 128 184</string>
-						</array>
-					</dict>
 				</array>
 				<key>id</key>
-				<string>82bce671cd2ced5bd18c736ef458ceeed29b69b7c170e6fbb31090747984844c761d7c80a6f0606255fb007fa101e9d8eebe4bf1217a48a90a53130458cc5dbe</string>
+				<string>d9043cab5d05d24b0307b6b65d907f9cbad4f04bec2c2e35c57688612b9836cbd8b9126b44fe4faf59a6c45e28b657470df067d96b46d0e0374874d70d6ef3d3</string>
 			</dict>
 		</dict>
 	</lib>

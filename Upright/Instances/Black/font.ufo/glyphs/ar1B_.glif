@@ -1,20 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="ar1B" format="2">
 	<outline>
-		<contour>
-			<point x="10" y="-184" type="curve" smooth="yes"/>
-			<point x="50" y="-184"/>
-			<point x="92" y="-124"/>
-			<point x="92" y="-88" type="curve" smooth="yes"/>
-			<point x="92" y="-44"/>
-			<point x="34" y="0"/>
-			<point x="-10" y="0" type="curve" smooth="yes"/>
-			<point x="-48" y="0"/>
-			<point x="-92" y="-54"/>
-			<point x="-92" y="-100" type="curve" smooth="yes"/>
-			<point x="-92" y="-140"/>
-			<point x="-30" y="-184"/>
-		</contour>
+		<component base="ar1A" yOffset="-208"/>
 	</outline>
 	<anchor name="_belowAR" x="0" y="-95"/>
 	<anchor name="belowAR" x="0" y="-195"/>

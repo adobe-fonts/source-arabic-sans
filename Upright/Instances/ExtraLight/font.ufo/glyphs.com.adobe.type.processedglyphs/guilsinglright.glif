@@ -1,22 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="guilsinglright" format="2">
+	<unicode hex="203A"/>
 	<advance width="254"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="76" y="50" type="line"/>
-			<point x="146" y="76"/>
-			<point x="208" y="144"/>
-			<point x="208" y="252" type="curve"/>
-			<point x="208" y="360"/>
-			<point x="146" y="428"/>
-			<point x="76" y="454" type="curve"/>
-			<point x="64" y="432" type="line"/>
-			<point x="130" y="404"/>
-			<point x="178" y="336"/>
-			<point x="178" y="252" type="curve"/>
-			<point x="178" y="168"/>
-			<point x="130" y="100"/>
-			<point x="64" y="72" type="curve"/>
+			<point name="hintSet0000" x="74" y="74" type="line"/>
+			<point x="212" y="238" type="line"/>
+			<point x="212" y="266" type="line"/>
+			<point x="74" y="430" type="line"/>
+			<point x="54" y="412" type="line"/>
+			<point x="178" y="252" type="line"/>
+			<point x="54" y="90" type="line"/>
 		</contour>
 	</outline>
 	<lib>
@@ -30,13 +24,13 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 50 404</string>
-							<string>vstem 178 30</string>
+							<string>hstem 74 356</string>
+							<string>vstem 178 34</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w254l765014676208144c208252208360146428c76454l64432130404178336c178252178168130100c6472</string>
+				<string>w254l7474l212238l212266l74430l54412l178252l5490</string>
 			</dict>
 		</dict>
 	</lib>

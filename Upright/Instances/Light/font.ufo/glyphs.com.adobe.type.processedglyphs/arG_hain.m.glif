@@ -3,12 +3,26 @@
 	<advance width="475"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="0" y="0" type="curve"/>
+			<point name="hintSet0000" x="265" y="267" type="curve"/>
+			<point x="353" y="267"/>
+			<point x="375" y="244"/>
+			<point x="375" y="213" type="curve"/>
+			<point x="375" y="177"/>
+			<point x="335" y="134"/>
+			<point x="268" y="101" type="curve"/>
+			<point x="205" y="139"/>
+			<point x="159" y="189"/>
+			<point x="133" y="236" type="curve"/>
+			<point x="164" y="253"/>
+			<point x="218" y="267"/>
+		</contour>
+		<contour>
+			<point x="0" y="0" type="curve"/>
 			<point x="102" y="0"/>
-			<point x="193" y="30"/>
-			<point x="262" y="71" type="curve"/>
-			<point x="320" y="30"/>
-			<point x="391" y="0"/>
+			<point x="193" y="23"/>
+			<point x="263" y="57" type="curve"/>
+			<point x="321" y="24"/>
+			<point x="392" y="0"/>
 			<point x="475" y="0" type="curve"/>
 			<point x="493" y="0"/>
 			<point x="501" y="10"/>
@@ -16,24 +30,24 @@
 			<point x="501" y="37"/>
 			<point x="489" y="45"/>
 			<point x="475" y="45" type="curve"/>
-			<point x="408" y="45"/>
-			<point x="350" y="66"/>
-			<point x="300" y="96" type="curve"/>
-			<point x="370" y="148"/>
-			<point x="411" y="211"/>
-			<point x="411" y="261" type="curve"/>
-			<point x="411" y="315"/>
-			<point x="380" y="359"/>
-			<point x="268" y="359" type="curve"/>
-			<point x="201" y="359"/>
-			<point x="142" y="333"/>
-			<point x="102" y="306" type="curve"/>
-			<point x="96" y="267" type="line"/>
-			<point x="116" y="227"/>
-			<point x="161" y="157"/>
-			<point x="228" y="98" type="curve"/>
-			<point x="167" y="67"/>
-			<point x="88" y="45"/>
+			<point x="411" y="45"/>
+			<point x="355" y="59"/>
+			<point x="306" y="81" type="curve"/>
+			<point x="372" y="122"/>
+			<point x="411" y="174"/>
+			<point x="411" y="220" type="curve"/>
+			<point x="411" y="277"/>
+			<point x="375" y="308"/>
+			<point x="268" y="308" type="curve"/>
+			<point x="201" y="308"/>
+			<point x="142" y="290"/>
+			<point x="102" y="265" type="curve"/>
+			<point x="96" y="226" type="line"/>
+			<point x="114" y="188"/>
+			<point x="158" y="130"/>
+			<point x="224" y="82" type="curve"/>
+			<point x="163" y="60"/>
+			<point x="86" y="45"/>
 			<point x="0" y="45" type="curve"/>
 			<point x="-17" y="45"/>
 			<point x="-24" y="34"/>
@@ -42,32 +56,10 @@
 			<point x="-17" y="0"/>
 		</contour>
 		<contour>
-			<point x="265" y="318" type="curve"/>
-			<point x="353" y="318"/>
-			<point x="375" y="285"/>
-			<point x="375" y="254" type="curve"/>
-			<point x="375" y="216"/>
-			<point x="335" y="163"/>
-			<point x="266" y="120" type="curve"/>
-			<point x="205" y="167"/>
-			<point x="160" y="228"/>
-			<point x="133" y="277" type="curve"/>
-			<point x="164" y="297"/>
-			<point x="218" y="318"/>
-		</contour>
-		<contour>
-			<point x="255" y="498" type="curve"/>
-			<point x="272" y="498"/>
-			<point x="292" y="523"/>
-			<point x="292" y="540" type="curve"/>
-			<point x="292" y="560"/>
-			<point x="269" y="579"/>
-			<point x="249" y="579" type="curve"/>
-			<point x="232" y="579"/>
-			<point x="212" y="556"/>
-			<point x="212" y="537" type="curve"/>
-			<point x="212" y="516"/>
-			<point x="238" y="498"/>
+			<point x="256" y="423" type="line"/>
+			<point x="300" y="472" type="line"/>
+			<point x="250" y="519" type="line"/>
+			<point x="206" y="469" type="line"/>
 		</contour>
 	</outline>
 	<lib>
@@ -82,15 +74,13 @@
 						<key>stems</key>
 						<array>
 							<string>hstem 0 45</string>
-							<string>hstem 318 41</string>
-							<string>hstem 498 81</string>
-							<string>vstem 212 80</string>
+							<string>hstem 267 41</string>
 							<string>vstem 375 36</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>7f63683382b40eec86b26eca61aee62dbe86849ecc037311cc644fd2b9516a0084a59d797dd9e2101d57b2a57707cc44840181383b7cb84645c6c4556d2015ca</string>
+				<string>8dcc97e345e88bee8fcfbbc0d84f65272e588b097083e9ccc398ae45d566792bfc9dcd7ae917b8c02e878fb90f00b2cfb03bc476d3f0d588b17d525517838dd8</string>
 			</dict>
 		</dict>
 	</lib>

@@ -1,20 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arThal" format="2">
+	<unicode hex="0630"/>
 	<advance width="545"/>
 	<outline>
 		<contour>
 			<point name="hintSet0000" x="210" y="0" type="curve"/>
 			<point x="309" y="0"/>
-			<point x="379" y="20"/>
-			<point x="432" y="66" type="curve"/>
-			<point x="468" y="96"/>
-			<point x="486" y="142"/>
+			<point x="375" y="20"/>
+			<point x="428" y="66" type="curve"/>
+			<point x="464" y="96"/>
+			<point x="486" y="130"/>
 			<point x="486" y="220" type="curve"/>
 			<point x="486" y="304"/>
 			<point x="418" y="432"/>
 			<point x="358" y="524" type="curve"/>
-			<point x="210" y="474" type="line"/>
-			<point x="298" y="358"/>
+			<point x="220" y="454" type="line"/>
+			<point x="308" y="338"/>
 			<point x="350" y="260"/>
 			<point x="350" y="208" type="curve"/>
 			<point x="350" y="182"/>
@@ -28,18 +29,10 @@
 			<point x="144" y="0"/>
 		</contour>
 		<contour>
-			<point name="hintSet0010" x="250" y="598" type="curve"/>
-			<point x="290" y="598"/>
-			<point x="332" y="658"/>
-			<point x="332" y="694" type="curve"/>
-			<point x="332" y="738"/>
-			<point x="274" y="782"/>
-			<point x="230" y="782" type="curve"/>
-			<point x="192" y="782"/>
-			<point x="148" y="728"/>
-			<point x="148" y="682" type="curve"/>
-			<point x="148" y="642"/>
-			<point x="210" y="598"/>
+			<point x="250" y="568" type="line"/>
+			<point x="346" y="684" type="line"/>
+			<point x="230" y="788" type="line"/>
+			<point x="134" y="670" type="line"/>
 		</contour>
 	</outline>
 	<lib>
@@ -57,19 +50,9 @@
 							<string>vstem 350 136</string>
 						</array>
 					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintSet0010</string>
-						<key>stems</key>
-						<array>
-							<string>hstem 0 176</string>
-							<string>vstem 148 184</string>
-							<string>vstem 350 136</string>
-						</array>
-					</dict>
 				</array>
 				<key>id</key>
-				<string>0b2d24c0683b72866f4960ec741bf258e672811294e58e926d1de9f4136df6736fe4fe6e61fd29355e7ee591c6413aa35caf1a4a30fb0dac8ca4addf4f0861a8</string>
+				<string>2ba46073c260d1a02ec5633b86e40e2f22ff97da844afa2af25c725cb8a3aa383195f0173c7fb956c6e346b4d6f40c34aac79230d3f0e92b4a53ec62618cf848</string>
 			</dict>
 		</dict>
 	</lib>

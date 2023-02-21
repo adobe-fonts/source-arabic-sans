@@ -3,7 +3,21 @@
 	<advance width="421"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="0" y="0" type="curve"/>
+			<point name="hintSet0000" x="104" y="235" type="curve"/>
+			<point x="104" y="300"/>
+			<point x="157" y="373"/>
+			<point x="215" y="373" type="curve"/>
+			<point x="265" y="373"/>
+			<point x="320" y="305"/>
+			<point x="320" y="222" type="curve"/>
+			<point x="320" y="181"/>
+			<point x="283" y="127"/>
+			<point x="210" y="90" type="curve"/>
+			<point x="131" y="132"/>
+			<point x="104" y="195"/>
+		</contour>
+		<contour>
+			<point x="0" y="0" type="curve"/>
 			<point x="83" y="0"/>
 			<point x="153" y="17"/>
 			<point x="208" y="45" type="curve"/>
@@ -25,7 +39,7 @@
 			<point x="353" y="331"/>
 			<point x="285" y="416"/>
 			<point x="217" y="416" type="curve"/>
-			<point x="142" y="416"/>
+			<point x="143" y="416"/>
 			<point x="70" y="331"/>
 			<point x="70" y="233" type="curve"/>
 			<point x="70" y="180"/>
@@ -41,32 +55,10 @@
 			<point x="-15" y="0"/>
 		</contour>
 		<contour>
-			<point x="104" y="235" type="curve"/>
-			<point x="104" y="300"/>
-			<point x="157" y="373"/>
-			<point x="215" y="373" type="curve"/>
-			<point x="265" y="373"/>
-			<point x="320" y="305"/>
-			<point x="320" y="222" type="curve"/>
-			<point x="320" y="181"/>
-			<point x="283" y="127"/>
-			<point x="210" y="90" type="curve"/>
-			<point x="131" y="132"/>
-			<point x="104" y="195"/>
-		</contour>
-		<contour>
-			<point x="215" y="544" type="curve"/>
-			<point x="232" y="544"/>
-			<point x="252" y="569"/>
-			<point x="252" y="586" type="curve"/>
-			<point x="252" y="606"/>
-			<point x="229" y="625"/>
-			<point x="209" y="625" type="curve"/>
-			<point x="192" y="625"/>
-			<point x="172" y="602"/>
-			<point x="172" y="583" type="curve"/>
-			<point x="172" y="562"/>
-			<point x="198" y="544"/>
+			<point x="208" y="532" type="line"/>
+			<point x="252" y="581" type="line"/>
+			<point x="202" y="628" type="line"/>
+			<point x="158" y="578" type="line"/>
 		</contour>
 	</outline>
 	<lib>
@@ -82,15 +74,13 @@
 						<array>
 							<string>hstem 0 45</string>
 							<string>hstem 373 43</string>
-							<string>hstem 544 81</string>
 							<string>vstem 70 34</string>
-							<string>vstem 172 80</string>
 							<string>vstem 320 33</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>083eb751f26187fa431e1f5e16614bb2fffa25670e33c99ece2277a6444a0fcc026e4f594777f16d3d8a0be155d777117e9544bb15bf110714837a1babf1779b</string>
+				<string>bd6fa7af1433c7ed4b6bf4e164344a81315e5633b7e079a81ffa3c856bac9b2169c11156e0d186e296072c79c5d8627930cad1a53c65c7ae22d3f298d413bea5</string>
 			</dict>
 		</dict>
 	</lib>

@@ -1,26 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arVInvertedAbove" format="2">
+	<unicode hex="065B"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="-2" y="782" type="line"/>
-			<point x="42" y="836"/>
-			<point x="70" y="881"/>
-			<point x="89" y="915" type="curve"/>
-			<point x="105" y="887"/>
-			<point x="136" y="833"/>
-			<point x="176" y="785" type="curve"/>
-			<point x="210" y="811" type="line"/>
-			<point x="158" y="877"/>
-			<point x="126" y="936"/>
-			<point x="110" y="971" type="curve"/>
-			<point x="72" y="971" type="line"/>
-			<point x="50" y="927"/>
-			<point x="17" y="871"/>
-			<point x="-33" y="805" type="curve"/>
+			<point name="hintSet0000" x="-91" y="767" type="line"/>
+			<point x="-59" y="767" type="line"/>
+			<point name="hintSet0002" x="0" y="908" type="line"/>
+			<point x="2" y="908" type="line"/>
+			<point x="15" y="873"/>
+			<point x="44" y="812"/>
+			<point x="71" y="765" type="curve"/>
+			<point x="101" y="767" type="line"/>
+			<point x="69" y="822"/>
+			<point x="34" y="891"/>
+			<point x="12" y="947" type="curve"/>
+			<point x="-12" y="945" type="line"/>
 		</contour>
 	</outline>
-	<anchor name="_aboveAR" x="89" y="770"/>
-	<anchor name="aboveAR" x="84" y="994"/>
+	<anchor name="_aboveAR" x="0" y="743"/>
+	<anchor name="aboveAR" x="0" y="967"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -32,13 +30,22 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 782 189</string>
-							<string>vstem -33 243</string>
+							<string>hstem 765 182</string>
+							<string>vstem -91 192</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0002</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 908 38</string>
+							<string>vstem -91 192</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w0l-27824283670881c89915105887136833c176785l210811158877126936c110971l729715092717871c-33805</string>
+				<string>w0l-91767l-59767l0908l29081587344812c71765l1017676982234891c12947l-12945</string>
 			</dict>
 		</dict>
 	</lib>

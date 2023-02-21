@@ -2,36 +2,20 @@
 <glyph name="ar2B" format="2">
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="-62" y="-116" type="curve"/>
-			<point x="-43" y="-116"/>
-			<point x="-18" y="-81"/>
-			<point x="-18" y="-61" type="curve"/>
-			<point x="-18" y="-37"/>
-			<point x="-52" y="-11"/>
-			<point x="-75" y="-11" type="curve"/>
-			<point x="-94" y="-11"/>
-			<point x="-121" y="-44"/>
-			<point x="-121" y="-68" type="curve"/>
-			<point x="-121" y="-90"/>
-			<point x="-83" y="-116"/>
+			<point name="hintSet0000" x="-64" y="-140" type="line"/>
+			<point x="-10" y="-78" type="line"/>
+			<point x="-72" y="-20" type="line"/>
+			<point x="-126" y="-83" type="line"/>
 		</contour>
 		<contour>
-			<point x="74" y="-116" type="curve"/>
-			<point x="93" y="-116"/>
-			<point x="118" y="-81"/>
-			<point x="118" y="-61" type="curve"/>
-			<point x="118" y="-37"/>
-			<point x="84" y="-11"/>
-			<point x="61" y="-11" type="curve"/>
-			<point x="42" y="-11"/>
-			<point x="15" y="-44"/>
-			<point x="15" y="-68" type="curve"/>
-			<point x="15" y="-90"/>
-			<point x="53" y="-116"/>
+			<point x="72" y="-140" type="line"/>
+			<point x="126" y="-78" type="line"/>
+			<point x="64" y="-20" type="line"/>
+			<point x="10" y="-83" type="line"/>
 		</contour>
 	</outline>
-	<anchor name="_belowAR" x="0" y="-54"/>
-	<anchor name="belowAR" x="7" y="-183"/>
+	<anchor name="_belowAR" x="0" y="-22"/>
+	<anchor name="belowAR" x="4" y="-123"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -43,14 +27,13 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -116 105</string>
-							<string>vstem -121 103</string>
-							<string>vstem 15 103</string>
+							<string>hstem -140 120</string>
+							<string>vstem -126 252</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>f149c1b65169a46333cd5fc17c20000a84a0e59fb2e095d2cb41c7bd7de1a38797080c507523e6b43bdbe04608d85383adfa18c5d85cc57ee954fb33a13cb6a5</string>
+				<string>w0l-64-140l-10-78l-72-20l-126-83l72-140l126-78l64-20l10-83</string>
 			</dict>
 		</dict>
 	</lib>

@@ -17,10 +17,10 @@
 			<point x="154" y="186"/>
 		</contour>
 		<contour>
-			<point x="74" y="-268" type="line"/>
-			<point x="252" y="-248"/>
-			<point x="376" y="-163"/>
-			<point x="421" y="0" type="curve"/>
+			<point x="74" y="-328" type="line"/>
+			<point x="261" y="-306"/>
+			<point x="389" y="-214"/>
+			<point x="428" y="0" type="curve"/>
 			<point x="492" y="0" type="line"/>
 			<point x="542" y="0"/>
 			<point x="582" y="37"/>
@@ -40,15 +40,16 @@
 			<point name="hintSet0013" x="52" y="66"/>
 			<point x="116" y="0"/>
 			<point x="214" y="0" type="curve"/>
-			<point x="311" y="0" type="line"/>
-			<point x="303" y="-12"/>
-			<point x="294" y="-23"/>
-			<point x="282" y="-33" type="curve"/>
-			<point x="98" y="-33" type="line"/>
-			<point x="98" y="-105" type="line"/>
-			<point x="75" y="-109"/>
-			<point x="51" y="-113"/>
-			<point x="24" y="-116" type="curve"/>
+			<point x="326" y="0" type="line"/>
+			<point x="323" y="-12"/>
+			<point x="319" y="-23"/>
+			<point x="314" y="-34" type="curve"/>
+			<point x="96" y="-34" type="line"/>
+			<point x="96" y="-110" type="line"/>
+			<point x="253" y="-109" type="line"/>
+			<point x="204" y="-143"/>
+			<point x="131" y="-163"/>
+			<point x="24" y="-176" type="curve"/>
 		</contour>
 	</outline>
 	<lib>
@@ -62,6 +63,7 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
+							<string>hstem -109.5 75.5</string>
 							<string>hstem 0 168</string>
 							<string>hstem 258 156</string>
 							<string>vstem 52 102</string>
@@ -72,6 +74,7 @@
 						<string>hintSet0009</string>
 						<key>stems</key>
 						<array>
+							<string>hstem -109.5 75.5</string>
 							<string>hstem 0 176</string>
 							<string>hstem 258 156</string>
 							<string>vstem 52 102</string>
@@ -82,6 +85,7 @@
 						<string>hintSet0013</string>
 						<key>stems</key>
 						<array>
+							<string>hstem -109.5 75.5</string>
 							<string>hstem 0 168</string>
 							<string>hstem 258 156</string>
 							<string>vstem 52 102</string>
@@ -89,7 +93,7 @@
 					</dict>
 				</array>
 				<key>id</key>
-				<string>fa6443ad43d63e73dd932c3b3a3f0efd871490c8b5797e613cc4e9fe4659138546166b7304261e0d821cf491a7f2554be96f5c431162d3e78f23eda9598e9c61</string>
+				<string>86b9353b8dc1b455d3bc6ed78defb164deaf2730db1e0efd740451821477079fd9a5167a68383cbde45f4a1fb1f170f9ccdf8a73545294ac3010e3a313566fdc</string>
 			</dict>
 		</dict>
 	</lib>

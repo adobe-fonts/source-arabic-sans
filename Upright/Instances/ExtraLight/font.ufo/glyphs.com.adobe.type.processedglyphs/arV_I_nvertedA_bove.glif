@@ -1,26 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arVInvertedAbove" format="2">
+	<unicode hex="065B"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="-5" y="782" type="line"/>
-			<point x="38" y="837"/>
-			<point x="66" y="883"/>
-			<point x="85" y="917" type="curve"/>
-			<point x="101" y="889"/>
-			<point x="131" y="834"/>
-			<point x="171" y="785" type="curve"/>
-			<point x="200" y="807" type="line"/>
-			<point x="149" y="874"/>
-			<point x="118" y="932"/>
-			<point x="103" y="967" type="curve"/>
-			<point x="71" y="967" type="line"/>
-			<point x="48" y="922"/>
-			<point x="18" y="868"/>
-			<point x="-32" y="801" type="curve"/>
+			<point name="hintSet0000" x="-86" y="768" type="line"/>
+			<point x="-62" y="768" type="line"/>
+			<point name="hintSet0002" x="0" y="908" type="line"/>
+			<point x="2" y="908" type="line"/>
+			<point x="16" y="874"/>
+			<point x="46" y="812"/>
+			<point x="74" y="766" type="curve"/>
+			<point x="96" y="768" type="line"/>
+			<point x="64" y="822"/>
+			<point x="30" y="888"/>
+			<point x="8" y="942" type="curve"/>
+			<point x="-8" y="940" type="line"/>
 		</contour>
 	</outline>
-	<anchor name="_aboveAR" x="85" y="770"/>
-	<anchor name="aboveAR" x="80" y="990"/>
+	<anchor name="_aboveAR" x="0" y="740"/>
+	<anchor name="aboveAR" x="0" y="960"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -32,13 +30,22 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 782 185</string>
-							<string>vstem -32 232</string>
+							<string>hstem 766 176</string>
+							<string>vstem -86 182</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0002</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 908 33</string>
+							<string>vstem -86 182</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w0l-57823883766883c85917101889131834c171785l200807149874118932c103967l719674892218868c-32801</string>
+				<string>w0l-86768l-62768l0908l29081687446812c74766l967686482230888c8942l-8940</string>
 			</dict>
 		</dict>
 	</lib>

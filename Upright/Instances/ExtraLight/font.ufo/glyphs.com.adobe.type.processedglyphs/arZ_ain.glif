@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arZain" format="2">
+	<unicode hex="0632"/>
 	<advance width="250"/>
 	<outline>
 		<contour>
@@ -10,7 +11,7 @@
 			<point x="182" y="200"/>
 			<point x="170" y="264"/>
 			<point x="142" y="354" type="curve"/>
-			<point x="116" y="352" type="line"/>
+			<point x="116" y="348" type="line"/>
 			<point x="146" y="268"/>
 			<point x="156" y="198"/>
 			<point x="156" y="112" type="curve"/>
@@ -19,18 +20,10 @@
 			<point x="-88" y="-158" type="curve"/>
 		</contour>
 		<contour>
-			<point name="hintSet0006" x="100" y="478" type="curve"/>
-			<point x="115" y="478"/>
-			<point x="132" y="499"/>
-			<point x="132" y="514" type="curve"/>
-			<point x="132" y="532"/>
-			<point x="113" y="548"/>
-			<point x="96" y="548" type="curve"/>
-			<point x="81" y="548"/>
-			<point x="64" y="528"/>
-			<point x="64" y="512" type="curve"/>
-			<point x="64" y="493"/>
-			<point x="86" y="478"/>
+			<point x="102" y="478" type="line"/>
+			<point x="140" y="520" type="line"/>
+			<point x="98" y="560" type="line"/>
+			<point x="60" y="518" type="line"/>
 		</contour>
 	</outline>
 	<lib>
@@ -44,23 +37,13 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -188 736</string>
-							<string>vstem 156 26</string>
-						</array>
-					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintSet0006</string>
-						<key>stems</key>
-						<array>
-							<string>hstem -188 736</string>
-							<string>vstem 64 68</string>
+							<string>hstem -188 748</string>
 							<string>vstem 156 26</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>86d1e6e286b5db1c89181d3fcd3349dda3f8809bc0c5ed483ef9679d247217959b6762131c702c6cb66e9902c56bf74d8266e07f0d531c5feb4fb6f07b9c9269</string>
+				<string>w250l-82-18896-162182-18c182122182200170264c142354l116348146268156198c156112156-482-136c-88-158l102478l140520l98560l60518</string>
 			</dict>
 		</dict>
 	</lib>

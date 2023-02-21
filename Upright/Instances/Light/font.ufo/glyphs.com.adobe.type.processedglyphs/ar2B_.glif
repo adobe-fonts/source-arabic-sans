@@ -2,36 +2,20 @@
 <glyph name="ar2B" format="2">
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="-54" y="-93" type="curve"/>
-			<point x="-42" y="-93"/>
-			<point x="-21" y="-64"/>
-			<point x="-21" y="-50" type="curve"/>
-			<point x="-21" y="-33"/>
-			<point x="-48" y="-12"/>
-			<point x="-64" y="-12" type="curve"/>
-			<point x="-77" y="-12"/>
-			<point x="-98" y="-40"/>
-			<point x="-98" y="-56" type="curve"/>
-			<point x="-98" y="-71"/>
-			<point x="-68" y="-93"/>
+			<point name="hintSet0000" x="-52" y="-114" type="line"/>
+			<point x="-13" y="-69" type="line"/>
+			<point x="-58" y="-27" type="line"/>
+			<point x="-97" y="-72" type="line"/>
 		</contour>
 		<contour>
-			<point x="62" y="-93" type="curve"/>
-			<point x="73" y="-93"/>
-			<point x="95" y="-64"/>
-			<point x="95" y="-50" type="curve"/>
-			<point x="95" y="-33"/>
-			<point x="68" y="-12"/>
-			<point x="52" y="-12" type="curve"/>
-			<point x="39" y="-12"/>
-			<point x="17" y="-40"/>
-			<point x="17" y="-56" type="curve"/>
-			<point x="17" y="-71"/>
-			<point x="48" y="-93"/>
+			<point x="58" y="-114" type="line"/>
+			<point x="97" y="-69" type="line"/>
+			<point x="52" y="-27" type="line"/>
+			<point x="13" y="-72" type="line"/>
 		</contour>
 	</outline>
-	<anchor name="_belowAR" x="0" y="-51"/>
-	<anchor name="belowAR" x="6" y="-184"/>
+	<anchor name="_belowAR" x="0" y="-6"/>
+	<anchor name="belowAR" x="1" y="-99"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -43,14 +27,13 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -93 81</string>
-							<string>vstem -98 77</string>
-							<string>vstem 17 78</string>
+							<string>hstem -114 87</string>
+							<string>vstem -97 194</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>3ec5d163b6cb6e662c7c868128f7c8450073430249cc4c55d43a526866977afde886c63a76b13ad53c390aa451da15a644d7f7351a658cf33e804d968971e98e</string>
+				<string>w0l-52-114l-13-69l-58-27l-97-72l58-114l97-69l52-27l13-72</string>
 			</dict>
 		</dict>
 	</lib>

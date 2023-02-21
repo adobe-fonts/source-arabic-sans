@@ -1,9 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arVe" format="2">
+	<unicode hex="06CB"/>
 	<advance width="492"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="74" y="-228" type="line"/>
+			<point name="hintSet0000" x="154" y="244" type="curve"/>
+			<point x="154" y="272"/>
+			<point x="187" y="298"/>
+			<point x="222" y="298" type="curve"/>
+			<point x="267" y="298"/>
+			<point x="315" y="264"/>
+			<point x="332" y="203" type="curve"/>
+			<point x="306" y="200"/>
+			<point x="277" y="198"/>
+			<point x="252" y="198" type="curve"/>
+			<point x="198" y="198"/>
+			<point x="154" y="214"/>
+		</contour>
+		<contour>
+			<point x="74" y="-228" type="line"/>
 			<point x="300" y="-202"/>
 			<point x="440" y="-72"/>
 			<point x="440" y="190" type="curve"/>
@@ -24,60 +39,22 @@
 			<point x="24" y="-76" type="curve"/>
 		</contour>
 		<contour>
-			<point x="154" y="244" type="curve"/>
-			<point x="154" y="272"/>
-			<point x="187" y="298"/>
-			<point x="222" y="298" type="curve"/>
-			<point x="267" y="298"/>
-			<point x="315" y="264"/>
-			<point x="332" y="203" type="curve"/>
-			<point x="306" y="200"/>
-			<point x="277" y="198"/>
-			<point x="252" y="198" type="curve"/>
-			<point x="198" y="198"/>
-			<point x="154" y="214"/>
+			<point x="138" y="510" type="line"/>
+			<point x="215" y="603" type="line"/>
+			<point x="122" y="686" type="line"/>
+			<point x="45" y="592" type="line"/>
 		</contour>
 		<contour>
-			<point name="hintSet0012" x="150" y="551" type="curve"/>
-			<point x="186" y="551"/>
-			<point x="219" y="599"/>
-			<point x="219" y="631" type="curve"/>
-			<point x="219" y="670"/>
-			<point x="170" y="705"/>
-			<point x="132" y="705" type="curve"/>
-			<point x="98" y="705"/>
-			<point x="63" y="662"/>
-			<point x="63" y="621" type="curve"/>
-			<point x="63" y="586"/>
-			<point x="115" y="551"/>
+			<point x="338" y="510" type="line"/>
+			<point x="415" y="603" type="line"/>
+			<point x="322" y="686" type="line"/>
+			<point x="245" y="592" type="line"/>
 		</contour>
 		<contour>
-			<point name="hintSet0017" x="330" y="551" type="curve"/>
-			<point x="366" y="551"/>
-			<point x="399" y="599"/>
-			<point x="399" y="631" type="curve"/>
-			<point x="399" y="670"/>
-			<point x="350" y="705"/>
-			<point x="312" y="705" type="curve"/>
-			<point x="278" y="705"/>
-			<point x="243" y="662"/>
-			<point x="243" y="621" type="curve"/>
-			<point x="243" y="586"/>
-			<point x="295" y="551"/>
-		</contour>
-		<contour>
-			<point name="hintSet0022" x="240" y="711" type="curve"/>
-			<point x="276" y="711"/>
-			<point x="309" y="759"/>
-			<point x="309" y="791" type="curve"/>
-			<point x="309" y="830"/>
-			<point x="260" y="865"/>
-			<point x="222" y="865" type="curve"/>
-			<point x="188" y="865"/>
-			<point x="153" y="822"/>
-			<point x="153" y="781" type="curve"/>
-			<point x="153" y="746"/>
-			<point x="205" y="711"/>
+			<point x="238" y="650" type="line"/>
+			<point x="315" y="743" type="line"/>
+			<point x="222" y="826" type="line"/>
+			<point x="145" y="732" type="line"/>
 		</contour>
 	</outline>
 	<lib>
@@ -94,44 +71,11 @@
 							<string>hstem 44 154</string>
 							<string>hstem 298 156</string>
 							<string>vstem 52 102</string>
-							<string>vstem 243 156</string>
-						</array>
-					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintSet0012</string>
-						<key>stems</key>
-						<array>
-							<string>hstem 44 154</string>
-							<string>hstem 298 156</string>
-							<string>vstem 63 156</string>
-							<string>vstem 243 156</string>
-						</array>
-					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintSet0017</string>
-						<key>stems</key>
-						<array>
-							<string>hstem 44 154</string>
-							<string>hstem 298 156</string>
-							<string>vstem 52 102</string>
-							<string>vstem 243 156</string>
-						</array>
-					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintSet0022</string>
-						<key>stems</key>
-						<array>
-							<string>hstem 44 154</string>
-							<string>hstem 298 156</string>
-							<string>vstem 153 156</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>679914737c602e8b28a1b58ca0a1956575737d3c625f0589a40a85298085753345cdd4954f2bb6d95d41509177294aef760a28829e150f2cbc32e7992ce9edaf</string>
+				<string>83181e6d71b9621838876da08d2d766ccd20b53b518575245a3ac638f08aa507cd898b6449ea621f00d3f4f44389193a6a14f25217dca1d2d90d9dc5cefb6bf9</string>
 			</dict>
 		</dict>
 	</lib>

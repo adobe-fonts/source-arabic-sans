@@ -3,7 +3,39 @@
 	<advance width="453"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="224" y="113" type="curve"/>
+			<point name="hintSet0000" x="57" y="-268" type="line"/>
+			<point x="233" y="-246"/>
+			<point x="348" y="-155"/>
+			<point x="385" y="0" type="curve"/>
+			<point x="453" y="0" type="line"/>
+			<point x="488" y="0"/>
+			<point x="513" y="26"/>
+			<point x="513" y="59" type="curve"/>
+			<point name="hintSet0004" x="513" y="92"/>
+			<point x="488" y="118"/>
+			<point x="453" y="118" type="curve"/>
+			<point x="439" y="118"/>
+			<point x="420" y="118"/>
+			<point x="398" y="117" type="curve"/>
+			<point x="398" y="117"/>
+			<point x="398" y="118"/>
+			<point x="398" y="119" type="curve"/>
+			<point x="398" y="263"/>
+			<point x="320" y="366"/>
+			<point x="224" y="366" type="curve"/>
+			<point x="136" y="366"/>
+			<point x="52" y="264"/>
+			<point x="52" y="147" type="curve"/>
+			<point name="hintSet0009" x="52" y="52"/>
+			<point x="114" y="0"/>
+			<point x="207" y="0" type="curve"/>
+			<point x="312" y="0" type="line"/>
+			<point x="281" y="-88"/>
+			<point x="197" y="-144"/>
+			<point x="25" y="-165" type="curve"/>
+		</contour>
+		<contour>
+			<point x="224" y="113" type="curve"/>
 			<point x="165" y="113"/>
 			<point x="124" y="132"/>
 			<point x="124" y="174" type="curve"/>
@@ -17,51 +49,18 @@
 			<point x="247" y="113"/>
 		</contour>
 		<contour>
-			<point x="57" y="-264" type="line"/>
-			<point x="232" y="-242"/>
-			<point x="346" y="-150"/>
-			<point x="384" y="0" type="curve"/>
-			<point x="453" y="0" type="line"/>
-			<point x="488" y="0"/>
-			<point x="513" y="26"/>
-			<point x="513" y="59" type="curve"/>
-			<point name="hintSet0009" x="513" y="92"/>
-			<point x="488" y="118"/>
-			<point x="453" y="118" type="curve"/>
-			<point x="439" y="118"/>
-			<point x="420" y="118"/>
-			<point x="398" y="117" type="curve"/>
-			<point x="398" y="119" type="line"/>
-			<point x="398" y="263"/>
-			<point x="320" y="366"/>
-			<point x="224" y="366" type="curve"/>
-			<point x="136" y="366"/>
-			<point x="52" y="264"/>
-			<point x="52" y="147" type="curve"/>
-			<point name="hintSet0014" x="52" y="52"/>
-			<point x="114" y="0"/>
-			<point x="207" y="0" type="curve"/>
-			<point x="311" y="0" type="line"/>
-			<point x="279" y="-84"/>
-			<point x="194" y="-140"/>
-			<point x="25" y="-161" type="curve"/>
-		</contour>
-		<contour>
-			<point x="187" y="473" type="line"/>
-			<point x="231" y="524"/>
-			<point x="260" y="564"/>
-			<point x="280" y="595" type="curve"/>
-			<point x="296" y="568"/>
-			<point x="330" y="519"/>
-			<point x="370" y="477" type="curve"/>
-			<point x="429" y="521" type="line"/>
-			<point x="375" y="585"/>
-			<point x="335" y="644"/>
-			<point x="319" y="681" type="curve"/>
-			<point x="248" y="681" type="line"/>
-			<point x="228" y="641"/>
-			<point x="185" y="578"/>
-			<point x="134" y="515" type="curve"/>
+			<point x="93" y="454" type="line"/>
+			<point x="165" y="454" type="line"/>
+			<point x="209" y="600" type="line"/>
+			<point x="211" y="600" type="line"/>
+			<point x="222" y="561"/>
+			<point x="242" y="504"/>
+			<point x="265" y="451" type="curve"/>
+			<point x="335" y="455" type="line"/>
+			<point x="303" y="514"/>
+			<point x="266" y="598"/>
+			<point x="241" y="665" type="curve"/>
+			<point x="177" y="661" type="line"/>
 		</contour>
 	</outline>
 	<lib>
@@ -83,7 +82,7 @@
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0009</string>
+						<string>hintSet0004</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 0 118</string>
@@ -94,18 +93,19 @@
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0014</string>
+						<string>hintSet0009</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 0 113</string>
 							<string>hstem 260 106</string>
+							<string>hstem 600 63</string>
 							<string>vstem 52 72</string>
 							<string>vstem 326 72</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>a6e21526e6eb087bf7c6ed5d6c49922f691ad7340ae0969a8eb36533ff29d77d962a7c2c6ee84c654da5f1dccbd6c8273ef45925f685da788b90f0fa4fecf7b8</string>
+				<string>45f0c47da71ab0afec24d4babd42a53786177ad72224bbca398c70d0d44e6ab5443ca9d51757a6fbdfc124e654548c6a351dbb9038a10c6f62ec117ffcab592b</string>
 			</dict>
 		</dict>
 	</lib>

@@ -1,9 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arFeh.i" format="2">
-	<advance width="425"/>
+	<advance width="411"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="0" y="0" type="curve"/>
+			<point name="hintSet0000" x="97" y="295" type="curve"/>
+			<point x="97" y="366"/>
+			<point x="151" y="426"/>
+			<point x="208" y="426" type="curve"/>
+			<point x="269" y="426"/>
+			<point x="319" y="345"/>
+			<point x="321" y="216" type="curve"/>
+			<point x="295" y="209"/>
+			<point x="264" y="203"/>
+			<point x="215" y="203" type="curve"/>
+			<point x="143" y="203"/>
+			<point x="97" y="223"/>
+		</contour>
+		<contour>
+			<point x="0" y="0" type="curve"/>
 			<point x="141" y="0"/>
 			<point x="227" y="16"/>
 			<point x="274" y="34" type="curve"/>
@@ -35,32 +49,10 @@
 			<point x="-14" y="0"/>
 		</contour>
 		<contour>
-			<point x="97" y="295" type="curve"/>
-			<point x="97" y="366"/>
-			<point x="151" y="426"/>
-			<point x="208" y="426" type="curve"/>
-			<point x="269" y="426"/>
-			<point x="319" y="345"/>
-			<point x="321" y="216" type="curve"/>
-			<point x="295" y="209"/>
-			<point x="264" y="203"/>
-			<point x="215" y="203" type="curve"/>
-			<point x="143" y="203"/>
-			<point x="97" y="223"/>
-		</contour>
-		<contour>
-			<point x="194" y="588" type="curve"/>
-			<point x="211" y="588"/>
-			<point x="231" y="613"/>
-			<point x="231" y="630" type="curve"/>
-			<point x="231" y="650"/>
-			<point x="208" y="669"/>
-			<point x="188" y="669" type="curve"/>
-			<point x="171" y="669"/>
-			<point x="151" y="646"/>
-			<point x="151" y="627" type="curve"/>
-			<point x="151" y="606"/>
-			<point x="177" y="588"/>
+			<point x="196" y="585" type="line"/>
+			<point x="240" y="634" type="line"/>
+			<point x="190" y="681" type="line"/>
+			<point x="146" y="631" type="line"/>
 		</contour>
 	</outline>
 	<lib>
@@ -77,15 +69,13 @@
 							<string>hstem 0 45</string>
 							<string>hstem 164 39</string>
 							<string>hstem 426 43</string>
-							<string>hstem 588 81</string>
 							<string>vstem 64 33</string>
-							<string>vstem 151 80</string>
 							<string>vstem 321 33</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>985e3781ecd2ebc4abbc9f7c7fe05b8ec77107d7d0860e6306d54529f4b59cd65e696d20ef17b5c2181589e9813da778c33ebd5fa241de129954dca149cb838f</string>
+				<string>4a106f7a93d4c7bf5463ebd0bdc290b285f700660f46f5b8bd6f6e23d1a0d19d4ab58898076d8275ba4cc2d6ce35f63abc4b1c275882a32a0f480c0fc3f8eb30</string>
 			</dict>
 		</dict>
 	</lib>

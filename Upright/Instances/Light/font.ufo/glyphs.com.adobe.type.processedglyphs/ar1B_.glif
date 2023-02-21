@@ -2,22 +2,14 @@
 <glyph name="ar1B" format="2">
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="1" y="-92" type="curve"/>
-			<point x="18" y="-92"/>
-			<point x="38" y="-67"/>
-			<point x="38" y="-50" type="curve"/>
-			<point x="38" y="-30"/>
-			<point x="15" y="-11"/>
-			<point x="-5" y="-11" type="curve"/>
-			<point x="-22" y="-11"/>
-			<point x="-42" y="-34"/>
-			<point x="-42" y="-53" type="curve"/>
-			<point x="-42" y="-74"/>
-			<point x="-16" y="-92"/>
+			<point name="hintSet0000" x="3" y="-123" type="line"/>
+			<point x="47" y="-74" type="line"/>
+			<point x="-3" y="-27" type="line"/>
+			<point x="-47" y="-77" type="line"/>
 		</contour>
 	</outline>
-	<anchor name="_belowAR" x="0" y="-54"/>
-	<anchor name="belowAR" x="0" y="-144"/>
+	<anchor name="_belowAR" x="0" y="-10"/>
+	<anchor name="belowAR" x="0" y="-100"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -29,13 +21,13 @@
 						<string>hintSet0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -92 81</string>
-							<string>vstem -42 80</string>
+							<string>hstem -123 96</string>
+							<string>vstem -47 94</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w0c1-9218-9238-67c38-5038-3015-11c-5-11-22-11-42-34c-42-53-42-74-16-92</string>
+				<string>w0l3-123l47-74l-3-27l-47-77</string>
 			</dict>
 		</dict>
 	</lib>
