@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arLamAlef.f" format="2">
+	<advance width="585"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="585" y="0" type="curve"/>
+			<point x="619" y="0"/>
+			<point x="646" y="24"/>
+			<point x="646" y="59" type="curve"/>
+			<point x="646" y="92"/>
+			<point x="619" y="118"/>
+			<point x="585" y="118" type="curve"/>
+			<point x="539" y="118"/>
+			<point x="502" y="137"/>
+			<point x="502" y="206" type="curve"/>
+			<point x="502" y="714" type="line"/>
+			<point x="399" y="708" type="line"/>
+			<point x="406" y="260" type="line"/>
+			<point x="400" y="203"/>
+			<point x="375" y="164"/>
+			<point x="322" y="140" type="curve"/>
+			<point x="260" y="307"/>
+			<point x="194" y="476"/>
+			<point x="126" y="638" type="curve"/>
+			<point x="34" y="604" type="line"/>
+			<point name="hintSet0010" x="104" y="444"/>
+			<point x="174" y="279"/>
+			<point x="238" y="116" type="curve"/>
+			<point x="185" y="107"/>
+			<point x="120" y="103"/>
+			<point x="38" y="103" type="curve"/>
+			<point x="48" y="-12" type="line"/>
+			<point x="269" y="-12"/>
+			<point x="378" y="34"/>
+			<point x="425" y="101" type="curve"/>
+			<point name="hintSet0014" x="453" y="35"/>
+			<point x="511" y="0"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 118</string>
+							<string>vstem 402.5 99.5</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0010</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -12 115</string>
+							<string>vstem 402.5 99.5</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0014</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 118</string>
+							<string>vstem 402.5 99.5</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>5e529d40507907b2c5e278e3fdaaee6a7035aaf30a8352a1fbae1170797f39fd82c387e353721e364cd96aafc7309bc14ccb38138cbfcd9e13783a71af21688f</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

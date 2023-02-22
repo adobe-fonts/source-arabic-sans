@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arLamAlef.f" format="2">
+	<advance width="564"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="564" y="0" type="curve"/>
+			<point x="589" y="0"/>
+			<point x="608" y="17"/>
+			<point x="608" y="42" type="curve"/>
+			<point x="608" y="66"/>
+			<point x="589" y="84"/>
+			<point x="564" y="84" type="curve"/>
+			<point x="516" y="84"/>
+			<point x="475" y="102"/>
+			<point x="475" y="180" type="curve"/>
+			<point x="475" y="718" type="line"/>
+			<point x="402" y="713" type="line"/>
+			<point x="406" y="245" type="line"/>
+			<point x="401" y="178"/>
+			<point x="373" y="134"/>
+			<point x="313" y="107" type="curve"/>
+			<point x="246" y="282"/>
+			<point x="176" y="458"/>
+			<point x="102" y="626" type="curve"/>
+			<point x="36" y="602" type="line"/>
+			<point name="hintSet0010" x="111" y="434"/>
+			<point x="184" y="260"/>
+			<point x="252" y="88" type="curve"/>
+			<point x="198" y="76"/>
+			<point x="129" y="71"/>
+			<point x="41" y="71" type="curve"/>
+			<point x="48" y="-12" type="line"/>
+			<point x="278" y="-12"/>
+			<point x="377" y="39"/>
+			<point x="416" y="105" type="curve"/>
+			<point name="hintSet0014" x="438" y="34"/>
+			<point x="494" y="0"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 84</string>
+							<string>vstem 404 71</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0010</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -12 83</string>
+							<string>vstem 404 71</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0014</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 84</string>
+							<string>vstem 404 71</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>98bb679162e12682a5d876f3a7c8c86e920e09dedfc62e8d8ecb3023c21f45ab6e98bcedce84c7ecf146e93607e08a83a4fdcf534ff4be9231791b058467b45b</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

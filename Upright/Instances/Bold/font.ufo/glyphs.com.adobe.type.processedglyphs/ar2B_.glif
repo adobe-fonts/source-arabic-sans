@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="ar2B" format="2">
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="-83" y="-183" type="line"/>
+			<point x="-6" y="-91" type="line"/>
+			<point x="-99" y="-7" type="line"/>
+			<point x="-176" y="-101" type="line"/>
+		</contour>
+		<contour>
+			<point x="99" y="-183" type="line"/>
+			<point x="176" y="-91" type="line"/>
+			<point x="83" y="-7" type="line"/>
+			<point x="6" y="-101" type="line"/>
+		</contour>
+	</outline>
+	<anchor name="_belowAR" x="0" y="-49"/>
+	<anchor name="belowAR" x="8" y="-164"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -183 176</string>
+							<string>vstem -176 352</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>w0l-83-183l-6-91l-99-7l-176-101l99-183l176-91l83-7l6-101</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

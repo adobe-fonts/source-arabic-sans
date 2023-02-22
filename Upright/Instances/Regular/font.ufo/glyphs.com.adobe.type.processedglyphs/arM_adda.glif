@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arMadda" format="2">
+	<unicode hex="0653"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="-91" y="796" type="line"/>
+			<point x="-87" y="822"/>
+			<point x="-73" y="831"/>
+			<point x="-47" y="831" type="curve"/>
+			<point name="hintSet0002" x="-16" y="831"/>
+			<point x="23" y="816"/>
+			<point x="59" y="816" type="curve"/>
+			<point x="105" y="816"/>
+			<point x="124" y="838"/>
+			<point x="127" y="885" type="curve"/>
+			<point x="91" y="890" type="line"/>
+			<point x="89" y="874"/>
+			<point x="80" y="867"/>
+			<point x="63" y="867" type="curve"/>
+			<point name="hintSet0006" x="34" y="867"/>
+			<point x="-16" y="884"/>
+			<point x="-57" y="884" type="curve"/>
+			<point x="-101" y="884"/>
+			<point x="-129" y="859"/>
+			<point x="-133" y="804" type="curve"/>
+		</contour>
+	</outline>
+	<anchor name="_aboveAR" x="0" y="770"/>
+	<anchor name="aboveAR" x="0" y="928"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 831 53</string>
+							<string>vstem -133 42</string>
+							<string>vstem 91 36</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0002</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 816 51</string>
+							<string>vstem -133 42</string>
+							<string>vstem 91 36</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0006</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 831 53</string>
+							<string>vstem -133 42</string>
+							<string>vstem 91 36</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>w0l-91796-87822-73831c-47831-1683123816c59816105816124838c127885l918908987480867c6386734867-16884c-57884-101884-129859c-133804</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arKashida" format="2">
+	<unicode hex="0640"/>
+	<advance width="289"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="0" y="0" type="line"/>
+			<point x="289" y="0" type="line"/>
+			<point x="332" y="0"/>
+			<point x="366" y="31"/>
+			<point x="366" y="75" type="curve"/>
+			<point x="366" y="118"/>
+			<point x="332" y="150"/>
+			<point x="289" y="150" type="curve"/>
+			<point x="-17" y="150" type="line"/>
+		</contour>
+	</outline>
+	<anchor name="aboveAR" x="25" y="529"/>
+	<anchor name="belowAR" x="25" y="-180"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 150</string>
+							<string>vstem -17 383</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>w289l00l2890332036631c36675366118332150c289150l-17150</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

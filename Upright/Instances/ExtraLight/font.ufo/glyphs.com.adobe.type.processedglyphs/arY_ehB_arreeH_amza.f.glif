@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arYehBarreeHamza.f" format="2">
+	<advance width="252"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="308" y="-222" type="curve"/>
+			<point x="766" y="-222" type="line"/>
+			<point x="768" y="-192" type="line"/>
+			<point x="314" y="-192" type="line"/>
+			<point x="150" y="-192"/>
+			<point x="60" y="-194"/>
+			<point x="60" y="-118" type="curve"/>
+			<point x="60" y="-50"/>
+			<point x="166" y="0"/>
+			<point x="252" y="0" type="curve"/>
+			<point x="262" y="0"/>
+			<point x="268" y="6"/>
+			<point x="268" y="16" type="curve"/>
+			<point x="268" y="24"/>
+			<point x="262" y="30"/>
+			<point x="252" y="30" type="curve"/>
+			<point x="152" y="30"/>
+			<point x="34" y="-30"/>
+			<point x="34" y="-122" type="curve"/>
+			<point x="34" y="-208"/>
+			<point x="106" y="-222"/>
+		</contour>
+		<contour>
+			<point x="24" y="160" type="line"/>
+			<point x="68" y="176"/>
+			<point x="152" y="190"/>
+			<point x="216" y="190" type="curve"/>
+			<point x="218" y="216" type="line"/>
+			<point name="hintSet0013" x="180" y="216"/>
+			<point x="158" y="210"/>
+			<point x="138" y="210" type="curve"/>
+			<point x="90" y="210"/>
+			<point x="62" y="237"/>
+			<point x="62" y="270" type="curve"/>
+			<point x="62" y="304"/>
+			<point x="94" y="326"/>
+			<point x="130" y="326" type="curve"/>
+			<point x="150" y="326"/>
+			<point x="172" y="320"/>
+			<point x="186" y="310" type="curve"/>
+			<point x="198" y="329" type="line"/>
+			<point x="176" y="346"/>
+			<point x="156" y="352"/>
+			<point x="130" y="352" type="curve"/>
+			<point x="82" y="352"/>
+			<point x="40" y="318"/>
+			<point x="40" y="268" type="curve"/>
+			<point x="40" y="243"/>
+			<point x="55" y="217"/>
+			<point x="85" y="202" type="curve"/>
+			<point x="56" y="198"/>
+			<point x="42" y="192"/>
+			<point x="26" y="186" type="curve"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -222 30</string>
+							<string>hstem 0 30</string>
+							<string>hstem 190 20</string>
+							<string>hstem 326 26</string>
+							<string>vstem 34 26</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0013</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -222 30</string>
+							<string>hstem 0 30</string>
+							<string>hstem 190 20</string>
+							<string>hstem 326 26</string>
+							<string>vstem 40 22</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>d57dda32c1c6c9cec4a253b024eac1dbf83731a397b5286694ab590e273d912874e361f8827260610b50fe72b622d517a8523913b166632811da58716759f243</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

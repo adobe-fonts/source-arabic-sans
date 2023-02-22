@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arNoonGhunna" format="2">
+	<unicode hex="06BA"/>
+	<advance width="601"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="289" y="-157" type="curve"/>
+			<point x="415" y="-157"/>
+			<point x="483" y="-102"/>
+			<point x="517" y="-51" type="curve"/>
+			<point x="539" y="-17"/>
+			<point x="549" y="17"/>
+			<point x="549" y="62" type="curve"/>
+			<point x="549" y="170"/>
+			<point x="526" y="259"/>
+			<point x="505" y="335" type="curve"/>
+			<point x="432" y="320" type="line"/>
+			<point x="467" y="220"/>
+			<point x="485" y="140"/>
+			<point x="485" y="53" type="curve"/>
+			<point x="485" y="-20"/>
+			<point x="405" y="-73"/>
+			<point x="301" y="-73" type="curve"/>
+			<point x="181" y="-73"/>
+			<point x="115" y="-25"/>
+			<point x="115" y="77" type="curve"/>
+			<point x="115" y="132"/>
+			<point x="124" y="179"/>
+			<point x="139" y="219" type="curve"/>
+			<point x="88" y="233" type="line"/>
+			<point x="68" y="185"/>
+			<point x="53" y="125"/>
+			<point x="53" y="65" type="curve"/>
+			<point x="53" y="-80"/>
+			<point x="148" y="-157"/>
+		</contour>
+	</outline>
+	<anchor name="aboveAR" x="281" y="534"/>
+	<anchor name="belowAR" x="313" y="-284"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -157 84</string>
+							<string>vstem 53 62</string>
+							<string>vstem 485 64</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>619995aa2503a465ce492ac3d17a8f981d59d17ce1161ba532d19951f23302d59c2c50b3f49a03a1e6612e1463c455e79b3969dc466154eff7ebee9464253fb7</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

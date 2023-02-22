@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arFathatan" format="2">
+	<unicode hex="064B"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="-132" y="742" type="line"/>
+			<point x="-82" y="746"/>
+			<point x="82" y="782"/>
+			<point x="144" y="806" type="curve"/>
+			<point x="124" y="890" type="line"/>
+			<point x="60" y="868"/>
+			<point x="-100" y="832"/>
+			<point x="-152" y="826" type="curve"/>
+		</contour>
+		<contour>
+			<point x="-124" y="882" type="line"/>
+			<point x="-74" y="886"/>
+			<point x="90" y="922"/>
+			<point x="152" y="946" type="curve"/>
+			<point x="132" y="1030" type="line"/>
+			<point x="68" y="1008"/>
+			<point x="-92" y="972"/>
+			<point x="-144" y="966" type="curve"/>
+		</contour>
+	</outline>
+	<anchor name="_aboveAR" x="0" y="720"/>
+	<anchor name="aboveAR" x="0" y="1020"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 742 288</string>
+							<string>vstem -152 304</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>w0l-132742-8274682782c144806l12489060868-100832c-152826l-124882-7488690922c152946l1321030681008-92972c-144966</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

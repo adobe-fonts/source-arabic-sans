@@ -1,71 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arKaf" format="2">
-	<advance width="789"/>
+	<unicode hex="0643"/>
+	<advance width="718"/>
 	<outline>
 		<contour>
-			<point x="54" y="203" type="curve" smooth="yes"/>
-			<point x="54" y="134"/>
-			<point x="85" y="0"/>
-			<point x="335" y="0" type="curve" smooth="yes"/>
-			<point x="476" y="0"/>
-			<point x="594" y="17"/>
-			<point x="690" y="43" type="curve"/>
-			<point x="693" y="52"/>
-			<point x="694" y="119"/>
-			<point x="693" y="146" type="curve" smooth="yes"/>
-			<point x="671" y="721" type="line"/>
-			<point x="625" y="717" type="line"/>
-			<point x="646" y="174" type="line" smooth="yes"/>
-			<point x="648" y="120"/>
-			<point x="648" y="95"/>
-			<point x="646" y="81" type="curve"/>
-			<point x="547" y="61"/>
-			<point x="443" y="52"/>
-			<point x="338" y="52" type="curve" smooth="yes"/>
-			<point x="214" y="52"/>
-			<point x="93" y="91"/>
-			<point x="93" y="211" type="curve" smooth="yes"/>
-			<point x="93" y="232"/>
-			<point x="95" y="250"/>
-			<point x="98" y="274" type="curve"/>
-			<point x="65" y="281" type="line"/>
-			<point x="57" y="254"/>
-			<point x="54" y="224"/>
+			<point x="286" y="-12" type="curve" smooth="yes"/>
+			<point x="460" y="-12"/>
+			<point x="576" y="13"/>
+			<point x="612" y="36" type="curve" smooth="yes"/>
+			<point x="630" y="48"/>
+			<point x="636" y="59"/>
+			<point x="636" y="86" type="curve" smooth="yes"/>
+			<point x="636" y="724" type="line"/>
+			<point x="608" y="722" type="line"/>
+			<point x="610" y="76" type="line"/>
+			<point x="610" y="52"/>
+			<point x="492" y="18"/>
+			<point x="292" y="18" type="curve" smooth="yes"/>
+			<point x="177" y="18"/>
+			<point x="76" y="26"/>
+			<point x="48" y="30" type="curve"/>
+			<point x="50" y="-2" type="line"/>
+			<point x="82" y="-8"/>
+			<point x="174" y="-12"/>
 		</contour>
 		<contour>
-			<point x="296" y="273" type="line"/>
-			<point x="303" y="271"/>
-			<point x="316" y="270"/>
-			<point x="333" y="270" type="curve" smooth="yes"/>
-			<point x="400" y="270"/>
-			<point x="476" y="317"/>
-			<point x="476" y="377" type="curve" smooth="yes"/>
-			<point x="476" y="402"/>
-			<point x="466" y="422"/>
-			<point x="400" y="427" type="curve"/>
-			<point x="359" y="429"/>
-			<point x="344" y="434"/>
-			<point x="344" y="444" type="curve" smooth="yes"/>
-			<point x="344" y="471"/>
-			<point x="378" y="504"/>
-			<point x="448" y="520" type="curve"/>
-			<point x="448" y="567" type="line"/>
-			<point x="364" y="551"/>
-			<point x="311" y="483"/>
-			<point x="311" y="431" type="curve" smooth="yes"/>
-			<point x="311" y="403"/>
-			<point x="327" y="388"/>
-			<point x="380" y="385" type="curve" smooth="yes"/>
-			<point x="427" y="382"/>
-			<point x="443" y="376"/>
-			<point x="443" y="366" type="curve" smooth="yes"/>
-			<point x="443" y="349"/>
-			<point x="399" y="309"/>
-			<point x="284" y="308" type="curve"/>
+			<point x="298" y="268" type="curve" smooth="yes"/>
+			<point x="352" y="268"/>
+			<point x="400" y="284"/>
+			<point x="400" y="336" type="curve" smooth="yes"/>
+			<point x="400" y="384"/>
+			<point x="350" y="418"/>
+			<point x="264" y="478" type="curve"/>
+			<point x="304" y="497"/>
+			<point x="357" y="518"/>
+			<point x="402" y="534" type="curve"/>
+			<point x="404" y="562" type="line"/>
+			<point x="346" y="542"/>
+			<point x="294" y="520"/>
+			<point x="244" y="496" type="curve"/>
+			<point x="242" y="468" type="line"/>
+			<point x="330" y="404"/>
+			<point x="374" y="372"/>
+			<point x="374" y="334" type="curve" smooth="yes"/>
+			<point x="374" y="302"/>
+			<point x="332" y="294"/>
+			<point x="300" y="294" type="curve" smooth="yes"/>
+			<point x="270" y="294"/>
+			<point x="244" y="298"/>
+			<point x="234" y="300" type="curve"/>
+			<point x="238" y="274" type="line"/>
+			<point x="248" y="270"/>
+			<point x="270" y="268"/>
 		</contour>
 	</outline>
-	<anchor name="aboveAR" x="360" y="770"/>
-	<anchor name="belowAR" x="375" y="-220"/>
+	<anchor name="aboveAR" x="322" y="770"/>
+	<anchor name="belowAR" x="337" y="-220"/>
 	<lib>
 		<dict>
 			<key>com.typemytype.robofont.mark</key>
@@ -75,8 +65,6 @@
 				<integer>1</integer>
 				<integer>1</integer>
 			</array>
-			<key>public.markColor</key>
-			<string>0.8,0.4,1,1</string>
 		</dict>
 	</lib>
 </glyph>

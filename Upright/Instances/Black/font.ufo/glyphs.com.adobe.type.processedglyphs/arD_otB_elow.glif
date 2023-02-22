@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arDotBelow" format="2">
+	<unicode hex="065C"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="10" y="-220" type="line"/>
+			<point x="106" y="-104" type="line"/>
+			<point x="-10" y="0" type="line"/>
+			<point x="-106" y="-118" type="line"/>
+		</contour>
+	</outline>
+	<anchor name="_belowAR" x="0" y="0"/>
+	<anchor name="belowAR" x="5" y="-180"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -220 220</string>
+							<string>vstem -106 212</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>w0l10-220l106-104l-100l-106-118</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

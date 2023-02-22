@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arAlefMadda" format="2">
+	<unicode hex="0622"/>
+	<advance width="197"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="83" y="-2" type="line"/>
+			<point x="120" y="0" type="line"/>
+			<point x="120" y="722" type="line"/>
+			<point x="79" y="720" type="line"/>
+		</contour>
+		<contour>
+			<point x="-5" y="774" type="line"/>
+			<point x="-1" y="800"/>
+			<point x="13" y="810"/>
+			<point x="39" y="810" type="curve"/>
+			<point name="hintSet0006" x="69" y="810"/>
+			<point x="108" y="794"/>
+			<point x="144" y="794" type="curve"/>
+			<point x="182" y="794"/>
+			<point x="198" y="811"/>
+			<point x="200" y="846" type="curve"/>
+			<point x="177" y="849" type="line"/>
+			<point x="175" y="833"/>
+			<point x="165" y="827"/>
+			<point x="148" y="827" type="curve"/>
+			<point name="hintSet0010" x="119" y="827"/>
+			<point x="72" y="843"/>
+			<point x="32" y="843" type="curve"/>
+			<point x="-5" y="843"/>
+			<point x="-28" y="822"/>
+			<point x="-32" y="779" type="curve"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 810 33</string>
+							<string>vstem -32 27</string>
+							<string>vstem 81 39</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0006</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 794 33</string>
+							<string>vstem -32 27</string>
+							<string>vstem 81 39</string>
+							<string>vstem 177 23</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0010</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 810 33</string>
+							<string>vstem -32 27</string>
+							<string>vstem 81 39</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>2cf0f0bd032761e6650e013b7b3ed3c1494bbe522c205070d405128fa04c81f06deded4d51e2dc0587d8df7f60600f06da09f6760231a89b3ef26b074fd38a07</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

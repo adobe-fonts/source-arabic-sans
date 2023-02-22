@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arHeh" format="2">
+	<unicode hex="0647"/>
+	<advance width="418"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="202" y="-8" type="curve"/>
+			<point x="304" y="-8"/>
+			<point x="368" y="64"/>
+			<point x="368" y="164" type="curve"/>
+			<point x="368" y="271"/>
+			<point x="298" y="384"/>
+			<point x="204" y="384" type="curve"/>
+			<point x="124" y="384"/>
+			<point x="48" y="273"/>
+			<point x="48" y="160" type="curve"/>
+			<point x="48" y="76"/>
+			<point x="100" y="-8"/>
+		</contour>
+		<contour>
+			<point x="208" y="22" type="curve"/>
+			<point x="143" y="22"/>
+			<point x="74" y="67"/>
+			<point x="74" y="164" type="curve"/>
+			<point x="74" y="252"/>
+			<point x="128" y="354"/>
+			<point x="202" y="354" type="curve"/>
+			<point x="278" y="354"/>
+			<point x="342" y="262"/>
+			<point x="342" y="156" type="curve"/>
+			<point x="342" y="82"/>
+			<point x="292" y="22"/>
+		</contour>
+	</outline>
+	<anchor name="aboveAR" x="181" y="620"/>
+	<anchor name="belowAR" x="211" y="-180"/>
+	<anchor name="belowARCXT-YEHBREE" x="211" y="-360"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -8 30</string>
+							<string>hstem 354 30</string>
+							<string>vstem 48 26</string>
+							<string>vstem 342 26</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>1d176d856862a750e1da051690f4fe8f82aa830d6e67d27879d6ed4ff7326df8ca628cf5edd21cc1b7b4c733047f9402db6fb0473bb17efe1f50e792b5c3a70a</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

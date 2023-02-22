@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Dcroat" format="2">
+	<unicode hex="0110"/>
+	<advance width="655"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="97" y="0" type="line"/>
+			<point x="289" y="0" type="line"/>
+			<point x="480" y="0"/>
+			<point x="608" y="105"/>
+			<point x="608" y="329" type="curve"/>
+			<point x="608" y="553"/>
+			<point x="480" y="652"/>
+			<point x="281" y="652" type="curve"/>
+			<point x="97" y="652" type="line"/>
+			<point name="hintSet0005" x="97" y="386" type="line"/>
+			<point x="22" y="380" type="line"/>
+			<point name="hintSet0007" x="22" y="289" type="line"/>
+			<point x="97" y="289" type="line"/>
+		</contour>
+		<contour>
+			<point x="244" y="119" type="line"/>
+			<point x="244" y="289" type="line"/>
+			<point x="369" y="289" type="line"/>
+			<point x="369" y="386" type="line"/>
+			<point x="244" y="386" type="line"/>
+			<point x="244" y="533" type="line"/>
+			<point x="272" y="533" type="line"/>
+			<point x="383" y="533"/>
+			<point x="457" y="485"/>
+			<point x="457" y="329" type="curve"/>
+			<point x="457" y="173"/>
+			<point x="383" y="119"/>
+			<point x="272" y="119" type="curve"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 119</string>
+							<string>hstem 289 97</string>
+							<string>hstem 533 119</string>
+							<string>vstem 97 147</string>
+							<string>vstem 457 151</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0005</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 119</string>
+							<string>hstem 289 94</string>
+							<string>hstem 533 119</string>
+							<string>vstem 97 147</string>
+							<string>vstem 457 151</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0007</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 119</string>
+							<string>hstem 289 97</string>
+							<string>hstem 533 119</string>
+							<string>vstem 97 147</string>
+							<string>vstem 457 151</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>b837032312c82307aa183a065789c787f36b629b9ddd785b1b317ddf4e37c120176779985168125426bdc14c1584f9d60c2951e56fd88a2d76b6c9671b8d07ea</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

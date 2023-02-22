@@ -2,28 +2,11 @@
 <glyph name="arDammaInverted" format="2">
 	<unicode hex="0657"/>
 	<outline>
-		<contour>
-			<point x="62" y="791" type="curve" smooth="yes"/>
-			<point x="96" y="791"/>
-			<point x="123" y="809"/>
-			<point x="123" y="853" type="curve" smooth="yes"/>
-			<point x="123" y="897"/>
-			<point x="91" y="921"/>
-			<point x="42" y="912" type="curve"/>
-			<point x="58" y="972"/>
-			<point x="118" y="1008"/>
-			<point x="180" y="1011" type="curve"/>
-			<point x="169" y="1046" type="line"/>
-			<point x="73" y="1042"/>
-			<point x="-2" y="966"/>
-			<point x="-2" y="880" type="curve" smooth="yes"/>
-			<point x="-2" y="815"/>
-			<point x="37" y="791"/>
-		</contour>
+		<component base="arDamma" xScale="-1" yScale="-1" yOffset="1820"/>
 	</outline>
 	<anchor name="_aboveAR" x="85" y="770"/>
 	<anchor name="aboveAR" x="75" y="1060"/>
-	<guideline y="915"/>
+	<guideline y="915" identifier="fmL8TotNps"/>
 	<lib>
 		<dict>
 			<key>com.typemytype.robofont.guideline.magnetic.0QwjDuOlSY</key>
@@ -36,7 +19,7 @@
 				<integer>1</integer>
 			</array>
 			<key>public.markColor</key>
-			<string>0.8,0.4,1,1</string>
+			<string>0.986,0.0082,0.5019,1</string>
 		</dict>
 	</lib>
 </glyph>

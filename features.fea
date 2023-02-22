@@ -9,23 +9,101 @@ table name {
 	include (../../../../familynameIDs.fea);
 } name;
 
-#include (../../../familyGSUB.fea);
+include (../../../familyGSUB.fea);
 #include (../../../familyGPOS.fea);
 
 
-### DEVELOPMENT FEATURES TO BE MOVED TO familyGSUB.fea and deleted ###
-
-#---------------------------------------
-languagesystem DFLT dflt;
-
-languagesystem latn dflt;
-
-languagesystem arab dflt;
-	languagesystem arab ARA;
-	languagesystem arab FAR;
-	languagesystem arab URD;
-	languagesystem arab UYG;
-	languagesystem arab KAZ;
-	languagesystem arab KIR;
-
-#--------------------------------------
+#### DEVELOPMENT FEATURES TO BE MOVED TO familyGSUB.fea and deleted ###
+#
+#@INIT_MEDI1 = [arAlefMaksura arYehHamza arYeh arE arYehFAR arBehDotless arBeh arTeh arTheh arTteh arPeh arHah arJeem arKhah arTcheh arSeen arSheen arSad arDad arTah arZah arAin arGhain arFehDotless arFeh arVeh arQafDotless arQaf arKaf arNg arLam arMeem arNoon arNoonGhunna arHeh arHehDoachashmee arHehGoal arYehHamzaAbove arKeheh arGaf arKaf.z];
+#
+#@INIT2 = [arAlefMaksura.i arYehHamza.i arYeh.i arE.i arYeh.i arAlefMaksura.i arBeh.i arTeh.i arTheh.i arTteh.i arPeh.i arHah.i arJeem.i arKhah.i arTcheh.i arSeen.i arSheen.i arSad.i arDad.i arTah.i arZah.i arAin.i arGhain.i arFehDotless.i arFeh.i arVeh.i arFehDotless.i arQaf.i arKaf.i arNg.i arLam.i arMeem.i arNoon.i arNoon.i arHeh.i arHeh.i arHehGoal.i arYehHamzaAbove.i arKaf.i arGaf.i arKaf.iz];
+#@MEDI2 = [arAlefMaksura.m arYehHamza.m arYeh.m arE.m arYeh.m arAlefMaksura.m arBeh.m arTeh.m arTheh.m arTteh.m arPeh.m arHah.m arJeem.m arKhah.m arTcheh.m arSeen.m arSheen.m arSad.m arDad.m arTah.m arZah.m arAin.m arGhain.m arFehDotless.m arFeh.m arVeh.m arFehDotless.m arQaf.m arKaf.m arNg.m arLam.m arMeem.m arNoon.m arNoon.m arHeh.m arHeh.m arHehGoal.m arYehHamzaAbove.m arKaf.m arGaf.m arKaf.mz];
+#
+#@FINA1 = [arAlef arAlefMadda arAlefHamza arAlefHamzaBelow arAlefWasla arAlefMaksura arYehHamza arYeh arE arYehFAR arBehDotless arBeh arTeh arTheh arTteh arPeh arHah arJeem arKhah arTcheh arDal arThal arDdal arReh arZain arRreh arJeh arSeen arSheen arSad arDad arTah arZah arAin arGhain arFehDotless arFeh arVeh arQafDotless arQaf arKaf arNg arLam arMeem arNoonGhunna arNoon arHeh arTehMarbuta arHehDoachashmee arHehYeh arHehGoal arHehGoalHamza arTehMarbutaGoal arAe arWaw arWawHamza arOe arU arYu arYuKIR arVe arOeKIR arAlefHamzaHigh arWawHamzaHigh arUHamzaAbove arYehHamzaAbove arKeheh arGaf arYehBarree arYehBarreeHamza arKaf.z];
+#@FINA2 = [arAlef.f arAlefMadda.f arAlefHamza.f arAlefHamzaBelow.f arAlefWasla.f arAlefMaksura.f arYehHamza.f arYeh.f arE.f arAlefMaksura.f arBehDotless.f arBeh.f arTeh.f arTheh.f arTteh.f arPeh.f arHah.f arJeem.f arKhah.f arTcheh.f arDal.f arThal.f arDdal.f arReh.f arZain.f arRreh.f arJeh.f arSeen.f arSheen.f arSad.f arDad.f arTah.f arZah.f arAin.f arGhain.f arFehDotless.f arFeh.f arVeh.f arQafDotless.f arQaf.f arKaf.f arNg.f arLam.f arMeem.f arNoonGhunna.f arNoon.f arHeh.f arTehMarbuta.f arHehDoachashmee.f arHehYeh.f arHehGoal.f arHehGoalHamza.f arTehMarbutaGoal.f arAe.f arWaw.f arWawHamza.f arOe.f arU.f arYu.f arYuKIR.f arVe.f arOeKIR.f arAlefHamzaHigh.f arWawHamzaHigh.f arUHamzaAbove.f arYehHamzaAbove.f arKeheh.f arGaf.f arYehBarree.f arYehBarreeHamza.f arKaf.fz];
+#
+#@DISCONNECT = [arAlef arAlef.f arAlefMadda arAlefMadda.f arAlefHamza arAlefHamza.f arAlefHamzaBelow arAlefHamzaBelow.f arAlefWasla arAlefWasla.f arDal arDal.f arThal arThal.f arDdal arDdal.f arReh arReh.f arZain arZain.f arRreh arRreh.f arJeh arJeh.f arWaw arWaw.f arWawHamza arWawHamza.f arOe arOe.f arU arU.f arYu arYu.f arYuKIR arYuKIR.f arVe arVe.f arOeKIR arOeKIR.f arWawHamzaHigh arWawHamzaHigh.f arUHamzaAbove arUHamzaAbove.f arYehBarree arYehBarree.f arYehBarreeHamza arYehBarreeHamza.f];
+#
+##--------------------------------------
+#feature isol {
+#
+#script arab;
+#	language ARA;
+#		lookupflag IgnoreMarks;
+#		ignore sub @DISCONNECT arHeh';
+#		sub arHeh' by arHeh.s;
+#
+#	language UYG;
+#		sub arHeh' by arHeh.s;
+#
+#} isol;
+#
+#
+##--------------------------------------
+#feature init {
+#	lookupflag IgnoreMarks;
+#	sub @INIT_MEDI1 by @INIT2;
+#} init;
+#
+#
+##--------------------------------------
+#feature medi {
+#	lookupflag IgnoreMarks;
+#	sub @INIT_MEDI1 by @MEDI2;
+#} medi;
+#
+#
+##--------------------------------------
+#feature fina {
+#
+#script DFLT;
+#	language dflt;
+#		lookup DFLT_FINA_NO_HEH {
+#			sub @FINA1 by @FINA2;
+#		} DFLT_FINA_NO_HEH;
+#		sub arHeh by arHeh.f;
+#
+#script arab;
+#	language dflt;
+#		lookup DFLT_FINA_NO_HEH;
+#		sub arHeh by arHeh.f;
+#
+#	language ARA include_dflt;
+#	language FAR include_dflt;
+#	language URD include_dflt;
+#	language KAZ include_dflt;
+#	language KIR include_dflt;
+#	
+#	language UYG exclude_dflt;
+#		lookup DFLT_FINA_NO_HEH;
+#		sub arHeh' by arHeh.fUYG;
+#
+#} fina;
+#
+#
+##--------------------------------------
+#feature rlig {
+#
+##lookup DECOMPOSE_RLIG;
+#
+#lookup COMPOSE_RLIG {
+#	lookupflag IgnoreMarks;
+#	sub arLam.m arAlef.f by arLamAlef.f;
+#	sub arLam.i arAlef.f by arLamAlef;
+#	sub arLam.m [arAlefMadda.f arAlefHamza.f arAlefHamzaBelow.f arAlefWasla.f] by arLamAlef.f; # HACK! PLEASE FIX!
+#	sub arLam.i [arAlefMadda.f arAlefHamza.f arAlefHamzaBelow.f arAlefWasla.f] by arLamAlef; # HACK! PLEASE FIX!
+#} COMPOSE_RLIG;
+#
+#		lookup THEOGRAPH {
+#			lookupflag 0;
+#			sub arAlef arFatha arLam.i arKasra arLam.m [arHeh.f arHehGoal.f] by arAllah;
+##			sub arAlef arLam.i arLam.m arShadda arAlefAbove [arHeh.f arHehGoal.f] by arAllah;
+#			sub arAlef arLam.i arLam.m arShaddaAlefAbove [arHeh.f arHehGoal.f] by arAllah;
+#			sub arAlef arLam.i arLam.m [arHeh.f arHehGoal.f] by arAllah;
+#
+#			sub arLam.i arLam.m [arHeh.f arHehGoal.f] by arLamLamHeh;
+#		} THEOGRAPH;
+#
+#} rlig;
+#

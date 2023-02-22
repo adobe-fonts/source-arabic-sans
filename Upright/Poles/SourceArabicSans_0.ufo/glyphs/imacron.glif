@@ -4,7 +4,7 @@
 	<advance width="222"/>
 	<outline>
 		<component base="dotlessi"/>
-		<component base="macroncmb" xOffset="110"/>
+		<component base="macroncmb" xScale="0.6" xOffset="110"/>
 	</outline>
 	<anchor name="aboveLC" x="110" y="642"/>
 	<anchor name="belowLC" x="110" y="-22"/>
@@ -18,7 +18,7 @@
 				<integer>1</integer>
 			</array>
 			<key>public.markColor</key>
-			<string>0,0.5,1,1</string>
+			<string>0.4,1,0.4,1</string>
 		</dict>
 	</lib>
 </glyph>

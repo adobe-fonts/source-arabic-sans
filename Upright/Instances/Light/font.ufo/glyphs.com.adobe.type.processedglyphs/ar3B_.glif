@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="ar3B" format="2">
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="-57" y="-61" type="line"/>
+			<point x="-18" y="-17" type="line"/>
+			<point x="-63" y="25" type="line"/>
+			<point x="-102" y="-20" type="line"/>
+		</contour>
+		<contour>
+			<point x="63" y="-61" type="line"/>
+			<point x="102" y="-17" type="line"/>
+			<point x="57" y="25" type="line"/>
+			<point x="18" y="-20" type="line"/>
+		</contour>
+		<contour>
+			<point x="3" y="-169" type="line"/>
+			<point x="42" y="-125" type="line"/>
+			<point x="-3" y="-83" type="line"/>
+			<point x="-42" y="-128" type="line"/>
+		</contour>
+	</outline>
+	<anchor name="_belowAR" x="0" y="-51"/>
+	<anchor name="belowAR" x="6" y="-238"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -169 194</string>
+							<string>vstem -102 204</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>w0l-57-61l-18-17l-6325l-102-20l63-61l102-17l5725l18-20l3-169l42-125l-3-83l-42-128</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

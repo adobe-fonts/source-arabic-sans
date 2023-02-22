@@ -1,23 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arZero.tnum" format="2">
-	<unicode hex="0660"/>
-	<advance width="560"/>
+	<advance width="540"/>
 	<outline>
-		<contour>
-			<point x="279" y="175" type="curve"/>
-			<point x="280" y="175" type="line"/>
-			<point x="358" y="175"/>
-			<point x="416" y="227"/>
-			<point x="416" y="314" type="curve" smooth="yes"/>
-			<point x="416" y="402"/>
-			<point x="358" y="456"/>
-			<point x="280" y="456" type="curve" smooth="yes"/>
-			<point x="200" y="456"/>
-			<point x="143" y="402"/>
-			<point x="143" y="314" type="curve" smooth="yes"/>
-			<point x="143" y="228"/>
-			<point x="200" y="175"/>
-		</contour>
+		<component base="ar1A" xScale="1.2" yScale="1.2" xOffset="280" yOffset="180"/>
 	</outline>
 	<lib>
 		<dict>
@@ -29,7 +14,7 @@
 				<integer>1</integer>
 			</array>
 			<key>public.markColor</key>
-			<string>0.8,0.4,1,1</string>
+			<string>0.0595,0.5019,0.9985,1</string>
 		</dict>
 	</lib>
 </glyph>

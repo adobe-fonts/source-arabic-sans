@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arKasratan" format="2">
+	<unicode hex="064D"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="-114" y="-228" type="line"/>
+			<point x="126" y="-174" type="line"/>
+			<point x="120" y="-150" type="line"/>
+			<point x="-120" y="-204" type="line"/>
+		</contour>
+		<contour>
+			<point x="-120" y="-108" type="line"/>
+			<point x="120" y="-54" type="line"/>
+			<point x="114" y="-30" type="line"/>
+			<point x="-126" y="-84" type="line"/>
+		</contour>
+	</outline>
+	<anchor name="_belowAR" x="0" y="0"/>
+	<anchor name="belowAR" x="0" y="-240"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -228 198</string>
+							<string>vstem -126 252</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>w0l-114-228l126-174l120-150l-120-204l-120-108l120-54l114-30l-126-84</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

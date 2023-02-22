@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arFathaDotted" format="2">
+	<unicode hex="065E"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="-83" y="803" type="line"/>
+			<point x="104" y="975" type="line"/>
+			<point x="84" y="996" type="line"/>
+			<point x="-103" y="824" type="line"/>
+		</contour>
+		<contour>
+			<point x="-60" y="916" type="line"/>
+			<point x="-18" y="963" type="line"/>
+			<point x="-66" y="1007" type="line"/>
+			<point x="-108" y="960" type="line"/>
+		</contour>
+		<contour>
+			<point x="66" y="790" type="line"/>
+			<point x="108" y="837" type="line"/>
+			<point x="60" y="881" type="line"/>
+			<point x="18" y="834" type="line"/>
+		</contour>
+	</outline>
+	<anchor name="_aboveAR" x="0" y="765"/>
+	<anchor name="aboveAR" x="-1" y="1027"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 790 217</string>
+							<string>vstem -108 216</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>w0l-83803l104975l84996l-103824l-60916l-18963l-661007l-108960l66790l108837l60881l18834</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

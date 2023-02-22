@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arHamzaHigh" format="2">
+	<unicode hex="0674"/>
+	<advance width="296"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="-98" y="670" type="line"/>
+			<point x="-62" y="682"/>
+			<point x="62" y="696"/>
+			<point x="122" y="696" type="curve"/>
+			<point x="128" y="774" type="line"/>
+			<point name="hintSet0003" x="99" y="774"/>
+			<point x="66" y="770"/>
+			<point x="39" y="770" type="curve"/>
+			<point x="4" y="770"/>
+			<point x="-6" y="786"/>
+			<point x="-6" y="800" type="curve"/>
+			<point x="-6" y="818"/>
+			<point x="10" y="826"/>
+			<point x="32" y="826" type="curve"/>
+			<point x="48" y="826"/>
+			<point x="64" y="823"/>
+			<point x="80" y="814" type="curve"/>
+			<point x="113" y="876" type="line"/>
+			<point x="89" y="895"/>
+			<point x="66" y="904"/>
+			<point x="32" y="904" type="curve"/>
+			<point x="-30" y="904"/>
+			<point x="-76" y="867"/>
+			<point x="-76" y="818" type="curve"/>
+			<point x="-76" y="795"/>
+			<point x="-66" y="775"/>
+			<point x="-50" y="760" type="curve"/>
+			<point name="hintSet0011" x="-72" y="757"/>
+			<point x="-86" y="753"/>
+			<point x="-93" y="750" type="curve"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 696 74</string>
+							<string>hstem 826 78</string>
+							<string>vstem -95.5 220.5</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0003</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 696 74</string>
+							<string>hstem 826 78</string>
+							<string>vstem -76 70</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0011</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 696 74</string>
+							<string>hstem 826 78</string>
+							<string>vstem -95.5 220.5</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>4a6400105144cb2885b2c76446ece6fd6df343dd9dcf877a8d8f57479c966f2d216cb68c9feca9d09db9af9a64603f27a1ed1322e197dd10d39c826232c3dd79</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

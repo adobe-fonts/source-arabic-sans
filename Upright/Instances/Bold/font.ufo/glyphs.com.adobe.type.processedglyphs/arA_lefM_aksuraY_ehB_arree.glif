@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arAlefMaksuraYehBarree" format="2">
+	<advance width="493"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="276" y="-270" type="curve"/>
+			<point x="802" y="-270" type="line"/>
+			<point x="809" y="-119" type="line"/>
+			<point x="228" y="-119" type="line"/>
+			<point x="157" y="-119"/>
+			<point x="131" y="-112"/>
+			<point x="131" y="-79" type="curve"/>
+			<point x="131" y="-44"/>
+			<point x="192" y="-27"/>
+			<point x="255" y="-7" type="curve"/>
+			<point x="410" y="44"/>
+			<point x="449" y="89"/>
+			<point x="449" y="222" type="curve"/>
+			<point x="449" y="327"/>
+			<point x="438" y="407"/>
+			<point x="430" y="460" type="curve"/>
+			<point x="300" y="434" type="line"/>
+			<point x="317" y="378"/>
+			<point x="337" y="293"/>
+			<point x="337" y="207" type="curve"/>
+			<point x="337" y="145"/>
+			<point x="320" y="127"/>
+			<point x="221" y="93" type="curve"/>
+			<point x="141" y="66"/>
+			<point x="26" y="20"/>
+			<point x="26" y="-101" type="curve"/>
+			<point x="26" y="-228"/>
+			<point x="102" y="-270"/>
+		</contour>
+	</outline>
+	<anchor name="aboveAR1ST" x="329" y="644"/>
+	<anchor name="aboveAR2ND" x="77" y="341"/>
+	<anchor name="belowAR1ST" x="426" y="-376"/>
+	<anchor name="belowAR2ND" x="213" y="-376"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -270 151</string>
+							<string>vstem 26 105</string>
+							<string>vstem 337 112</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>f6ddf5c7fc6073a6dfb49d4ee3a1992da981d25fc1755838a9e3ec4866de69e7835be10bc185aa9b4e339dc313f08445b81034bb3ee0318397a56ad2e7759315</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arNoon" format="2">
+	<unicode hex="0646"/>
+	<advance width="636"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="307" y="-150" type="curve"/>
+			<point x="432" y="-150"/>
+			<point x="507" y="-104"/>
+			<point x="554" y="-34" type="curve"/>
+			<point x="575" y="0"/>
+			<point x="593" y="48"/>
+			<point x="593" y="104" type="curve"/>
+			<point x="593" y="216"/>
+			<point x="579" y="303"/>
+			<point x="556" y="393" type="curve"/>
+			<point x="425" y="368" type="line"/>
+			<point x="468" y="243"/>
+			<point x="481" y="178"/>
+			<point x="481" y="97" type="curve"/>
+			<point x="481" y="38"/>
+			<point x="416" y="0"/>
+			<point x="326" y="0" type="curve"/>
+			<point x="199" y="0"/>
+			<point x="149" y="51"/>
+			<point x="149" y="130" type="curve"/>
+			<point x="149" y="178"/>
+			<point x="154" y="217"/>
+			<point x="167" y="256" type="curve"/>
+			<point x="81" y="278" type="line"/>
+			<point x="58" y="227"/>
+			<point x="44" y="166"/>
+			<point x="44" y="107" type="curve"/>
+			<point x="44" y="-51"/>
+			<point x="146" y="-150"/>
+		</contour>
+		<contour>
+			<point x="285" y="439" type="line"/>
+			<point x="370" y="542" type="line"/>
+			<point x="267" y="635" type="line"/>
+			<point x="182" y="530" type="line"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -150 150</string>
+							<string>vstem 44 105</string>
+							<string>vstem 481 112</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>4f47fc5ea1e4815572206313006277796243ba0069ea72f5321d2cb9e100387353f208a6407e2684252dc10bb21d64ff8d2b6bbfe64af32b73011d715a11ff13</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

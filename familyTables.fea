@@ -1,7 +1,7 @@
 # inlcuded by /SourceArabicSans/features.fea
 
 table head {
-	FontRevision 1.001;
+	FontRevision 1.008;
 } head;
 
 table hhea {
@@ -18,3 +18,20 @@ table BASE {
 	latn romn -170 0,
 	DFLT romn -170 0;
 } BASE;
+
+#--------------------------------------
+#	languagesystem declarations:
+
+languagesystem DFLT dflt;
+
+languagesystem latn dflt;
+
+languagesystem arab dflt;
+	languagesystem arab ARA;
+	languagesystem arab FAR;
+	languagesystem arab URD;
+	languagesystem arab UYG;
+	languagesystem arab KAZ;
+	languagesystem arab KIR;
+
+

@@ -2,20 +2,7 @@
 <glyph name="arPeriod" format="2">
 	<advance width="408"/>
 	<outline>
-		<contour>
-			<point x="85" y="111" type="curve"/>
-			<point x="85" y="36"/>
-			<point x="130" y="-13"/>
-			<point x="202" y="-13" type="curve" smooth="yes"/>
-			<point x="277" y="-13"/>
-			<point x="323" y="36"/>
-			<point x="323" y="111" type="curve" smooth="yes"/>
-			<point x="322" y="184"/>
-			<point x="277" y="234"/>
-			<point x="203" y="234" type="curve" smooth="yes"/>
-			<point x="131" y="234"/>
-			<point x="85" y="184"/>
-		</contour>
+		<component base="period" xOffset="60"/>
 	</outline>
 	<lib>
 		<dict>
@@ -27,7 +14,7 @@
 				<integer>1</integer>
 			</array>
 			<key>public.markColor</key>
-			<string>0.8,0.4,1,1</string>
+			<string>0.4,0.8,0.9989,1</string>
 		</dict>
 	</lib>
 </glyph>

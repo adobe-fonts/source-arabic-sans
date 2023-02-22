@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arComma" format="2">
+	<unicode hex="060C"/>
+	<advance width="362"/>
+	<outline>
+		<contour>
+			<point name="hintSet0000" x="209" y="222" type="line"/>
+			<point x="149" y="190"/>
+			<point x="106" y="132"/>
+			<point x="106" y="59" type="curve"/>
+			<point x="106" y="15"/>
+			<point x="127" y="-12"/>
+			<point x="157" y="-12" type="curve"/>
+			<point x="179" y="-12"/>
+			<point x="200" y="3"/>
+			<point x="200" y="30" type="curve"/>
+			<point x="200" y="57"/>
+			<point x="181" y="72"/>
+			<point x="158" y="72" type="curve"/>
+			<point x="154" y="72"/>
+			<point x="150" y="72"/>
+			<point x="146" y="71" type="curve"/>
+			<point x="146" y="125"/>
+			<point x="177" y="168"/>
+			<point x="223" y="192" type="curve"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintSet0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -12 84</string>
+							<string>vstem 106 40</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>w362l209222149190106132c1065910615127-12c157-12179-122003c200302005718172c158721547215072c14671146125177168c223192</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>
