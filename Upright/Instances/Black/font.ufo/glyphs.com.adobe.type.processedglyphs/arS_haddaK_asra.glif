@@ -2,7 +2,7 @@
 <glyph name="arShaddaKasra" format="2">
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="-115" y="745" type="line"/>
+			<point name="hintRef0000" x="-115" y="745" type="line"/>
 			<point x="-70" y="748"/>
 			<point x="77" y="781"/>
 			<point x="133" y="802" type="curve"/>
@@ -16,7 +16,7 @@
 			<point x="-31" y="904"/>
 			<point x="-10" y="924"/>
 			<point x="0" y="950" type="curve"/>
-			<point name="hintSet0006" x="11" y="927"/>
+			<point name="hintRef0001" x="11" y="927"/>
 			<point x="33" y="915"/>
 			<point x="56" y="915" type="curve"/>
 			<point x="94" y="915"/>
@@ -38,11 +38,11 @@
 			<point x="42" y="988"/>
 			<point x="29" y="997"/>
 			<point x="29" y="1021" type="curve"/>
-			<point name="hintSet0014" x="29" y="1036"/>
+			<point x="29" y="1036"/>
 			<point x="31" y="1051"/>
 			<point x="34" y="1068" type="curve"/>
 			<point x="-20" y="1071" type="line"/>
-			<point x="-23" y="1015"/>
+			<point name="hintRef0002" x="-23" y="1015"/>
 			<point x="-38" y="978"/>
 			<point x="-61" y="978" type="curve"/>
 			<point x="-74" y="978"/>
@@ -67,7 +67,7 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 904 74</string>
@@ -78,7 +78,7 @@
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0006</string>
+						<string>hintRef0001</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 915 73</string>
@@ -89,7 +89,7 @@
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0014</string>
+						<string>hintRef0002</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 904 74</string>

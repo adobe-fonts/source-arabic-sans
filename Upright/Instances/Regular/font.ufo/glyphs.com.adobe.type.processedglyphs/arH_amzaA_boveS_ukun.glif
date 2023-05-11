@@ -2,12 +2,12 @@
 <glyph name="arHamzaAboveSukun" format="2">
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="-104" y="760" type="line"/>
+			<point name="hintRef0000" x="-104" y="760" type="line"/>
 			<point x="-63" y="774"/>
 			<point x="36" y="788"/>
 			<point x="98" y="788" type="curve"/>
 			<point x="102" y="834" type="line"/>
-			<point name="hintSet0003" x="67" y="834"/>
+			<point x="67" y="834"/>
 			<point x="41" y="828"/>
 			<point x="18" y="828" type="curve"/>
 			<point x="-25" y="828"/>
@@ -34,8 +34,8 @@
 			<point x="-101" y="806" type="curve"/>
 		</contour>
 		<contour>
-			<point name="hintSet0012" x="1" y="1034" type="curve"/>
-			<point x="-33" y="1034"/>
+			<point x="1" y="1034" type="curve"/>
+			<point name="hintRef0001" x="-33" y="1034"/>
 			<point x="-55" y="1056"/>
 			<point x="-55" y="1085" type="curve"/>
 			<point x="-55" y="1119"/>
@@ -70,24 +70,11 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 788 40</string>
-							<string>hstem 989 45</string>
-							<string>hstem 1153 46</string>
-							<string>vstem -92 37</string>
-							<string>vstem 57 36</string>
-						</array>
-					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintSet0003</string>
-						<key>stems</key>
-						<array>
-							<string>hstem 788 40</string>
+							<string>hstem 788 46</string>
 							<string>hstem 922 45</string>
-							<string>hstem 989 45</string>
 							<string>hstem 1153 46</string>
 							<string>vstem -86 40</string>
 							<string>vstem 57 36</string>
@@ -95,10 +82,10 @@
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0012</string>
+						<string>hintRef0001</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 788 40</string>
+							<string>hstem 788 46</string>
 							<string>hstem 989 45</string>
 							<string>hstem 1153 46</string>
 							<string>vstem -92 37</string>

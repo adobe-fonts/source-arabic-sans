@@ -3,7 +3,7 @@
 	<advance width="702"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="341" y="396" type="curve"/>
+			<point name="hintRef0000" x="341" y="396" type="curve"/>
 			<point x="341" y="431"/>
 			<point x="379" y="464"/>
 			<point x="418" y="464" type="curve"/>
@@ -18,14 +18,14 @@
 		</contour>
 		<contour>
 			<point x="335" y="-262" type="curve"/>
-			<point x="545" y="-262"/>
-			<point x="670" y="-169"/>
-			<point x="670" y="-41" type="curve"/>
-			<point x="670" y="23"/>
-			<point x="639" y="65"/>
-			<point x="561" y="100" type="curve"/>
-			<point x="600" y="146"/>
-			<point x="622" y="205"/>
+			<point x="542" y="-262"/>
+			<point x="670" y="-146"/>
+			<point x="670" y="-5" type="curve"/>
+			<point x="670" y="57"/>
+			<point x="651" y="85"/>
+			<point x="573" y="115" type="curve"/>
+			<point x="604" y="159"/>
+			<point x="622" y="219"/>
 			<point x="622" y="336" type="curve"/>
 			<point x="622" y="487"/>
 			<point x="538" y="598"/>
@@ -42,11 +42,11 @@
 			<point x="509" y="165"/>
 			<point x="450" y="148"/>
 			<point x="373" y="148" type="curve"/>
-			<point x="333" y="29" type="line"/>
-			<point x="508" y="17"/>
-			<point x="563" y="-4"/>
-			<point x="563" y="-35" type="curve"/>
-			<point x="563" y="-80"/>
+			<point x="334" y="29" type="line"/>
+			<point x="516" y="17"/>
+			<point x="564" y="-3"/>
+			<point x="564" y="-32" type="curve"/>
+			<point x="564" y="-74"/>
 			<point x="474" y="-116"/>
 			<point x="349" y="-116" type="curve"/>
 			<point x="202" y="-116"/>
@@ -71,7 +71,7 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
 							<string>hstem -262 146</string>
@@ -80,12 +80,12 @@
 							<string>hstem 464 134</string>
 							<string>vstem 44 105</string>
 							<string>vstem 253 88</string>
-							<string>vstem 563 107</string>
+							<string>vstem 564 106</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>f0c40bc31331f56c62a173cf851bd57d9e4ea0325fd423914a5d94ebfeabe8716d4762b8dd3f7ce508bcee2b50f8689582800e02d4d0c784a0576e6061c0e344</string>
+				<string>4e0139d951a06bcd582a16d6b9bb24884119a6833a71a00d473ed43d947269f44d6d2182f9dcba6629113caee43b1869cf595a4078817f8b05c5878bdeee327e</string>
 			</dict>
 		</dict>
 	</lib>

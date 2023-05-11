@@ -2,7 +2,7 @@
 <glyph name="arHamzaAboveFatha" format="2">
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="-104" y="760" type="line"/>
+			<point name="hintRef0000" x="-104" y="760" type="line"/>
 			<point x="-63" y="774"/>
 			<point x="36" y="788"/>
 			<point x="98" y="788" type="curve"/>
@@ -34,7 +34,7 @@
 			<point x="-101" y="806" type="curve"/>
 		</contour>
 		<contour>
-			<point x="-122" y="990" type="line"/>
+			<point name="hintRef0001" x="-122" y="990" type="line"/>
 			<point x="-103" y="991"/>
 			<point x="109" y="1039"/>
 			<point x="132" y="1048" type="curve"/>
@@ -52,11 +52,21 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 788 40</string>
+							<string>hstem 788 46</string>
 							<string>hstem 922 45</string>
+							<string>vstem -86 40</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 788 46</string>
+							<string>hstem 990 46</string>
 							<string>vstem -86 40</string>
 						</array>
 					</dict>

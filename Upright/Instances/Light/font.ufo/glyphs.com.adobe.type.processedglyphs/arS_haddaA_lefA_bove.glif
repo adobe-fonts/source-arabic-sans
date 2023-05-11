@@ -2,7 +2,7 @@
 <glyph name="arShaddaAlefAbove" format="2">
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="-18" y="937" type="line"/>
+			<point name="hintRef0000" x="-18" y="937" type="line"/>
 			<point x="4" y="938" type="line"/>
 			<point x="4" y="1088" type="line"/>
 			<point x="-21" y="1084" type="line"/>
@@ -12,7 +12,7 @@
 			<point x="-36" y="764"/>
 			<point x="-13" y="792"/>
 			<point x="0" y="833" type="curve"/>
-			<point name="hintSet0006" x="9" y="795"/>
+			<point name="hintRef0001" x="9" y="795"/>
 			<point x="35" y="776"/>
 			<point x="63" y="776" type="curve"/>
 			<point x="92" y="776"/>
@@ -31,13 +31,13 @@
 			<point x="107" y="827"/>
 			<point x="93" y="808"/>
 			<point x="63" y="808" type="curve"/>
-			<point name="hintSet0013" x="42" y="808"/>
+			<point x="42" y="808"/>
 			<point x="16" y="818"/>
 			<point x="16" y="866" type="curve"/>
 			<point x="16" y="883"/>
 			<point x="16" y="900"/>
 			<point x="18" y="918" type="curve"/>
-			<point name="hintSet0015" x="-8" y="922" type="line"/>
+			<point name="hintRef0002" x="-8" y="922" type="line"/>
 			<point x="-13" y="843"/>
 			<point x="-35" y="796"/>
 			<point x="-71" y="796" type="curve"/>
@@ -51,7 +51,7 @@
 			<point x="-133" y="894"/>
 			<point x="-135" y="878"/>
 			<point x="-135" y="850" type="curve"/>
-			<point name="hintSet0021" x="-135" y="784"/>
+			<point x="-135" y="784"/>
 			<point x="-106" y="764"/>
 		</contour>
 	</outline>
@@ -63,7 +63,7 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 764 32</string>
@@ -74,18 +74,7 @@
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0006</string>
-						<key>stems</key>
-						<array>
-							<string>hstem 776 32</string>
-							<string>vstem -135 26</string>
-							<string>vstem -19.5 23.5</string>
-							<string>vstem 107 26</string>
-						</array>
-					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintSet0013</string>
+						<string>hintRef0001</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 776 32</string>
@@ -96,23 +85,12 @@
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0015</string>
+						<string>hintRef0002</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 764 32</string>
 							<string>vstem -135 26</string>
 							<string>vstem -8 12</string>
-							<string>vstem 107 26</string>
-						</array>
-					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintSet0021</string>
-						<key>stems</key>
-						<array>
-							<string>hstem 764 32</string>
-							<string>vstem -135 26</string>
-							<string>vstem -19.5 23.5</string>
 							<string>vstem 107 26</string>
 						</array>
 					</dict>

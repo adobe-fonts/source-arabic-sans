@@ -3,7 +3,7 @@
 	<advance width="356"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="0" y="0" type="curve"/>
+			<point name="hintRef0000" x="0" y="0" type="curve"/>
 			<point x="76" y="0"/>
 			<point x="127" y="27"/>
 			<point x="169" y="83" type="curve"/>
@@ -41,10 +41,10 @@
 			<point x="242" y="446"/>
 			<point x="302" y="446" type="curve"/>
 			<point x="308" y="524" type="line"/>
-			<point name="hintSet0015" x="279" y="524"/>
+			<point x="279" y="524"/>
 			<point x="246" y="520"/>
 			<point x="219" y="520" type="curve"/>
-			<point x="184" y="520"/>
+			<point name="hintRef0001" x="184" y="520"/>
 			<point x="174" y="536"/>
 			<point x="174" y="550" type="curve"/>
 			<point x="174" y="568"/>
@@ -63,7 +63,7 @@
 			<point x="104" y="545"/>
 			<point x="114" y="525"/>
 			<point x="130" y="510" type="curve"/>
-			<point x="108" y="507"/>
+			<point name="hintRef0002" x="108" y="507"/>
 			<point x="94" y="503"/>
 			<point x="87" y="500" type="curve"/>
 		</contour>
@@ -76,24 +76,35 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 0 176</string>
 							<string>hstem 446 74</string>
 							<string>hstem 576 78</string>
-							<string>vstem 124 124</string>
+							<string>vstem 84.5 220.5</string>
 						</array>
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0015</string>
+						<string>hintRef0001</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 0 176</string>
 							<string>hstem 446 74</string>
 							<string>hstem 576 78</string>
 							<string>vstem 104 70</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0002</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 176</string>
+							<string>hstem 446 74</string>
+							<string>hstem 576 78</string>
+							<string>vstem 84.5 220.5</string>
 						</array>
 					</dict>
 				</array>

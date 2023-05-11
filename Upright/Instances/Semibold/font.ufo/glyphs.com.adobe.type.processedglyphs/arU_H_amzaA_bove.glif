@@ -4,7 +4,7 @@
 	<advance width="591"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="124" y="220" type="curve"/>
+			<point name="hintRef0000" x="124" y="220" type="curve"/>
 			<point x="124" y="267"/>
 			<point x="166" y="308"/>
 			<point x="211" y="308" type="curve"/>
@@ -39,8 +39,8 @@
 			<point x="25" y="-117" type="curve"/>
 		</contour>
 		<contour>
-			<point name="hintSet0012" x="57" y="656" type="curve"/>
-			<point x="57" y="676"/>
+			<point x="57" y="656" type="curve"/>
+			<point name="hintRef0001" x="57" y="676"/>
 			<point x="73" y="690"/>
 			<point x="96" y="690" type="curve"/>
 			<point x="119" y="690"/>
@@ -75,8 +75,8 @@
 			<point x="3" y="532" type="curve"/>
 		</contour>
 		<contour>
-			<point name="hintSet0025" x="299" y="482" type="line"/>
-			<point x="338" y="496"/>
+			<point x="299" y="482" type="line"/>
+			<point name="hintRef0002" x="338" y="496"/>
 			<point x="446" y="510"/>
 			<point x="508" y="510" type="curve"/>
 			<point x="512" y="567" type="line"/>
@@ -115,20 +115,21 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 50 103</string>
 							<string>hstem 308 106</string>
-							<string>hstem 510 52</string>
-							<string>hstem 642 57</string>
+							<string>hstem 478 54</string>
+							<string>hstem 580 49</string>
+							<string>hstem 690 57</string>
 							<string>vstem 52 72</string>
 							<string>vstem 326 72</string>
 						</array>
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0012</string>
+						<string>hintRef0001</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 50 103</string>
@@ -143,12 +144,12 @@
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0025</string>
+						<string>hintRef0002</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 50 103</string>
 							<string>hstem 308 106</string>
-							<string>hstem 510 52</string>
+							<string>hstem 510 57</string>
 							<string>hstem 642 57</string>
 							<string>vstem 52 72</string>
 							<string>vstem 318 51</string>

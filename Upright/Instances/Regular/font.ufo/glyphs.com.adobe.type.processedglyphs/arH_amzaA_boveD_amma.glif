@@ -2,12 +2,12 @@
 <glyph name="arHamzaAboveDamma" format="2">
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="-100" y="760" type="line"/>
+			<point name="hintRef0000" x="-100" y="760" type="line"/>
 			<point x="-61" y="773"/>
 			<point x="35" y="787"/>
 			<point x="94" y="787" type="curve"/>
 			<point x="98" y="831" type="line"/>
-			<point name="hintSet0003" x="65" y="831"/>
+			<point x="65" y="831"/>
 			<point x="39" y="825"/>
 			<point x="17" y="825" type="curve"/>
 			<point x="-24" y="825"/>
@@ -34,8 +34,8 @@
 			<point x="-97" y="804" type="curve"/>
 		</contour>
 		<contour>
-			<point name="hintSet0012" x="-42" y="1133" type="curve"/>
-			<point x="-42" y="1156"/>
+			<point x="-42" y="1133" type="curve"/>
+			<point name="hintRef0001" x="-42" y="1156"/>
 			<point x="-24" y="1173"/>
 			<point x="-1" y="1173" type="curve"/>
 			<point x="22" y="1173"/>
@@ -80,23 +80,10 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 787 38</string>
-							<string>hstem 916 43</string>
-							<string>hstem 1067 37</string>
-							<string>hstem 1173 42</string>
-							<string>vstem -76 34</string>
-							<string>vstem 46 34</string>
-						</array>
-					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintSet0003</string>
-						<key>stems</key>
-						<array>
-							<string>hstem 787 38</string>
+							<string>hstem 787 44</string>
 							<string>hstem 916 43</string>
 							<string>hstem 1067 37</string>
 							<string>hstem 1173 42</string>
@@ -106,11 +93,10 @@
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0012</string>
+						<string>hintRef0001</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 787 38</string>
-							<string>hstem 916 43</string>
+							<string>hstem 787 44</string>
 							<string>hstem 972 41</string>
 							<string>hstem 1067 37</string>
 							<string>hstem 1173 42</string>

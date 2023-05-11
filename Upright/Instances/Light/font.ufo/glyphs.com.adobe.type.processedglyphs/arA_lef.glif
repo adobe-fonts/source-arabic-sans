@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arAlef" format="2">
 	<unicode hex="0627"/>
-	<advance width="199"/>
+	<advance width="220"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="83" y="-2" type="line"/>
-			<point x="120" y="0" type="line"/>
-			<point x="120" y="722" type="line"/>
-			<point x="79" y="720" type="line"/>
+			<point name="hintRef0000" x="93" y="-2" type="line"/>
+			<point x="130" y="0" type="line"/>
+			<point x="130" y="722" type="line"/>
+			<point x="89" y="720" type="line"/>
 		</contour>
 	</outline>
-	<anchor name="aboveAR" x="84" y="738"/>
-	<anchor name="belowAR" x="110" y="-180"/>
-	<anchor name="belowARCXT-YEHBREE" x="110" y="-362"/>
+	<anchor name="aboveAR" x="103" y="738"/>
+	<anchor name="belowAR" x="120" y="-180"/>
+	<anchor name="belowARCXT-YEHBREE" x="120" y="-362"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -21,16 +21,16 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
 							<string>hstem -2 724</string>
-							<string>vstem 81 39</string>
+							<string>vstem 91 39</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w199l83-2l1200l120722l79720</string>
+				<string>w220l93-2l1300l130722l89720</string>
 			</dict>
 		</dict>
 	</lib>

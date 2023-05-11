@@ -3,11 +3,11 @@
 	<advance width="1568"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="686" y="-32" type="curve"/>
+			<point name="hintRef0000" x="686" y="-32" type="curve"/>
 			<point x="1253" y="-32"/>
 			<point x="1380" y="12"/>
 			<point x="1421" y="99" type="curve"/>
-			<point name="hintSet0002" x="1436" y="28"/>
+			<point name="hintRef0001" x="1436" y="28"/>
 			<point x="1493" y="0"/>
 			<point x="1568" y="0" type="curve"/>
 			<point x="1578" y="0"/>
@@ -22,7 +22,7 @@
 			<point x="1446" y="163"/>
 			<point x="1447" y="197"/>
 			<point x="1450" y="228" type="curve"/>
-			<point name="hintSet0007" x="1428" y="230" type="line"/>
+			<point name="hintRef0002" x="1428" y="230" type="line"/>
 			<point x="1424" y="192"/>
 			<point x="1421" y="168"/>
 			<point x="1410" y="136" type="curve"/>
@@ -33,7 +33,7 @@
 			<point x="124" y="28"/>
 			<point x="48" y="50" type="curve"/>
 			<point x="50" y="18" type="line"/>
-			<point name="hintSet0012" x="138" y="-6"/>
+			<point x="138" y="-6"/>
 			<point x="384" y="-32"/>
 		</contour>
 	</outline>
@@ -45,7 +45,7 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
 							<string>hstem -32 30</string>
@@ -54,7 +54,7 @@
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0002</string>
+						<string>hintRef0001</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 0 30</string>
@@ -63,20 +63,11 @@
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0007</string>
+						<string>hintRef0002</string>
 						<key>stems</key>
 						<array>
 							<string>hstem -32 30</string>
 							<string>vstem 1428 22</string>
-						</array>
-					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintSet0012</string>
-						<key>stems</key>
-						<array>
-							<string>hstem -32 30</string>
-							<string>vstem 1421 25</string>
 						</array>
 					</dict>
 				</array>
