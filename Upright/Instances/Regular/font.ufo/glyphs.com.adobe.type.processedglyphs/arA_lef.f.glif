@@ -1,28 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arAlef.f" format="2">
-	<advance width="234"/>
+	<advance width="240"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="234" y="0" type="curve"/>
-			<point x="259" y="0"/>
-			<point x="278" y="17"/>
-			<point x="278" y="42" type="curve"/>
-			<point x="278" y="66"/>
-			<point x="259" y="84"/>
-			<point x="234" y="84" type="curve"/>
-			<point x="186" y="84"/>
-			<point x="145" y="102"/>
-			<point x="145" y="180" type="curve"/>
-			<point x="145" y="718" type="line"/>
-			<point x="72" y="713" type="line"/>
-			<point x="77" y="169" type="line"/>
-			<point x="79" y="55"/>
-			<point x="145" y="0"/>
+			<point name="hintRef0000" x="240" y="0" type="curve"/>
+			<point x="265" y="0"/>
+			<point x="283" y="17"/>
+			<point x="283" y="42" type="curve"/>
+			<point x="283" y="66"/>
+			<point x="265" y="84"/>
+			<point x="240" y="84" type="curve"/>
+			<point x="200" y="84"/>
+			<point x="155" y="101"/>
+			<point x="155" y="180" type="curve"/>
+			<point x="155" y="718" type="line"/>
+			<point x="82" y="713" type="line"/>
+			<point x="87" y="169" type="line"/>
+			<point x="89" y="56"/>
+			<point x="160" y="0"/>
 		</contour>
 	</outline>
-	<anchor name="aboveAR" x="95" y="733"/>
-	<anchor name="belowAR" x="151" y="-180"/>
-	<anchor name="belowARCXT-YEHBREE" x="151" y="-367"/>
+	<anchor name="aboveAR" x="98" y="733"/>
+	<anchor name="belowAR" x="155" y="-180"/>
+	<anchor name="belowARCXT-YEHBREE" x="155" y="-367"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -31,16 +31,16 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 0 84</string>
-							<string>vstem 74.5 70.5</string>
+							<string>vstem 84.5 70.5</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w234c2340259027817c278422786625984c2348418684145102c145180l145718l72713l7716979551450</string>
+				<string>w240c2400265028317c283422836626584c2408420084155101c155180l155718l82713l8716989561600</string>
 			</dict>
 		</dict>
 	</lib>

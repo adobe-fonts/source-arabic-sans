@@ -3,11 +3,11 @@
 	<advance width="1701"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="714" y="-32" type="curve"/>
+			<point name="hintRef0000" x="714" y="-32" type="curve"/>
 			<point x="1318" y="-32"/>
 			<point x="1467" y="24"/>
 			<point x="1521" y="104" type="curve"/>
-			<point name="hintSet0002" x="1544" y="27"/>
+			<point name="hintRef0001" x="1544" y="27"/>
 			<point x="1603" y="0"/>
 			<point x="1701" y="0" type="curve"/>
 			<point x="1735" y="0"/>
@@ -16,7 +16,7 @@
 			<point x="1762" y="95"/>
 			<point x="1735" y="118"/>
 			<point x="1701" y="118" type="curve"/>
-			<point x="1629" y="118"/>
+			<point name="hintRef0002" x="1629" y="118"/>
 			<point x="1588" y="143"/>
 			<point x="1588" y="215" type="curve"/>
 			<point x="1588" y="249"/>
@@ -26,7 +26,7 @@
 			<point x="1504" y="281"/>
 			<point x="1503" y="258"/>
 			<point x="1490" y="219" type="curve"/>
-			<point name="hintSet0009" x="1461" y="131"/>
+			<point name="hintRef0003" x="1461" y="131"/>
 			<point x="1336" y="86"/>
 			<point x="729" y="86" type="curve"/>
 			<point x="488" y="86"/>
@@ -63,16 +63,25 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
 							<string>hstem -32 118</string>
-							<string>vstem 1507 81</string>
+							<string>vstem 44 1718</string>
 						</array>
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0002</string>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 118</string>
+							<string>vstem 44 1718</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0002</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 0 118</string>
@@ -81,11 +90,11 @@
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0009</string>
+						<string>hintRef0003</string>
 						<key>stems</key>
 						<array>
 							<string>hstem -32 118</string>
-							<string>vstem 1507 81</string>
+							<string>vstem 44 1718</string>
 						</array>
 					</dict>
 				</array>

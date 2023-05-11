@@ -2,7 +2,7 @@
 <glyph name="arHamzaBelowKasratan" format="2">
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="-96" y="-240" type="line"/>
+			<point name="hintRef0000" x="-96" y="-240" type="line"/>
 			<point x="-52" y="-224"/>
 			<point x="32" y="-210"/>
 			<point x="96" y="-210" type="curve"/>
@@ -54,10 +54,10 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -210 20</string>
+							<string>hstem -210 26</string>
 							<string>hstem -74 26</string>
 							<string>vstem -80 22</string>
 						</array>

@@ -3,7 +3,7 @@
 	<advance width="536"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="224" y="284" type="curve"/>
+			<point name="hintRef0000" x="224" y="284" type="curve"/>
 			<point x="224" y="360"/>
 			<point x="280" y="424"/>
 			<point x="340" y="424" type="curve"/>
@@ -39,7 +39,7 @@
 			<point x="198" y="188"/>
 			<point x="258" y="158"/>
 			<point x="342" y="158" type="curve"/>
-			<point name="hintSet0015" x="392" y="158"/>
+			<point name="hintRef0001" x="392" y="158"/>
 			<point x="423" y="166"/>
 			<point x="451" y="176" type="curve"/>
 			<point x="447" y="72"/>
@@ -48,7 +48,7 @@
 			<point x="116" y="-16"/>
 			<point x="34" y="-58"/>
 			<point x="34" y="-132" type="curve"/>
-			<point name="hintSet0018" x="34" y="-209"/>
+			<point x="34" y="-209"/>
 			<point x="100" y="-222"/>
 		</contour>
 	</outline>
@@ -60,10 +60,10 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -222 30</string>
+							<string>hstem -222 29.9967</string>
 							<string>hstem 158 28</string>
 							<string>hstem 424 30</string>
 							<string>vstem 34 26</string>
@@ -73,28 +73,15 @@
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0015</string>
+						<string>hintRef0001</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -222 30</string>
+							<string>hstem -222 29.9967</string>
 							<string>hstem 158 28</string>
 							<string>hstem 424 30</string>
 							<string>vstem 34 26</string>
 							<string>vstem 198 26</string>
 							<string>vstem 451 27</string>
-						</array>
-					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintSet0018</string>
-						<key>stems</key>
-						<array>
-							<string>hstem -222 30</string>
-							<string>hstem 158 28</string>
-							<string>hstem 424 30</string>
-							<string>vstem 34 26</string>
-							<string>vstem 198 26</string>
-							<string>vstem 452 26</string>
 						</array>
 					</dict>
 				</array>

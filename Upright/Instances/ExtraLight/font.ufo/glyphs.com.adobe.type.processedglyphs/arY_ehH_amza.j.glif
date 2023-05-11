@@ -3,7 +3,7 @@
 	<advance width="1750"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="686" y="-142" type="curve"/>
+			<point name="hintRef0000" x="686" y="-142" type="curve"/>
 			<point x="966" y="-142"/>
 			<point x="1126" y="-122"/>
 			<point x="1222" y="-82" type="curve"/>
@@ -59,7 +59,7 @@
 			<point x="250" y="270"/>
 			<point x="222" y="297"/>
 			<point x="222" y="330" type="curve"/>
-			<point name="hintSet0023" x="222" y="364"/>
+			<point name="hintRef0001" x="222" y="364"/>
 			<point x="254" y="386"/>
 			<point x="290" y="386" type="curve"/>
 			<point x="310" y="386"/>
@@ -88,11 +88,11 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
 							<string>hstem -142 30</string>
-							<string>hstem 250 20</string>
+							<string>hstem 250 26</string>
 							<string>hstem 366 30</string>
 							<string>vstem 200 22</string>
 							<string>vstem 1040 26</string>
@@ -101,11 +101,11 @@
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0023</string>
+						<string>hintRef0001</string>
 						<key>stems</key>
 						<array>
 							<string>hstem -142 30</string>
-							<string>hstem 250 20</string>
+							<string>hstem 250 26</string>
 							<string>hstem 386 26</string>
 							<string>vstem 200 22</string>
 							<string>vstem 1040 26</string>

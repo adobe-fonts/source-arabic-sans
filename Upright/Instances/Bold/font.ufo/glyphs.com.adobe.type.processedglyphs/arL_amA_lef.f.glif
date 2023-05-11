@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arLamAlef.f" format="2">
-	<advance width="605"/>
+	<advance width="603"/>
 	<outline>
 		<contour>
-			<point name="hintSet0000" x="604" y="0" type="curve"/>
-			<point x="647" y="0"/>
-			<point x="681" y="31"/>
-			<point x="681" y="75" type="curve"/>
-			<point x="681" y="118"/>
-			<point x="647" y="150"/>
-			<point x="604" y="150" type="curve"/>
-			<point x="560" y="150"/>
-			<point x="526" y="170"/>
+			<point name="hintRef0000" x="602" y="0" type="curve"/>
+			<point x="645" y="0"/>
+			<point x="679" y="31"/>
+			<point x="679" y="75" type="curve"/>
+			<point x="679" y="118"/>
+			<point x="645" y="150"/>
+			<point x="602" y="150" type="curve"/>
+			<point x="565" y="150"/>
+			<point x="526" y="167"/>
 			<point x="526" y="232" type="curve"/>
 			<point x="526" y="711" type="line"/>
 			<point x="396" y="702" type="line"/>
@@ -23,18 +23,18 @@
 			<point x="213" y="494"/>
 			<point x="150" y="649" type="curve"/>
 			<point x="32" y="606" type="line"/>
-			<point name="hintSet0010" x="98" y="454"/>
+			<point x="98" y="454"/>
 			<point x="164" y="299"/>
 			<point x="223" y="143" type="curve"/>
-			<point x="172" y="137"/>
+			<point name="hintRef0001" x="172" y="137"/>
 			<point x="110" y="134"/>
 			<point x="34" y="134" type="curve"/>
 			<point x="48" y="-12" type="line"/>
-			<point x="261" y="-12"/>
-			<point x="378" y="29"/>
-			<point x="433" y="98" type="curve"/>
-			<point name="hintSet0014" x="466" y="35"/>
-			<point x="526" y="0"/>
+			<point x="262" y="-12"/>
+			<point x="379" y="30"/>
+			<point x="434" y="99" type="curve"/>
+			<point x="468" y="35"/>
+			<point x="529" y="0"/>
 		</contour>
 	</outline>
 	<lib>
@@ -45,7 +45,7 @@
 				<array>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0000</string>
+						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 0 150</string>
@@ -54,25 +54,16 @@
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintSet0010</string>
+						<string>hintRef0001</string>
 						<key>stems</key>
 						<array>
 							<string>hstem -12 146</string>
 							<string>vstem 400.5 125.5</string>
 						</array>
 					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintSet0014</string>
-						<key>stems</key>
-						<array>
-							<string>hstem 0 150</string>
-							<string>vstem 400.5 125.5</string>
-						</array>
-					</dict>
 				</array>
 				<key>id</key>
-				<string>b39a8630cd31bd51ae38f599c971820dad3a46b3cfb14ca12b8a7d3e0d6bb8097cd585b3fcb6f8a30797db632e64543462198ab0c6ccdafc8c8b55090e419c32</string>
+				<string>bf7ef97baaaf887b10bf124b9f2bfc918ccd82fb9f3a13f6261e8ddf0743ca2ca7f4f37529b350615ca55349c5b3227b380813354d11b6036c9712a888e3d73b</string>
 			</dict>
 		</dict>
 	</lib>
