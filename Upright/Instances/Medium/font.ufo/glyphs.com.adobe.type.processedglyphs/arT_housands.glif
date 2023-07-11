@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arThousands" format="2">
+	<unicode hex="066C"/>
+	<advance width="401"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="247" y="293" type="line"/>
+			<point x="157" y="259"/>
+			<point x="104" y="188"/>
+			<point x="104" y="96" type="curve"/>
+			<point x="104" y="28"/>
+			<point x="132" y="-12"/>
+			<point x="182" y="-12" type="curve"/>
+			<point x="219" y="-12"/>
+			<point x="251" y="12"/>
+			<point x="251" y="52" type="curve"/>
+			<point x="251" y="94"/>
+			<point x="219" y="116"/>
+			<point x="184" y="116" type="curve"/>
+			<point x="181" y="116"/>
+			<point x="177" y="116"/>
+			<point x="174" y="115" type="curve"/>
+			<point x="174" y="167"/>
+			<point x="209" y="212"/>
+			<point x="270" y="237" type="curve"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -12 128</string>
+							<string>vstem 104 70</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>w401l247293157259104188c1049610428132-12c182-12219-1225112c2515225194219116c184116181116177116c174115174167209212c270237</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

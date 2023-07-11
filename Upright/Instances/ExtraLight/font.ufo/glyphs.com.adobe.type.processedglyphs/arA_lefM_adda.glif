@@ -10,28 +10,30 @@
 			<point x="92" y="722" type="line"/>
 		</contour>
 		<contour>
-			<point x="12" y="776" type="line"/>
-			<point x="16" y="802"/>
-			<point x="30" y="812"/>
-			<point x="56" y="812" type="curve"/>
-			<point x="86" y="812"/>
-			<point x="124" y="796"/>
-			<point x="160" y="796" type="curve"/>
-			<point name="hintRef0001" x="196" y="796"/>
-			<point x="210" y="811"/>
-			<point x="212" y="842" type="curve"/>
-			<point x="194" y="844" type="line"/>
-			<point x="192" y="828"/>
-			<point x="182" y="822"/>
-			<point x="164" y="822" type="curve"/>
-			<point x="136" y="822"/>
-			<point x="89" y="838"/>
-			<point x="50" y="838" type="curve"/>
-			<point name="hintRef0002" x="16" y="838"/>
-			<point x="-6" y="818"/>
-			<point x="-10" y="780" type="curve"/>
+			<point x="12" y="746" type="line"/>
+			<point x="16" y="772"/>
+			<point x="30" y="782"/>
+			<point x="56" y="782" type="curve"/>
+			<point x="86" y="782"/>
+			<point x="124" y="766"/>
+			<point x="160" y="766" type="curve"/>
+			<point name="hintRef0001" x="196" y="766"/>
+			<point x="210" y="781"/>
+			<point x="212" y="812" type="curve"/>
+			<point x="194" y="814" type="line"/>
+			<point x="192" y="798"/>
+			<point x="182" y="792"/>
+			<point x="164" y="792" type="curve"/>
+			<point x="136" y="792"/>
+			<point x="89" y="808"/>
+			<point x="50" y="808" type="curve"/>
+			<point name="hintRef0002" x="16" y="808"/>
+			<point x="-6" y="788"/>
+			<point x="-10" y="750" type="curve"/>
 		</contour>
 	</outline>
+	<anchor name="aboveAR" x="100" y="880"/>
+	<anchor name="belowAR" x="100" y="-180"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -43,7 +45,7 @@
 						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 812 26</string>
+							<string>hstem 782 26</string>
 							<string>vstem -10 22</string>
 							<string>vstem 93 27</string>
 						</array>
@@ -53,7 +55,7 @@
 						<string>hintRef0001</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 796 26</string>
+							<string>hstem 766 26</string>
 							<string>vstem 93 27</string>
 							<string>vstem 194 18</string>
 						</array>
@@ -63,14 +65,14 @@
 						<string>hintRef0002</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 812 26</string>
+							<string>hstem 782 26</string>
 							<string>vstem -10 22</string>
 							<string>vstem 93 27</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>58dd3f773ad09345fc3a5568088440e0344add6b2c658086335088f6d6637e62e1a5ef95c671a931215bcf60a1975dbb1fa479e4917e308e1362d85d8853157c</string>
+				<string>6debcc3981fb1dd2dfec9a090fc2361e1c82bcd0d60017e2400eec6b391a60c590a21b3cfb332112d899449ea0169d45caee3f7abe44ef099f27fa03b22e78df</string>
 			</dict>
 		</dict>
 	</lib>

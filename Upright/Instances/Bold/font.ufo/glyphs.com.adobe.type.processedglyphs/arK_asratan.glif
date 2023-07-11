@@ -3,28 +3,20 @@
 	<unicode hex="064D"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="-129" y="-269" type="line"/>
-			<point x="-88" y="-265"/>
-			<point x="90" y="-226"/>
-			<point x="141" y="-206" type="curve"/>
-			<point x="123" y="-133" type="line"/>
-			<point x="71" y="-151"/>
-			<point x="-104" y="-190"/>
-			<point x="-146" y="-195" type="curve"/>
+			<point name="hintRef0000" x="-125" y="-262" type="line"/>
+			<point x="161" y="-199" type="line"/>
+			<point x="144" y="-126" type="line"/>
+			<point x="-142" y="-188" type="line"/>
 		</contour>
 		<contour>
-			<point x="-123" y="-132" type="line"/>
-			<point x="-82" y="-129"/>
-			<point x="95" y="-90"/>
-			<point x="146" y="-70" type="curve"/>
-			<point x="129" y="3" type="line"/>
-			<point x="76" y="-15"/>
-			<point x="-98" y="-54"/>
-			<point x="-141" y="-59" type="curve"/>
+			<point x="-119" y="-129" type="line"/>
+			<point x="167" y="-67" type="line"/>
+			<point x="149" y="7" type="line"/>
+			<point x="-137" y="-55" type="line"/>
 		</contour>
 	</outline>
 	<anchor name="_belowAR" x="0" y="0"/>
-	<anchor name="belowAR" x="0" y="-273"/>
+	<anchor name="belowAR" x="20" y="-282"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -36,13 +28,13 @@
 						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -269 272</string>
-							<string>vstem -146 292</string>
+							<string>hstem -167 -21</string>
+							<string>vstem -142 309</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w0l-129-269-88-26590-226c141-206l123-13371-151-104-190c-146-195l-123-132-82-12995-90c146-70l129376-15-98-54c-141-59</string>
+				<string>w0l-125-262l161-199l144-126l-142-188l-119-129l167-67l1497l-137-55</string>
 			</dict>
 		</dict>
 	</lib>

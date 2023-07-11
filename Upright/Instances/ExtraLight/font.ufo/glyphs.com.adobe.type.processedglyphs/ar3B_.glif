@@ -2,26 +2,26 @@
 <glyph name="ar3B" format="2">
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="-54" y="-48" type="line"/>
-			<point x="-20" y="-10" type="line"/>
-			<point x="-58" y="26" type="line"/>
-			<point x="-92" y="-12" type="line"/>
+			<point name="hintRef0000" x="-54" y="-104" type="line"/>
+			<point x="-20" y="-66" type="line"/>
+			<point x="-58" y="-30" type="line"/>
+			<point x="-92" y="-68" type="line"/>
 		</contour>
 		<contour>
-			<point x="58" y="-48" type="line"/>
-			<point x="92" y="-10" type="line"/>
-			<point x="54" y="26" type="line"/>
-			<point x="20" y="-12" type="line"/>
+			<point x="58" y="-104" type="line"/>
+			<point x="92" y="-66" type="line"/>
+			<point x="54" y="-30" type="line"/>
+			<point x="20" y="-68" type="line"/>
 		</contour>
 		<contour>
-			<point x="2" y="-152" type="line"/>
-			<point x="36" y="-114" type="line"/>
-			<point x="-2" y="-78" type="line"/>
-			<point x="-36" y="-116" type="line"/>
+			<point x="2" y="-208" type="line"/>
+			<point x="36" y="-170" type="line"/>
+			<point x="-2" y="-134" type="line"/>
+			<point x="-36" y="-172" type="line"/>
 		</contour>
 	</outline>
-	<anchor name="_belowAR" x="0" y="-50"/>
-	<anchor name="belowAR" x="5" y="-225"/>
+	<anchor name="_belowAR" x="0" y="0"/>
+	<anchor name="belowAR" x="0" y="-220"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -33,13 +33,13 @@
 						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -152 178</string>
+							<string>hstem -208 178</string>
 							<string>vstem -92 184</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w0l-54-48l-20-10l-5826l-92-12l58-48l92-10l5426l20-12l2-152l36-114l-2-78l-36-116</string>
+				<string>w0l-54-104l-20-66l-58-30l-92-68l58-104l92-66l54-30l20-68l2-208l36-170l-2-134l-36-172</string>
 			</dict>
 		</dict>
 	</lib>

@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arYeh" format="2">
+	<unicode hex="064A"/>
+	<advance width="708"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="318" y="-164" type="curve"/>
+			<point x="517" y="-164"/>
+			<point x="642" y="-55"/>
+			<point x="642" y="67" type="curve"/>
+			<point x="642" y="129"/>
+			<point x="618" y="159"/>
+			<point x="550" y="177" type="curve"/>
+			<point x="472" y="196" type="line"/>
+			<point x="414" y="210"/>
+			<point x="396" y="221"/>
+			<point x="396" y="253" type="curve"/>
+			<point x="396" y="307"/>
+			<point x="468" y="360"/>
+			<point x="533" y="360" type="curve"/>
+			<point x="563" y="360"/>
+			<point x="588" y="352"/>
+			<point x="615" y="337" type="curve"/>
+			<point x="656" y="412" type="line"/>
+			<point x="618" y="438"/>
+			<point x="584" y="452"/>
+			<point x="539" y="452" type="curve"/>
+			<point x="439" y="452"/>
+			<point x="328" y="341"/>
+			<point x="328" y="239" type="curve"/>
+			<point x="328" y="163"/>
+			<point x="362" y="132"/>
+			<point x="428" y="117" type="curve"/>
+			<point x="507" y="98" type="line"/>
+			<point x="558" y="86"/>
+			<point x="569" y="74"/>
+			<point x="569" y="49" type="curve"/>
+			<point x="569" y="-7"/>
+			<point x="472" y="-66"/>
+			<point x="329" y="-66" type="curve"/>
+			<point x="183" y="-66"/>
+			<point x="124" y="-17"/>
+			<point x="124" y="81" type="curve"/>
+			<point x="124" y="132"/>
+			<point x="131" y="166"/>
+			<point x="149" y="212" type="curve"/>
+			<point x="90" y="226" type="line"/>
+			<point x="65" y="172"/>
+			<point x="50" y="126"/>
+			<point x="50" y="61" type="curve"/>
+			<point x="50" y="-79"/>
+			<point x="137" y="-164"/>
+		</contour>
+		<contour>
+			<point x="287" y="-371" type="line"/>
+			<point x="347" y="-301" type="line"/>
+			<point x="277" y="-237" type="line"/>
+			<point x="217" y="-307" type="line"/>
+		</contour>
+		<contour>
+			<point x="441" y="-371" type="line"/>
+			<point x="501" y="-301" type="line"/>
+			<point x="431" y="-237" type="line"/>
+			<point x="371" y="-307" type="line"/>
+		</contour>
+	</outline>
+	<anchor name="aboveAR" x="274" y="539"/>
+	<anchor name="belowAR" x="369" y="-409"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -164 98</string>
+							<string>hstem 360 92</string>
+							<string>vstem 50 74</string>
+							<string>vstem 328 68</string>
+							<string>vstem 569 73</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>35780ae4f8412149b8bd22deea643a906ff23f4667d07cf69aeccfeadc7ea6bb768596c38fd37b07ed3a82c29b2a450d1aeb8fdb8e2167f64188af9f4d4aa5ac</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

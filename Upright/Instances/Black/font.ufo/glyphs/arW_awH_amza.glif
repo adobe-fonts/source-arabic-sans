@@ -1,9 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arWawHamza" format="2">
 	<unicode hex="0624"/>
-	<advance width="492"/>
+	<advance width="490"/>
 	<outline>
 		<component base="arWaw"/>
-		<component base="arHamzaA" xOffset="230" yOffset="520"/>
+		<component base="arHamzaA" xOffset="230" yOffset="500"/>
 	</outline>
+	<anchor name="belowAR" x="220" y="-340"/>
+	<anchor name="aboveAR" x="210" y="780"/>
 </glyph>

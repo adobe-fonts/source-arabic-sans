@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arOne" format="2">
+	<unicode hex="0661"/>
+	<advance width="279"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="124" y="-5" type="curve"/>
+			<point x="202" y="0" type="line"/>
+			<point x="192" y="215"/>
+			<point x="177" y="461"/>
+			<point x="161" y="642" type="curve"/>
+			<point x="73" y="636" type="line"/>
+			<point x="93" y="455"/>
+			<point x="111" y="210"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -5 647</string>
+							<string>vstem 124 78</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>w279c124-5l2020192215177461c161642l7363693455111210</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>
