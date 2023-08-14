@@ -1,11 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arThehJeh.f" format="2">
-	<advance width="478"/>
+	<advance width="468"/>
 	<outline>
 		<component base="arAlefMaksuraReh.f"/>
 		<component base="ar3A" xOffset="120" yOffset="300"/>
 		<component base="ar3A" xOffset="350" yOffset="350"/>
 	</outline>
+	<anchor name="belowAR2ND" x="100" y="-280"/>
+	<anchor name="aboveAR1ST" x="340" y="570"/>
+	<anchor name="aboveAR2ND" x="110" y="520"/>
+	<anchor name="belowAR1ST" x="340" y="-180"/>
 	<lib>
 		<dict>
 			<key>public.markColor</key>

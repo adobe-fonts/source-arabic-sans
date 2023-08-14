@@ -3,8 +3,11 @@
 	<advance width="212"/>
 	<outline>
 		<component base="arAlef.f"/>
-		<component base="arWasla" xOffset="80" yOffset="760"/>
+		<component base="arWasla" xOffset="100" yOffset="760"/>
 	</outline>
+	<anchor name="belowAR" x="140" y="-180"/>
+	<anchor name="belowARCXT-YEHBREE" x="140" y="-360"/>
+	<anchor name="aboveAR" x="100" y="940"/>
 	<lib>
 		<dict>
 			<key>com.typemytype.robofont.mark</key>

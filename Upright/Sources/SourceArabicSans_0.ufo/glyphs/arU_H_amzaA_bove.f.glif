@@ -4,8 +4,10 @@
 	<outline>
 		<component base="arWaw.fwide"/>
 		<component base="arDamma" xOffset="80" yOffset="-380"/>
-		<component base="arHamzaA" xOffset="360" yOffset="360"/>
+		<component base="arHamzaA" xOffset="340" yOffset="360"/>
 	</outline>
+	<anchor name="aboveAR" x="200" y="640"/>
+	<anchor name="belowAR" x="220" y="-300"/>
 	<lib>
 		<dict>
 			<key>com.schriftgestaltung.Glyphs.ComponentInfo</key>

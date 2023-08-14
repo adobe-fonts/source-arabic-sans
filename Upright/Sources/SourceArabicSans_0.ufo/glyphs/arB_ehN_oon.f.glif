@@ -4,8 +4,13 @@
 	<outline>
 		<component base="arAlefMaksuraNoonGhunna.f"/>
 		<component base="ar1A" xOffset="260" yOffset="340"/>
-		<component base="ar1B" xOffset="630" yOffset="-100"/>
+		<component base="ar1B" xOffset="660" yOffset="-100"/>
 	</outline>
+	<anchor name="aboveAR2ND" x="250" y="480"/>
+	<anchor name="belowAR1ST" x="660" y="-240"/>
+	<anchor name="aboveAR1ST" x="670" y="460"/>
+	<anchor name="belowAR1ST" x="660" y="-240"/>
+	<anchor name="belowAR2ND" x="290" y="-340"/>
 	<lib>
 		<dict>
 			<key>public.markColor</key>

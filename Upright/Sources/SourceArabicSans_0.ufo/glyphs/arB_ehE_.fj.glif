@@ -4,8 +4,12 @@
 	<outline>
 		<component base="arAlefMaksuraAlefMaksura.fj"/>
 		<component base="ar2V.a" xOffset="980" yOffset="-320"/>
-		<component base="ar1B" xOffset="1440" yOffset="-100"/>
+		<component base="ar1B" xOffset="1460" yOffset="-100"/>
 	</outline>
+	<anchor name="belowAR1ST" x="1460" y="-240"/>
+	<anchor name="aboveAR1ST" x="1360" y="460"/>
+	<anchor name="belowAR2ND" x="980" y="-540"/>
+	<anchor name="aboveAR2ND" x="640" y="400"/>
 	<lib>
 		<dict>
 			<key>public.markColor</key>

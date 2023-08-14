@@ -2,10 +2,12 @@
 <glyph name="arGafYeh.fj" format="2">
 	<advance width="1512"/>
 	<outline>
-		<component base="arKafAlefMaksura.fj"/>
+		<component base="arGafAlefMaksura.fj"/>
 		<component base="ar2B" xOffset="980" yOffset="-320"/>
-		<component base="arStroke" xOffset="1160" yOffset="640"/>
 	</outline>
+	<anchor name="belowAR2ND" x="980" y="-460"/>
+	<anchor name="aboveAR2ND" x="640" y="400"/>
+	<anchor name="belowAR1ST" x="1380" y="-300"/>
 	<lib>
 		<dict>
 			<key>public.markColor</key>
