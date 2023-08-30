@@ -34,22 +34,22 @@
 			<point x="-10" y="0"/>
 		</contour>
 		<contour>
-			<point x="282" y="-212" type="line"/>
-			<point x="316" y="-174" type="line"/>
-			<point x="278" y="-138" type="line"/>
-			<point x="244" y="-176" type="line"/>
+			<point x="282" y="-268" type="line"/>
+			<point x="316" y="-230" type="line"/>
+			<point x="278" y="-194" type="line"/>
+			<point name="hintRef0001" x="244" y="-232" type="line"/>
 		</contour>
 		<contour>
-			<point x="226" y="-108" type="line"/>
-			<point x="260" y="-70" type="line"/>
-			<point x="222" y="-34" type="line"/>
-			<point x="188" y="-72" type="line"/>
+			<point x="226" y="-164" type="line"/>
+			<point x="260" y="-126" type="line"/>
+			<point x="222" y="-90" type="line"/>
+			<point x="188" y="-128" type="line"/>
 		</contour>
 		<contour>
-			<point x="338" y="-108" type="line"/>
-			<point x="372" y="-70" type="line"/>
-			<point x="334" y="-34" type="line"/>
-			<point x="300" y="-72" type="line"/>
+			<point x="338" y="-164" type="line"/>
+			<point x="372" y="-126" type="line"/>
+			<point x="334" y="-90" type="line"/>
+			<point x="300" y="-128" type="line"/>
 		</contour>
 	</outline>
 	<lib>
@@ -63,15 +63,27 @@
 						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
+							<string>hstem -209 -21</string>
 							<string>hstem 0 30</string>
 							<string>hstem 182 17</string>
 							<string>hstem 278 28</string>
 							<string>vstem -16 534</string>
 						</array>
 					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -211 -21</string>
+							<string>hstem 0 30</string>
+							<string>hstem 278 28</string>
+							<string>vstem -16 534</string>
+						</array>
+					</dict>
 				</array>
 				<key>id</key>
-				<string>8beaa1184dbbfa66c231d238a1c52475d3e51146e9f33cbad0977aeaf743d7deb9bd4e08f7946a06aa7a41dc7ce6a99a060df13ab3451776069298eb81982f62</string>
+				<string>f8a3651d8362bbde2725de21975aa7602e8302d698060190e87c76db0536853820086369cc7745e47d840ca6a0d71e7330ae6527477dc1c00765cf52e0d0ba03</string>
 			</dict>
 		</dict>
 	</lib>

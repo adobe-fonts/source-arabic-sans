@@ -1,28 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arHamzaAboveFathatan" format="2">
 	<outline>
-		<contour>
-			<point x="-124" y="1047" type="line"/>
-			<point x="-53" y="1062"/>
-			<point x="51" y="1088"/>
-			<point x="124" y="1120" type="curve"/>
-			<point x="114" y="1186" type="line"/>
-			<point x="54" y="1162"/>
-			<point x="-64" y="1128"/>
-			<point x="-135" y="1110" type="curve"/>
-		</contour>
-		<contour>
-			<point x="-125" y="1166" type="line"/>
-			<point x="-60" y="1179"/>
-			<point x="50" y="1209"/>
-			<point x="123" y="1240" type="curve"/>
-			<point x="112" y="1307" type="line"/>
-			<point x="48" y="1279"/>
-			<point x="-51" y="1252"/>
-			<point x="-134" y="1229" type="curve"/>
-		</contour>
-		<component base="arHamzaA" yOffset="765"/>
+		<component base="arHamzaA" yOffset="724"/>
+		<component base="arFathatan" xScale="0.9176" yScale="0.9176" xOffset="-16" yOffset="306"/>
 	</outline>
-	<anchor name="_aboveAR" x="0" y="765"/>
-	<anchor name="aboveAR" x="11" y="1289"/>
+	<anchor name="_aboveAR" x="0" y="724"/>
+	<anchor name="aboveAR" x="-36" y="1236"/>
 </glyph>

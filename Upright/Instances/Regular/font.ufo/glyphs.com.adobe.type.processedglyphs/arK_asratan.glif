@@ -3,28 +3,20 @@
 	<unicode hex="064D"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="-121" y="-246" type="line"/>
-			<point name="hintRef0001" x="-102" y="-245"/>
-			<point x="110" y="-197"/>
-			<point x="133" y="-188" type="curve"/>
-			<point x="121" y="-142" type="line"/>
-			<point name="hintRef0002" x="98" y="-150"/>
-			<point x="-113" y="-198"/>
-			<point x="-132" y="-200" type="curve"/>
+			<point name="hintRef0000" x="-108" y="-221" type="line"/>
+			<point x="153" y="-163" type="line"/>
+			<point x="142" y="-117" type="line"/>
+			<point x="-119" y="-175" type="line"/>
 		</contour>
 		<contour>
-			<point x="-121" y="-119" type="line"/>
-			<point x="-103" y="-117"/>
-			<point x="109" y="-70"/>
-			<point x="132" y="-61" type="curve"/>
-			<point name="hintRef0003" x="121" y="-15" type="line"/>
-			<point x="97" y="-23"/>
-			<point x="-113" y="-70"/>
-			<point x="-133" y="-73" type="curve"/>
+			<point x="-108" y="-106" type="line"/>
+			<point x="152" y="-49" type="line"/>
+			<point x="141" y="-3" type="line"/>
+			<point x="-120" y="-60" type="line"/>
 		</contour>
 	</outline>
 	<anchor name="_belowAR" x="0" y="0"/>
-	<anchor name="belowAR" x="0" y="-255"/>
+	<anchor name="belowAR" x="20" y="-237"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -36,40 +28,13 @@
 						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -246 46</string>
-							<string>vstem -133 266</string>
-						</array>
-					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintRef0001</string>
-						<key>stems</key>
-						<array>
-							<string>hstem -246 231</string>
-							<string>vstem -133 266</string>
-						</array>
-					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintRef0002</string>
-						<key>stems</key>
-						<array>
-							<string>hstem -246 46</string>
-							<string>vstem -133 266</string>
-						</array>
-					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintRef0003</string>
-						<key>stems</key>
-						<array>
-							<string>hstem -246 231</string>
-							<string>vstem -133 266</string>
+							<string>hstem -221 218</string>
+							<string>vstem -120 273</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w0l-121-246-102-245110-197c133-188l121-14298-150-113-198c-132-200l-121-119-103-117109-70c132-61l121-1597-23-113-70c-133-73</string>
+				<string>w0l-108-221l153-163l142-117l-119-175l-108-106l152-49l141-3l-120-60</string>
 			</dict>
 		</dict>
 	</lib>

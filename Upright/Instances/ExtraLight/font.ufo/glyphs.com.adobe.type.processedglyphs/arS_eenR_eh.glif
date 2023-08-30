@@ -7,10 +7,12 @@
 			<point x="96" y="-222"/>
 			<point x="182" y="-72"/>
 			<point x="182" y="52" type="curve"/>
-			<point x="182" y="83"/>
-			<point x="180" y="120"/>
-			<point x="169" y="165" type="curve"/>
-			<point x="348" y="199" type="line"/>
+			<point x="182" y="82"/>
+			<point x="180" y="118"/>
+			<point x="170" y="160" type="curve"/>
+			<point x="230" y="166"/>
+			<point x="295" y="181"/>
+			<point x="348" y="201" type="curve"/>
 			<point x="359" y="27"/>
 			<point x="421" y="0"/>
 			<point x="468" y="0" type="curve"/>
@@ -49,7 +51,10 @@
 			<point x="428" y="30"/>
 			<point x="380" y="52"/>
 			<point x="374" y="228" type="curve"/>
-			<point x="136" y="182" type="line"/>
+			<point x="350" y="226" type="line"/>
+			<point x="292" y="204"/>
+			<point x="222" y="188"/>
+			<point x="136" y="182" type="curve"/>
 			<point x="153" y="135"/>
 			<point x="156" y="93"/>
 			<point x="156" y="42" type="curve"/>
@@ -70,6 +75,7 @@
 						<key>stems</key>
 						<array>
 							<string>hstem 0 30</string>
+							<string>hstem 160 22</string>
 							<string>vstem 156 26</string>
 							<string>vstem 348 26</string>
 							<string>vstem 574 20</string>
@@ -82,6 +88,7 @@
 						<key>stems</key>
 						<array>
 							<string>hstem 0 30</string>
+							<string>hstem 160 22</string>
 							<string>vstem 156 26</string>
 							<string>vstem 348 26</string>
 							<string>vstem 576 18</string>
@@ -90,7 +97,7 @@
 					</dict>
 				</array>
 				<key>id</key>
-				<string>e3fd290dfbddaab7d421d31e2cc60f646063662f1fc6fc04be3a890f247f074bac374fefa2210cd7db1af7f58974f56e8b93f03c775fde331f1a247327068af3</string>
+				<string>c6cd059aa2cc3963dba37055bb683da910aa7eb041e48797e8832a6d525240d33b6faf363a1770d1969ceb609792f293cbd56e85f91c20ebebc02711fcdbbfac</string>
 			</dict>
 		</dict>
 	</lib>

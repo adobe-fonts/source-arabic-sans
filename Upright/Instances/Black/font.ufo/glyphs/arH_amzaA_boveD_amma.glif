@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arHamzaAboveDamma" format="2">
 	<outline>
-		<component base="arHamzaA" xScale="0.9" yScale="0.9" yOffset="770"/>
-		<component base="arDamma" xScale="0.9" yScale="0.9" yOffset="340"/>
+		<component base="arHamzaA" yOffset="720"/>
+		<component base="arDamma" xScale="0.9" yScale="0.9" xOffset="-20" yOffset="340"/>
 	</outline>
-	<anchor name="_aboveAR" x="125" y="770"/>
-	<anchor name="aboveAR" x="115" y="1345"/>
+	<anchor name="_aboveAR" x="0" y="720"/>
+	<anchor name="aboveAR" x="-20" y="1280"/>
 </glyph>

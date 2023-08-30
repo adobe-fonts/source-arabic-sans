@@ -3,18 +3,14 @@
 	<unicode hex="0650"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="-124" y="-126" type="line"/>
-			<point x="-94" y="-124"/>
-			<point x="100" y="-80"/>
-			<point x="138" y="-66" type="curve"/>
-			<point x="123" y="-6" type="line"/>
-			<point x="85" y="-19"/>
-			<point x="-107" y="-62"/>
-			<point x="-138" y="-66" type="curve"/>
+			<point name="hintRef0000" x="-116" y="-118" type="line"/>
+			<point x="158" y="-58" type="line"/>
+			<point x="143" y="2" type="line"/>
+			<point x="-130" y="-58" type="line"/>
 		</contour>
 	</outline>
 	<anchor name="_belowAR" x="0" y="0"/>
-	<anchor name="belowAR" x="0" y="-132"/>
+	<anchor name="belowAR" x="20" y="-144"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -26,13 +22,13 @@
 						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -126 120</string>
-							<string>vstem -138 276</string>
+							<string>hstem -118 120</string>
+							<string>vstem -130 288</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w0l-124-126-94-124100-80c138-66l123-685-19-107-62c-138-66</string>
+				<string>w0l-116-118l158-58l1432l-130-58</string>
 			</dict>
 		</dict>
 	</lib>
