@@ -3,11 +3,11 @@
 	<advance width="1766"/>
 	<outline>
 		<contour>
-			<point x="800" y="-32" type="curve" smooth="yes"/>
-			<point x="1132" y="-32"/>
-			<point x="1318" y="-18"/>
+			<point x="800" y="-62" type="curve" smooth="yes"/>
+			<point x="1132" y="-62"/>
+			<point x="1320" y="-22"/>
 			<point x="1434" y="20" type="curve" smooth="yes"/>
-			<point x="1544" y="56"/>
+			<point x="1543" y="60"/>
 			<point x="1592" y="130"/>
 			<point x="1592" y="236" type="curve"/>
 			<point x="1550" y="146" type="line"/>
@@ -37,19 +37,19 @@
 			<point x="1398" y="328"/>
 			<point x="1482" y="252"/>
 			<point x="1482" y="212" type="curve" smooth="yes"/>
-			<point x="1482" y="174"/>
-			<point x="1325" y="144"/>
-			<point x="822" y="144" type="curve" smooth="yes"/>
-			<point x="603" y="144"/>
-			<point x="286" y="151"/>
+			<point x="1482" y="156"/>
+			<point x="1324" y="114"/>
+			<point x="822" y="114" type="curve" smooth="yes"/>
+			<point x="602" y="114"/>
+			<point x="290" y="140"/>
 			<point x="42" y="190" type="curve"/>
 			<point x="62" y="20" type="line"/>
-			<point x="275" y="-22"/>
-			<point x="494" y="-32"/>
+			<point x="280" y="-34"/>
+			<point x="494" y="-62"/>
 		</contour>
 	</outline>
-	<anchor name="aboveAR" x="740" y="770"/>
-	<anchor name="belowAR" x="1060" y="-190"/>
+	<anchor name="aboveAR" x="720" y="720"/>
+	<anchor name="belowAR" x="1020" y="-180"/>
 	<lib>
 		<dict>
 			<key>com.typemytype.robofont.mark</key>
@@ -60,7 +60,7 @@
 				<integer>1</integer>
 			</array>
 			<key>public.markColor</key>
-			<string>1,0,0,1</string>
+			<string>1,1,0.4,1</string>
 		</dict>
 	</lib>
 </glyph>

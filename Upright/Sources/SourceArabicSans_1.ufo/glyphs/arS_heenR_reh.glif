@@ -4,8 +4,12 @@
 	<outline>
 		<component base="arSeenReh"/>
 		<component base="arTahA" xOffset="240" yOffset="360"/>
-		<component base="ar3A" xOffset="780" yOffset="400"/>
+		<component base="ar3A" xOffset="760" yOffset="400"/>
 	</outline>
+	<anchor name="aboveAR1ST" x="740" y="740"/>
+	<anchor name="aboveAR2ND" x="180" y="660"/>
+	<anchor name="belowAR1ST" x="800" y="-180"/>
+	<anchor name="belowAR2ND" x="140" y="-380"/>
 	<lib>
 		<dict>
 			<key>public.markColor</key>

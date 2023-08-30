@@ -5,17 +5,17 @@
 		<contour>
 			<point x="732" y="-316" type="curve" smooth="yes"/>
 			<point x="1064" y="-316"/>
-			<point x="1256" y="-280"/>
-			<point x="1356" y="-240" type="curve" smooth="yes"/>
-			<point x="1468" y="-196"/>
+			<point x="1262" y="-280"/>
+			<point x="1362" y="-240" type="curve" smooth="yes"/>
+			<point x="1474" y="-196"/>
 			<point x="1524" y="-124"/>
 			<point x="1524" y="-18" type="curve" smooth="yes"/>
 			<point x="1524" y="68"/>
-			<point x="1487" y="100"/>
+			<point x="1486" y="100"/>
 			<point x="1404" y="122" type="curve"/>
-			<point x="1336" y="44" type="line"/>
-			<point x="1416" y="120"/>
-			<point x="1460" y="160"/>
+			<point x="1336" y="14" type="line"/>
+			<point x="1418" y="92"/>
+			<point x="1460" y="140"/>
 			<point x="1460" y="360" type="curve" smooth="yes"/>
 			<point x="1460" y="511"/>
 			<point x="1372" y="624"/>
@@ -42,14 +42,14 @@
 			<point x="1298" y="468"/>
 			<point x="1358" y="416"/>
 			<point x="1358" y="324" type="curve" smooth="yes"/>
-			<point x="1358" y="188"/>
-			<point x="1286" y="166"/>
-			<point x="1186" y="166" type="curve"/>
-			<point x="1140" y="26" type="line"/>
-			<point x="1362" y="16"/>
-			<point x="1402" y="-6"/>
-			<point x="1402" y="-38" type="curve" smooth="yes"/>
-			<point x="1402" y="-82"/>
+			<point x="1358" y="190"/>
+			<point x="1286" y="146"/>
+			<point x="1186" y="146" type="curve"/>
+			<point x="1140" y="6" type="line"/>
+			<point x="1362" y="-14"/>
+			<point x="1402" y="-22"/>
+			<point x="1402" y="-50" type="curve" smooth="yes"/>
+			<point x="1402" y="-84"/>
 			<point x="1312" y="-140"/>
 			<point x="754" y="-140" type="curve" smooth="yes"/>
 			<point x="554" y="-140"/>
@@ -61,9 +61,9 @@
 		</contour>
 	</outline>
 	<anchor name="aboveAR1ST" x="1400" y="720"/>
-	<anchor name="aboveAR2ND" x="760" y="470"/>
-	<anchor name="belowAR1ST" x="1660" y="-300"/>
-	<anchor name="belowAR2ND" x="980" y="-440"/>
+	<anchor name="aboveAR2ND" x="720" y="440"/>
+	<anchor name="belowAR2ND" x="1020" y="-440"/>
+	<anchor name="belowAR1ST" x="1520" y="-320"/>
 	<lib>
 		<dict>
 			<key>com.typemytype.robofont.mark</key>
@@ -73,8 +73,6 @@
 				<integer>1</integer>
 				<integer>1</integer>
 			</array>
-			<key>public.markColor</key>
-			<string>0.9904,0.5022,0.0329,1</string>
 		</dict>
 	</lib>
 </glyph>

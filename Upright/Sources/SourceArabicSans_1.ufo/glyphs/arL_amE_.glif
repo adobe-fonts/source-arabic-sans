@@ -3,8 +3,12 @@
 	<advance width="716"/>
 	<outline>
 		<component base="arLamAlefMaksura"/>
-		<component base="ar2V.a" xOffset="370" yOffset="-320"/>
+		<component base="ar2V.a" xOffset="380" yOffset="-320"/>
 	</outline>
+	<anchor name="aboveAR1ST" x="530" y="720"/>
+	<anchor name="belowAR2ND" x="400" y="-730"/>
+	<anchor name="aboveAR2ND" x="160" y="320"/>
+	<anchor name="belowAR1ST" x="700" y="-320"/>
 	<lib>
 		<dict>
 			<key>public.markColor</key>

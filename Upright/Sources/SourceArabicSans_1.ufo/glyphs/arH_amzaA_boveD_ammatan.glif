@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arHamzaAboveDammatan" format="2">
 	<outline>
-		<component base="arHamzaA" xScale="0.9" yScale="0.9" yOffset="770"/>
-		<component base="arDammatan" xScale="0.9" yScale="0.9" yOffset="340"/>
+		<component base="arHamzaA" yOffset="720"/>
+		<component base="arDammatan" xScale="0.9" yScale="0.9" xOffset="-20" yOffset="340"/>
 	</outline>
-	<anchor name="_aboveAR" x="125" y="770"/>
-	<anchor name="aboveAR" x="110" y="1370"/>
+	<anchor name="_aboveAR" x="0" y="720"/>
+	<anchor name="aboveAR" x="-40" y="1280"/>
 	<lib>
 		<dict>
 			<key>com.typemytype.robofont.mark</key>
@@ -16,7 +16,7 @@
 				<integer>1</integer>
 			</array>
 			<key>public.markColor</key>
-			<string>1,0,0,1</string>
+			<string>0.4,0.8,0.9989,1</string>
 		</dict>
 	</lib>
 </glyph>

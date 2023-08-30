@@ -3,7 +3,7 @@
 	<advance width="500"/>
 	<outline>
 		<contour>
-			<point x="0" y="0" type="curve"/>
+			<point x="0" y="0" type="curve" smooth="yes"/>
 			<point x="8" y="0" type="line" smooth="yes"/>
 			<point x="190" y="0"/>
 			<point x="349" y="30"/>
@@ -36,7 +36,7 @@
 			<point x="79" y="189" type="curve"/>
 			<point x="56" y="188"/>
 			<point x="30" y="187"/>
-			<point x="6" y="187" type="curve"/>
+			<point x="6" y="187" type="curve" smooth="yes"/>
 			<point x="0" y="187" type="line" smooth="yes"/>
 			<point x="-74" y="187"/>
 			<point x="-99" y="140"/>
