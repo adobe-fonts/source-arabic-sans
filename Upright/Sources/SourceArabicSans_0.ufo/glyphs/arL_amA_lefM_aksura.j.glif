@@ -19,7 +19,7 @@
 			<point x="1250" y="158" type="curve" smooth="yes"/>
 			<point x="1250" y="724" type="line"/>
 			<point x="1222" y="722" type="line"/>
-			<point x="1224" y="140" type="line"/>
+			<point x="1224" y="140" type="line" smooth="yes"/>
 			<point x="1224" y="90"/>
 			<point x="1189" y="56"/>
 			<point x="1124" y="56" type="curve"/>
@@ -42,15 +42,4 @@
 	<anchor name="belowAR2ND" x="800" y="-420"/>
 	<anchor name="aboveAR1ST" x="1230" y="740"/>
 	<anchor name="belowAR1ST" x="1380" y="-300"/>
-	<lib>
-		<dict>
-			<key>com.typemytype.robofont.mark</key>
-			<array>
-				<integer>0</integer>
-				<integer>0</integer>
-				<integer>1</integer>
-				<integer>1</integer>
-			</array>
-		</dict>
-	</lib>
 </glyph>
