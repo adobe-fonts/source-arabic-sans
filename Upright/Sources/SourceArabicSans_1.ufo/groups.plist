@@ -731,17 +731,26 @@
 			<string>arYehYeh.j</string>
 			<string>arYehYeh.fj</string>
 		</array>
-		<key>public.kern1.ARA_AIN_F_RIGHT</key>
-		<array>
-			<string>arAin.f</string>
-			<string>arGhain.f</string>
-		</array>
-		<key>public.kern1.ARA_AIN_RIGHT</key>
+		<key>public.kern1.ARA_AIN</key>
 		<array>
 			<string>arAin</string>
 			<string>arGhain</string>
 		</array>
-		<key>public.kern1.ARA_ALEF_F_RIGHT</key>
+		<key>public.kern1.ARA_AIN_F</key>
+		<array>
+			<string>arAin.f</string>
+			<string>arGhain.f</string>
+		</array>
+		<key>public.kern1.ARA_ALEF</key>
+		<array>
+			<string>arAlef</string>
+			<string>arAlefMadda</string>
+			<string>arAlefHamza</string>
+			<string>arAlefHamzaBelow</string>
+			<string>arAlefWasla</string>
+			<string>arAlefHamzaHigh</string>
+		</array>
+		<key>public.kern1.ARA_ALEF_F</key>
 		<array>
 			<string>arAlef.f</string>
 			<string>arAlef.fwide</string>
@@ -751,16 +760,7 @@
 			<string>arAlefMadda.f</string>
 			<string>arAlefWasla.f</string>
 		</array>
-		<key>public.kern1.ARA_ALEF_RIGHT</key>
-		<array>
-			<string>arAlef</string>
-			<string>arAlefMadda</string>
-			<string>arAlefHamza</string>
-			<string>arAlefHamzaBelow</string>
-			<string>arAlefWasla</string>
-			<string>arAlefHamzaHigh</string>
-		</array>
-		<key>public.kern1.ARA_BEH_RIGHT</key>
+		<key>public.kern1.ARA_BEH</key>
 		<array>
 			<string>arBeh</string>
 			<string>arBeh.f</string>
@@ -781,7 +781,7 @@
 			<string>arFehDotless</string>
 			<string>arFehDotless.f</string>
 		</array>
-		<key>public.kern1.ARA_DAL_RIGHT</key>
+		<key>public.kern1.ARA_DAL</key>
 		<array>
 			<string>arDal</string>
 			<string>arDal.f</string>
@@ -790,31 +790,31 @@
 			<string>arDdal</string>
 			<string>arDdal.f</string>
 		</array>
-		<key>public.kern1.ARA_EIGHT_FA_RIGHT</key>
-		<array>
-			<string>arEightFAR</string>
-		</array>
-		<key>public.kern1.ARA_EIGHT_RIGHT</key>
+		<key>public.kern1.ARA_EIGHT</key>
 		<array>
 			<string>arEight</string>
 		</array>
-		<key>public.kern1.ARA_FIVE_FA_RIGHT</key>
+		<key>public.kern1.ARA_EIGHT_FA</key>
 		<array>
-			<string>arFiveFAR</string>
+			<string>arEightFAR</string>
 		</array>
-		<key>public.kern1.ARA_FIVE_RIGHT</key>
+		<key>public.kern1.ARA_FIVE</key>
 		<array>
 			<string>arFive</string>
 		</array>
-		<key>public.kern1.ARA_FOUR_RIGHT</key>
+		<key>public.kern1.ARA_FIVE_FA</key>
+		<array>
+			<string>arFiveFAR</string>
+		</array>
+		<key>public.kern1.ARA_FOUR</key>
 		<array>
 			<string>arFour</string>
 		</array>
-		<key>public.kern1.ARA_FOUR_UR_RIGHT</key>
+		<key>public.kern1.ARA_FOUR_UR</key>
 		<array>
 			<string>arFourURD</string>
 		</array>
-		<key>public.kern1.ARA_HAH_RIGHT</key>
+		<key>public.kern1.ARA_HAH</key>
 		<array>
 			<string>arHah</string>
 			<string>arHah.f</string>
@@ -825,44 +825,11 @@
 			<string>arTcheh</string>
 			<string>arTcheh.f</string>
 		</array>
-		<key>public.kern1.ARA_HAMZA_RIGHT</key>
+		<key>public.kern1.ARA_HAMZA</key>
 		<array>
 			<string>arHamza</string>
 		</array>
-		<key>public.kern1.ARA_HEHDOACHASHMEE_F_RIGHT</key>
-		<array>
-			<string>arHehDoachashmee.f</string>
-		</array>
-		<key>public.kern1.ARA_HEHGOAL_F_RIGHT</key>
-		<array>
-			<string>arHehGoal.f</string>
-			<string>arHehGoalHamza.f</string>
-			<string>arTehMarbutaGoal.f</string>
-		</array>
-		<key>public.kern1.ARA_HEHYEHBARREEHAMZA_RIGHT</key>
-		<array>
-			<string>arHehGoalYehBarreeHamza.f</string>
-			<string>arHehGoalYehBarreeHamza.fs</string>
-			<string>arHehYehBarreeHamza.fa</string>
-			<string>arHehYehBarreeHamza.fsa</string>
-		</array>
-		<key>public.kern1.ARA_HEHYEHBARREE_RIGHT</key>
-		<array>
-			<string>arHehGoalYehBarree.f</string>
-			<string>arHehGoalYehBarree.fs</string>
-			<string>arHehYehBarree.fa</string>
-			<string>arHehYehBarree.fsa</string>
-		</array>
-		<key>public.kern1.ARA_HEH_F_RIGHT</key>
-		<array>
-			<string>arHeh.f</string>
-			<string>arTehMarbuta.f</string>
-			<string>arHehYeh.f</string>
-			<string>arAe.f</string>
-			<string>arAllah</string>
-			<string>arLamLamHeh</string>
-		</array>
-		<key>public.kern1.ARA_HEH_RIGHT</key>
+		<key>public.kern1.ARA_HEH</key>
 		<array>
 			<string>arHeh</string>
 			<string>arTehMarbuta</string>
@@ -872,38 +839,67 @@
 			<string>arTehMarbutaGoal</string>
 			<string>arAe</string>
 		</array>
-		<key>public.kern1.ARA_HEH_UYG_F_RIGHT</key>
+		<key>public.kern1.ARA_HEHDOACHASHMEE_F</key>
+		<array>
+			<string>arHehDoachashmee.f</string>
+		</array>
+		<key>public.kern1.ARA_HEHGOAL_F</key>
+		<array>
+			<string>arHehGoal.f</string>
+			<string>arHehGoalHamza.f</string>
+			<string>arTehMarbutaGoal.f</string>
+		</array>
+		<key>public.kern1.ARA_HEHYEHBARREE</key>
+		<array>
+			<string>arHehGoalYehBarree.f</string>
+			<string>arHehGoalYehBarree.fs</string>
+			<string>arHehYehBarree.fa</string>
+			<string>arHehYehBarree.fsa</string>
+		</array>
+		<key>public.kern1.ARA_HEHYEHBARREEHAMZA</key>
+		<array>
+			<string>arHehGoalYehBarreeHamza.f</string>
+			<string>arHehGoalYehBarreeHamza.fs</string>
+			<string>arHehYehBarreeHamza.fa</string>
+			<string>arHehYehBarreeHamza.fsa</string>
+		</array>
+		<key>public.kern1.ARA_HEH_F</key>
+		<array>
+			<string>arHeh.f</string>
+			<string>arTehMarbuta.f</string>
+			<string>arHehYeh.f</string>
+			<string>arAe.f</string>
+			<string>arAllah</string>
+			<string>arLamLamHeh</string>
+		</array>
+		<key>public.kern1.ARA_HEH_UYG_F</key>
 		<array>
 			<string>arHeh.fUYG</string>
 		</array>
-		<key>public.kern1.ARA_KAF_RIGHT</key>
+		<key>public.kern1.ARA_KAF</key>
 		<array>
 			<string>arKaf</string>
 			<string>arKaf.f</string>
 			<string>arNg</string>
 			<string>arNg.f</string>
 		</array>
-		<key>public.kern1.ARA_KAF_SWASH_RIGHT</key>
+		<key>public.kern1.ARA_KAF_SWASH</key>
 		<array>
 			<string>arKaf.z</string>
 			<string>arKaf.fz</string>
 		</array>
-		<key>public.kern1.ARA_KEHEH_RIGHT</key>
+		<key>public.kern1.ARA_KEHEH</key>
 		<array>
 			<string>arKeheh</string>
 			<string>arKeheh.f</string>
 			<string>arGaf</string>
 			<string>arGaf.f</string>
 		</array>
-		<key>public.kern1.ARA_LAMALEF_F_RIGHT</key>
+		<key>public.kern1.ARA_LAM</key>
 		<array>
-			<string>arLamAlef.f</string>
-			<string>arLamAlefHamza.f</string>
-			<string>arLamAlefHamzaBelow.f</string>
-			<string>arLamAlefMadda.f</string>
-			<string>arLamAlefWasla.f</string>
+			<string>arLam</string>
 		</array>
-		<key>public.kern1.ARA_LAMALEF_RIGHT</key>
+		<key>public.kern1.ARA_LAMALEF</key>
 		<array>
 			<string>arLamAlef</string>
 			<string>arLamAlefHamza</string>
@@ -911,28 +907,32 @@
 			<string>arLamAlefMadda</string>
 			<string>arLamAlefWasla</string>
 		</array>
-		<key>public.kern1.ARA_LAM_F_RIGHT</key>
+		<key>public.kern1.ARA_LAMALEF_F</key>
+		<array>
+			<string>arLamAlef.f</string>
+			<string>arLamAlefHamza.f</string>
+			<string>arLamAlefHamzaBelow.f</string>
+			<string>arLamAlefMadda.f</string>
+			<string>arLamAlefWasla.f</string>
+		</array>
+		<key>public.kern1.ARA_LAM_F</key>
 		<array>
 			<string>arLam.f</string>
 		</array>
-		<key>public.kern1.ARA_LAM_RIGHT</key>
-		<array>
-			<string>arLam</string>
-		</array>
-		<key>public.kern1.ARA_MEEM_RIGHT</key>
+		<key>public.kern1.ARA_MEEM</key>
 		<array>
 			<string>arMeem</string>
 			<string>arMeem.f</string>
 		</array>
-		<key>public.kern1.ARA_NINE_FA_RIGHT</key>
-		<array>
-			<string>arNineFAR</string>
-		</array>
-		<key>public.kern1.ARA_NINE_RIGHT</key>
+		<key>public.kern1.ARA_NINE</key>
 		<array>
 			<string>arNine</string>
 		</array>
-		<key>public.kern1.ARA_NOON_RIGHT</key>
+		<key>public.kern1.ARA_NINE_FA</key>
+		<array>
+			<string>arNineFAR</string>
+		</array>
+		<key>public.kern1.ARA_NOON</key>
 		<array>
 			<string>arNoonGhunna</string>
 			<string>arNoonGhunna.f</string>
@@ -966,27 +966,27 @@
 			<string>arYehNoon.f</string>
 			<string>arYehNoonGhunna.f</string>
 		</array>
-		<key>public.kern1.ARA_ONE_FA_RIGHT</key>
+		<key>public.kern1.ARA_ONE</key>
+		<array>
+			<string>arOne</string>
+			<string>arTwo</string>
+			<string>arThree</string>
+		</array>
+		<key>public.kern1.ARA_ONE_FA</key>
 		<array>
 			<string>arOneFAR</string>
 			<string>arTwoFAR</string>
 			<string>arThreeFAR</string>
 			<string>arFourFAR</string>
 		</array>
-		<key>public.kern1.ARA_ONE_RIGHT</key>
-		<array>
-			<string>arOne</string>
-			<string>arTwo</string>
-			<string>arThree</string>
-		</array>
-		<key>public.kern1.ARA_QAF_RIGHT</key>
+		<key>public.kern1.ARA_QAF</key>
 		<array>
 			<string>arQaf</string>
 			<string>arQaf.f</string>
 			<string>arQafDotless</string>
 			<string>arQafDotless.f</string>
 		</array>
-		<key>public.kern1.ARA_REH_RIGHT</key>
+		<key>public.kern1.ARA_REH</key>
 		<array>
 			<string>arReh</string>
 			<string>arZain</string>
@@ -1068,34 +1068,34 @@
 			<string>arYehRreh.f</string>
 			<string>arYehZain.f</string>
 		</array>
-		<key>public.kern1.ARA_SEVEN_FA_RIGHT</key>
-		<array>
-			<string>arSevenFAR</string>
-		</array>
-		<key>public.kern1.ARA_SEVEN_RIGHT</key>
+		<key>public.kern1.ARA_SEVEN</key>
 		<array>
 			<string>arSeven</string>
 		</array>
-		<key>public.kern1.ARA_SEVEN_UR_RIGHT</key>
+		<key>public.kern1.ARA_SEVEN_FA</key>
+		<array>
+			<string>arSevenFAR</string>
+		</array>
+		<key>public.kern1.ARA_SEVEN_UR</key>
 		<array>
 			<string>arSevenURD</string>
 		</array>
-		<key>public.kern1.ARA_SIX_FA_RIGHT</key>
-		<array>
-			<string>arSixFAR</string>
-		</array>
-		<key>public.kern1.ARA_SIX_RIGHT</key>
+		<key>public.kern1.ARA_SIX</key>
 		<array>
 			<string>arSix</string>
 		</array>
-		<key>public.kern1.ARA_TAH_RIGHT</key>
+		<key>public.kern1.ARA_SIX_FA</key>
+		<array>
+			<string>arSixFAR</string>
+		</array>
+		<key>public.kern1.ARA_TAH</key>
 		<array>
 			<string>arTah</string>
 			<string>arTah.f</string>
 			<string>arZah</string>
 			<string>arZah.f</string>
 		</array>
-		<key>public.kern1.ARA_WAW_RIGHT</key>
+		<key>public.kern1.ARA_WAW</key>
 		<array>
 			<string>arWaw</string>
 			<string>arWaw.f</string>
@@ -1119,7 +1119,21 @@
 			<string>arUHamzaAbove.f</string>
 			<string>arWaw.fwide</string>
 		</array>
-		<key>public.kern1.ARA_YEHBARREEHAMZA_LIGS_RIGHT</key>
+		<key>public.kern1.ARA_YEH</key>
+		<array>
+			<string>arAlefMaksura</string>
+			<string>arYehHamza</string>
+			<string>arYeh</string>
+			<string>arE</string>
+			<string>arYehFAR</string>
+			<string>arYehHamzaAbove</string>
+		</array>
+		<key>public.kern1.ARA_YEHBARREE</key>
+		<array>
+			<string>arYehBarree</string>
+			<string>arYehBarreeHamza</string>
+		</array>
+		<key>public.kern1.ARA_YEHBARREEHAMZA_LIGS</key>
 		<array>
 			<string>arAinYehBarreeHamza.f</string>
 			<string>arAlefMaksuraYehBarreeHamza.f</string>
@@ -1244,14 +1258,14 @@
 			<string>arTchehYehBarreeHamza</string>
 			<string>arTchehYehBarreeHamza.s</string>
 		</array>
-		<key>public.kern1.ARA_YEHBARREE_F_RIGHT</key>
+		<key>public.kern1.ARA_YEHBARREE_F</key>
 		<array>
 			<string>arYehBarree.f</string>
 			<string>arYehBarree.fa</string>
 			<string>arYehBarreeHamza.f</string>
 			<string>arYehBarreeHamza.fa</string>
 		</array>
-		<key>public.kern1.ARA_YEHBARREE_LIGS_RIGHT</key>
+		<key>public.kern1.ARA_YEHBARREE_LIGS</key>
 		<array>
 			<string>arHahYehBarree</string>
 			<string>arHahYehBarree.f</string>
@@ -1376,12 +1390,7 @@
 			<string>arHehGoalYehBarree</string>
 			<string>arHehGoalYehBarree.s</string>
 		</array>
-		<key>public.kern1.ARA_YEHBARREE_RIGHT</key>
-		<array>
-			<string>arYehBarree</string>
-			<string>arYehBarreeHamza</string>
-		</array>
-		<key>public.kern1.ARA_YEH_F_RIGHT</key>
+		<key>public.kern1.ARA_YEH_F</key>
 		<array>
 			<string>arAlefMaksura.f</string>
 			<string>arYehHamza.f</string>
@@ -1531,22 +1540,13 @@
 			<string>arYehYeh</string>
 			<string>arYehYeh.f</string>
 		</array>
-		<key>public.kern1.ARA_YEH_RIGHT</key>
-		<array>
-			<string>arAlefMaksura</string>
-			<string>arYehHamza</string>
-			<string>arYeh</string>
-			<string>arE</string>
-			<string>arYehFAR</string>
-			<string>arYehHamzaAbove</string>
-		</array>
-		<key>public.kern1.ARA_ZERO_FA_RIGHT</key>
-		<array>
-			<string>arZeroFAR</string>
-		</array>
-		<key>public.kern1.ARA_ZERO_RIGHT</key>
+		<key>public.kern1.ARA_ZERO</key>
 		<array>
 			<string>arZero</string>
+		</array>
+		<key>public.kern1.ARA_ZERO_FA</key>
+		<array>
+			<string>arZeroFAR</string>
 		</array>
 		<key>public.kern1.GRK_DELTA_UC_LEFT</key>
 		<array>
@@ -2045,25 +2045,17 @@
 			<string>minus.sups</string>
 			<string>equal.sups</string>
 		</array>
-		<key>public.kern2.ARA_AIN_I_LEFT</key>
-		<array>
-			<string>arAin.i</string>
-			<string>arGhain.i</string>
-		</array>
-		<key>public.kern2.ARA_AIN_LEFT</key>
+		<key>public.kern2.ARA_AIN</key>
 		<array>
 			<string>arAin</string>
 			<string>arGhain</string>
 		</array>
-		<key>public.kern2.ARA_ALEFHAMZABELOW_LEFT</key>
+		<key>public.kern2.ARA_AIN_I</key>
 		<array>
-			<string>arAlefHamzaBelow</string>
+			<string>arAin.i</string>
+			<string>arGhain.i</string>
 		</array>
-		<key>public.kern2.ARA_ALEFHAMZAHIGH_LEFT</key>
-		<array>
-			<string>arAlefHamzaHigh</string>
-		</array>
-		<key>public.kern2.ARA_ALEF_LEFT</key>
+		<key>public.kern2.ARA_ALEF</key>
 		<array>
 			<string>arAlef</string>
 			<string>arAlefMadda</string>
@@ -2071,13 +2063,15 @@
 			<string>arAlefWasla</string>
 			<string>arAllah</string>
 		</array>
-		<key>public.kern2.ARA_BEH_I_LEFT</key>
+		<key>public.kern2.ARA_ALEFHAMZABELOW</key>
 		<array>
-			<string>arBeh.i</string>
-			<string>arE.i</string>
-			<string>arHehGoal.ic</string>
+			<string>arAlefHamzaBelow</string>
 		</array>
-		<key>public.kern2.ARA_BEH_LEFT</key>
+		<key>public.kern2.ARA_ALEFHAMZAHIGH</key>
+		<array>
+			<string>arAlefHamzaHigh</string>
+		</array>
+		<key>public.kern2.ARA_BEH</key>
 		<array>
 			<string>arBeh</string>
 			<string>arBeh.j</string>
@@ -2092,21 +2086,40 @@
 			<string>arBehDotless</string>
 			<string>arBehDotless.j</string>
 		</array>
-		<key>public.kern2.ARA_DAL_LEFT</key>
+		<key>public.kern2.ARA_BEH_I</key>
+		<array>
+			<string>arBeh.i</string>
+			<string>arE.i</string>
+			<string>arHehGoal.ic</string>
+		</array>
+		<key>public.kern2.ARA_DAL</key>
 		<array>
 			<string>arDal</string>
 			<string>arThal</string>
 			<string>arDdal</string>
 		</array>
-		<key>public.kern2.ARA_EIGHT_FA_LEFT</key>
-		<array>
-			<string>arEightFAR</string>
-		</array>
-		<key>public.kern2.ARA_EIGHT_LEFT</key>
+		<key>public.kern2.ARA_EIGHT</key>
 		<array>
 			<string>arEight</string>
 		</array>
-		<key>public.kern2.ARA_FEHYEH_LIG_LEFT</key>
+		<key>public.kern2.ARA_EIGHT_FA</key>
+		<array>
+			<string>arEightFAR</string>
+		</array>
+		<key>public.kern2.ARA_FEH</key>
+		<array>
+			<string>arFeh</string>
+			<string>arFeh.i</string>
+			<string>arFeh.j</string>
+			<string>arVeh</string>
+			<string>arVeh.i</string>
+			<string>arVeh.j</string>
+			<string>arQaf.i</string>
+			<string>arFehDotless</string>
+			<string>arFehDotless.i</string>
+			<string>arFehDotless.j</string>
+		</array>
+		<key>public.kern2.ARA_FEHYEH_LIG</key>
 		<array>
 			<string>arFehDotlessAlefMaksura</string>
 			<string>arFehDotlessAlefMaksura.j</string>
@@ -2135,68 +2148,45 @@
 			<string>arVehYeh.j</string>
 			<string>arVehYehHamza.j</string>
 		</array>
-		<key>public.kern2.ARA_FEH_LEFT</key>
-		<array>
-			<string>arFeh</string>
-			<string>arFeh.i</string>
-			<string>arFeh.j</string>
-			<string>arVeh</string>
-			<string>arVeh.i</string>
-			<string>arVeh.j</string>
-			<string>arQaf.i</string>
-			<string>arFehDotless</string>
-			<string>arFehDotless.i</string>
-			<string>arFehDotless.j</string>
-		</array>
-		<key>public.kern2.ARA_FIVE_FA_LEFT</key>
-		<array>
-			<string>arFiveFAR</string>
-		</array>
-		<key>public.kern2.ARA_FIVE_LEFT</key>
+		<key>public.kern2.ARA_FIVE</key>
 		<array>
 			<string>arFive</string>
 		</array>
-		<key>public.kern2.ARA_FOUR_FA_LEFT</key>
+		<key>public.kern2.ARA_FIVE_FA</key>
 		<array>
-			<string>arFourFAR</string>
+			<string>arFiveFAR</string>
 		</array>
-		<key>public.kern2.ARA_FOUR_LEFT</key>
+		<key>public.kern2.ARA_FOUR</key>
 		<array>
 			<string>arFour</string>
 		</array>
-		<key>public.kern2.ARA_FOUR_UR_LEFT</key>
+		<key>public.kern2.ARA_FOUR_FA</key>
+		<array>
+			<string>arFourFAR</string>
+		</array>
+		<key>public.kern2.ARA_FOUR_UR</key>
 		<array>
 			<string>arFourURD</string>
 		</array>
-		<key>public.kern2.ARA_HAH_I_LEFT</key>
-		<array>
-			<string>arHah.i</string>
-			<string>arJeem.i</string>
-			<string>arKhah.i</string>
-			<string>arTcheh.i</string>
-		</array>
-		<key>public.kern2.ARA_HAH_LEFT</key>
+		<key>public.kern2.ARA_HAH</key>
 		<array>
 			<string>arHah</string>
 			<string>arJeem</string>
 			<string>arKhah</string>
 			<string>arTcheh</string>
 		</array>
-		<key>public.kern2.ARA_HAMZA_LEFT</key>
+		<key>public.kern2.ARA_HAH_I</key>
+		<array>
+			<string>arHah.i</string>
+			<string>arJeem.i</string>
+			<string>arKhah.i</string>
+			<string>arTcheh.i</string>
+		</array>
+		<key>public.kern2.ARA_HAMZA</key>
 		<array>
 			<string>arHamza</string>
 		</array>
-		<key>public.kern2.ARA_HEHGOAL_I_LEFT</key>
-		<array>
-			<string>arHehGoal.i</string>
-		</array>
-		<key>public.kern2.ARA_HEH_I_LEFT</key>
-		<array>
-			<string>arHeh.s</string>
-			<string>arHeh.i</string>
-			<string>arHehDoachashmee</string>
-		</array>
-		<key>public.kern2.ARA_HEH_LEFT</key>
+		<key>public.kern2.ARA_HEH</key>
 		<array>
 			<string>arHeh</string>
 			<string>arTehMarbuta</string>
@@ -2206,7 +2196,24 @@
 			<string>arTehMarbutaGoal</string>
 			<string>arAe</string>
 		</array>
-		<key>public.kern2.ARA_KAFYEH_LIG_LEFT</key>
+		<key>public.kern2.ARA_HEHGOAL_I</key>
+		<array>
+			<string>arHehGoal.i</string>
+		</array>
+		<key>public.kern2.ARA_HEH_I</key>
+		<array>
+			<string>arHeh.s</string>
+			<string>arHeh.i</string>
+			<string>arHehDoachashmee</string>
+		</array>
+		<key>public.kern2.ARA_KAF</key>
+		<array>
+			<string>arKaf</string>
+			<string>arKaf.j</string>
+			<string>arNg</string>
+			<string>arNg.j</string>
+		</array>
+		<key>public.kern2.ARA_KAFYEH_LIG</key>
 		<array>
 			<string>arKafAlefMaksura</string>
 			<string>arKafAlefMaksura.j</string>
@@ -2233,7 +2240,7 @@
 			<string>arNgYeh</string>
 			<string>arNgYehHamza</string>
 		</array>
-		<key>public.kern2.ARA_KAF_I_LEFT</key>
+		<key>public.kern2.ARA_KAF_I</key>
 		<array>
 			<string>arKaf.i</string>
 			<string>arKaf.is</string>
@@ -2245,26 +2252,26 @@
 			<string>arNg.il</string>
 			<string>arGaf.il</string>
 		</array>
-		<key>public.kern2.ARA_KAF_LEFT</key>
-		<array>
-			<string>arKaf</string>
-			<string>arKaf.j</string>
-			<string>arNg</string>
-			<string>arNg.j</string>
-		</array>
-		<key>public.kern2.ARA_KAF_SWASH_LEFT</key>
+		<key>public.kern2.ARA_KAF_SWASH</key>
 		<array>
 			<string>arKaf.z</string>
 			<string>arKaf.iz</string>
 		</array>
-		<key>public.kern2.ARA_KEHEH_LEFT</key>
+		<key>public.kern2.ARA_KEHEH</key>
 		<array>
 			<string>arKeheh</string>
 			<string>arKeheh.j</string>
 			<string>arGaf</string>
 			<string>arGaf.j</string>
 		</array>
-		<key>public.kern2.ARA_LAMALEF_LEFT</key>
+		<key>public.kern2.ARA_LAM</key>
+		<array>
+			<string>arLam</string>
+			<string>arLam.i</string>
+			<string>arLam.j</string>
+			<string>arLamLamHeh</string>
+		</array>
+		<key>public.kern2.ARA_LAMALEF</key>
 		<array>
 			<string>arLamAlef</string>
 			<string>arLamAlefHamza</string>
@@ -2272,7 +2279,7 @@
 			<string>arLamAlefMadda</string>
 			<string>arLamAlefWasla</string>
 		</array>
-		<key>public.kern2.ARA_LAMYEH_LIG_LEFT</key>
+		<key>public.kern2.ARA_LAMYEH_LIG</key>
 		<array>
 			<string>arLamAlefMaksura</string>
 			<string>arLamAlefMaksura.j</string>
@@ -2283,64 +2290,57 @@
 			<string>arLamYeh</string>
 			<string>arLamYehHamza</string>
 		</array>
-		<key>public.kern2.ARA_LAM_LEFT</key>
-		<array>
-			<string>arLam</string>
-			<string>arLam.i</string>
-			<string>arLam.j</string>
-			<string>arLamLamHeh</string>
-		</array>
-		<key>public.kern2.ARA_MEEM_I_LEFT</key>
-		<array>
-			<string>arMeem.i</string>
-		</array>
-		<key>public.kern2.ARA_MEEM_LEFT</key>
+		<key>public.kern2.ARA_MEEM</key>
 		<array>
 			<string>arMeem</string>
 		</array>
-		<key>public.kern2.ARA_NINE_FA_LEFT</key>
+		<key>public.kern2.ARA_MEEM_I</key>
 		<array>
-			<string>arNineFAR</string>
+			<string>arMeem.i</string>
 		</array>
-		<key>public.kern2.ARA_NINE_LEFT</key>
+		<key>public.kern2.ARA_NINE</key>
 		<array>
 			<string>arNine</string>
 		</array>
-		<key>public.kern2.ARA_NOON_I_LEFT</key>
+		<key>public.kern2.ARA_NINE_FA</key>
 		<array>
-			<string>arNoon.i</string>
-			<string>arAlefMaksura.i</string>
+			<string>arNineFAR</string>
 		</array>
-		<key>public.kern2.ARA_NOON_LEFT</key>
+		<key>public.kern2.ARA_NOON</key>
 		<array>
 			<string>arNoonGhunna</string>
 			<string>arNoonGhunna.j</string>
 			<string>arNoon</string>
 			<string>arNoon.j</string>
 		</array>
-		<key>public.kern2.ARA_ONE_FA_LEFT</key>
+		<key>public.kern2.ARA_NOON_I</key>
 		<array>
-			<string>arOneFAR</string>
+			<string>arNoon.i</string>
+			<string>arAlefMaksura.i</string>
 		</array>
-		<key>public.kern2.ARA_ONE_LEFT</key>
+		<key>public.kern2.ARA_ONE</key>
 		<array>
 			<string>arOne</string>
 		</array>
-		<key>public.kern2.ARA_QAF_LEFT</key>
+		<key>public.kern2.ARA_ONE_FA</key>
+		<array>
+			<string>arOneFAR</string>
+		</array>
+		<key>public.kern2.ARA_QAF</key>
 		<array>
 			<string>arQaf</string>
 			<string>arQaf.j</string>
 			<string>arQafDotless</string>
 			<string>arQafDotless.j</string>
 		</array>
-		<key>public.kern2.ARA_REH_LEFT</key>
+		<key>public.kern2.ARA_REH</key>
 		<array>
 			<string>arReh</string>
 			<string>arZain</string>
 			<string>arRreh</string>
 			<string>arJeh</string>
 		</array>
-		<key>public.kern2.ARA_SAD_LEFT</key>
+		<key>public.kern2.ARA_SAD</key>
 		<array>
 			<string>arSad</string>
 			<string>arSad.i</string>
@@ -2377,7 +2377,7 @@
 			<string>arSadYeh.j</string>
 			<string>arSadYehHamza.j</string>
 		</array>
-		<key>public.kern2.ARA_SEEN_LEFT</key>
+		<key>public.kern2.ARA_SEEN</key>
 		<array>
 			<string>arSeen</string>
 			<string>arSeen.i</string>
@@ -2411,54 +2411,50 @@
 			<string>arSheenRreh</string>
 			<string>arSheenZain</string>
 		</array>
-		<key>public.kern2.ARA_SEVEN_LEFT</key>
+		<key>public.kern2.ARA_SEVEN</key>
 		<array>
 			<string>arSeven</string>
 		</array>
-		<key>public.kern2.ARA_SEVEN_UR_LEFT</key>
+		<key>public.kern2.ARA_SEVEN_UR</key>
 		<array>
 			<string>arSevenURD</string>
 		</array>
-		<key>public.kern2.ARA_SEVE_FA_LEFT</key>
+		<key>public.kern2.ARA_SEVE_FA</key>
 		<array>
 			<string>arSevenFAR</string>
 		</array>
-		<key>public.kern2.ARA_SIX_FA_LEFT</key>
-		<array>
-			<string>arSixFAR</string>
-		</array>
-		<key>public.kern2.ARA_SIX_LEFT</key>
+		<key>public.kern2.ARA_SIX</key>
 		<array>
 			<string>arSix</string>
 		</array>
-		<key>public.kern2.ARA_TEH_I_LEFT</key>
+		<key>public.kern2.ARA_SIX_FA</key>
+		<array>
+			<string>arSixFAR</string>
+		</array>
+		<key>public.kern2.ARA_TEH_I</key>
 		<array>
 			<string>arTeh.i</string>
 			<string>arTheh.i</string>
 			<string>arTteh.i</string>
 			<string>arYehHamza.i</string>
 		</array>
-		<key>public.kern2.ARA_THREE_FA_LEFT</key>
-		<array>
-			<string>arThreeFAR</string>
-		</array>
-		<key>public.kern2.ARA_THREE_LEFT</key>
+		<key>public.kern2.ARA_THREE</key>
 		<array>
 			<string>arThree</string>
 		</array>
-		<key>public.kern2.ARA_TWO_FA_LEFT</key>
+		<key>public.kern2.ARA_THREE_FA</key>
 		<array>
-			<string>arTwoFAR</string>
+			<string>arThreeFAR</string>
 		</array>
-		<key>public.kern2.ARA_TWO_LEFT</key>
+		<key>public.kern2.ARA_TWO</key>
 		<array>
 			<string>arTwo</string>
 		</array>
-		<key>public.kern2.ARA_WAWHAMZAHIGH_LEFT</key>
+		<key>public.kern2.ARA_TWO_FA</key>
 		<array>
-			<string>arWawHamzaHigh</string>
+			<string>arTwoFAR</string>
 		</array>
-		<key>public.kern2.ARA_WAW_LEFT</key>
+		<key>public.kern2.ARA_WAW</key>
 		<array>
 			<string>arWaw</string>
 			<string>arWawHamza</string>
@@ -2469,12 +2465,28 @@
 			<string>arVe</string>
 			<string>arOeKIR</string>
 		</array>
-		<key>public.kern2.ARA_YEHBAREEE_LEFT</key>
+		<key>public.kern2.ARA_WAWHAMZAHIGH</key>
+		<array>
+			<string>arWawHamzaHigh</string>
+		</array>
+		<key>public.kern2.ARA_YEH</key>
+		<array>
+			<string>arAlefMaksura</string>
+			<string>arAlefMaksura.j</string>
+			<string>arYehHamza</string>
+			<string>arYeh</string>
+			<string>arE</string>
+			<string>arYehFAR</string>
+			<string>arE.j</string>
+			<string>arYeh.j</string>
+			<string>arYehHamza.j</string>
+		</array>
+		<key>public.kern2.ARA_YEHBAREEE</key>
 		<array>
 			<string>arYehBarree</string>
 			<string>arYehBarreeHamza</string>
 		</array>
-		<key>public.kern2.ARA_YEHBARREE_S_LIGS_LEFT</key>
+		<key>public.kern2.ARA_YEHBARREE_S_LIGS</key>
 		<array>
 			<string>arHahYehBarree.s</string>
 			<string>arSeenYehBarree.s</string>
@@ -2539,11 +2551,15 @@
 			<string>arZahYehBarree.s</string>
 			<string>arZahYehBarreeHamza.s</string>
 		</array>
-		<key>public.kern2.ARA_YEHHAMZAABOVE_I_LEFT</key>
+		<key>public.kern2.ARA_YEHHAMZAABOVE</key>
+		<array>
+			<string>arYehHamzaAbove</string>
+		</array>
+		<key>public.kern2.ARA_YEHHAMZAABOVE_I</key>
 		<array>
 			<string>arYehHamzaAbove.i</string>
 		</array>
-		<key>public.kern2.ARA_YEHYEH_LIG_LEFT</key>
+		<key>public.kern2.ARA_YEHYEH_LIG</key>
 		<array>
 			<string>arAlefMaksuraAlefMaksura</string>
 			<string>arAlefMaksuraAlefMaksura.j</string>
@@ -2609,31 +2625,18 @@
 			<string>arYehHamzaYeh</string>
 			<string>arYehYeh</string>
 		</array>
-		<key>public.kern2.ARA_YEH_I_LEFT</key>
+		<key>public.kern2.ARA_YEH_I</key>
 		<array>
 			<string>arPeh.i</string>
 			<string>arYeh.i</string>
 		</array>
-		<key>public.kern2.ARA_YEH_LEFT</key>
-		<array>
-			<string>arAlefMaksura</string>
-			<string>arAlefMaksura.j</string>
-			<string>arYehHamza</string>
-			<string>arYeh</string>
-			<string>arE</string>
-			<string>arYehFAR</string>
-			<string>arYehHamzaAbove</string>
-			<string>arE.j</string>
-			<string>arYeh.j</string>
-			<string>arYehHamza.j</string>
-		</array>
-		<key>public.kern2.ARA_ZERO_FA_LEFT</key>
-		<array>
-			<string>arZeroFAR</string>
-		</array>
-		<key>public.kern2.ARA_ZERO_LEFT</key>
+		<key>public.kern2.ARA_ZERO</key>
 		<array>
 			<string>arZero</string>
+		</array>
+		<key>public.kern2.ARA_ZERO_FA</key>
+		<array>
+			<string>arZeroFAR</string>
 		</array>
 		<key>public.kern2.GRK_DELTA_UC_RIGHT</key>
 		<array>
