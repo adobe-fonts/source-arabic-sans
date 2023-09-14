@@ -1,33 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arZain" format="2">
 	<unicode hex="0632"/>
-	<advance width="370"/>
+	<advance width="304"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="22" y="-221" type="line"/>
-			<point x="178" y="-198"/>
-			<point x="317" y="-43"/>
-			<point x="317" y="153" type="curve"/>
-			<point x="317" y="231"/>
-			<point x="308" y="330"/>
-			<point x="297" y="395" type="curve"/>
-			<point x="167" y="369" type="line"/>
-			<point x="189" y="289"/>
-			<point x="205" y="195"/>
-			<point x="205" y="128" type="curve"/>
-			<point x="205" y="16"/>
-			<point x="135" y="-63"/>
-			<point x="-20" y="-90" type="curve"/>
+			<point name="hintRef0000" x="-44" y="-221" type="line"/>
+			<point x="112" y="-198"/>
+			<point x="251" y="-43"/>
+			<point x="251" y="153" type="curve"/>
+			<point x="251" y="231"/>
+			<point x="243" y="330"/>
+			<point x="231" y="395" type="curve"/>
+			<point x="101" y="369" type="line"/>
+			<point x="123" y="289"/>
+			<point x="140" y="195"/>
+			<point x="140" y="128" type="curve"/>
+			<point x="140" y="16"/>
+			<point x="69" y="-63"/>
+			<point x="-86" y="-90" type="curve"/>
 		</contour>
 		<contour>
-			<point x="224" y="469" type="line"/>
-			<point x="309" y="572" type="line"/>
-			<point x="206" y="665" type="line"/>
-			<point x="121" y="560" type="line"/>
+			<point x="158" y="469" type="line"/>
+			<point x="243" y="572" type="line"/>
+			<point x="140" y="665" type="line"/>
+			<point x="55" y="560" type="line"/>
 		</contour>
 	</outline>
 	<anchor name="belowAR" x="133" y="-335"/>
-	<anchor name="aboveAR" x="197" y="699"/>
+	<anchor name="aboveAR" x="131" y="699"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -40,12 +40,12 @@
 						<key>stems</key>
 						<array>
 							<string>hstem -221 886</string>
-							<string>vstem 205 112</string>
+							<string>vstem 140 111</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w370l22-221178-198317-43c317153317231308330c297395l167369189289205195c20512820516135-63c-20-90l224469l309572l206665l121560</string>
+				<string>w304l-44-221112-198251-43c251153251231243330c231395l101369123289140195c1401281401669-63c-86-90l158469l243572l140665l55560</string>
 			</dict>
 		</dict>
 	</lib>
