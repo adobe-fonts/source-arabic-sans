@@ -4847,6 +4847,27 @@
 		</array>
 		<key>com.typesupply.metricsMachine4.groupColors</key>
 		<dict>
+			<key>public.kern1.ARA_JEH</key>
+			<array>
+				<integer>1</integer>
+				<integer>0</integer>
+				<integer>0</integer>
+				<real>0.25</real>
+			</array>
+			<key>public.kern1.ARA_RREH</key>
+			<array>
+				<integer>1</integer>
+				<integer>0</integer>
+				<real>0.5</real>
+				<real>0.25</real>
+			</array>
+			<key>public.kern1.ARA_ZAIN</key>
+			<array>
+				<integer>1</integer>
+				<integer>0</integer>
+				<integer>1</integer>
+				<real>0.25</real>
+			</array>
 			<key>public.kern1.LAT_I_ALT_SC_LEFT</key>
 			<array>
 				<integer>1</integer>
@@ -4866,6 +4887,20 @@
 				<integer>0</integer>
 				<real>0.5</real>
 				<integer>1</integer>
+				<real>0.25</real>
+			</array>
+			<key>public.kern1.NUM_TWO_ARAB</key>
+			<array>
+				<integer>1</integer>
+				<integer>1</integer>
+				<integer>0</integer>
+				<real>0.25</real>
+			</array>
+			<key>public.kern1.NUM_TWO_FARSI</key>
+			<array>
+				<integer>1</integer>
+				<real>0.5</real>
+				<integer>0</integer>
 				<real>0.25</real>
 			</array>
 			<key>public.kern1.PCT_EMDASH_SC_LEFT</key>
@@ -6558,6 +6593,8 @@
 			<string>cedillacmb.cap</string>
 			<string>ogonekcmb</string>
 			<string>tildeoverlaycmb</string>
+			<string>arHah.a</string>
+			<string>arAin.a</string>
 		</array>
 		<key>public.postscriptNames</key>
 		<dict>

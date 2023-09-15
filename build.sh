@@ -3,7 +3,7 @@
 set -e
 
 family=SourceArabicSans
-upright_weights=(Black Bold ExtraLight Light Regular Semibold)
+upright_weights=(Black Bold ExtraLight Light Medium Regular Semibold)
 # italic_weights=(BlackIt BoldIt ExtraLightIt LightIt It SemiboldIt)
 
 # get absolute path to bash script
