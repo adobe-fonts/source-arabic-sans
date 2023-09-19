@@ -220,6 +220,23 @@
 			<key>arSixFAR</key>
 			<integer>-20</integer>
 		</dict>
+		<key>arParenRight</key>
+		<dict>
+			<key>public.kern2.ARA_AIN</key>
+			<integer>80</integer>
+			<key>public.kern2.ARA_HAH</key>
+			<integer>60</integer>
+			<key>public.kern2.ARA_KAF_I</key>
+			<integer>80</integer>
+			<key>public.kern2.ARA_KEHEH</key>
+			<integer>80</integer>
+			<key>public.kern2.ARA_MEEM_I</key>
+			<integer>-20</integer>
+			<key>public.kern2.ARA_REH</key>
+			<integer>-20</integer>
+			<key>public.kern2.ARA_WAW</key>
+			<integer>-20</integer>
+		</dict>
 		<key>arSeven</key>
 		<dict>
 			<key>arEight</key>
@@ -241,6 +258,8 @@
 		<key>arSevenURD</key>
 		<dict>
 			<key>arNineFAR</key>
+			<integer>-60</integer>
+			<key>arSix</key>
 			<integer>-60</integer>
 			<key>arZeroFAR</key>
 			<integer>-20</integer>
@@ -310,6 +329,28 @@
 			<integer>-10</integer>
 			<key>public.kern2.LAT_Y_UC_RIGHT</key>
 			<integer>-60</integer>
+		</dict>
+		<key>braceright</key>
+		<dict>
+			<key>public.kern2.ARA_AIN</key>
+			<integer>60</integer>
+			<key>public.kern2.ARA_KAF_I</key>
+			<integer>60</integer>
+			<key>public.kern2.ARA_KEHEH</key>
+			<integer>20</integer>
+			<key>public.kern2.ARA_WAW</key>
+			<integer>-20</integer>
+		</dict>
+		<key>bracketright</key>
+		<dict>
+			<key>public.kern2.ARA_AIN</key>
+			<integer>60</integer>
+			<key>public.kern2.ARA_KAF_I</key>
+			<integer>60</integer>
+			<key>public.kern2.ARA_KEHEH</key>
+			<integer>20</integer>
+			<key>public.kern2.ARA_WAW</key>
+			<integer>-20</integer>
 		</dict>
 		<key>dollar</key>
 		<dict>
@@ -517,6 +558,19 @@
 			<key>one.pnum</key>
 			<integer>-20</integer>
 		</dict>
+		<key>parenright</key>
+		<dict>
+			<key>public.kern2.ARA_AIN</key>
+			<integer>60</integer>
+			<key>public.kern2.ARA_KAF_I</key>
+			<integer>60</integer>
+			<key>public.kern2.ARA_KEHEH</key>
+			<integer>20</integer>
+			<key>public.kern2.ARA_REH</key>
+			<integer>-20</integer>
+			<key>public.kern2.ARA_WAW</key>
+			<integer>-20</integer>
+		</dict>
 		<key>periodcentered</key>
 		<dict>
 			<key>public.kern2.GRK_DELTA_UC_RIGHT</key>
@@ -542,6 +596,20 @@
 		<dict>
 			<key>public.kern2.PCT_GUILRIGHT_RIGHT</key>
 			<integer>-20</integer>
+		</dict>
+		<key>public.kern1.ARA_AIN</key>
+		<dict>
+			<key>public.kern2.PCT_QUOTELEFT_RIGHT</key>
+			<integer>-40</integer>
+		</dict>
+		<key>public.kern1.ARA_AIN_F</key>
+		<dict>
+			<key>arQuestion</key>
+			<integer>-20</integer>
+			<key>public.kern2.PCT_QUOTELEFT_RIGHT</key>
+			<integer>-60</integer>
+			<key>public.kern2.PCT_QUOTE_RIGHT</key>
+			<integer>-40</integer>
 		</dict>
 		<key>public.kern1.ARA_ALEF_F</key>
 		<dict>
@@ -574,6 +642,42 @@
 			<integer>-120</integer>
 			<key>public.kern2.ARA_YEHYEH_LIGS</key>
 			<integer>-20</integer>
+			<key>public.kern2.PCT_QUOTELEFT_RIGHT</key>
+			<integer>-100</integer>
+			<key>public.kern2.PCT_QUOTE_RIGHT</key>
+			<integer>-80</integer>
+		</dict>
+		<key>public.kern1.ARA_HAH</key>
+		<dict>
+			<key>public.kern2.PCT_QUOTELEFT_RIGHT</key>
+			<integer>-20</integer>
+		</dict>
+		<key>public.kern1.ARA_HEH</key>
+		<dict>
+			<key>public.kern2.PCT_QUOTELEFT_RIGHT</key>
+			<integer>-40</integer>
+		</dict>
+		<key>public.kern1.ARA_HEH_F</key>
+		<dict>
+			<key>arPeriod</key>
+			<integer>-40</integer>
+			<key>braceleft</key>
+			<integer>-30</integer>
+			<key>bracketleft</key>
+			<integer>-30</integer>
+			<key>parenleft</key>
+			<integer>-30</integer>
+			<key>public.kern2.PCT_QUOTELEFT_RIGHT</key>
+			<integer>-60</integer>
+			<key>public.kern2.PCT_QUOTE_RIGHT</key>
+			<integer>-60</integer>
+		</dict>
+		<key>public.kern1.ARA_HEH_S</key>
+		<dict>
+			<key>public.kern2.PCT_QUOTELEFT_RIGHT</key>
+			<integer>-60</integer>
+			<key>public.kern2.PCT_QUOTE_RIGHT</key>
+			<integer>-60</integer>
 		</dict>
 		<key>public.kern1.ARA_JEH</key>
 		<dict>
@@ -641,6 +745,20 @@
 			<integer>60</integer>
 			<key>public.kern2.ARA_YEH_I</key>
 			<integer>100</integer>
+		</dict>
+		<key>public.kern1.ARA_KAF</key>
+		<dict>
+			<key>arQuestion</key>
+			<integer>-20</integer>
+			<key>public.kern2.PCT_QUOTELEFT_RIGHT</key>
+			<integer>-80</integer>
+			<key>public.kern2.PCT_QUOTE_RIGHT</key>
+			<integer>-60</integer>
+		</dict>
+		<key>public.kern1.ARA_LAM</key>
+		<dict>
+			<key>public.kern2.PCT_QUOTELEFT_RIGHT</key>
+			<integer>-60</integer>
 		</dict>
 		<key>public.kern1.ARA_LAMALEF</key>
 		<dict>
@@ -744,8 +862,56 @@
 			<key>public.kern2.ARA_YEH_I</key>
 			<integer>0</integer>
 		</dict>
+		<key>public.kern1.ARA_LAM_F</key>
+		<dict>
+			<key>public.kern2.PCT_QUOTELEFT_RIGHT</key>
+			<integer>-60</integer>
+			<key>public.kern2.PCT_QUOTE_RIGHT</key>
+			<integer>-40</integer>
+		</dict>
+		<key>public.kern1.ARA_MEEM</key>
+		<dict>
+			<key>arParenLeft</key>
+			<integer>20</integer>
+			<key>public.kern2.PCT_QUOTELEFT_RIGHT</key>
+			<integer>-60</integer>
+			<key>public.kern2.PCT_QUOTE_RIGHT</key>
+			<integer>-60</integer>
+		</dict>
+		<key>public.kern1.ARA_NOON</key>
+		<dict>
+			<key>public.kern2.PCT_QUOTELEFT_RIGHT</key>
+			<integer>-60</integer>
+			<key>public.kern2.PCT_QUOTE_RIGHT</key>
+			<integer>-40</integer>
+		</dict>
+		<key>public.kern1.ARA_QAF</key>
+		<dict>
+			<key>public.kern2.PCT_QUOTELEFT_RIGHT</key>
+			<integer>-60</integer>
+			<key>public.kern2.PCT_QUOTE_RIGHT</key>
+			<integer>-40</integer>
+		</dict>
 		<key>public.kern1.ARA_REH</key>
 		<dict>
+			<key>arParenLeft</key>
+			<integer>120</integer>
+			<key>arPeriod</key>
+			<integer>-60</integer>
+			<key>arPeriodURD</key>
+			<integer>-40</integer>
+			<key>arQuestion</key>
+			<integer>-60</integer>
+			<key>braceleft</key>
+			<integer>120</integer>
+			<key>bracketleft</key>
+			<integer>120</integer>
+			<key>exclam</key>
+			<integer>-20</integer>
+			<key>guilsinglright.a</key>
+			<integer>-20</integer>
+			<key>parenleft</key>
+			<integer>120</integer>
 			<key>public.kern2.ARA_AIN</key>
 			<integer>120</integer>
 			<key>public.kern2.ARA_AIN_I</key>
@@ -760,6 +926,8 @@
 			<integer>-20</integer>
 			<key>public.kern2.ARA_BEH_I</key>
 			<integer>20</integer>
+			<key>public.kern2.ARA_COLON</key>
+			<integer>-60</integer>
 			<key>public.kern2.ARA_DAL</key>
 			<integer>-20</integer>
 			<key>public.kern2.ARA_FEH</key>
@@ -812,6 +980,14 @@
 			<integer>60</integer>
 			<key>public.kern2.ARA_YEH_I</key>
 			<integer>100</integer>
+			<key>public.kern2.PCT_EXCLAM_RIGHT</key>
+			<integer>0</integer>
+			<key>public.kern2.PCT_GUILRIGHT_RIGHT</key>
+			<integer>0</integer>
+			<key>public.kern2.PCT_QUOTELEFT_RIGHT</key>
+			<integer>-40</integer>
+			<key>public.kern2.PCT_QUOTE_RIGHT</key>
+			<integer>-60</integer>
 		</dict>
 		<key>public.kern1.ARA_RREH</key>
 		<dict>
@@ -874,10 +1050,33 @@
 			<key>public.kern2.ARA_YEHYEH_LIGS</key>
 			<integer>60</integer>
 		</dict>
+		<key>public.kern1.ARA_TAH</key>
+		<dict>
+			<key>arQuestion</key>
+			<integer>-20</integer>
+			<key>public.kern2.PCT_QUOTELEFT_RIGHT</key>
+			<integer>-80</integer>
+			<key>public.kern2.PCT_QUOTE_RIGHT</key>
+			<integer>-60</integer>
+		</dict>
 		<key>public.kern1.ARA_WAW</key>
 		<dict>
+			<key>arPeriod</key>
+			<integer>-40</integer>
+			<key>arQuestion</key>
+			<integer>-40</integer>
+			<key>braceleft</key>
+			<integer>20</integer>
+			<key>bracketleft</key>
+			<integer>20</integer>
+			<key>parenleft</key>
+			<integer>20</integer>
 			<key>public.kern2.ARA_ALEFHAMZAHIGH</key>
 			<integer>-120</integer>
+			<key>public.kern2.ARA_COLON</key>
+			<integer>-40</integer>
+			<key>public.kern2.ARA_HAH</key>
+			<integer>-40</integer>
 			<key>public.kern2.ARA_KAF_I</key>
 			<integer>-60</integer>
 			<key>public.kern2.ARA_KEHEH</key>
@@ -890,6 +1089,17 @@
 			<integer>100</integer>
 			<key>public.kern2.ARA_YEHHAMZAABOVE</key>
 			<integer>-100</integer>
+			<key>public.kern2.PCT_QUOTELEFT_RIGHT</key>
+			<integer>-40</integer>
+			<key>public.kern2.PCT_QUOTE_RIGHT</key>
+			<integer>-40</integer>
+		</dict>
+		<key>public.kern1.ARA_YEH</key>
+		<dict>
+			<key>public.kern2.PCT_QUOTELEFT_RIGHT</key>
+			<integer>-60</integer>
+			<key>public.kern2.PCT_QUOTE_RIGHT</key>
+			<integer>-60</integer>
 		</dict>
 		<key>public.kern1.ARA_YEHBARREE</key>
 		<dict>
@@ -933,6 +1143,13 @@
 			<key>public.kern2.ARA_SAD</key>
 			<integer>-60</integer>
 			<key>public.kern2.ARA_SEEN</key>
+			<integer>-60</integer>
+		</dict>
+		<key>public.kern1.ARA_YEH_F</key>
+		<dict>
+			<key>public.kern2.PCT_QUOTELEFT_RIGHT</key>
+			<integer>-60</integer>
+			<key>public.kern2.PCT_QUOTE_RIGHT</key>
 			<integer>-60</integer>
 		</dict>
 		<key>public.kern1.ARA_ZAIN</key>
@@ -2646,7 +2863,7 @@
 			<key>arFour</key>
 			<integer>-20</integer>
 			<key>arZero</key>
-			<integer>-50</integer>
+			<integer>-70</integer>
 		</dict>
 		<key>public.kern1.NUM_TWO_FARSI</key>
 		<dict>
@@ -2854,6 +3071,30 @@
 		</dict>
 		<key>public.kern1.PCT_QUOTERIGHT_LEFT</key>
 		<dict>
+			<key>public.kern2.ARA_AIN</key>
+			<integer>-40</integer>
+			<key>public.kern2.ARA_AIN_I</key>
+			<integer>-40</integer>
+			<key>public.kern2.ARA_DAL</key>
+			<integer>-40</integer>
+			<key>public.kern2.ARA_HAH_I</key>
+			<integer>-40</integer>
+			<key>public.kern2.ARA_HEH</key>
+			<integer>-40</integer>
+			<key>public.kern2.ARA_HEH_I</key>
+			<integer>-60</integer>
+			<key>public.kern2.ARA_KAF_I</key>
+			<integer>40</integer>
+			<key>public.kern2.ARA_MEEM</key>
+			<integer>-60</integer>
+			<key>public.kern2.ARA_REH</key>
+			<integer>-20</integer>
+			<key>public.kern2.ARA_SAD</key>
+			<integer>-40</integer>
+			<key>public.kern2.ARA_WAW</key>
+			<integer>-60</integer>
+			<key>public.kern2.ARA_YEH</key>
+			<integer>-20</integer>
 			<key>public.kern2.GRK_DELTA_UC_RIGHT</key>
 			<integer>-60</integer>
 			<key>public.kern2.LAT_AE_UC_RIGHT</key>
@@ -2885,6 +3126,22 @@
 		</dict>
 		<key>public.kern1.PCT_QUOTE_LEFT</key>
 		<dict>
+			<key>public.kern2.ARA_AIN_I</key>
+			<integer>-30</integer>
+			<key>public.kern2.ARA_DAL</key>
+			<integer>-20</integer>
+			<key>public.kern2.ARA_HEH_I</key>
+			<integer>-60</integer>
+			<key>public.kern2.ARA_KAF_I</key>
+			<integer>60</integer>
+			<key>public.kern2.ARA_MEEM</key>
+			<integer>-40</integer>
+			<key>public.kern2.ARA_SAD</key>
+			<integer>-40</integer>
+			<key>public.kern2.ARA_WAW</key>
+			<integer>-60</integer>
+			<key>public.kern2.ARA_YEH</key>
+			<integer>-20</integer>
 			<key>public.kern2.GRK_DELTA_UC_RIGHT</key>
 			<integer>-80</integer>
 			<key>public.kern2.LAT_A_UC_RIGHT</key>
@@ -2901,6 +3158,11 @@
 			<integer>-10</integer>
 			<key>public.kern2.PCT_COMMA_RIGHT</key>
 			<integer>-140</integer>
+		</dict>
+		<key>public.kern2.ARA_MEEM</key>
+		<dict>
+			<key>arParenLeft</key>
+			<integer>20</integer>
 		</dict>
 		<key>questiondown</key>
 		<dict>

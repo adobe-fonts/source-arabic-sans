@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arJeh" format="2">
+	<unicode hex="0698"/>
+	<advance width="282"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="-60" y="-207" type="line"/>
+			<point x="106" y="-183"/>
+			<point x="223" y="-33"/>
+			<point x="223" y="140" type="curve"/>
+			<point x="223" y="218"/>
+			<point x="213" y="303"/>
+			<point x="194" y="378" type="curve"/>
+			<point x="107" y="361" type="line"/>
+			<point x="132" y="281"/>
+			<point x="146" y="196"/>
+			<point x="146" y="122" type="curve"/>
+			<point x="146" y="8"/>
+			<point x="74" y="-93"/>
+			<point x="-87" y="-118" type="curve"/>
+		</contour>
+		<contour>
+			<point x="57" y="473" type="line"/>
+			<point x="113" y="539" type="line"/>
+			<point x="47" y="599" type="line"/>
+			<point x="-9" y="533" type="line"/>
+		</contour>
+		<contour>
+			<point x="211" y="473" type="line"/>
+			<point x="267" y="539" type="line"/>
+			<point x="201" y="599" type="line"/>
+			<point x="145" y="533" type="line"/>
+		</contour>
+		<contour>
+			<point x="134" y="593" type="line"/>
+			<point x="190" y="659" type="line"/>
+			<point x="124" y="719" type="line"/>
+			<point x="68" y="653" type="line"/>
+		</contour>
+	</outline>
+	<anchor name="belowAR" x="119" y="-288"/>
+	<anchor name="aboveAR" x="114" y="748"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -186 -21</string>
+							<string>vstem 146 77</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>30dd84a756a260700820f42dfca08be559d5ed9a4755abc966c7cc4950041d36eda2143c782c9d798aba0fbf9a9614e8ac652350fd8b10999ddc639c7a6cd8cd</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

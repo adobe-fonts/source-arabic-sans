@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arNoon" format="2">
+	<unicode hex="0646"/>
+	<advance width="610"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="293" y="-155" type="curve"/>
+			<point x="419" y="-155"/>
+			<point x="489" y="-102"/>
+			<point x="527" y="-47" type="curve"/>
+			<point x="548" y="-13"/>
+			<point x="561" y="25"/>
+			<point x="561" y="73" type="curve"/>
+			<point x="561" y="182"/>
+			<point x="540" y="271"/>
+			<point x="518" y="350" type="curve"/>
+			<point x="430" y="333" type="line"/>
+			<point x="467" y="226"/>
+			<point x="484" y="150"/>
+			<point x="484" y="65" type="curve"/>
+			<point x="484" y="-5"/>
+			<point x="408" y="-54"/>
+			<point x="307" y="-54" type="curve"/>
+			<point x="185" y="-54"/>
+			<point x="124" y="-5"/>
+			<point x="124" y="90" type="curve"/>
+			<point x="124" y="144"/>
+			<point x="132" y="189"/>
+			<point x="146" y="229" type="curve"/>
+			<point x="86" y="245" type="line"/>
+			<point x="65" y="196"/>
+			<point x="50" y="136"/>
+			<point x="50" y="76" type="curve"/>
+			<point x="50" y="-73"/>
+			<point x="147" y="-155"/>
+		</contour>
+		<contour>
+			<point x="276" y="422" type="line"/>
+			<point x="342" y="500" type="line"/>
+			<point x="264" y="571" type="line"/>
+			<point x="198" y="493" type="line"/>
+		</contour>
+	</outline>
+	<anchor name="aboveAR" x="255" y="607"/>
+	<anchor name="belowAR" x="339" y="-280"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -155 101</string>
+							<string>vstem 50 74</string>
+							<string>vstem 484 77</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>cef07d4188b02a2d39e8d7356309d0a2124b66c04d08e62187bb029f7bc2e2b0d5864b304d11a5deea68af53aacf0af7cd987923e9c2d4c8eb32044966c22541</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>
