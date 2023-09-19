@@ -315,10 +315,6 @@ pos zero.pnum two.pnum -10;
 
 # glyph, glyph exceptions:
 pos apostrophemod idieresis 40;
-pos arLamAlefMadda arTteh.i 60;
-pos arLamAlefMadda.f arTteh.i 40;
-pos arLamAlefWasla arTteh.i 60;
-pos arLamAlefWasla.f arTteh.i 40;
 pos gammalatin asterisk -12;
 pos gammalatin registered 60;
 pos gammalatin slash -20;
@@ -1241,7 +1237,7 @@ lookupflag RightToLeft IgnoreMarks;
 
 
 # RTL glyph, glyph exceptions:
-pos arLamAlefMadda arTteh.i <60 0 60 0>;
+pos arLamAlefMadda arTteh.i <40 0 40 0>;
 pos arLamAlefMadda.f arTteh.i <40 0 40 0>;
 pos arLamAlefWasla arTteh.i <60 0 60 0>;
 pos arLamAlefWasla.f arTteh.i <40 0 40 0>;
@@ -1262,7 +1258,7 @@ enum pos arLamAlefMadda @MMK_R_ARA_KAF <80 0 80 0>;
 enum pos arLamAlefMadda @MMK_R_ARA_KAF_I <140 0 140 0>;
 enum pos arLamAlefMadda @MMK_R_ARA_KEHEH <140 0 140 0>;
 enum pos arLamAlefMadda @MMK_R_ARA_LAM <80 0 80 0>;
-enum pos arLamAlefMadda @MMK_R_ARA_TEH_I <20 0 20 0>;
+enum pos arLamAlefMadda @MMK_R_ARA_TEH_I <60 0 60 0>;
 enum pos arLamAlefMadda.f @MMK_R_ARA_ALEF <40 0 40 0>;
 enum pos arLamAlefMadda.f @MMK_R_ARA_KAF <40 0 40 0>;
 enum pos arLamAlefMadda.f @MMK_R_ARA_KAF_I <120 0 120 0>;
@@ -1288,6 +1284,7 @@ enum pos arThal @MMK_R_ARA_YEHHAMZAABOVE <-60 0 -60 0>;
 # RTL group, glyph exceptions:
 enum pos @MMK_L_ARA_LAMALEF arHamza <-70 0 -70 0>;
 enum pos @MMK_L_ARA_LAMALEF arTteh.i <30 0 30 0>;
+enum pos @MMK_L_ARA_LAMALEF_F arTteh.i <30 0 30 0>;
 enum pos @MMK_L_ARA_REH exclam <-20 0 -20 0>;
 enum pos @MMK_L_ARA_REH guilsinglright <-20 0 -20 0>;
 enum pos @MMK_L_ARA_YEHBARREE_LIGS arLam.i <-80 0 -80 0>;
@@ -1586,7 +1583,6 @@ pos @MMK_L_PCT_QUOTE_LEFT @MMK_R_ARA_MEEM <-80 0 -80 0>;
 pos @MMK_L_PCT_QUOTE_LEFT @MMK_R_ARA_SAD <-60 0 -60 0>;
 pos @MMK_L_PCT_QUOTE_LEFT @MMK_R_ARA_WAW <-40 0 -40 0>;
 pos @MMK_L_PCT_QUOTE_LEFT @MMK_R_ARA_YEH <-40 0 -40 0>;
-pos @MMK_R_ARA_MEEM arParenLeft <20 0 20 0>;
 
 
 } RTL_kerning;

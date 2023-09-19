@@ -127,7 +127,7 @@
 		<key>arLamAlefMadda</key>
 		<dict>
 			<key>arTteh.i</key>
-			<integer>60</integer>
+			<integer>40</integer>
 			<key>public.kern2.ARA_ALEF</key>
 			<integer>80</integer>
 			<key>public.kern2.ARA_KAF</key>
@@ -139,7 +139,7 @@
 			<key>public.kern2.ARA_LAM</key>
 			<integer>80</integer>
 			<key>public.kern2.ARA_TEH_I</key>
-			<integer>20</integer>
+			<integer>60</integer>
 		</dict>
 		<key>arLamAlefMadda.f</key>
 		<dict>
@@ -788,6 +788,8 @@
 		</dict>
 		<key>public.kern1.ARA_LAMALEF_F</key>
 		<dict>
+			<key>arTteh.i</key>
+			<integer>30</integer>
 			<key>public.kern2.ARA_AIN</key>
 			<integer>-60</integer>
 			<key>public.kern2.ARA_BEH</key>
@@ -2939,11 +2941,6 @@
 			<integer>-10</integer>
 			<key>public.kern2.PCT_COMMA_RIGHT</key>
 			<integer>-100</integer>
-		</dict>
-		<key>public.kern2.ARA_MEEM</key>
-		<dict>
-			<key>arParenLeft</key>
-			<integer>20</integer>
 		</dict>
 		<key>questiondown</key>
 		<dict>

@@ -324,12 +324,6 @@ pos zero.pnum two.pnum -20;
 
 # glyph, glyph exceptions:
 pos apostrophemod idieresis 60;
-pos arLamAlef.f arTteh.i 40;
-pos arLamAlefHamzaBelow arYeh.i 0;
-pos arLamAlefMadda arTteh.i 100;
-pos arLamAlefMadda.f arTteh.i 100;
-pos arLamAlefWasla arTteh.i 80;
-pos arLamAlefWasla.f arTteh.i 80;
 pos gammalatin asterisk 0;
 pos gammalatin registered 20;
 pos gammalatin slash -20;
@@ -1322,7 +1316,6 @@ lookupflag RightToLeft IgnoreMarks;
 
 
 # RTL glyph, glyph exceptions:
-pos arLamAlef.f arTteh.i <40 0 40 0>;
 pos arLamAlefMadda arTteh.i <100 0 100 0>;
 pos arLamAlefMadda.f arTteh.i <100 0 100 0>;
 pos arLamAlefWasla arTteh.i <80 0 80 0>;
@@ -1671,7 +1664,6 @@ pos @MMK_L_PCT_QUOTE_LEFT @MMK_R_ARA_MEEM <-40 0 -40 0>;
 pos @MMK_L_PCT_QUOTE_LEFT @MMK_R_ARA_SAD <-40 0 -40 0>;
 pos @MMK_L_PCT_QUOTE_LEFT @MMK_R_ARA_WAW <-60 0 -60 0>;
 pos @MMK_L_PCT_QUOTE_LEFT @MMK_R_ARA_YEH <-20 0 -20 0>;
-pos @MMK_R_ARA_MEEM arParenLeft <20 0 20 0>;
 
 
 } RTL_kerning;

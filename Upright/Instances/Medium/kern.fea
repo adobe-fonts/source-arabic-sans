@@ -325,12 +325,6 @@ pos zero.pnum two.pnum -15;
 
 # glyph, glyph exceptions:
 pos apostrophemod idieresis 50;
-pos arLamAlef.f arTteh.i 30;
-pos arLamAlefHamzaBelow arYeh.i 0;
-pos arLamAlefMadda arTteh.i 79;
-pos arLamAlefMadda.f arTteh.i 69;
-pos arLamAlefWasla arTteh.i 70;
-pos arLamAlefWasla.f arTteh.i 59;
 pos gammalatin asterisk -6;
 pos gammalatin registered 41;
 pos gammalatin slash -20;
@@ -1393,8 +1387,7 @@ lookupflag RightToLeft IgnoreMarks;
 
 
 # RTL glyph, glyph exceptions:
-pos arLamAlef.f arTteh.i <30 0 30 0>;
-pos arLamAlefMadda arTteh.i <79 0 79 0>;
+pos arLamAlefMadda arTteh.i <69 0 69 0>;
 pos arLamAlefMadda.f arTteh.i <69 0 69 0>;
 pos arLamAlefWasla arTteh.i <70 0 70 0>;
 pos arLamAlefWasla.f arTteh.i <59 0 59 0>;
@@ -1415,7 +1408,7 @@ enum pos arLamAlefMadda @MMK_R_ARA_KAF <70 0 70 0>;
 enum pos arLamAlefMadda @MMK_R_ARA_KAF_I <130 0 130 0>;
 enum pos arLamAlefMadda @MMK_R_ARA_KEHEH <130 0 130 0>;
 enum pos arLamAlefMadda @MMK_R_ARA_LAM <70 0 70 0>;
-enum pos arLamAlefMadda @MMK_R_ARA_TEH_I <78 0 78 0>;
+enum pos arLamAlefMadda @MMK_R_ARA_TEH_I <99 0 99 0>;
 enum pos arLamAlefMadda.f @MMK_R_ARA_ALEF <50 0 50 0>;
 enum pos arLamAlefMadda.f @MMK_R_ARA_KAF <50 0 50 0>;
 enum pos arLamAlefMadda.f @MMK_R_ARA_KAF_I <120 0 120 0>;
@@ -1443,7 +1436,7 @@ enum pos arThal @MMK_R_ARA_YEHHAMZAABOVE <-70 0 -70 0>;
 # RTL group, glyph exceptions:
 enum pos @MMK_L_ARA_LAMALEF arHamza <-51 0 -51 0>;
 enum pos @MMK_L_ARA_LAMALEF arTteh.i <25 0 25 0>;
-enum pos @MMK_L_ARA_LAMALEF_F arTteh.i <20 0 20 0>;
+enum pos @MMK_L_ARA_LAMALEF_F arTteh.i <25 0 25 0>;
 enum pos @MMK_L_ARA_REH exclam <-20 0 -20 0>;
 enum pos @MMK_L_ARA_REH guilsinglright <-10 0 -10 0>;
 enum pos @MMK_L_ARA_REH guilsinglright.a <-10 0 -10 0>;
@@ -1745,7 +1738,6 @@ pos @MMK_L_PCT_QUOTE_LEFT @MMK_R_ARA_MEEM <-61 0 -61 0>;
 pos @MMK_L_PCT_QUOTE_LEFT @MMK_R_ARA_SAD <-50 0 -50 0>;
 pos @MMK_L_PCT_QUOTE_LEFT @MMK_R_ARA_WAW <-50 0 -50 0>;
 pos @MMK_L_PCT_QUOTE_LEFT @MMK_R_ARA_YEH <-30 0 -30 0>;
-pos @MMK_R_ARA_MEEM arParenLeft <20 0 20 0>;
 
 
 } RTL_kerning;
