@@ -2,8 +2,53 @@
 <glyph name="arTah.m" format="2">
 	<advance width="608"/>
 	<outline>
-		<component base="arTah.i"/>
-		<component base="arKashida" xOffset="368"/>
+		<contour>
+			<point x="0" y="0" type="curve" smooth="yes"/>
+			<point x="608" y="0" type="line" smooth="yes"/>
+			<point x="618" y="0"/>
+			<point x="624" y="6"/>
+			<point x="624" y="16" type="curve" smooth="yes"/>
+			<point x="624" y="24"/>
+			<point x="618" y="30"/>
+			<point x="608" y="30" type="curve" smooth="yes"/>
+			<point x="546" y="30" type="line"/>
+			<point x="454" y="28" type="line"/>
+			<point x="454" y="20" type="line"/>
+			<point x="536" y="48"/>
+			<point x="560" y="94"/>
+			<point x="560" y="148" type="curve" smooth="yes"/>
+			<point x="560" y="212"/>
+			<point x="496" y="294"/>
+			<point x="406" y="294" type="curve" smooth="yes"/>
+			<point x="316" y="294"/>
+			<point x="184" y="232"/>
+			<point x="58" y="26" type="curve"/>
+			<point x="82" y="20" type="line"/>
+			<point x="202" y="206"/>
+			<point x="326" y="264"/>
+			<point x="404" y="264" type="curve" smooth="yes"/>
+			<point x="482" y="264"/>
+			<point x="534" y="196"/>
+			<point x="534" y="144" type="curve" smooth="yes"/>
+			<point x="534" y="78"/>
+			<point x="460" y="30"/>
+			<point x="298" y="30" type="curve" smooth="yes"/>
+			<point x="225.28125" y="29.3727196575"/>
+			<point x="99" y="30"/>
+			<point x="0" y="30" type="curve" smooth="yes"/>
+			<point x="-10" y="30"/>
+			<point x="-16" y="24"/>
+			<point x="-16" y="14" type="curve" smooth="yes"/>
+			<point x="-16" y="3"/>
+			<point x="-10" y="0"/>
+		</contour>
+		<contour>
+			<point x="98" y="74" type="line"/>
+			<point x="122" y="96" type="line"/>
+			<point x="124" y="218" type="line"/>
+			<point x="124" y="724" type="line"/>
+			<point x="96" y="722" type="line"/>
+		</contour>
 	</outline>
 	<anchor name="aboveAR" x="110" y="740"/>
 	<anchor name="belowAR" x="300" y="-180"/>
@@ -16,8 +61,6 @@
 				<integer>1</integer>
 				<integer>1</integer>
 			</array>
-			<key>public.markColor</key>
-			<string>0.1303,0.9997,0.502,1</string>
 		</dict>
 	</lib>
 </glyph>

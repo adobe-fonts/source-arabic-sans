@@ -744,21 +744,30 @@
 		<key>public.kern1.ARA_ALEF</key>
 		<array>
 			<string>arAlef</string>
-			<string>arAlefMadda</string>
-			<string>arAlefHamza</string>
 			<string>arAlefHamzaBelow</string>
-			<string>arAlefWasla</string>
 			<string>arAlefHamzaHigh</string>
+		</array>
+		<key>public.kern1.ARA_ALEFHAMZA</key>
+		<array>
+			<string>arAlefHamza</string>
+			<string>arAlefHamza.f</string>
+		</array>
+		<key>public.kern1.ARA_ALEFMADDA</key>
+		<array>
+			<string>arAlefMadda</string>
+			<string>arAlefMadda.f</string>
+		</array>
+		<key>public.kern1.ARA_ALEFWASLA</key>
+		<array>
+			<string>arAlefWasla</string>
+			<string>arAlefWasla.f</string>
 		</array>
 		<key>public.kern1.ARA_ALEF_F</key>
 		<array>
 			<string>arAlef.f</string>
 			<string>arAlef.fwide</string>
-			<string>arAlefHamza.f</string>
 			<string>arAlefHamzaBelow.f</string>
 			<string>arAlefHamzaHigh.f</string>
-			<string>arAlefMadda.f</string>
-			<string>arAlefWasla.f</string>
 		</array>
 		<key>public.kern1.ARA_BEH</key>
 		<array>
@@ -1901,7 +1910,7 @@
 			<string>Zdotbelow</string>
 			<string>Zlinebelow</string>
 		</array>
-		<key>public.kern1.NUM_TWO_ARAB</key>
+		<key>public.kern1.NUM_TWO_ARBIC</key>
 		<array>
 			<string>arThree</string>
 			<string>arTwo</string>
@@ -2035,6 +2044,17 @@
 			<string>arBehDotless.j</string>
 			<string>arAlefMaksura.i</string>
 		</array>
+		<key>public.kern2.ARA_BEHYEH_LIGS</key>
+		<array>
+			<string>arBehAlefMaksura</string>
+			<string>arBehAlefMaksura.j</string>
+			<string>arBehE</string>
+			<string>arBehE.j</string>
+			<string>arBehYeh</string>
+			<string>arBehYeh.j</string>
+			<string>arBehYehHamza</string>
+			<string>arBehYehHamza.j</string>
+		</array>
 		<key>public.kern2.ARA_BEH_I</key>
 		<array>
 			<string>arBeh.i</string>
@@ -2065,6 +2085,80 @@
 			<string>arFehDotless</string>
 			<string>arFehDotless.i</string>
 			<string>arFehDotless.j</string>
+		</array>
+		<key>public.kern2.ARA_FEHYEH_LIGS</key>
+		<array>
+			<string>arAlefMaksuraAlefMaksura</string>
+			<string>arAlefMaksuraAlefMaksura.j</string>
+			<string>arAlefMaksuraE.j</string>
+			<string>arAlefMaksuraYeh.j</string>
+			<string>arAlefMaksuraYehHamza.j</string>
+			<string>arNoonAlefMaksura.j</string>
+			<string>arNoonE.j</string>
+			<string>arNoonYeh.j</string>
+			<string>arNoonYehHamza.j</string>
+			<string>arTehAlefMaksura.j</string>
+			<string>arTehE.j</string>
+			<string>arTehYeh.j</string>
+			<string>arTehYehHamza.j</string>
+			<string>arThehAlefMaksura.j</string>
+			<string>arThehE.j</string>
+			<string>arThehYeh.j</string>
+			<string>arThehYehHamza.j</string>
+			<string>arTtehAlefMaksura.j</string>
+			<string>arTtehE.j</string>
+			<string>arTtehYeh.j</string>
+			<string>arTtehYehHamza.j</string>
+			<string>arYehHamzaAlefMaksura.j</string>
+			<string>arYehHamzaE.j</string>
+			<string>arYehHamzaYeh.j</string>
+			<string>arAlefMaksuraE</string>
+			<string>arAlefMaksuraYeh</string>
+			<string>arAlefMaksuraYehHamza</string>
+			<string>arNoonAlefMaksura</string>
+			<string>arNoonE</string>
+			<string>arNoonYeh</string>
+			<string>arNoonYehHamza</string>
+			<string>arTehAlefMaksura</string>
+			<string>arTehE</string>
+			<string>arTehYeh</string>
+			<string>arTehYehHamza</string>
+			<string>arThehAlefMaksura</string>
+			<string>arThehE</string>
+			<string>arThehYehHamza</string>
+			<string>arTtehAlefMaksura</string>
+			<string>arTtehE</string>
+			<string>arTtehYeh</string>
+			<string>arTtehYehHamza</string>
+			<string>arYehHamzaAlefMaksura</string>
+			<string>arYehHamzaE</string>
+			<string>arYehHamzaYeh</string>
+			<string>arFehAlefMaksura</string>
+			<string>arFehAlefMaksura.j</string>
+			<string>arFehDotlessAlefMaksura</string>
+			<string>arFehDotlessAlefMaksura.j</string>
+			<string>arFehE</string>
+			<string>arFehE.j</string>
+			<string>arFehYeh</string>
+			<string>arFehYeh.j</string>
+			<string>arFehYehHamza</string>
+			<string>arFehYehHamza.j</string>
+			<string>arQafAlefMaksura</string>
+			<string>arQafAlefMaksura.j</string>
+			<string>arQafE</string>
+			<string>arQafE.j</string>
+			<string>arQafYeh</string>
+			<string>arQafYeh.j</string>
+			<string>arQafYehHamza</string>
+			<string>arQafYehHamza.j</string>
+			<string>arVehAlefMaksura</string>
+			<string>arVehAlefMaksura.j</string>
+			<string>arVehE</string>
+			<string>arVehE.j</string>
+			<string>arVehYeh</string>
+			<string>arVehYeh.j</string>
+			<string>arVehYehHamza</string>
+			<string>arVehYehHamza.j</string>
 		</array>
 		<key>public.kern2.ARA_HAH</key>
 		<array>
@@ -2400,95 +2494,16 @@
 		</array>
 		<key>public.kern2.ARA_YEHYEH_LIGS</key>
 		<array>
-			<string>arAlefMaksuraAlefMaksura</string>
-			<string>arAlefMaksuraAlefMaksura.j</string>
-			<string>arAlefMaksuraE.j</string>
-			<string>arAlefMaksuraYeh.j</string>
-			<string>arAlefMaksuraYehHamza.j</string>
-			<string>arBehAlefMaksura.j</string>
-			<string>arBehE.j</string>
-			<string>arBehYeh.j</string>
-			<string>arBehYehHamza.j</string>
-			<string>arNoonAlefMaksura.j</string>
-			<string>arNoonE.j</string>
-			<string>arNoonYeh.j</string>
-			<string>arNoonYehHamza.j</string>
-			<string>arPehAlefMaksura.j</string>
-			<string>arPehE.j</string>
-			<string>arPehYehHamza.j</string>
-			<string>arTehAlefMaksura.j</string>
-			<string>arTehE.j</string>
-			<string>arTehYeh.j</string>
-			<string>arTehYehHamza.j</string>
-			<string>arThehAlefMaksura.j</string>
-			<string>arThehE.j</string>
-			<string>arThehYeh.j</string>
-			<string>arThehYehHamza.j</string>
-			<string>arTtehAlefMaksura.j</string>
-			<string>arTtehE.j</string>
-			<string>arTtehYeh.j</string>
-			<string>arTtehYehHamza.j</string>
-			<string>arYehAlefMaksura.j</string>
-			<string>arYehHamzaAlefMaksura.j</string>
-			<string>arYehHamzaE.j</string>
-			<string>arYehHamzaYeh.j</string>
-			<string>arYehYeh.j</string>
-			<string>arAlefMaksuraE</string>
-			<string>arAlefMaksuraYeh</string>
-			<string>arAlefMaksuraYehHamza</string>
-			<string>arBehAlefMaksura</string>
-			<string>arBehE</string>
-			<string>arBehYeh</string>
-			<string>arBehYehHamza</string>
-			<string>arNoonAlefMaksura</string>
-			<string>arNoonE</string>
-			<string>arNoonYeh</string>
-			<string>arNoonYehHamza</string>
-			<string>arPehAlefMaksura</string>
-			<string>arPehE</string>
-			<string>arPehYehHamza</string>
-			<string>arTehAlefMaksura</string>
-			<string>arTehE</string>
-			<string>arTehYeh</string>
-			<string>arTehYehHamza</string>
-			<string>arThehAlefMaksura</string>
-			<string>arThehE</string>
-			<string>arThehYehHamza</string>
-			<string>arTtehAlefMaksura</string>
-			<string>arTtehE</string>
-			<string>arTtehYeh</string>
-			<string>arTtehYehHamza</string>
 			<string>arYehAlefMaksura</string>
-			<string>arYehHamzaAlefMaksura</string>
-			<string>arYehHamzaE</string>
-			<string>arYehHamzaYeh</string>
+			<string>arYehAlefMaksura.j</string>
 			<string>arYehYeh</string>
-			<string>arFehAlefMaksura</string>
-			<string>arFehAlefMaksura.j</string>
-			<string>arFehDotlessAlefMaksura</string>
-			<string>arFehDotlessAlefMaksura.j</string>
-			<string>arFehE</string>
-			<string>arFehE.j</string>
-			<string>arFehYeh</string>
-			<string>arFehYeh.j</string>
-			<string>arFehYehHamza</string>
-			<string>arFehYehHamza.j</string>
-			<string>arQafAlefMaksura</string>
-			<string>arQafAlefMaksura.j</string>
-			<string>arQafE</string>
-			<string>arQafE.j</string>
-			<string>arQafYeh</string>
-			<string>arQafYeh.j</string>
-			<string>arQafYehHamza</string>
-			<string>arQafYehHamza.j</string>
-			<string>arVehAlefMaksura</string>
-			<string>arVehAlefMaksura.j</string>
-			<string>arVehE</string>
-			<string>arVehE.j</string>
-			<string>arVehYeh</string>
-			<string>arVehYeh.j</string>
-			<string>arVehYehHamza</string>
-			<string>arVehYehHamza.j</string>
+			<string>arYehYeh.j</string>
+			<string>arPehAlefMaksura</string>
+			<string>arPehAlefMaksura.j</string>
+			<string>arPehE</string>
+			<string>arPehE.j</string>
+			<string>arPehYehHamza</string>
+			<string>arPehYehHamza.j</string>
 		</array>
 		<key>public.kern2.ARA_YEH_I</key>
 		<array>

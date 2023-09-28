@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arHeh.mc" format="2">
-	<advance width="640"/>
+	<advance width="652"/>
 	<outline>
 		<contour>
-			<point x="640" y="0" type="curve" smooth="yes"/>
-			<point x="690" y="0"/>
-			<point x="730" y="36"/>
-			<point x="730" y="88" type="curve" smooth="yes"/>
-			<point x="730" y="138"/>
-			<point x="690" y="176"/>
-			<point x="640" y="176" type="curve" smooth="yes"/>
-			<point x="620" y="176"/>
-			<point x="586" y="178"/>
-			<point x="570" y="188" type="curve"/>
-			<point x="470" y="56" type="line"/>
-			<point x="518" y="18"/>
-			<point x="576" y="0"/>
+			<point x="652" y="0" type="curve" smooth="yes"/>
+			<point x="702" y="0"/>
+			<point x="742" y="36"/>
+			<point x="742" y="88" type="curve" smooth="yes"/>
+			<point x="742" y="138"/>
+			<point x="702" y="176"/>
+			<point x="652" y="176" type="curve" smooth="yes"/>
+			<point x="632" y="176"/>
+			<point x="598" y="178"/>
+			<point x="582" y="188" type="curve"/>
+			<point x="482" y="56" type="line"/>
+			<point x="530" y="18"/>
+			<point x="588" y="0"/>
 		</contour>
 		<component base="arHeh.i"/>
 	</outline>
@@ -30,6 +30,8 @@
 				<integer>1</integer>
 				<integer>1</integer>
 			</array>
+			<key>public.markColor</key>
+			<string>0.4,1,0.4,1</string>
 		</dict>
 	</lib>
 </glyph>
