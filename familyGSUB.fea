@@ -189,6 +189,7 @@ script arab;
 feature init {
 	lookupflag IgnoreMarks;
 	sub @INIT_MEDI1 by @INIT2;
+	sub arMeem.a by arMeem.i;
 } init;
 
 
@@ -196,6 +197,7 @@ feature init {
 feature medi {
 	lookupflag IgnoreMarks;
 	sub @INIT_MEDI1 by @MEDI2;
+	sub arMeem.a by arMeem.m;
 } medi;
 
 
@@ -206,6 +208,7 @@ script DFLT;
 	language dflt;
 		lookup DFLT_FINA_NO_HEH {
 			sub @FINA1 by @FINA2;
+			sub arMeem.a by arMeem.f;
 		} DFLT_FINA_NO_HEH;
 		sub arHeh by arHeh.f;
 
@@ -773,6 +776,8 @@ lookup REPLACE_LIGA_YEHBARREE_SHORT {
 	sub [@REH_CLONES @REH_F_CLONES @QAF_CLONES @QAF_F_CLONES @WAW_CLONES @WAW_F_CLONES arHehGoal.m] @LIGS_YEHBARREE' by @LIGS_YEHBARREE_S;
 
 	sub [@LIGS_YEHBARREE @LIGS_YEHBARREE_S] @LIGS_YEHBARREE' by @LIGS_YEHBARREE_S;
+
+	sub space @LIGS_YEHBARREE' by @LIGS_YEHBARREE_S;
 
 } REPLACE_LIGA_YEHBARREE_SHORT;
 
