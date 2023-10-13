@@ -24,6 +24,8 @@
 					<string>arBeh.i</string>
 					<string>arBeh.m</string>
 					<string>arBeh.f</string>
+					<string>arBeh.id</string>
+					<string>arBeh.md</string>
 					<string>arTeh</string>
 					<string>arTeh.i</string>
 					<string>arTeh.m</string>
@@ -40,6 +42,8 @@
 					<string>arPeh.i</string>
 					<string>arPeh.m</string>
 					<string>arPeh.f</string>
+					<string>arPeh.id</string>
+					<string>arPeh.md</string>
 					<string>arHah</string>
 					<string>arHah.i</string>
 					<string>arHah.m</string>
@@ -48,6 +52,8 @@
 					<string>arJeem.i</string>
 					<string>arJeem.m</string>
 					<string>arJeem.f</string>
+					<string>arJeem.id</string>
+					<string>arJeem.md</string>
 					<string>arKhah</string>
 					<string>arKhah.i</string>
 					<string>arKhah.m</string>
@@ -56,6 +62,8 @@
 					<string>arTcheh.i</string>
 					<string>arTcheh.m</string>
 					<string>arTcheh.f</string>
+					<string>arTcheh.id</string>
+					<string>arTcheh.md</string>
 					<string>arDal</string>
 					<string>arDal.f</string>
 					<string>arThal</string>
@@ -149,7 +157,6 @@
 					<string>arMeem.m</string>
 					<string>arMeem.f</string>
 					<string>arMeem.a</string>
-					<string>arMeem.fa</string>
 					<string>arNoonGhunna</string>
 					<string>arNoonGhunna.f</string>
 					<string>arNoon</string>
@@ -174,6 +181,8 @@
 					<string>arHehGoal.m</string>
 					<string>arHehGoal.f</string>
 					<string>arHehGoal.ic</string>
+					<string>arHehGoal.id</string>
+					<string>arHehGoal.ie</string>
 					<string>arHehGoal.ia</string>
 					<string>arHehGoalHamza</string>
 					<string>arHehGoalHamza.f</string>
@@ -209,6 +218,8 @@
 					<string>arYeh.i</string>
 					<string>arYeh.m</string>
 					<string>arYeh.f</string>
+					<string>arYeh.id</string>
+					<string>arYeh.md</string>
 					<string>arE</string>
 					<string>arE.i</string>
 					<string>arE.m</string>
@@ -696,6 +707,10 @@
 					<string>arYehYehBarree.f</string>
 					<string>arYehYehBarree.s</string>
 					<string>arYehYehBarree.fs</string>
+					<string>arYehHamzaYehBarree</string>
+					<string>arYehHamzaYehBarree.f</string>
+					<string>arYehHamzaYehBarree.s</string>
+					<string>arYehHamzaYehBarree.fs</string>
 					<string>arAlefMaksuraYehBarreeHamza</string>
 					<string>arAlefMaksuraYehBarreeHamza.f</string>
 					<string>arAlefMaksuraYehBarreeHamza.s</string>
@@ -728,6 +743,10 @@
 					<string>arYehYehBarreeHamza.f</string>
 					<string>arYehYehBarreeHamza.s</string>
 					<string>arYehYehBarreeHamza.fs</string>
+					<string>arYehHamzaYehBarreeHamza</string>
+					<string>arYehHamzaYehBarreeHamza.f</string>
+					<string>arYehHamzaYehBarreeHamza.s</string>
+					<string>arYehHamzaYehBarreeHamza.fs</string>
 					<string>arHehGoalYehBarree</string>
 					<string>arHehGoalYehBarree.f</string>
 					<string>arHehGoalYehBarree.s</string>
@@ -1561,6 +1580,7 @@
 					<string>cedillacmb.cap</string>
 					<string>ogonekcmb</string>
 					<string>tildeoverlaycmb</string>
+					<string>arMeem.fa</string>
 				</array>
 				<key>type</key>
 				<string>glyphList</string>
@@ -4854,6 +4874,13 @@
 				<integer>0</integer>
 				<real>0.25</real>
 			</array>
+			<key>public.kern1.ARA_ALEFHAMZABELOW</key>
+			<array>
+				<integer>0</integer>
+				<integer>0</integer>
+				<integer>1</integer>
+				<real>0.25</real>
+			</array>
 			<key>public.kern1.ARA_ALEFMADDA</key>
 			<array>
 				<integer>0</integer>
@@ -4880,6 +4907,13 @@
 				<integer>1</integer>
 				<integer>0</integer>
 				<integer>0</integer>
+				<real>0.25</real>
+			</array>
+			<key>public.kern2.ARA_JEEM_ID</key>
+			<array>
+				<integer>0</integer>
+				<integer>1</integer>
+				<integer>1</integer>
 				<real>0.25</real>
 			</array>
 			<key>public.kern2.ARA_YEHYEH_LIGS</key>
@@ -4916,6 +4950,8 @@
 			<string>arBeh.i</string>
 			<string>arBeh.m</string>
 			<string>arBeh.f</string>
+			<string>arBeh.id</string>
+			<string>arBeh.md</string>
 			<string>arTeh</string>
 			<string>arTeh.i</string>
 			<string>arTeh.m</string>
@@ -4932,6 +4968,8 @@
 			<string>arPeh.i</string>
 			<string>arPeh.m</string>
 			<string>arPeh.f</string>
+			<string>arPeh.id</string>
+			<string>arPeh.md</string>
 			<string>arHah</string>
 			<string>arHah.i</string>
 			<string>arHah.m</string>
@@ -4940,6 +4978,8 @@
 			<string>arJeem.i</string>
 			<string>arJeem.m</string>
 			<string>arJeem.f</string>
+			<string>arJeem.id</string>
+			<string>arJeem.md</string>
 			<string>arKhah</string>
 			<string>arKhah.i</string>
 			<string>arKhah.m</string>
@@ -4948,6 +4988,8 @@
 			<string>arTcheh.i</string>
 			<string>arTcheh.m</string>
 			<string>arTcheh.f</string>
+			<string>arTcheh.id</string>
+			<string>arTcheh.md</string>
 			<string>arDal</string>
 			<string>arDal.f</string>
 			<string>arThal</string>
@@ -5041,7 +5083,6 @@
 			<string>arMeem.m</string>
 			<string>arMeem.f</string>
 			<string>arMeem.a</string>
-			<string>arMeem.fa</string>
 			<string>arNoonGhunna</string>
 			<string>arNoonGhunna.f</string>
 			<string>arNoon</string>
@@ -5066,6 +5107,8 @@
 			<string>arHehGoal.m</string>
 			<string>arHehGoal.f</string>
 			<string>arHehGoal.ic</string>
+			<string>arHehGoal.id</string>
+			<string>arHehGoal.ie</string>
 			<string>arHehGoal.ia</string>
 			<string>arHehGoalHamza</string>
 			<string>arHehGoalHamza.f</string>
@@ -5101,6 +5144,8 @@
 			<string>arYeh.i</string>
 			<string>arYeh.m</string>
 			<string>arYeh.f</string>
+			<string>arYeh.id</string>
+			<string>arYeh.md</string>
 			<string>arE</string>
 			<string>arE.i</string>
 			<string>arE.m</string>
@@ -5588,6 +5633,10 @@
 			<string>arYehYehBarree.f</string>
 			<string>arYehYehBarree.s</string>
 			<string>arYehYehBarree.fs</string>
+			<string>arYehHamzaYehBarree</string>
+			<string>arYehHamzaYehBarree.f</string>
+			<string>arYehHamzaYehBarree.s</string>
+			<string>arYehHamzaYehBarree.fs</string>
 			<string>arAlefMaksuraYehBarreeHamza</string>
 			<string>arAlefMaksuraYehBarreeHamza.f</string>
 			<string>arAlefMaksuraYehBarreeHamza.s</string>
@@ -5620,6 +5669,10 @@
 			<string>arYehYehBarreeHamza.f</string>
 			<string>arYehYehBarreeHamza.s</string>
 			<string>arYehYehBarreeHamza.fs</string>
+			<string>arYehHamzaYehBarreeHamza</string>
+			<string>arYehHamzaYehBarreeHamza.f</string>
+			<string>arYehHamzaYehBarreeHamza.s</string>
+			<string>arYehHamzaYehBarreeHamza.fs</string>
 			<string>arHehGoalYehBarree</string>
 			<string>arHehGoalYehBarree.f</string>
 			<string>arHehGoalYehBarree.s</string>
@@ -6453,6 +6506,7 @@
 			<string>cedillacmb.cap</string>
 			<string>ogonekcmb</string>
 			<string>tildeoverlaycmb</string>
+			<string>arMeem.fa</string>
 		</array>
 		<key>public.postscriptNames</key>
 		<dict>
@@ -7436,8 +7490,6 @@
 			<string>uni0645.a</string>
 			<key>arMeem.f</key>
 			<string>uni0645.f</string>
-			<key>arMeem.fa</key>
-			<string>uni0645.fa</string>
 			<key>arMeem.i</key>
 			<string>uni0645.i</string>
 			<key>arMeem.m</key>
@@ -8524,6 +8576,22 @@
 			<string>uni0626064A.fj</string>
 			<key>arYehHamzaYeh.j</key>
 			<string>uni0626064A.j</string>
+			<key>arYehHamzaYehBarree</key>
+			<string>uni062606D2</string>
+			<key>arYehHamzaYehBarree.f</key>
+			<string>uni062606D2.f</string>
+			<key>arYehHamzaYehBarree.fs</key>
+			<string>uni062606D2.fs</string>
+			<key>arYehHamzaYehBarree.s</key>
+			<string>uni062606D2.s</string>
+			<key>arYehHamzaYehBarreeHamza</key>
+			<string>uni062606D3</string>
+			<key>arYehHamzaYehBarreeHamza.f</key>
+			<string>uni062606D3.f</string>
+			<key>arYehHamzaYehBarreeHamza.fs</key>
+			<string>uni062606D3.fs</string>
+			<key>arYehHamzaYehBarreeHamza.s</key>
+			<string>uni062606D3.s</string>
 			<key>arYehHamzaZain.f</key>
 			<string>uni06260632.f</string>
 			<key>arYehJeh.f</key>
