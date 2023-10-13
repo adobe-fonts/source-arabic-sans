@@ -1,23 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arAlefMaksura.f" format="2">
-	<advance width="646"/>
+	<advance width="726"/>
 	<outline>
 		<contour>
 			<point name="hintRef0000" x="344" y="-268" type="curve"/>
 			<point x="560" y="-268"/>
 			<point x="684" y="-146"/>
 			<point x="684" y="-8" type="curve"/>
+			<point x="684" y="-5"/>
 			<point x="684" y="-3"/>
-			<point x="684" y="2"/>
-			<point x="683" y="7" type="curve"/>
-			<point x="714" y="21"/>
-			<point x="736" y="51"/>
-			<point x="736" y="88" type="curve"/>
-			<point x="736" y="138"/>
-			<point x="696" y="176"/>
-			<point x="646" y="176" type="curve"/>
-			<point x="586" y="176"/>
-			<point x="530" y="182"/>
+			<point x="684" y="0" type="curve"/>
+			<point x="726" y="0" type="line"/>
+			<point x="776" y="0"/>
+			<point x="816" y="38"/>
+			<point x="816" y="88" type="curve"/>
+			<point x="816" y="138"/>
+			<point x="776" y="176"/>
+			<point x="726" y="176" type="curve"/>
+			<point x="608" y="176"/>
+			<point x="554" y="178"/>
 			<point x="472" y="200" type="curve"/>
 			<point x="420" y="40" type="line"/>
 			<point x="446" y="32"/>
@@ -55,13 +56,14 @@
 						<key>stems</key>
 						<array>
 							<string>hstem -268 170</string>
+							<string>hstem 0 176</string>
 							<string>vstem 40 122</string>
 							<string>vstem 562 122</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>b91ffcda1707330ca4ae16cf5576461dba38fb56432acce91741adac81f019fefc70559a4793f11233f30c68c3f4b3c7c10bfd1d575fe8c846533dc7ff201265</string>
+				<string>1a22027706dbe291f413ba84ceab266de18218821033c497b08e6d125782f1b13701e346985d477a66180bb0046b0ff2f738f53ab1bf70cf929b4f9688240910</string>
 			</dict>
 		</dict>
 	</lib>

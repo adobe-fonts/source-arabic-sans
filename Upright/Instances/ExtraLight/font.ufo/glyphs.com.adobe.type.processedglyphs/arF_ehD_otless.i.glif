@@ -1,23 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arFehDotless.i" format="2">
-	<advance width="404"/>
+	<advance width="432"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="92" y="284" type="curve"/>
-			<point x="92" y="360"/>
-			<point x="148" y="424"/>
-			<point x="208" y="424" type="curve"/>
-			<point x="270" y="424"/>
-			<point x="320" y="336"/>
-			<point x="320" y="200" type="curve"/>
-			<point x="293" y="192"/>
-			<point x="266" y="186"/>
-			<point x="212" y="186" type="curve"/>
-			<point x="139" y="186"/>
-			<point x="92" y="206"/>
-		</contour>
-		<contour>
-			<point x="0" y="0" type="curve"/>
+			<point name="hintRef0000" x="0" y="0" type="curve"/>
 			<point x="136" y="0"/>
 			<point x="218" y="14"/>
 			<point x="266" y="32" type="curve"/>
@@ -36,8 +22,8 @@
 			<point x="260" y="158"/>
 			<point x="292" y="166"/>
 			<point x="320" y="176" type="curve"/>
-			<point x="319" y="88"/>
-			<point x="311" y="76"/>
+			<point x="320" y="90"/>
+			<point x="312" y="76"/>
 			<point x="258" y="58" type="curve"/>
 			<point x="206" y="40"/>
 			<point x="110" y="30"/>
@@ -48,7 +34,23 @@
 			<point x="-16" y="5"/>
 			<point x="-10" y="0"/>
 		</contour>
+		<contour>
+			<point x="212" y="186" type="curve"/>
+			<point x="139" y="186"/>
+			<point x="92" y="206"/>
+			<point x="92" y="284" type="curve"/>
+			<point x="92" y="360"/>
+			<point x="148" y="424"/>
+			<point x="208" y="424" type="curve"/>
+			<point x="270" y="424"/>
+			<point x="320" y="336"/>
+			<point x="320" y="200" type="curve"/>
+			<point x="292" y="192"/>
+			<point x="266" y="186"/>
+		</contour>
 	</outline>
+	<anchor name="aboveAR" x="170" y="680"/>
+	<anchor name="belowAR" x="200" y="-180"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -69,7 +71,7 @@
 					</dict>
 				</array>
 				<key>id</key>
-				<string>9e438f0cd65f018b896b664e460665bd5a7cec02d894e4ea0e02ce9476473a69fbcfc255596e98ef955e8a39b2718fbd5e31fd5ca8ed6469de78aea5e4e4c1a9</string>
+				<string>1eeb3451c00319305f10e41170cce13fba4d5f799e986c16e4f0360f2e8e6d19507a73f0cc755a9b2b4978f64e7fa88acb6204c44eca73da82764c492ff76f05</string>
 			</dict>
 		</dict>
 	</lib>

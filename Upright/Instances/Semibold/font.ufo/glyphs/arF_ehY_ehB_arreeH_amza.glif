@@ -2,12 +2,11 @@
 <glyph name="arFehYehBarreeHamza" format="2">
 	<advance width="582"/>
 	<outline>
-		<component base="arFehDotlessYehBarree"/>
-		<component base="ar1A" xOffset="344" yOffset="640"/>
-		<component base="arHamzaA" xOffset="2" yOffset="104"/>
+		<component base="arFehYehBarree"/>
+		<component base="arHamzaAbove" xOffset="20" yOffset="-624"/>
 	</outline>
-	<anchor name="aboveAR1ST" x="328" y="840"/>
+	<anchor name="aboveAR1ST" x="324" y="856"/>
+	<anchor name="aboveAR2ND" x="0" y="384"/>
+	<anchor name="belowAR1ST" x="444" y="-360"/>
 	<anchor name="belowAR2ND" x="228" y="-360"/>
-	<anchor name="aboveAR2ND" x="-14" y="368"/>
-	<anchor name="belowAR1ST" x="420" y="-360"/>
 </glyph>

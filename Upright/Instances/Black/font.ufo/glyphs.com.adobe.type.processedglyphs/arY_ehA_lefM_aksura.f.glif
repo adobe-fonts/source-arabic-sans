@@ -31,7 +31,7 @@
 			<point x="880" y="176" type="curve"/>
 			<point x="838" y="176"/>
 			<point x="814" y="188"/>
-			<point x="794" y="248" type="curve"/>
+			<point x="795" y="248" type="curve"/>
 			<point x="762" y="350"/>
 			<point x="704" y="402"/>
 			<point x="580" y="402" type="curve"/>
@@ -41,7 +41,7 @@
 			<point x="316" y="57"/>
 			<point x="359" y="25"/>
 			<point x="432" y="4" type="curve"/>
-			<point x="496" y="-14" type="line"/>
+			<point x="496" y="-13" type="line"/>
 			<point x="553" y="-29"/>
 			<point x="562" y="-32"/>
 			<point x="562" y="-50" type="curve"/>
@@ -62,22 +62,16 @@
 			<point x="126" y="-288"/>
 		</contour>
 		<contour>
-			<point x="769" y="-280" type="line"/>
-			<point x="855" y="-175" type="line"/>
-			<point x="751" y="-82" type="line"/>
-			<point name="hintRef0001" x="665" y="-188" type="line"/>
-		</contour>
-		<contour>
-			<point x="969" y="-280" type="line"/>
-			<point x="1055" y="-175" type="line"/>
-			<point x="951" y="-82" type="line"/>
-			<point x="865" y="-188" type="line"/>
+			<point x="663" y="-441" type="line"/>
+			<point x="735" y="-353" type="line"/>
+			<point x="835" y="-441" type="line"/>
+			<point x="921" y="-336" type="line"/>
+			<point x="817" y="-243" type="line"/>
+			<point x="744" y="-332" type="line"/>
+			<point x="645" y="-243" type="line"/>
+			<point x="559" y="-349" type="line"/>
 		</contour>
 	</outline>
-	<anchor name="belowAR1ST" x="880" y="-320"/>
-	<anchor name="aboveAR1ST" x="720" y="550"/>
-	<anchor name="aboveAR2ND" x="300" y="460"/>
-	<anchor name="belowAR2ND" x="380" y="-420"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -97,22 +91,9 @@
 							<string>vstem 562 122</string>
 						</array>
 					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintRef0001</string>
-						<key>stems</key>
-						<array>
-							<string>hstem -167 -21</string>
-							<string>hstem 0 176</string>
-							<string>hstem 244 158</string>
-							<string>vstem 40 122</string>
-							<string>vstem 316 112</string>
-							<string>vstem 562 122</string>
-						</array>
-					</dict>
 				</array>
 				<key>id</key>
-				<string>0dc64aecbdf77dab6e1e288570848c80b3d1babbc0d6bd75b8b0038c1dfc40c4c51585aa983b15fb49ec71d7073cdcea8eb5b341078fc45353ea6de6c742f5cc</string>
+				<string>6511c1bbbcbbe285c8a7e952f6c4f4ca2dd5fafd35dab110c59bc455e1beb258bba89344a647c9132817dbb4e02707fc5ace5100287a236ffa3deba438d4ca40</string>
 			</dict>
 		</dict>
 	</lib>

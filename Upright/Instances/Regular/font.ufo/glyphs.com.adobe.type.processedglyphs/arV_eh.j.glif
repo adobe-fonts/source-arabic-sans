@@ -1,23 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arVeh.j" format="2">
-	<advance width="1666"/>
+	<advance width="1690"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="1347" y="325" type="curve"/>
-			<point x="1347" y="383"/>
-			<point x="1395" y="433"/>
-			<point x="1446" y="433" type="curve"/>
-			<point x="1502" y="433"/>
-			<point x="1553" y="367"/>
-			<point x="1558" y="259" type="curve"/>
-			<point x="1533" y="253"/>
-			<point x="1496" y="249"/>
-			<point x="1459" y="249" type="curve"/>
-			<point x="1391" y="249"/>
-			<point x="1347" y="267"/>
-		</contour>
-		<contour>
-			<point x="763" y="-32" type="curve"/>
+			<point name="hintRef0000" x="763" y="-32" type="curve"/>
 			<point x="1155" y="-32"/>
 			<point x="1394" y="-19"/>
 			<point x="1511" y="31" type="curve"/>
@@ -30,16 +16,16 @@
 			<point x="1372" y="509"/>
 			<point x="1293" y="418"/>
 			<point x="1293" y="309" type="curve"/>
-			<point x="1293" y="217"/>
+			<point x="1293" y="218"/>
 			<point x="1355" y="179"/>
 			<point x="1444" y="179" type="curve"/>
-			<point x="1498" y="179"/>
-			<point x="1527" y="187"/>
+			<point name="hintRef0001" x="1496" y="179"/>
+			<point x="1526" y="187"/>
 			<point x="1558" y="199" type="curve"/>
-			<point x="1556" y="122"/>
-			<point x="1541" y="107"/>
+			<point x="1554" y="122"/>
+			<point x="1539" y="107"/>
 			<point x="1472" y="91" type="curve"/>
-			<point x="1312" y="58"/>
+			<point x="1312" y="57"/>
 			<point x="1069" y="52"/>
 			<point x="775" y="52" type="curve"/>
 			<point x="465" y="52"/>
@@ -50,24 +36,40 @@
 			<point x="423" y="-32"/>
 		</contour>
 		<contour>
-			<point x="1366" y="603" type="line"/>
-			<point x="1417" y="663" type="line"/>
-			<point x="1358" y="718" type="line"/>
-			<point x="1307" y="657" type="line"/>
+			<point x="1459" y="249" type="curve"/>
+			<point x="1391" y="249"/>
+			<point x="1347" y="268"/>
+			<point x="1347" y="325" type="curve"/>
+			<point x="1347" y="383"/>
+			<point x="1395" y="433"/>
+			<point x="1446" y="433" type="curve"/>
+			<point name="hintRef0002" x="1501" y="433"/>
+			<point x="1549" y="366"/>
+			<point x="1556" y="260" type="curve"/>
+			<point x="1530" y="254"/>
+			<point x="1502" y="249"/>
 		</contour>
 		<contour>
-			<point x="1510" y="603" type="line"/>
-			<point x="1561" y="663" type="line"/>
-			<point x="1502" y="718" type="line"/>
-			<point x="1451" y="657" type="line"/>
+			<point x="1374" y="602" type="line"/>
+			<point x="1425" y="662" type="line"/>
+			<point x="1365" y="716" type="line"/>
+			<point x="1314" y="656" type="line"/>
+		</contour>
+		<contour>
+			<point x="1503" y="602" type="line"/>
+			<point x="1554" y="662" type="line"/>
+			<point x="1494" y="716" type="line"/>
+			<point x="1443" y="656" type="line"/>
 		</contour>
 		<contour>
 			<point x="1438" y="719" type="line"/>
-			<point x="1489" y="779" type="line"/>
-			<point x="1430" y="834" type="line"/>
-			<point x="1379" y="773" type="line"/>
+			<point x="1489" y="778" type="line"/>
+			<point x="1430" y="833" type="line"/>
+			<point x="1379" y="772" type="line"/>
 		</contour>
 	</outline>
+	<anchor name="aboveAR" x="767" y="502"/>
+	<anchor name="belowAR" x="1140" y="-193"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -83,12 +85,36 @@
 							<string>hstem 179 70</string>
 							<string>hstem 433 76</string>
 							<string>vstem 1293 54</string>
+							<string>vstem 1556 57</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -32 84</string>
+							<string>hstem 179 70</string>
+							<string>hstem 433 76</string>
+							<string>vstem 1293 54</string>
 							<string>vstem 1558 55</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0002</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -32 84</string>
+							<string>hstem 179 70</string>
+							<string>hstem 433 76</string>
+							<string>vstem 1293 54</string>
+							<string>vstem 1556 57</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>369ddcdb7c3e4f6273ef1a99f7b6da534a0a767267c34018ef0de5fa2cdf6d6d85707fa6829424f20b7323b36afe7d5e068502b5cab141f01e009571df37163b</string>
+				<string>339f5a2c4dc6f7edb78ead44f71eeceaec1897a07c8952ca1f2a8c0104ca37ba46caa6846ad37ef3381546e11eae3a1c9e5754f3bfefc5dc2800e9f3dc060f14</string>
 			</dict>
 		</dict>
 	</lib>

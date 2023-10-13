@@ -62,10 +62,46 @@
 			<point x="148" y="-242"/>
 		</contour>
 		<contour>
-			<point x="342" y="-528" type="line"/>
-			<point x="376" y="-490" type="line"/>
-			<point x="338" y="-454" type="line"/>
-			<point x="304" y="-492" type="line"/>
+			<point x="688" y="404" type="curve"/>
+			<point x="730" y="404"/>
+			<point x="756" y="416"/>
+			<point x="768" y="424" type="curve"/>
+			<point x="786" y="436"/>
+			<point x="794" y="452"/>
+			<point x="794" y="472" type="curve"/>
+			<point x="794" y="500"/>
+			<point x="767" y="526"/>
+			<point x="731" y="526" type="curve"/>
+			<point name="hintRef0001" x="702" y="526"/>
+			<point x="672" y="514"/>
+			<point x="638" y="478" type="curve"/>
+			<point x="640" y="518" type="line"/>
+			<point x="640" y="616" type="line"/>
+			<point x="616" y="612" type="line"/>
+			<point x="618" y="452" type="line"/>
+			<point x="612" y="444"/>
+			<point x="610" y="440"/>
+			<point x="606" y="434" type="curve"/>
+			<point x="598" y="434"/>
+			<point x="594" y="434"/>
+			<point x="578" y="436" type="curve"/>
+			<point x="580" y="414" type="line"/>
+			<point x="610" y="406"/>
+			<point x="640" y="404"/>
+		</contour>
+		<contour>
+			<point x="690" y="428" type="curve"/>
+			<point x="666" y="428"/>
+			<point x="646" y="428"/>
+			<point x="628" y="430" type="curve"/>
+			<point x="664" y="478"/>
+			<point x="700" y="502"/>
+			<point x="730" y="502" type="curve"/>
+			<point x="754" y="502"/>
+			<point x="772" y="486"/>
+			<point x="772" y="470" type="curve"/>
+			<point x="772" y="448"/>
+			<point x="740" y="428"/>
 		</contour>
 		<contour>
 			<point x="342" y="-424" type="line"/>
@@ -74,48 +110,16 @@
 			<point x="304" y="-388" type="line"/>
 		</contour>
 		<contour>
-			<point x="678" y="404" type="curve"/>
-			<point x="720" y="404"/>
-			<point x="746" y="416"/>
-			<point x="758" y="424" type="curve"/>
-			<point x="776" y="436"/>
-			<point x="784" y="452"/>
-			<point x="784" y="472" type="curve"/>
-			<point x="784" y="500"/>
-			<point x="757" y="526"/>
-			<point x="721" y="526" type="curve"/>
-			<point name="hintRef0001" x="692" y="526"/>
-			<point x="662" y="514"/>
-			<point x="629" y="478" type="curve"/>
-			<point x="630" y="518" type="line"/>
-			<point x="630" y="616" type="line"/>
-			<point x="606" y="612" type="line"/>
-			<point x="608" y="452" type="line"/>
-			<point x="603" y="446"/>
-			<point x="599" y="440"/>
-			<point x="594" y="433" type="curve"/>
-			<point x="586" y="434"/>
-			<point x="577" y="435"/>
-			<point x="568" y="436" type="curve"/>
-			<point x="570" y="414" type="line"/>
-			<point x="600" y="406"/>
-			<point x="630" y="404"/>
-		</contour>
-		<contour>
-			<point x="720" y="502" type="curve"/>
-			<point x="744" y="502"/>
-			<point x="762" y="486"/>
-			<point x="762" y="470" type="curve"/>
-			<point x="762" y="448"/>
-			<point x="730" y="428"/>
-			<point x="680" y="428" type="curve"/>
-			<point x="656" y="428"/>
-			<point x="636" y="429"/>
-			<point x="618" y="431" type="curve"/>
-			<point x="654" y="479"/>
-			<point x="690" y="502"/>
+			<point x="342" y="-528" type="line"/>
+			<point x="376" y="-490" type="line"/>
+			<point x="338" y="-454" type="line"/>
+			<point x="304" y="-492" type="line"/>
 		</contour>
 	</outline>
+	<anchor name="aboveAR1ST" x="620" y="680"/>
+	<anchor name="aboveAR2ND" x="240" y="420"/>
+	<anchor name="belowAR1ST" x="660" y="-300"/>
+	<anchor name="belowAR2ND" x="340" y="-580"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -135,7 +139,7 @@
 							<string>vstem 60 28</string>
 							<string>vstem 340 26</string>
 							<string>vstem 576 26</string>
-							<string>vstem 762 22</string>
+							<string>vstem 772 22</string>
 						</array>
 					</dict>
 					<dict>
@@ -150,13 +154,13 @@
 							<string>hstem 502 24</string>
 							<string>vstem 60 28</string>
 							<string>vstem 340 26</string>
-							<string>vstem 607 23</string>
-							<string>vstem 762 22</string>
+							<string>vstem 617 23</string>
+							<string>vstem 772 22</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>60bf5fa01723cb925475ba04609cb518f2f52d5f8ac43c07c3e9fdce9cc838663e2234f0697767571103a3e97bff69b2f17b79f4d7e83578c0556967a67336a6</string>
+				<string>c767d09ec674119b3cf6a6c7b17bd0cffae0a4bca1f88e3df0b56d9760b93f6cfa2c780401fc86aa22d440471b4b944a569ede029f865abdc9818a5707f1fa71</string>
 			</dict>
 		</dict>
 	</lib>

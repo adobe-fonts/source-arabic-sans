@@ -3,59 +3,36 @@
 	<advance width="795"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="564" y="277" type="curve"/>
-			<point x="641" y="277"/>
-			<point x="694" y="222"/>
-			<point x="694" y="176" type="curve"/>
-			<point x="694" y="120"/>
-			<point x="629" y="84"/>
-			<point x="459" y="84" type="curve"/>
-			<point x="378" y="84"/>
-			<point x="327" y="85"/>
-			<point x="293" y="89" type="curve"/>
-			<point x="392" y="231"/>
-			<point x="491" y="277"/>
-		</contour>
-		<contour>
-			<point x="0" y="0" type="curve"/>
+			<point name="hintRef0000" x="0" y="0" type="curve"/>
 			<point x="65" y="0"/>
-			<point x="118" y="27"/>
-			<point x="152" y="91" type="curve"/>
-			<point x="161" y="67"/>
-			<point x="174" y="51"/>
-			<point x="190" y="40" type="curve"/>
-			<point x="226" y="12"/>
-			<point x="291" y="0"/>
+			<point x="119" y="27"/>
+			<point x="152" y="92" type="curve"/>
+			<point x="178" y="17"/>
+			<point x="247" y="0"/>
 			<point x="450" y="0" type="curve"/>
-			<point x="481" y="0"/>
-			<point x="508" y="1"/>
-			<point x="533" y="3" type="curve"/>
-			<point x="533" y="0" type="line"/>
 			<point x="795" y="0" type="line"/>
 			<point x="820" y="0"/>
 			<point x="838" y="17"/>
 			<point x="838" y="42" type="curve"/>
-			<point x="838" y="66"/>
+			<point name="hintRef0001" x="838" y="66"/>
 			<point x="820" y="84"/>
 			<point x="795" y="84" type="curve"/>
-			<point x="717" y="84" type="line"/>
-			<point x="741" y="115"/>
-			<point x="749" y="147"/>
+			<point x="773" y="84" type="line"/>
+			<point x="695" y="82" type="line"/>
+			<point x="737" y="112"/>
+			<point x="749" y="149"/>
 			<point x="749" y="186" type="curve"/>
 			<point x="749" y="261"/>
 			<point x="673" y="355"/>
 			<point x="574" y="355" type="curve"/>
-			<point x="476" y="355"/>
-			<point x="356" y="295"/>
+			<point x="474" y="355"/>
+			<point x="355" y="292"/>
 			<point x="239" y="103" type="curve"/>
-			<point x="232" y="107"/>
-			<point x="226" y="111"/>
-			<point x="221" y="116" type="curve"/>
-			<point x="203" y="132"/>
-			<point x="196" y="154"/>
+			<point x="208" y="119"/>
+			<point x="196" y="141"/>
 			<point x="196" y="195" type="curve"/>
-			<point x="196" y="215"/>
-			<point x="197" y="242"/>
+			<point x="196" y="216"/>
+			<point x="197" y="235"/>
 			<point x="199" y="270" type="curve"/>
 			<point x="139" y="273" type="line"/>
 			<point x="135" y="235"/>
@@ -70,6 +47,20 @@
 			<point x="-43" y="17"/>
 			<point x="-25" y="0"/>
 		</contour>
+		<contour>
+			<point x="459" y="80" type="curve"/>
+			<point name="hintRef0002" x="387" y="80"/>
+			<point x="343" y="80"/>
+			<point x="292" y="88" type="curve"/>
+			<point x="396" y="237"/>
+			<point x="496" y="277"/>
+			<point x="564" y="277" type="curve"/>
+			<point x="641" y="277"/>
+			<point x="694" y="222"/>
+			<point x="694" y="176" type="curve"/>
+			<point x="694" y="119"/>
+			<point x="629" y="80"/>
+		</contour>
 	</outline>
 	<lib>
 		<dict>
@@ -82,14 +73,34 @@
 						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
+							<string>hstem 0 80</string>
+							<string>hstem 277 78</string>
+							<string>vstem 694 55</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
 							<string>hstem 0 84</string>
+							<string>hstem 277 78</string>
+							<string>vstem 694 55</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0002</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 80</string>
 							<string>hstem 277 78</string>
 							<string>vstem 694 55</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>6aa857a617451dff4b3d8d6d862508364e651be1922ccf1fd6d0c50dad0d204850d1bfc0a96350f3ae6575ce3da2756875202428a241c90b6ceaffd3c37bc0ec</string>
+				<string>a9f2c7dc185f42f2b7c7a0598c9752f519bc6c1079b3a11b21a1a104c2bd08be2195c0c8de02a03558adc370742f881d0b8d920d22ba8b9fa0e350410378d7a3</string>
 			</dict>
 		</dict>
 	</lib>

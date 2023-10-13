@@ -2,20 +2,16 @@
 <glyph name="ar2A" format="2">
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="-91" y="-10" type="line"/>
-			<point x="-5" y="95" type="line"/>
-			<point x="-109" y="188" type="line"/>
-			<point x="-195" y="82" type="line"/>
-		</contour>
-		<contour>
-			<point x="109" y="-10" type="line"/>
-			<point x="195" y="95" type="line"/>
-			<point x="91" y="188" type="line"/>
-			<point x="5" y="82" type="line"/>
+			<point name="hintRef0000" x="-77" y="709" type="line"/>
+			<point x="-5" y="797" type="line"/>
+			<point x="95" y="709" type="line"/>
+			<point x="181" y="814" type="line"/>
+			<point x="77" y="907" type="line"/>
+			<point x="4" y="818" type="line"/>
+			<point x="-95" y="907" type="line"/>
+			<point x="-181" y="801" type="line"/>
 		</contour>
 	</outline>
-	<anchor name="_aboveAR" x="0" y="0"/>
-	<anchor name="aboveAR" x="-20" y="200"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -27,13 +23,13 @@
 						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -10 198</string>
-							<string>vstem -195 390</string>
+							<string>hstem 709 198</string>
+							<string>vstem -181 362</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w0l-91-10l-595l-109188l-19582l109-10l19595l91188l582</string>
+				<string>w0l-77709l-5797l95709l181814l77907l4818l-95907l-181801</string>
 			</dict>
 		</dict>
 	</lib>

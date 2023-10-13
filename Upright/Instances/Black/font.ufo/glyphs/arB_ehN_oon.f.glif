@@ -1,13 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arBehNoon.f" format="2">
-	<advance width="948"/>
+	<advance width="978"/>
 	<outline>
-		<component base="arAlefMaksuraNoonGhunna.f"/>
-		<component base="ar1A" xOffset="280" yOffset="380"/>
-		<component base="ar1B" xOffset="780" yOffset="-80"/>
+		<component base="arBehNoonGhunna.f"/>
+		<component base="ar1A" xOffset="280" yOffset="-340"/>
 	</outline>
+	<anchor name="aboveAR1ST" x="780" y="560"/>
 	<anchor name="aboveAR2ND" x="260" y="620"/>
-	<anchor name="belowAR1ST" x="800" y="-320"/>
-	<anchor name="aboveAR1ST" x="760" y="560"/>
+	<anchor name="belowAR1ST" x="780" y="-340"/>
 	<anchor name="belowAR2ND" x="380" y="-360"/>
 </glyph>

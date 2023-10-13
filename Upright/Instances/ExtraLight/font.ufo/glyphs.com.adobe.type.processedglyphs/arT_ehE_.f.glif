@@ -62,18 +62,6 @@
 			<point x="148" y="-242"/>
 		</contour>
 		<contour>
-			<point x="342" y="-424" type="line"/>
-			<point x="376" y="-386" type="line"/>
-			<point x="338" y="-350" type="line"/>
-			<point x="304" y="-388" type="line"/>
-		</contour>
-		<contour>
-			<point x="342" y="-528" type="line"/>
-			<point x="376" y="-490" type="line"/>
-			<point x="338" y="-454" type="line"/>
-			<point x="304" y="-492" type="line"/>
-		</contour>
-		<contour>
 			<point x="626" y="396" type="line"/>
 			<point x="660" y="434" type="line"/>
 			<point x="622" y="470" type="line"/>
@@ -85,11 +73,23 @@
 			<point x="734" y="470" type="line"/>
 			<point x="700" y="432" type="line"/>
 		</contour>
+		<contour>
+			<point x="342" y="-424" type="line"/>
+			<point x="376" y="-386" type="line"/>
+			<point x="338" y="-350" type="line"/>
+			<point x="304" y="-388" type="line"/>
+		</contour>
+		<contour>
+			<point x="342" y="-528" type="line"/>
+			<point x="376" y="-490" type="line"/>
+			<point x="338" y="-454" type="line"/>
+			<point x="304" y="-492" type="line"/>
+		</contour>
 	</outline>
-	<anchor name="aboveAR1ST" x="670" y="520"/>
-	<anchor name="belowAR1ST" x="720" y="-200"/>
-	<anchor name="belowAR2ND" x="340" y="-540"/>
-	<anchor name="aboveAR2ND" x="250" y="420"/>
+	<anchor name="aboveAR1ST" x="660" y="560"/>
+	<anchor name="aboveAR2ND" x="240" y="420"/>
+	<anchor name="belowAR1ST" x="660" y="-300"/>
+	<anchor name="belowAR2ND" x="340" y="-580"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -111,7 +111,7 @@
 					</dict>
 				</array>
 				<key>id</key>
-				<string>a9472383adae5f3a6f4001b276062d9eb10c8f6dc83e2e2fc2c0ed089cc018c4417dcf8c11d8b07a0083082547cc53a48da1d906b78ff3a4b1f99675f8849b5d</string>
+				<string>aaac739956bbf6a9f728bb2a0e60d46134f89130972aafe2e746418f2b92b0dfeed26bfeded4e19166b07e8cbc48602f6aa2e5c8d884cc0d6d51308589a88ae7</string>
 			</dict>
 		</dict>
 	</lib>

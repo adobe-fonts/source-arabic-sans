@@ -31,7 +31,7 @@
 			<point x="880" y="176" type="curve"/>
 			<point x="838" y="176"/>
 			<point x="814" y="188"/>
-			<point x="794" y="248" type="curve"/>
+			<point x="795" y="248" type="curve"/>
 			<point x="762" y="350"/>
 			<point x="704" y="402"/>
 			<point x="580" y="402" type="curve"/>
@@ -41,7 +41,7 @@
 			<point x="316" y="57"/>
 			<point x="359" y="25"/>
 			<point x="432" y="4" type="curve"/>
-			<point x="496" y="-14" type="line"/>
+			<point x="496" y="-13" type="line"/>
 			<point x="553" y="-29"/>
 			<point x="562" y="-32"/>
 			<point x="562" y="-50" type="curve"/>
@@ -62,28 +62,22 @@
 			<point x="126" y="-288"/>
 		</contour>
 		<contour>
-			<point x="389" y="-521" type="line"/>
+			<point x="750" y="-460" type="line"/>
+			<point x="846" y="-344" type="line"/>
+			<point x="730" y="-240" type="line"/>
+			<point x="634" y="-358" type="line"/>
+		</contour>
+		<contour>
+			<point x="389" y="-695" type="line"/>
+			<point x="475" y="-590" type="line"/>
+			<point x="393" y="-516" type="line"/>
 			<point x="475" y="-416" type="line"/>
 			<point x="371" y="-323" type="line"/>
 			<point x="285" y="-429" type="line"/>
-		</contour>
-		<contour>
-			<point x="389" y="-711" type="line"/>
-			<point x="475" y="-606" type="line"/>
-			<point x="371" y="-513" type="line"/>
-			<point x="285" y="-619" type="line"/>
-		</contour>
-		<contour>
-			<point x="870" y="-300" type="line"/>
-			<point name="hintRef0001" x="966" y="-184" type="line"/>
-			<point x="850" y="-80" type="line"/>
-			<point x="754" y="-198" type="line"/>
+			<point x="367" y="-502" type="line"/>
+			<point x="285" y="-603" type="line"/>
 		</contour>
 	</outline>
-	<anchor name="belowAR1ST" x="880" y="-320"/>
-	<anchor name="aboveAR1ST" x="720" y="550"/>
-	<anchor name="aboveAR2ND" x="300" y="460"/>
-	<anchor name="belowAR2ND" x="400" y="-730"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -103,22 +97,9 @@
 							<string>vstem 562 122</string>
 						</array>
 					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintRef0001</string>
-						<key>stems</key>
-						<array>
-							<string>hstem -163 -21</string>
-							<string>hstem 0 176</string>
-							<string>hstem 244 158</string>
-							<string>vstem 40 122</string>
-							<string>vstem 316 112</string>
-							<string>vstem 562 122</string>
-						</array>
-					</dict>
 				</array>
 				<key>id</key>
-				<string>8549604c52a560b88dbb0a93c5d59b67dfe970aa6835d2a9b8bce11dee27c006a9d352246d033f7b9f6b408d63720902773a35d2843d45d1f65ff7bbeaeef029</string>
+				<string>7e6c1c09b23e0dac0f17ed9c846c3a67b555793f61faa791209b474261a62751ab3d0d51e675ac4e00426d02d21a451294b3f7f81dbe94a4ff6b2dd34626b09c</string>
 			</dict>
 		</dict>
 	</lib>

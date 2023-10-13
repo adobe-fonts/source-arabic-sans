@@ -1,28 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arNg.fj" format="2">
-	<advance width="1525"/>
+	<advance width="1530"/>
 	<outline>
 		<contour>
 			<point name="hintRef0000" x="686" y="-12" type="curve"/>
-			<point x="1219" y="-12"/>
-			<point x="1361" y="16"/>
-			<point x="1421" y="110" type="curve"/>
-			<point name="hintRef0001" x="1438" y="46"/>
-			<point x="1481" y="0"/>
-			<point x="1554" y="0" type="curve"/>
-			<point x="1564" y="0"/>
-			<point x="1570" y="6"/>
-			<point x="1570" y="15" type="curve"/>
-			<point x="1570" y="24"/>
-			<point x="1564" y="30"/>
-			<point x="1554" y="30" type="curve"/>
-			<point x="1490" y="30"/>
-			<point x="1436" y="50"/>
-			<point x="1436" y="174" type="curve"/>
-			<point x="1436" y="724" type="line"/>
-			<point x="1408" y="722" type="line"/>
+			<point x="1206" y="-12"/>
+			<point x="1354" y="14"/>
+			<point x="1417" y="104" type="curve"/>
+			<point name="hintRef0001" x="1423" y="40"/>
+			<point x="1471" y="0"/>
+			<point x="1530" y="0" type="curve"/>
+			<point x="1540" y="0"/>
+			<point x="1546" y="6"/>
+			<point x="1546" y="15" type="curve"/>
+			<point x="1546" y="24"/>
+			<point x="1540" y="30"/>
+			<point x="1530" y="30" type="curve"/>
+			<point name="hintRef0002" x="1488" y="30"/>
+			<point x="1438" y="48"/>
+			<point x="1438" y="138" type="curve"/>
+			<point x="1438" y="724" type="line"/>
+			<point x="1410" y="722" type="line"/>
 			<point x="1412" y="136" type="line"/>
-			<point name="hintRef0002" x="1348" y="36"/>
+			<point name="hintRef0003" x="1348" y="36"/>
 			<point x="1178" y="18"/>
 			<point x="692" y="18" type="curve"/>
 			<point x="308" y="18"/>
@@ -94,7 +94,7 @@
 							<string>hstem -12 30</string>
 							<string>hstem 238 26</string>
 							<string>vstem 814 26</string>
-							<string>vstem 1410 26</string>
+							<string>vstem 1417 21</string>
 						</array>
 					</dict>
 					<dict>
@@ -105,7 +105,7 @@
 							<string>hstem 0 30</string>
 							<string>hstem 238 26</string>
 							<string>vstem 814 26</string>
-							<string>vstem 1410 26</string>
+							<string>vstem 1417 21</string>
 						</array>
 					</dict>
 					<dict>
@@ -113,16 +113,27 @@
 						<string>hintRef0002</string>
 						<key>stems</key>
 						<array>
+							<string>hstem 0 30</string>
+							<string>hstem 238 26</string>
+							<string>vstem 814 26</string>
+							<string>vstem 1411 27</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0003</string>
+						<key>stems</key>
+						<array>
 							<string>hstem -12 30</string>
 							<string>hstem 238 26</string>
 							<string>vstem 683 21</string>
 							<string>vstem 814 26</string>
-							<string>vstem 1410 26</string>
+							<string>vstem 1411 27</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>29624283e0dc3dcb7d24f6b6a76561fe582c1bdb682f8ca7169c2439ebd82319b6147c3215ebf096cc14f43fcfffb66272f73e52beb7f83accc2cbc527231d70</string>
+				<string>50f485f0469047fa227cdae6a578b7fb5fc2c14a9df38f732ca6a535eda0bf8f21ebe58395a24fcfda737873b40cc61edc4aa2de60ee886dcd20e3477ee4ad98</string>
 			</dict>
 		</dict>
 	</lib>

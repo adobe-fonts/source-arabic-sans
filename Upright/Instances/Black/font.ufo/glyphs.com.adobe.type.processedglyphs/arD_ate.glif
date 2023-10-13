@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arDate" format="2">
+	<advance width="440"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="64" y="-204" type="curve"/>
+			<point x="190" y="-196" type="line"/>
+			<point x="190" y="-71"/>
+			<point x="235" y="9"/>
+			<point x="342" y="32" type="curve"/>
+			<point x="306" y="164" type="line"/>
+			<point x="161" y="140"/>
+			<point x="64" y="4"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -204 368</string>
+							<string>vstem 64 126</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>w440c64-204l190-196190-712359c34232l306164161140644</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

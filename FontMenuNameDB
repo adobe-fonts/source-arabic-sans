@@ -12,6 +12,36 @@
 #
 #	Source: http://msdn.microsoft.com/en-us/goglobal/bb896001.aspx
 
+# ====================================================================
+# Variable fonts
+
+[SourceArabicSansVF-Upright]
+	f=Source Arabic Sans VF
+	s=ExtraLight
+	f=3,1,0x401,Source Sans VF \0639\0631\0628\064A
+	s=3,1,0x401,Regular
+	f=3,1,0x420,Source Sans VF \0639\0631\0628\064A
+	s=3,1,0x420,Regular
+	f=3,1,0x429,Source Sans VF \0639\0631\0628\064A
+	s=3,1,0x429,Regular
+	f=3,1,0x480,Source Sans VF \0639\0631\0628\064A
+	s=3,1,0x480,Regular
+
+[SourceArabicSansVF-Italic]
+	f=Source Arabic Sans VF
+	s=ExtraLight Italic
+	f=3,1,0x401,Source Sans VF \0639\0631\0628\064A
+	s=3,1,0x401,Italic
+	f=3,1,0x420,Source Sans VF \0639\0631\0628\064A
+	s=3,1,0x420,Italic
+	f=3,1,0x429,Source Sans VF \0639\0631\0628\064A
+	s=3,1,0x429,Italic
+	f=3,1,0x480,Source Sans VF \0639\0631\0628\064A
+	s=3,1,0x480,Italic
+
+# ====================================================================
+# Instance fonts (statics)
+
 [SourceArabicSans-ExtraLight]
 	f=Source Arabic Sans
 	s=ExtraLight
