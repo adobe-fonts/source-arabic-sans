@@ -121,9 +121,8 @@ lookup MARK_BASE_aboveAR {
 	@bGC_arBeh.m_aboveAR = [ arBeh.m arBeh.md arPeh.m arPeh.md arAlefMaksura.m arYeh.m arYeh.md arE.m arAlefMaksura.mwide ];
 	@bGC_arBeh.f_aboveAR = [ arBeh.f arPeh.f arBehDotless.f ];
 	@bGC_arTeh.i_aboveAR = [ arTeh.i arNoon.i ];
-	@bGC_arTeh.m_aboveAR = [ arTeh.m arZain.f arNoon.m ];
-	@bGC_arTheh.m_aboveAR = [ arTheh.m arJeh.f ];
-	@bGC_arTteh.m_aboveAR = [ arTteh.m arTah.i arTah.m arZah.i arZah.m ];
+	@bGC_arTeh.m_aboveAR = [ arTeh.m arNoon.m ];
+	@bGC_arTteh.m_aboveAR = [ arTteh.m arZain arTah.i arTah.m arZah.i arZah.m ];
 	@bGC_arTteh.f_aboveAR = [ arTteh.f arSheen.i ];
 	@bGC_arHah_aboveAR = [ arHah arHah.f arJeem arJeem.f arTcheh arTcheh.f ];
 	@bGC_arHah.i_aboveAR = [ arHah.i arJeem.i arJeem.id arTcheh.i arTcheh.id ];
@@ -131,7 +130,6 @@ lookup MARK_BASE_aboveAR {
 	@bGC_arKhah_aboveAR = [ arKhah arKhah.f ];
 	@bGC_arDal.f_aboveAR = [ arDal.f arYehHamzaAbove.m ];
 	@bGC_arThal_aboveAR = [ arThal arVe.f ];
-	@bGC_arZain_aboveAR = [ arZain arRreh.f ];
 	@bGC_arSad_aboveAR = [ arSad arSad.f ];
 	@bGC_arSad.i_aboveAR = [ arSad.i arSad.m ];
 	@bGC_arDad_aboveAR = [ arDad arDad.f ];
@@ -140,7 +138,6 @@ lookup MARK_BASE_aboveAR {
 	@bGC_arAin_aboveAR = [ arAin arHeh.m arHeh.f arHeh.fUYG arAe.f ];
 	@bGC_arFeh.i_aboveAR = [ arFeh.i arQaf.i ];
 	@bGC_arFeh.m_aboveAR = [ arFeh.m arQaf.m arU ];
-	@bGC_arVeh_aboveAR = [ arVeh arVeh.f ];
 	@bGC_arKaf_aboveAR = [ arKaf arKaf.f ];
 	@bGC_arNg_aboveAR = [ arNg arNg.f ];
 	@bGC_arNg.m_aboveAR = [ arNg.m arNg.il ];
@@ -160,7 +157,6 @@ lookup MARK_BASE_aboveAR {
 	@bGC_arAlefMaksura.f_aboveAR = [ arAlefMaksura.f arYeh.f arE.f arAlefMaksura.fwide ];
 	@bGC_arAlefHamzaHigh_aboveAR = [ arAlefHamzaHigh arAlefHamzaHigh.f ];
 	@bGC_arKaf.iz_aboveAR = [ arKaf.iz arKaf.mz ];
-	@bGC_arFehDotless_aboveAR = [ arFehDotless arFehDotless.f ];
 	@bGC_arBeh.j_aboveAR = [ arBeh.j arBeh.fj arPeh.j arPeh.fj arFeh.j arFeh.fj arVeh.j arVeh.fj arBehDotless.j arBehDotless.fj arFehDotless.j arFehDotless.fj arQafDotless.j ];
 	@bGC_arTeh.j_aboveAR = [ arTeh.j arTeh.fj ];
 	@bGC_arTheh.j_aboveAR = [ arTheh.j arTheh.fj ];
@@ -183,16 +179,14 @@ lookup MARK_BASE_aboveAR {
 	pos base @bGC_arBeh.f_aboveAR <anchor 460 540> mark @MC_aboveAR;
 	pos base @bGC_arTeh.i_aboveAR <anchor 170 800> mark @MC_aboveAR;
 	pos base @bGC_arTeh.m_aboveAR <anchor 160 660> mark @MC_aboveAR;
-	pos base @bGC_arTheh.m_aboveAR <anchor 160 760> mark @MC_aboveAR;
 	pos base @bGC_arTteh.m_aboveAR <anchor 120 720> mark @MC_aboveAR;
 	pos base @bGC_arTteh.f_aboveAR <anchor 380 740> mark @MC_aboveAR;
-	pos base @bGC_arHah_aboveAR <anchor 340 680> mark @MC_aboveAR;
-	pos base @bGC_arHah.i_aboveAR <anchor 340 630> mark @MC_aboveAR;
-	pos base @bGC_arHah.m_aboveAR <anchor 340 660> mark @MC_aboveAR;
-	pos base @bGC_arKhah_aboveAR <anchor 340 810> mark @MC_aboveAR;
+	pos base @bGC_arHah_aboveAR <anchor 370 680> mark @MC_aboveAR;
+	pos base @bGC_arHah.i_aboveAR <anchor 380 630> mark @MC_aboveAR;
+	pos base @bGC_arHah.m_aboveAR <anchor 380 660> mark @MC_aboveAR;
+	pos base @bGC_arKhah_aboveAR <anchor 360 810> mark @MC_aboveAR;
 	pos base @bGC_arDal.f_aboveAR <anchor 320 680> mark @MC_aboveAR;
 	pos base @bGC_arThal_aboveAR <anchor 220 820> mark @MC_aboveAR;
-	pos base @bGC_arZain_aboveAR <anchor 160 720> mark @MC_aboveAR;
 	pos base @bGC_arSad_aboveAR <anchor 880 700> mark @MC_aboveAR;
 	pos base @bGC_arSad.i_aboveAR <anchor 530 700> mark @MC_aboveAR;
 	pos base @bGC_arDad_aboveAR <anchor 700 740> mark @MC_aboveAR;
@@ -201,7 +195,6 @@ lookup MARK_BASE_aboveAR {
 	pos base @bGC_arAin_aboveAR <anchor 240 700> mark @MC_aboveAR;
 	pos base @bGC_arFeh.i_aboveAR <anchor 200 900> mark @MC_aboveAR;
 	pos base @bGC_arFeh.m_aboveAR <anchor 230 820> mark @MC_aboveAR;
-	pos base @bGC_arVeh_aboveAR <anchor 340 700> mark @MC_aboveAR;
 	pos base @bGC_arKaf_aboveAR <anchor 280 720> mark @MC_aboveAR;
 	pos base @bGC_arNg_aboveAR <anchor 290 1010> mark @MC_aboveAR;
 	pos base @bGC_arNg.m_aboveAR <anchor 190 1030> mark @MC_aboveAR;
@@ -221,7 +214,6 @@ lookup MARK_BASE_aboveAR {
 	pos base @bGC_arAlefMaksura.f_aboveAR <anchor 330 420> mark @MC_aboveAR;
 	pos base @bGC_arAlefHamzaHigh_aboveAR <anchor 320 1000> mark @MC_aboveAR;
 	pos base @bGC_arKaf.iz_aboveAR <anchor 160 740> mark @MC_aboveAR;
-	pos base @bGC_arFehDotless_aboveAR <anchor 400 700> mark @MC_aboveAR;
 	pos base @bGC_arBeh.j_aboveAR <anchor 780 540> mark @MC_aboveAR;
 	pos base @bGC_arTeh.j_aboveAR <anchor 1040 660> mark @MC_aboveAR;
 	pos base @bGC_arTheh.j_aboveAR <anchor 1040 760> mark @MC_aboveAR;
@@ -240,19 +232,23 @@ lookup MARK_BASE_aboveAR {
 	pos base arTeh.f <anchor 420 680> mark @MC_aboveAR;
 	pos base arTheh <anchor 400 760> mark @MC_aboveAR;
 	pos base arTheh.i <anchor 170 900> mark @MC_aboveAR;
+	pos base arTheh.m <anchor 160 760> mark @MC_aboveAR;
 	pos base arTheh.f <anchor 420 780> mark @MC_aboveAR;
 	pos base arTteh <anchor 360 720> mark @MC_aboveAR;
 	pos base arTteh.i <anchor 130 860> mark @MC_aboveAR;
-	pos base arKhah.i <anchor 340 760> mark @MC_aboveAR;
-	pos base arKhah.m <anchor 340 790> mark @MC_aboveAR;
+	pos base arKhah.i <anchor 360 760> mark @MC_aboveAR;
+	pos base arKhah.m <anchor 360 790> mark @MC_aboveAR;
 	pos base arDal <anchor 250 680> mark @MC_aboveAR;
 	pos base arThal.f <anchor 300 840> mark @MC_aboveAR;
 	pos base arDdal <anchor 180 880> mark @MC_aboveAR;
 	pos base arDdal.f <anchor 260 900> mark @MC_aboveAR;
-	pos base arReh <anchor 160 580> mark @MC_aboveAR;
-	pos base arReh.f <anchor 160 520> mark @MC_aboveAR;
-	pos base arRreh <anchor 160 780> mark @MC_aboveAR;
-	pos base arJeh <anchor 160 820> mark @MC_aboveAR;
+	pos base arReh <anchor 140 580> mark @MC_aboveAR;
+	pos base arReh.f <anchor 140 520> mark @MC_aboveAR;
+	pos base arZain.f <anchor 120 660> mark @MC_aboveAR;
+	pos base arRreh <anchor 80 780> mark @MC_aboveAR;
+	pos base arRreh.f <anchor 80 720> mark @MC_aboveAR;
+	pos base arJeh <anchor 120 820> mark @MC_aboveAR;
+	pos base arJeh.f <anchor 120 760> mark @MC_aboveAR;
 	pos base arSeen <anchor 740 520> mark @MC_aboveAR;
 	pos base arSeen.i <anchor 380 520> mark @MC_aboveAR;
 	pos base arSeen.m <anchor 400 520> mark @MC_aboveAR;
@@ -269,8 +265,10 @@ lookup MARK_BASE_aboveAR {
 	pos base arGhain.f <anchor 290 720> mark @MC_aboveAR;
 	pos base arFeh <anchor 730 900> mark @MC_aboveAR;
 	pos base arFeh.f <anchor 740 820> mark @MC_aboveAR;
+	pos base arVeh <anchor 340 780> mark @MC_aboveAR;
 	pos base arVeh.i <anchor 200 1000> mark @MC_aboveAR;
 	pos base arVeh.m <anchor 230 920> mark @MC_aboveAR;
+	pos base arVeh.f <anchor 360 700> mark @MC_aboveAR;
 	pos base arQaf <anchor 440 780> mark @MC_aboveAR;
 	pos base arQaf.f <anchor 450 720> mark @MC_aboveAR;
 	pos base arKaf.i <anchor 210 770> mark @MC_aboveAR;
@@ -322,7 +320,9 @@ lookup MARK_BASE_aboveAR {
 	pos base arYehBarreeHamza <anchor 200 820> mark @MC_aboveAR;
 	pos base arYehBarreeHamza.f <anchor 180 520> mark @MC_aboveAR;
 	pos base arYehBarreeHamza.fa <anchor 360 540> mark @MC_aboveAR;
+	pos base arFehDotless <anchor 400 780> mark @MC_aboveAR;
 	pos base arFehDotless.i <anchor 210 780> mark @MC_aboveAR;
+	pos base arFehDotless.f <anchor 440 700> mark @MC_aboveAR;
 	pos base arQafDotless <anchor 280 680> mark @MC_aboveAR;
 	pos base arQafDotless.f <anchor 280 620> mark @MC_aboveAR;
 	pos base arSeen.j <anchor 1720 520> mark @MC_aboveAR;
@@ -339,6 +339,8 @@ lookup MARK_BASE_aboveAR {
 	pos base arKashida <anchor 150 540> mark @MC_aboveAR;
 	pos base arKashida.s <anchor 75 540> mark @MC_aboveAR;
 	pos base arKashida.l <anchor 300 540> mark @MC_aboveAR;
+	pos base arAlef.fwide <anchor 210 620> mark @MC_aboveAR;
+	pos base arWaw.fwide <anchor 300 620> mark @MC_aboveAR;
 } MARK_BASE_aboveAR;
 
 
@@ -591,6 +593,8 @@ lookup MARK_BASE_belowAR {
 	pos base arE.j <anchor 1040 -660> mark @MC_belowAR;
 	pos base arE.fj <anchor 1040 -760> mark @MC_belowAR;
 	pos base arKashida.s <anchor 75 -180> mark @MC_belowAR;
+	pos base arAlef.fwide <anchor 210 -360> mark @MC_belowAR;
+	pos base arWaw.fwide <anchor 300 -360> mark @MC_belowAR;
 } MARK_BASE_belowAR;
 
 
