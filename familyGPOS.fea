@@ -2,19 +2,19 @@
 
 #include (../markclasses.fea);
 #
-#feature mark {
-#	include (../mark.fea);
-#} mark;
-#
-#
-#feature mkmk {
-#	include (../mkmk.fea);
-#} mkmk;
-#
-#
-#feature kern {
-#	lookupflag IgnoreMarks;
-#    lookup KERN useExtension {
-#		include (../kern.fea);
+feature mark {
+	include (../mark.fea);
+} mark;
+
+
+feature mkmk {
+include (../mkmk.fea);
+} mkmk;
+
+
+feature kern {
+lookupflag IgnoreMarks;
+#    lookup KERN useExtension { #I had to comment these out because there are lookups in the kern.fea file that would result in nested lookups
+	include (../kern.fea);
 #    } KERN;
-#} kern;
+} kern;

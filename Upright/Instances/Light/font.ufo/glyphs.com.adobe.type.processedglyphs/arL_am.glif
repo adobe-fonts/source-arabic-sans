@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arLam" format="2">
+	<unicode hex="0644"/>
+	<advance width="612"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="279" y="-161" type="curve"/>
+			<point x="405" y="-161"/>
+			<point x="470" y="-97"/>
+			<point x="495" y="-51" type="curve"/>
+			<point x="516" y="-14"/>
+			<point x="522" y="16"/>
+			<point x="522" y="65" type="curve"/>
+			<point x="522" y="722" type="line"/>
+			<point x="482" y="720" type="line"/>
+			<point x="485" y="56" type="line"/>
+			<point x="485" y="-49"/>
+			<point x="399" y="-116"/>
+			<point x="286" y="-116" type="curve"/>
+			<point x="171" y="-116"/>
+			<point x="95" y="-71"/>
+			<point x="95" y="46" type="curve"/>
+			<point x="95" y="104"/>
+			<point x="107" y="156"/>
+			<point x="123" y="198" type="curve"/>
+			<point x="93" y="206" type="line"/>
+			<point x="75" y="160"/>
+			<point x="58" y="101"/>
+			<point x="58" y="39" type="curve"/>
+			<point x="58" y="-98"/>
+			<point x="149" y="-161"/>
+		</contour>
+	</outline>
+	<anchor name="aboveAR" x="492" y="738"/>
+	<anchor name="belowAR" x="306" y="-278"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -161 45</string>
+							<string>vstem 58 37</string>
+							<string>vstem 485 37</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>4ce19e5cdb2e8f34e9734f6562f9737b425cbb4c32d95ce0c32c4f7f8f342192a1721bdfa6393373086a039225f82dc6f2056bff1b5f99daab8c3b312a241b0a</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

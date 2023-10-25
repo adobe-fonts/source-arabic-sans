@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arPercent" format="2">
+	<unicode hex="066A"/>
+	<advance width="540"/>
+	<outline>
+		<contour>
+			<point x="136" y="-12" type="line"/>
+			<point x="544" y="580" type="line"/>
+			<point x="448" y="644" type="line"/>
+			<point x="40" y="52" type="line"/>
+		</contour>
+		<component base="arZero.tnum" xScale="0.9" yScale="0.9" xOffset="-130" yOffset="260"/>
+		<component base="arZero.tnum" xScale="0.9" yScale="0.9" xOffset="200" yOffset="-160"/>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.typemytype.robofont.mark</key>
+			<array>
+				<integer>0</integer>
+				<integer>0</integer>
+				<integer>1</integer>
+				<integer>1</integer>
+			</array>
+		</dict>
+	</lib>
+</glyph>

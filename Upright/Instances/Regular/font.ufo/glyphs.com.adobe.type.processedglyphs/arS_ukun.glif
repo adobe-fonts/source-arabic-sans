@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arSukun" format="2">
+	<unicode hex="0652"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="1" y="751" type="curve"/>
+			<point x="51" y="751"/>
+			<point x="93" y="786"/>
+			<point x="93" y="845" type="curve"/>
+			<point x="93" y="898"/>
+			<point x="54" y="962"/>
+			<point x="1" y="962" type="curve"/>
+			<point x="-54" y="962"/>
+			<point x="-92" y="897"/>
+			<point x="-92" y="843" type="curve"/>
+			<point x="-92" y="786"/>
+			<point x="-53" y="751"/>
+		</contour>
+		<contour>
+			<point x="1" y="796" type="curve"/>
+			<point x="-33" y="796"/>
+			<point x="-55" y="817"/>
+			<point x="-55" y="847" type="curve"/>
+			<point x="-55" y="881"/>
+			<point x="-30" y="915"/>
+			<point x="-1" y="915" type="curve"/>
+			<point x="31" y="915"/>
+			<point x="57" y="877"/>
+			<point x="57" y="847" type="curve"/>
+			<point x="57" y="818"/>
+			<point x="32" y="796"/>
+		</contour>
+	</outline>
+	<anchor name="_aboveAR" x="0" y="733"/>
+	<anchor name="aboveAR" x="-4" y="987"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 751 45</string>
+							<string>hstem 915 47</string>
+							<string>vstem -92 37</string>
+							<string>vstem 57 36</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>ec5fdc3fb4baefbb7c0ed69fc26ff40b4f438bc79e493bd13b1805b730b7d08783972e84295e1dcb48545b9899d397e03a83445b375b3cc4e9a44cc682446e06</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arFathatan" format="2">
+	<unicode hex="064B"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="-145" y="754" type="line"/>
+			<point x="129" y="814" type="line"/>
+			<point x="114" y="874" type="line"/>
+			<point x="-159" y="814" type="line"/>
+		</contour>
+		<contour>
+			<point x="-142" y="878" type="line"/>
+			<point x="131" y="938" type="line"/>
+			<point x="117" y="998" type="line"/>
+			<point x="-157" y="938" type="line"/>
+		</contour>
+	</outline>
+	<anchor name="_aboveAR" x="0" y="728"/>
+	<anchor name="aboveAR" x="-20" y="1004"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 754 244</string>
+							<string>vstem -159 290</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>w0l-145754l129814l114874l-159814l-142878l131938l117998l-157938</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

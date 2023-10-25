@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="divisionslash" format="2">
+	<unicode hex="2215"/>
+	<advance width="80"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="-163" y="-12" type="line"/>
+			<point x="-125" y="-12" type="line"/>
+			<point x="243" y="671" type="line"/>
+			<point x="205" y="671" type="line"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -12 683</string>
+							<string>vstem -163 406</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>w80l-163-12l-125-12l243671l205671</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arComma" format="2">
+	<unicode hex="060C"/>
+	<advance width="440"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="300" y="388" type="line"/>
+			<point x="170" y="352"/>
+			<point x="102" y="262"/>
+			<point x="102" y="144" type="curve"/>
+			<point x="102" y="46"/>
+			<point x="142" y="-12"/>
+			<point x="216" y="-12" type="curve"/>
+			<point name="hintRef0001" x="274" y="-12"/>
+			<point x="320" y="26"/>
+			<point x="320" y="82" type="curve"/>
+			<point name="hintRef0002" x="320" y="142"/>
+			<point x="272" y="176"/>
+			<point x="220" y="176" type="curve"/>
+			<point x="218" y="176"/>
+			<point x="215" y="176"/>
+			<point x="213" y="176" type="curve"/>
+			<point name="hintRef0003" x="212" y="224"/>
+			<point x="253" y="272"/>
+			<point x="334" y="298" type="curve"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -12 400</string>
+							<string>vstem 102 111</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -12 188</string>
+							<string>vstem 102 218</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0002</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -12 188</string>
+							<string>vstem 102 218</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0003</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -12 400</string>
+							<string>vstem 102 111</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>w440l300388170352102262c10214410246142-12c216-12274-1232026c32082320142272176c220176218176215176c213176212224253272c334298</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

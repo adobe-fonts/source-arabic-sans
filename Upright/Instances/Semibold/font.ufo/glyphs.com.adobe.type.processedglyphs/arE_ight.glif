@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arEight" format="2">
+	<unicode hex="0668"/>
+	<advance width="513"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="26" y="0" type="line"/>
+			<point x="121" y="0" type="line"/>
+			<point x="258" y="514" type="line"/>
+			<point x="261" y="514" type="line"/>
+			<point x="306" y="326"/>
+			<point x="363" y="147"/>
+			<point x="415" y="-7" type="curve"/>
+			<point x="515" y="1" type="line"/>
+			<point x="443" y="196"/>
+			<point x="369" y="412"/>
+			<point x="304" y="645" type="curve"/>
+			<point x="211" y="633" type="line"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -7 652</string>
+							<string>vstem 26 489</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>w513l260l1210l258514l261514306326363147c415-7l5151443196369412c304645l211633</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

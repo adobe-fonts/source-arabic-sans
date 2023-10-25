@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arMaddaC" format="2">
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="-92" y="6" type="line"/>
+			<point x="-88" y="32"/>
+			<point x="-74" y="41"/>
+			<point x="-48" y="41" type="curve"/>
+			<point x="-17" y="41"/>
+			<point x="22" y="26"/>
+			<point x="59" y="26" type="curve"/>
+			<point name="hintRef0001" x="108" y="26"/>
+			<point x="128" y="51"/>
+			<point x="131" y="102" type="curve"/>
+			<point name="hintRef0002" x="90" y="108" type="line"/>
+			<point name="hintRef0003" x="88" y="92"/>
+			<point x="79" y="85"/>
+			<point x="63" y="85" type="curve"/>
+			<point name="hintRef0004" x="33" y="85"/>
+			<point x="-17" y="102"/>
+			<point x="-59" y="102" type="curve"/>
+			<point x="-106" y="102"/>
+			<point x="-136" y="75"/>
+			<point x="-140" y="15" type="curve"/>
+		</contour>
+	</outline>
+	<anchor name="_aboveAR" x="0" y="0"/>
+	<anchor name="aboveAR" x="0" y="139"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 41 61</string>
+							<string>vstem -140 48</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 41 61</string>
+							<string>vstem -140 271</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0002</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 41 61</string>
+							<string>vstem 90 41</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0003</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 26 59</string>
+							<string>vstem 90 41</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0004</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 41 61</string>
+							<string>vstem -140 271</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>w0l-926-8832-7441c-4841-17412226c59261082612851c131102l9010888927985c63853385-17102c-59102-106102-13675c-14015</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

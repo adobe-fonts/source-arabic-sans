@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arMadda" format="2">
+	<unicode hex="0653"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="-96" y="726" type="line"/>
+			<point x="-92" y="752"/>
+			<point x="-78" y="760"/>
+			<point x="-52" y="760" type="curve"/>
+			<point x="-20" y="760"/>
+			<point x="20" y="746"/>
+			<point x="58" y="746" type="curve"/>
+			<point name="hintRef0001" x="120" y="746"/>
+			<point x="148" y="780"/>
+			<point x="152" y="854" type="curve"/>
+			<point name="hintRef0002" x="86" y="864" type="line"/>
+			<point name="hintRef0003" x="84" y="848"/>
+			<point x="76" y="840"/>
+			<point x="62" y="840" type="curve"/>
+			<point name="hintRef0004" x="30" y="840"/>
+			<point x="-24" y="858"/>
+			<point x="-68" y="858" type="curve"/>
+			<point x="-130" y="858"/>
+			<point x="-168" y="824"/>
+			<point x="-172" y="740" type="curve"/>
+		</contour>
+	</outline>
+	<anchor name="_aboveAR" x="0" y="720"/>
+	<anchor name="aboveAR" x="0" y="900"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 760 98</string>
+							<string>vstem -172 76</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 760 98</string>
+							<string>vstem -172 324</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0002</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 760 98</string>
+							<string>vstem 86 66</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0003</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 746 94</string>
+							<string>vstem 86 66</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0004</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 760 98</string>
+							<string>vstem -172 324</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>w0l-96726-92752-78760c-52760-2076020746c58746120746148780c152854l868648484876840c6284030840-24858c-68858-130858-168824c-172740</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

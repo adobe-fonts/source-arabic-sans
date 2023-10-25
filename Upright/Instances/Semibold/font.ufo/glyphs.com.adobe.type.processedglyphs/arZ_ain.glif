@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arZain" format="2">
+	<unicode hex="0632"/>
+	<advance width="290"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="-54" y="-212" type="line"/>
+			<point x="108" y="-188"/>
+			<point x="232" y="-36"/>
+			<point x="232" y="145" type="curve"/>
+			<point x="232" y="223"/>
+			<point x="223" y="312"/>
+			<point x="207" y="384" type="curve"/>
+			<point x="105" y="364" type="line"/>
+			<point x="129" y="284"/>
+			<point x="144" y="196"/>
+			<point x="144" y="124" type="curve"/>
+			<point x="144" y="10"/>
+			<point x="72" y="-83"/>
+			<point x="-87" y="-109" type="curve"/>
+		</contour>
+		<contour>
+			<point x="143" y="472" type="line"/>
+			<point x="216" y="558" type="line"/>
+			<point x="129" y="637" type="line"/>
+			<point x="56" y="549" type="line"/>
+		</contour>
+	</outline>
+	<anchor name="belowAR" x="124" y="-304"/>
+	<anchor name="aboveAR" x="120" y="672"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -212 849</string>
+							<string>vstem 144 88</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>w290l-54-212108-188232-36c232145232223223312c207384l105364129284144196c1441241441072-83c-87-109l143472l216558l129637l56549</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

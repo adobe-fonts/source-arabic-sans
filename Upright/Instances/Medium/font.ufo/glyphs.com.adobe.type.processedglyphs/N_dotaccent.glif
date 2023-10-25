@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Ndotaccent" format="2">
+	<unicode hex="1E44"/>
+	<advance width="651"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="86" y="0" type="line"/>
+			<point x="182" y="0" type="line"/>
+			<point x="182" y="314" type="line"/>
+			<point x="182" y="385"/>
+			<point x="174" y="460"/>
+			<point x="169" y="527" type="curve"/>
+			<point x="173" y="527" type="line"/>
+			<point x="195" y="482"/>
+			<point x="218" y="434"/>
+			<point x="242" y="390" type="curve"/>
+			<point x="462" y="0" type="line"/>
+			<point x="565" y="0" type="line"/>
+			<point x="565" y="655" type="line"/>
+			<point x="470" y="655" type="line"/>
+			<point x="470" y="344" type="line"/>
+			<point name="hintRef0001" x="470" y="273"/>
+			<point x="478" y="195"/>
+			<point x="483" y="128" type="curve"/>
+			<point x="479" y="128" type="line"/>
+			<point x="457" y="174"/>
+			<point x="434" y="221"/>
+			<point x="409" y="265" type="curve"/>
+			<point x="189" y="655" type="line"/>
+			<point x="86" y="655" type="line"/>
+		</contour>
+		<contour>
+			<point x="335" y="710" type="curve"/>
+			<point x="371" y="710"/>
+			<point x="399" y="735"/>
+			<point x="399" y="771" type="curve"/>
+			<point x="399" y="805"/>
+			<point x="371" y="830"/>
+			<point x="335" y="830" type="curve"/>
+			<point x="299" y="830"/>
+			<point x="271" y="805"/>
+			<point x="271" y="771" type="curve"/>
+			<point x="271" y="735"/>
+			<point x="299" y="710"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 21 -21</string>
+							<string>hstem 527 128</string>
+							<string>hstem 710 120</string>
+							<string>vstem 86 96</string>
+							<string>vstem 470 95</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 128</string>
+							<string>hstem 655 -20</string>
+							<string>hstem 710 120</string>
+							<string>vstem 86 96</string>
+							<string>vstem 271 128</string>
+							<string>vstem 470 95</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>4189260182959869324a363b0c203620cb6f90d747ca45a54a76ec912c19a7b87e692c6bfe679febab1003ec302be7c0b692796f69ebf108c8de4a9afb2156c6</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

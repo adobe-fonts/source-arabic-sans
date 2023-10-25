@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arVInvertedAbove" format="2">
+	<unicode hex="065B"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="-117" y="750" type="line"/>
+			<point x="-45" y="750" type="line"/>
+			<point name="hintRef0001" x="-1" y="896" type="line"/>
+			<point x="1" y="896" type="line"/>
+			<point name="hintRef0002" x="12" y="857"/>
+			<point x="33" y="800"/>
+			<point x="55" y="747" type="curve"/>
+			<point x="125" y="751" type="line"/>
+			<point x="93" y="810"/>
+			<point x="56" y="894"/>
+			<point x="31" y="961" type="curve"/>
+			<point x="-33" y="957" type="line"/>
+		</contour>
+	</outline>
+	<anchor name="_aboveAR" x="0" y="728"/>
+	<anchor name="aboveAR" x="0" y="1000"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 750 209</string>
+							<string>vstem -117 242</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 896 63</string>
+							<string>vstem -117 242</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0002</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 747 214</string>
+							<string>vstem -117 242</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>w0l-117750l-45750l-1896l18961285733800c55747l1257519381056894c31961l-33957</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

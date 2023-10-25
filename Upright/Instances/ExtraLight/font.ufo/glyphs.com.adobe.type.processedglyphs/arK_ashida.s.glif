@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arKashida.s" format="2">
+	<advance width="120"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="0" y="0" type="line"/>
+			<point x="120" y="0" type="line"/>
+			<point x="130" y="0"/>
+			<point x="136" y="6"/>
+			<point x="136" y="16" type="curve"/>
+			<point name="hintRef0001" x="136" y="24"/>
+			<point x="130" y="30"/>
+			<point x="120" y="30" type="curve"/>
+			<point name="hintRef0002" x="-2" y="30" type="line"/>
+		</contour>
+	</outline>
+	<anchor name="aboveAR" x="60" y="480"/>
+	<anchor name="belowAR" x="60" y="-180"/>
+	<guideline x="100" identifier="WN0B28HdYF"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 30</string>
+							<string>vstem -2 138</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 30</string>
+							<string>vstem -1 137</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0002</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 30</string>
+							<string>vstem -2 138</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>w120l00l120013001366c136161362413030c12030l-230</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

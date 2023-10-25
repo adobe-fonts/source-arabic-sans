@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arPeh" format="2">
+	<unicode hex="067E"/>
+	<advance width="888"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="372" y="-32" type="curve"/>
+			<point x="574" y="-32"/>
+			<point x="695" y="20"/>
+			<point x="744" y="52" type="curve"/>
+			<point x="798" y="88"/>
+			<point x="830" y="148"/>
+			<point x="830" y="250" type="curve"/>
+			<point x="830" y="294"/>
+			<point x="825" y="372"/>
+			<point x="816" y="432" type="curve"/>
+			<point x="668" y="408" type="line"/>
+			<point x="684" y="352"/>
+			<point x="706" y="288"/>
+			<point x="706" y="238" type="curve"/>
+			<point x="706" y="172"/>
+			<point x="578" y="144"/>
+			<point x="394" y="144" type="curve"/>
+			<point x="218" y="144"/>
+			<point x="162" y="192"/>
+			<point x="162" y="260" type="curve"/>
+			<point x="162" y="300"/>
+			<point x="168" y="328"/>
+			<point x="178" y="366" type="curve"/>
+			<point x="78" y="386" type="line"/>
+			<point x="54" y="328"/>
+			<point x="40" y="276"/>
+			<point x="40" y="224" type="curve"/>
+			<point x="40" y="76"/>
+			<point x="140" y="-32"/>
+		</contour>
+		<contour>
+			<point x="348" y="-258" type="line"/>
+			<point x="425" y="-165" type="line"/>
+			<point x="332" y="-82" type="line"/>
+			<point x="255" y="-176" type="line"/>
+		</contour>
+		<contour>
+			<point x="548" y="-258" type="line"/>
+			<point x="625" y="-165" type="line"/>
+			<point x="532" y="-82" type="line"/>
+			<point x="455" y="-176" type="line"/>
+		</contour>
+		<contour>
+			<point x="448" y="-398" type="line"/>
+			<point x="525" y="-305" type="line"/>
+			<point x="432" y="-222" type="line"/>
+			<point x="355" y="-316" type="line"/>
+		</contour>
+	</outline>
+	<anchor name="aboveAR" x="420" y="540"/>
+	<anchor name="belowAR" x="460" y="-420"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -155 -21</string>
+							<string>hstem -32 176</string>
+							<string>vstem 40 122</string>
+							<string>vstem 706 124</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>676a8d5c9c6811c27fda6573c04508077bb0df669d17673154af7941619e565e440ab5a15ed4ab87aee53af781ea3bc5e6521d058fa2f08b5b04f4062f6174f3</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

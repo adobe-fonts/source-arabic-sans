@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arAlefMaksura.fj" format="2">
+	<advance width="1400"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="708" y="-293" type="curve"/>
+			<point x="1008" y="-293"/>
+			<point x="1169" y="-266"/>
+			<point x="1280" y="-221" type="curve"/>
+			<point x="1384" y="-181"/>
+			<point x="1430" y="-114"/>
+			<point x="1430" y="-38" type="curve"/>
+			<point x="1430" y="-24"/>
+			<point x="1427" y="-10"/>
+			<point x="1420" y="4" type="curve"/>
+			<point x="1439" y="11"/>
+			<point x="1452" y="29"/>
+			<point x="1452" y="51" type="curve"/>
+			<point x="1452" y="79"/>
+			<point x="1429" y="101"/>
+			<point x="1400" y="101" type="curve"/>
+			<point x="1345" y="101"/>
+			<point x="1289" y="113"/>
+			<point x="1236" y="130" type="curve"/>
+			<point x="1206" y="40" type="line"/>
+			<point x="1234" y="30"/>
+			<point x="1264" y="22"/>
+			<point x="1287" y="16" type="curve"/>
+			<point x="1333" y="4"/>
+			<point x="1358" y="-16"/>
+			<point x="1358" y="-50" type="curve"/>
+			<point x="1358" y="-98"/>
+			<point x="1274" y="-192"/>
+			<point x="722" y="-192" type="curve"/>
+			<point x="469" y="-192"/>
+			<point x="196" y="-147"/>
+			<point x="45" y="-113" type="curve"/>
+			<point name="hintRef0001" x="56" y="-212" type="line"/>
+			<point x="198" y="-248"/>
+			<point x="418" y="-293"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -293 101</string>
+							<string>vstem 1358 72</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -191 -21</string>
+							<string>vstem 1358 72</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>c18186e6183cda644675729b598d88aaab406d4860547fde63d2220890c0882d7c58ab2b6b440d8d80d47162a2f9499963eb20201877bd2f6e09e2ec97633c52</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

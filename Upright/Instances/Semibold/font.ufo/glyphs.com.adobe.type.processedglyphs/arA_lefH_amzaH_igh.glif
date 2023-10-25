@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arAlefHamzaHigh" format="2">
+	<unicode hex="0675"/>
+	<advance width="365"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="87" y="-3" type="line"/>
+			<point x="178" y="0" type="line"/>
+			<point x="178" y="714" type="line"/>
+			<point x="75" y="708" type="line"/>
+		</contour>
+		<contour>
+			<point x="189" y="742" type="line"/>
+			<point x="228" y="756"/>
+			<point x="336" y="770"/>
+			<point x="398" y="770" type="curve"/>
+			<point x="402" y="827" type="line"/>
+			<point x="375" y="827"/>
+			<point x="340" y="822"/>
+			<point x="317" y="822" type="curve"/>
+			<point x="277" y="822"/>
+			<point x="260" y="842"/>
+			<point x="260" y="864" type="curve"/>
+			<point x="260" y="888"/>
+			<point x="282" y="902"/>
+			<point x="310" y="902" type="curve"/>
+			<point x="327" y="902"/>
+			<point x="346" y="898"/>
+			<point x="361" y="888" type="curve"/>
+			<point x="385" y="934" type="line"/>
+			<point x="362" y="951"/>
+			<point x="340" y="959"/>
+			<point x="310" y="959" type="curve"/>
+			<point x="253" y="959"/>
+			<point x="209" y="923"/>
+			<point x="209" y="874" type="curve"/>
+			<point x="209" y="850"/>
+			<point x="221" y="828"/>
+			<point x="242" y="813" type="curve"/>
+			<point x="218" y="809"/>
+			<point x="203" y="805"/>
+			<point x="193" y="800" type="curve"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 770 57</string>
+							<string>hstem 902 57</string>
+							<string>vstem 81 97</string>
+							<string>vstem 209 51</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>2ef4fb0241f51c2c750e9e112b0a871b34d235cbbb7635eeb4ce8d22d4df802216ba13be28e94862e170fdd33eabac780f3350f0533dcf315f1421c6f2c10bf5</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

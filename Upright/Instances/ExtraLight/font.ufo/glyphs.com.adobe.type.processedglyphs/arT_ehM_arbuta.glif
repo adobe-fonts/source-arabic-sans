@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arTehMarbuta" format="2">
+	<unicode hex="0629"/>
+	<advance width="418"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="202" y="-8" type="curve"/>
+			<point x="304" y="-8"/>
+			<point x="368" y="64"/>
+			<point x="368" y="164" type="curve"/>
+			<point x="368" y="271"/>
+			<point x="298" y="384"/>
+			<point x="204" y="384" type="curve"/>
+			<point x="124" y="384"/>
+			<point x="48" y="273"/>
+			<point x="48" y="160" type="curve"/>
+			<point x="48" y="76"/>
+			<point x="100" y="-8"/>
+		</contour>
+		<contour>
+			<point x="208" y="22" type="curve"/>
+			<point x="143" y="22"/>
+			<point x="74" y="67"/>
+			<point x="74" y="164" type="curve"/>
+			<point x="74" y="252"/>
+			<point x="128" y="354"/>
+			<point x="202" y="354" type="curve"/>
+			<point x="278" y="354"/>
+			<point x="342" y="262"/>
+			<point x="342" y="156" type="curve"/>
+			<point x="342" y="82"/>
+			<point x="292" y="22"/>
+		</contour>
+		<contour>
+			<point x="146" y="466" type="line"/>
+			<point x="180" y="504" type="line"/>
+			<point x="142" y="540" type="line"/>
+			<point x="108" y="502" type="line"/>
+		</contour>
+		<contour>
+			<point x="258" y="466" type="line"/>
+			<point x="292" y="504" type="line"/>
+			<point x="254" y="540" type="line"/>
+			<point x="220" y="502" type="line"/>
+		</contour>
+	</outline>
+	<anchor name="belowAR" x="220" y="-180"/>
+	<anchor name="aboveAR" x="190" y="590"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -8 30</string>
+							<string>hstem 354 30</string>
+							<string>vstem 48 26</string>
+							<string>vstem 342 26</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>a061a227430251357c826ad19bc413cc408b45abb4cae3312092e02e0a405114bd2c3514caa323ecaa0b3b3eba511b381e67fdc7d87b42d3ef6e5125714d8d2d</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

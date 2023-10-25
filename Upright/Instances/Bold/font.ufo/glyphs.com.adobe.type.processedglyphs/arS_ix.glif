@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arSix" format="2">
+	<unicode hex="0666"/>
+	<advance width="477"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="286" y="-5" type="curve"/>
+			<point x="416" y="3" type="line"/>
+			<point name="hintRef0001" x="397" y="180"/>
+			<point x="375" y="432"/>
+			<point x="368" y="635" type="curve"/>
+			<point name="hintRef0002" x="19" y="635" type="line"/>
+			<point x="31" y="499" type="line"/>
+			<point name="hintRef0003" x="255" y="499" type="line"/>
+			<point x="262" y="344"/>
+			<point x="272" y="171"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 499 136</string>
+							<string>vstem 19 397</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 499 136</string>
+							<string>vstem 255 113</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0002</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 499 136</string>
+							<string>vstem 19 397</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0003</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 499 136</string>
+							<string>vstem 255 113</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>w477c286-5l4163397180375432c368635l19635l31499l255499262344272171</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

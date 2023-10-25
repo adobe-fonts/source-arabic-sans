@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arHamzaA" format="2">
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="-115" y="12" type="line"/>
+			<point x="-77" y="24"/>
+			<point x="40" y="38"/>
+			<point x="100" y="38" type="curve"/>
+			<point x="106" y="107" type="line"/>
+			<point x="77" y="107"/>
+			<point x="43" y="103"/>
+			<point x="18" y="103" type="curve"/>
+			<point name="hintRef0001" x="-19" y="103"/>
+			<point x="-32" y="121"/>
+			<point x="-32" y="138" type="curve"/>
+			<point x="-32" y="159"/>
+			<point x="-14" y="170"/>
+			<point x="11" y="170" type="curve"/>
+			<point x="28" y="170"/>
+			<point x="45" y="166"/>
+			<point x="60" y="157" type="curve"/>
+			<point x="90" y="211" type="line"/>
+			<point x="66" y="230"/>
+			<point x="44" y="238"/>
+			<point x="11" y="238" type="curve"/>
+			<point x="-49" y="238"/>
+			<point x="-94" y="202"/>
+			<point x="-94" y="153" type="curve"/>
+			<point x="-94" y="129"/>
+			<point x="-83" y="108"/>
+			<point x="-64" y="93" type="curve"/>
+			<point name="hintRef0002" x="-87" y="89"/>
+			<point x="-101" y="86"/>
+			<point x="-110" y="82" type="curve"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 38 69</string>
+							<string>hstem 170 68</string>
+							<string>vstem -112.5 80.5</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 38 69</string>
+							<string>hstem 170 68</string>
+							<string>vstem -94 62</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0002</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 38 65</string>
+							<string>hstem 170 68</string>
+							<string>vstem -112.5 80.5</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>a9233480fa074e6fe9cc558ea57c1f0ae720e4f3ba33894fc498c830ce15bcfefa86d73d9a886bb4037d58b1a7522052e963c9181c52f543e4761f2a0b58675f</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

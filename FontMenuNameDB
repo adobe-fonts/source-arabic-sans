@@ -12,7 +12,73 @@
 #
 #	Source: http://msdn.microsoft.com/en-us/goglobal/bb896001.aspx
 
-[SourceArabic-Light]
+# ====================================================================
+# Variable fonts
+
+[SourceArabicSansVF-Upright]
+	f=Source Arabic Sans VF
+	s=ExtraLight
+	f=3,1,0x401,Source Sans VF \0639\0631\0628\064A
+	s=3,1,0x401,Regular
+	f=3,1,0x420,Source Sans VF \0639\0631\0628\064A
+	s=3,1,0x420,Regular
+	f=3,1,0x429,Source Sans VF \0639\0631\0628\064A
+	s=3,1,0x429,Regular
+	f=3,1,0x480,Source Sans VF \0639\0631\0628\064A
+	s=3,1,0x480,Regular
+
+[SourceArabicSansVF-Italic]
+	f=Source Arabic Sans VF
+	s=ExtraLight Italic
+	f=3,1,0x401,Source Sans VF \0639\0631\0628\064A
+	s=3,1,0x401,Italic
+	f=3,1,0x420,Source Sans VF \0639\0631\0628\064A
+	s=3,1,0x420,Italic
+	f=3,1,0x429,Source Sans VF \0639\0631\0628\064A
+	s=3,1,0x429,Italic
+	f=3,1,0x480,Source Sans VF \0639\0631\0628\064A
+	s=3,1,0x480,Italic
+
+# ====================================================================
+# Instance fonts (statics)
+
+[SourceArabicSans-ExtraLight]
+	f=Source Arabic Sans
+	s=ExtraLight
+	l=Source Arabic Sans ExtraLight
+	m=1,Source Arabic Sans ExtraLight
+	f=3,1,0x401,Source Sans \0639\0631\0628\064A
+	s=3,1,0x401,ExtraLight
+	l=3,1,0x401,Source Sans \0639\0631\0628\064A ExtraLight
+	f=3,1,0x420,Source Sans \0639\0631\0628\064A
+	s=3,1,0x420,ExtraLight
+	l=3,1,0x420,Source Sans \0639\0631\0628\064A ExtraLight
+	f=3,1,0x429,Source Sans \0639\0631\0628\064A
+	s=3,1,0x429,ExtraLight
+	l=3,1,0x429,Source Sans \0639\0631\0628\064A ExtraLight
+	f=3,1,0x480,Source Sans \0639\0631\0628\064A
+	s=3,1,0x480,ExtraLight
+	l=3,1,0x480,Source Sans \0639\0631\0628\064A ExtraLight
+	
+[SourceArabicSans-ExtraLightIt]
+	f=Source Arabic Sans
+	s=Extra ExtraLight Italic
+	l=Source Arabic Sans ExtraLight
+	m=1,Source Arabic Sans ExtraLight Italic
+	f=3,1,0x401,Source Sans \0639\0631\0628\064A
+	s=3,1,0x401,ExtraLight Italic
+	l=3,1,0x401,Source Sans \0639\0631\0628\064A ExtraLight Italic
+	f=3,1,0x420,Source Sans \0639\0631\0628\064A
+	s=3,1,0x420,ExtraLight Italic
+	l=3,1,0x420,Source Sans \0639\0631\0628\064A ExtraLight Italic
+	f=3,1,0x429,Source Sans \0639\0631\0628\064A
+	s=3,1,0x429,ExtraLight Italic
+	l=3,1,0x429,Source Sans \0639\0631\0628\064A ExtraLight Italic
+	f=3,1,0x480,Source Sans \0639\0631\0628\064A
+	s=3,1,0x480,ExtraLight Italic
+	l=3,1,0x480,Source Sans \0639\0631\0628\064A ExtraLight Italic
+	
+[SourceArabicSans-Light]
 	f=Source Arabic Sans
 	s=Light
 	l=Source Arabic Sans Light
@@ -30,7 +96,7 @@
 	s=3,1,0x480,Light
 	l=3,1,0x480,Source Sans \0639\0631\0628\064A Light
 	
-[SourceArabic-LightIt]
+[SourceArabicSans-LightIt]
 	f=Source Arabic Sans
 	s=Light Italic
 	l=Source Arabic Sans Light
@@ -48,7 +114,7 @@
 	s=3,1,0x480,Light Italic
 	l=3,1,0x480,Source Sans \0639\0631\0628\064A Light Italic
 	
-[SourceArabic-Regular]
+[SourceArabicSans-Regular]
 	f=Source Arabic Sans
 	s=Regular
 	l=Source Arabic Sans
@@ -66,7 +132,7 @@
 	s=3,1,0x480,Regular
 	l=3,1,0x480,Source Sans \0639\0631\0628\064A
 
-[SourceArabic-It]
+[SourceArabicSans-It]
 	f=Source Arabic Sans
 	s=Italic
 	l=Source Arabic Sans
@@ -84,7 +150,43 @@
 	s=3,1,0x480,Italic
 	l=3,1,0x480,Source Sans \0639\0631\0628\064A
 
-[SourceArabic-Semibold]
+[SourceArabicSans-Medium]
+	f=Source Arabic Sans
+	s=Medium
+	l=Source Arabic Sans Medium
+	m=1,Source Arabic Sans Medium
+	f=3,1,0x401,Source Sans \0639\0631\0628\064A
+	s=3,1,0x401,Medium
+	l=3,1,0x401,Source Sans \0639\0631\0628\064A Medium
+	f=3,1,0x420,Source Sans \0639\0631\0628\064A
+	s=3,1,0x420,Medium
+	l=3,1,0x420,Source Sans \0639\0631\0628\064A Medium
+	f=3,1,0x429,Source Sans \0639\0631\0628\064A
+	s=3,1,0x429,Medium
+	l=3,1,0x429,Source Sans \0639\0631\0628\064A Medium
+	f=3,1,0x480,Source Sans \0639\0631\0628\064A
+	s=3,1,0x480,Medium
+	l=3,1,0x480,Source Sans \0639\0631\0628\064A Medium
+	
+[SourceArabicSans-MediumIt]
+	f=Source Arabic Sans
+	s=Medium Italic
+	l=Source Arabic Sans Medium
+	m=1,Source Arabic Sans Medium Italic
+	f=3,1,0x401,Source Sans \0639\0631\0628\064A
+	s=3,1,0x401,Medium Italic
+	l=3,1,0x401,Source Sans \0639\0631\0628\064A Medium Italic
+	f=3,1,0x420,Source Sans \0639\0631\0628\064A
+	s=3,1,0x420,Medium Italic
+	l=3,1,0x420,Source Sans \0639\0631\0628\064A Medium Italic
+	f=3,1,0x429,Source Sans \0639\0631\0628\064A
+	s=3,1,0x429,Medium Italic
+	l=3,1,0x429,Source Sans \0639\0631\0628\064A Medium Italic
+	f=3,1,0x480,Source Sans \0639\0631\0628\064A
+	s=3,1,0x480,Medium Italic
+	l=3,1,0x480,Source Sans \0639\0631\0628\064A Medium Italic
+	
+[SourceArabicSans-Semibold]
 	f=Source Arabic Sans
 	s=Semibold
 	l=Source Arabic Sans Semibold
@@ -102,7 +204,7 @@
 	s=3,1,0x480,Semibold
 	l=3,1,0x480,Source Sans \0639\0631\0628\064A Semibold
 
-[SourceArabic-SemiboldIt]
+[SourceArabicSans-SemiboldIt]
 	f=Source Arabic Sans
 	s=Semibold Italic
 	l=Source Arabic Sans Semibold
@@ -120,7 +222,7 @@
 	s=3,1,0x480,Semibold Italic
 	l=3,1,0x480,Source Sans \0639\0631\0628\064A Semibold Italic
 
-[SourceArabic-Bold]
+[SourceArabicSans-Bold]
 	f=Source Arabic Sans
 	s=Bold
 	l=Source Arabic Sans
@@ -138,7 +240,7 @@
 	s=3,1,0x480,Bold
 	l=3,1,0x480,Source Sans \0639\0631\0628\064A
 
-[SourceArabic-BoldIt]
+[SourceArabicSans-BoldIt]
 	f=Source Arabic Sans
 	s=Bold Italic
 	l=Source Arabic Sans
@@ -156,7 +258,7 @@
 	s=3,1,0x480,Bold Italic
 	l=3,1,0x480,Source Sans \0639\0631\0628\064A
 
-[SourceArabic-Black]
+[SourceArabicSans-Black]
 	f=Source Arabic Sans
 	s=Black
 	l=Source Arabic Sans Black
@@ -174,7 +276,7 @@
 	s=3,1,0x480,Black
 	l=3,1,0x480,Source Sans \0639\0631\0628\064A Black
 
-[SourceArabic-BlackIt]
+[SourceArabicSans-BlackIt]
 	f=Source Arabic Sans
 	s=Black Italic
 	l=Source Arabic Sans Black

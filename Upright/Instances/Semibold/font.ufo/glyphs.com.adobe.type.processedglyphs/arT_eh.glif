@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arTeh" format="2">
+	<unicode hex="062A"/>
+	<advance width="870"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="377" y="-24" type="curve"/>
+			<point x="594" y="-24"/>
+			<point x="708" y="29"/>
+			<point x="751" y="59" type="curve"/>
+			<point x="791" y="87"/>
+			<point x="812" y="130"/>
+			<point x="812" y="198" type="curve"/>
+			<point x="812" y="255"/>
+			<point x="804" y="332"/>
+			<point x="790" y="398" type="curve"/>
+			<point x="691" y="382" type="line"/>
+			<point x="710" y="318"/>
+			<point x="728" y="250"/>
+			<point x="728" y="190" type="curve"/>
+			<point x="728" y="128"/>
+			<point x="584" y="94"/>
+			<point x="392" y="94" type="curve"/>
+			<point x="211" y="94"/>
+			<point x="132" y="132"/>
+			<point x="132" y="225" type="curve"/>
+			<point x="132" y="267"/>
+			<point x="139" y="301"/>
+			<point x="151" y="339" type="curve"/>
+			<point x="82" y="353" type="line"/>
+			<point x="61" y="302"/>
+			<point x="48" y="253"/>
+			<point x="48" y="202" type="curve"/>
+			<point x="48" y="54"/>
+			<point x="158" y="-24"/>
+		</contour>
+		<contour>
+			<point x="344" y="405" type="line"/>
+			<point x="410" y="482" type="line"/>
+			<point x="332" y="554" type="line"/>
+			<point x="266" y="474" type="line"/>
+		</contour>
+		<contour>
+			<point x="508" y="405" type="line"/>
+			<point x="574" y="482" type="line"/>
+			<point x="496" y="554" type="line"/>
+			<point x="430" y="474" type="line"/>
+		</contour>
+	</outline>
+	<anchor name="aboveAR" x="404" y="604"/>
+	<anchor name="belowAR" x="440" y="-180"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -24 118</string>
+							<string>vstem 48 84</string>
+							<string>vstem 728 84</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>3b5e25f57cc5bb7513eb1299d4fa72635a46c01c429a555e682cbce76db35f5277edd07413f92ddf86f957926caa88c2496725a28181775f5f18a9bf1881f878</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

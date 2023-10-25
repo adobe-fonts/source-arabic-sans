@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="gsmall" format="2">
+	<unicode hex="0262"/>
+	<advance width="517"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="288" y="-12" type="curve"/>
+			<point x="365" y="-12"/>
+			<point x="434" y="16"/>
+			<point x="475" y="53" type="curve"/>
+			<point x="475" y="297" type="line"/>
+			<point x="266" y="297" type="line"/>
+			<point x="266" y="199" type="line"/>
+			<point x="350" y="199" type="line"/>
+			<point x="350" y="114" type="line"/>
+			<point x="337" y="105"/>
+			<point x="319" y="100"/>
+			<point x="299" y="100" type="curve"/>
+			<point x="231" y="100"/>
+			<point x="185" y="153"/>
+			<point x="185" y="247" type="curve"/>
+			<point x="185" y="350"/>
+			<point x="242" y="396"/>
+			<point x="301" y="396" type="curve"/>
+			<point x="345" y="396"/>
+			<point x="367" y="382"/>
+			<point x="397" y="361" type="curve"/>
+			<point x="463" y="448" type="line"/>
+			<point x="420" y="483"/>
+			<point x="373" y="508"/>
+			<point x="291" y="508" type="curve"/>
+			<point x="161" y="508"/>
+			<point x="36" y="414"/>
+			<point x="36" y="247" type="curve"/>
+			<point x="36" y="70"/>
+			<point x="157" y="-12"/>
+		</contour>
+	</outline>
+	<anchor name="aboveLC" x="286" y="518"/>
+	<anchor name="belowLC" x="278" y="-22"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -12 112</string>
+							<string>hstem 199 98</string>
+							<string>hstem 396 112</string>
+							<string>vstem 36 149</string>
+							<string>vstem 350 125</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>c84764580257ca0d5eef07b2420a2b4ccd8b87605b42d43caa6e2709212debf06428846bd0c5633cd9916a2f3734c72fb3d40eefb4b16e105c7fdfccc4141e92</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

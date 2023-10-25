@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arGoal" format="2">
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="40" y="-332" type="curve"/>
+			<point x="54" y="-306" type="line"/>
+			<point x="20" y="-292"/>
+			<point x="0" y="-266"/>
+			<point x="0" y="-224" type="curve"/>
+			<point x="0" y="-184"/>
+			<point x="16" y="-152"/>
+			<point x="54" y="-116" type="curve"/>
+			<point x="40" y="-100" type="line"/>
+			<point x="-2" y="-134"/>
+			<point x="-28" y="-172"/>
+			<point x="-28" y="-226" type="curve"/>
+			<point x="-28" y="-284"/>
+			<point x="0" y="-316"/>
+		</contour>
+	</outline>
+	<anchor name="_belowAR" x="0" y="-50"/>
+	<anchor name="belowAR" x="40" y="-360"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -332 232</string>
+							<string>vstem -28 28</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>w0c40-332l54-30620-2920-266c0-2240-18416-152c54-116l40-100-2-134-28-172c-28-226-28-2840-316</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arGaf" format="2">
+	<unicode hex="06AF"/>
+	<advance width="926"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="392" y="-32" type="curve"/>
+			<point x="722" y="-32"/>
+			<point x="852" y="80"/>
+			<point x="852" y="234" type="curve"/>
+			<point x="852" y="340"/>
+			<point x="770" y="416"/>
+			<point x="652" y="478" type="curve"/>
+			<point x="730" y="512"/>
+			<point x="886" y="568"/>
+			<point x="934" y="584" type="curve"/>
+			<point x="946" y="744" type="line"/>
+			<point x="828" y="708"/>
+			<point x="652" y="638"/>
+			<point x="550" y="588" type="curve"/>
+			<point x="528" y="404" type="line"/>
+			<point x="644" y="340"/>
+			<point x="742" y="262"/>
+			<point x="742" y="212" type="curve"/>
+			<point x="742" y="174"/>
+			<point x="642" y="144"/>
+			<point x="414" y="144" type="curve"/>
+			<point x="218" y="144"/>
+			<point x="162" y="192"/>
+			<point x="162" y="260" type="curve"/>
+			<point x="162" y="300"/>
+			<point x="168" y="328"/>
+			<point x="178" y="366" type="curve"/>
+			<point x="78" y="386" type="line"/>
+			<point x="54" y="329"/>
+			<point x="40" y="276"/>
+			<point x="40" y="224" type="curve"/>
+			<point x="40" y="78"/>
+			<point x="140" y="-32"/>
+		</contour>
+		<contour>
+			<point x="548" y="676" type="line"/>
+			<point x="634" y="712"/>
+			<point x="828" y="788"/>
+			<point x="943" y="828" type="curve"/>
+			<point x="950" y="918" type="line"/>
+			<point x="804" y="868"/>
+			<point x="640" y="800"/>
+			<point x="560" y="764" type="curve"/>
+		</contour>
+	</outline>
+	<anchor name="aboveAR" x="340" y="740"/>
+	<anchor name="belowAR" x="560" y="-180"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -32 176</string>
+							<string>vstem 40 122</string>
+							<string>vstem 742 110</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>1fa99bd834660879d35cd65d8e422d738f69ad22a4c4eb4bffdf6a5c4bafe1228afef95ec8ca5459eac9e17c801922b923aa8a1b5caaba30879ad482a70379c2</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

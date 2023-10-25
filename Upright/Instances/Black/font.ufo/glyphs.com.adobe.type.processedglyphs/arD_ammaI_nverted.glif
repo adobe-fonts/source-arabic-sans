@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arDammaInverted" format="2">
+	<unicode hex="0657"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="8" y="862" type="curve"/>
+			<point x="34" y="862"/>
+			<point x="50" y="854"/>
+			<point x="50" y="840" type="curve"/>
+			<point x="50" y="828"/>
+			<point x="38" y="818"/>
+			<point x="18" y="818" type="curve"/>
+			<point x="-2" y="818"/>
+			<point x="-25" y="832"/>
+			<point x="-29" y="859" type="curve"/>
+			<point x="-20" y="862"/>
+			<point x="-4" y="862"/>
+		</contour>
+		<contour>
+			<point x="90" y="1038" type="line"/>
+			<point x="-28" y="1023"/>
+			<point x="-92" y="974"/>
+			<point x="-92" y="858" type="curve"/>
+			<point x="-92" y="791"/>
+			<point x="-43" y="740"/>
+			<point x="12" y="740" type="curve"/>
+			<point x="59" y="740"/>
+			<point x="112" y="797"/>
+			<point x="112" y="856" type="curve"/>
+			<point x="112" y="903"/>
+			<point x="71" y="928"/>
+			<point x="24" y="928" type="curve"/>
+			<point x="7" y="928"/>
+			<point x="-4" y="925"/>
+			<point x="-15" y="922" type="curve"/>
+			<point x="4" y="948"/>
+			<point x="44" y="960"/>
+			<point x="116" y="964" type="curve"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 740 78</string>
+							<string>hstem 862 66</string>
+							<string>vstem -92 63</string>
+							<string>vstem 50 62</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>f0841d66198ba6718806e379a77e6355d2e8a00f3e4c369ba86c0f2f8d50bcefafba2b92bb32553c4ac0da22d640e5a40399f3f8c864201687371b7b20d67d14</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>
