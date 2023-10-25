@@ -9,7 +9,7 @@ import argparse
 import subprocess
 import shutil
 
-FAMILY_NAME = 'SourceArabicSans3VF'
+FAMILY_NAME = 'SourceArabicSansVF'
 ROOT_DIR = Path(__file__).parent
 
 
@@ -164,7 +164,8 @@ def build_vf(args, slope):
 
 if __name__ == '__main__':
     args = get_args()
-    slopes = ['Upright', 'Italic']
+    slopes = ['Upright']
+#     slopes = ['Upright', 'Italic']
 
     if args.hinted:
         output_dir_name = 'VF_hinted'
