@@ -1,15 +1,15 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <glyph name="arDotBelow" format="2">
-	<unicode hex="065C"/>
-	<outline>
-		<component base="ar1B"/>
-	</outline>
-	<anchor name="_belowAR" x="0" y="0"/>
-	<anchor name="belowAR" x="0" y="-140"/>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>0.4,0.8,0.9989,1</string>
-		</dict>
-	</lib>
+  <unicode hex="065C"/>
+  <anchor x="0" y="0" name="_belowAR"/>
+  <anchor x="0" y="-180" name="belowAR"/>
+  <outline>
+    <component base="ar1B"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>0.4,0.8,0.9989,1</string>
+    </dict>
+  </lib>
 </glyph>

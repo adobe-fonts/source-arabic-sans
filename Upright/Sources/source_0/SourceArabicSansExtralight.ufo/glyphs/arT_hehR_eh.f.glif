@@ -1,18 +1,18 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <glyph name="arThehReh.f" format="2">
-	<advance width="508"/>
-	<outline>
-		<component base="arAlefMaksuraReh.f"/>
-		<component base="ar3A" xOffset="350" yOffset="350"/>
-	</outline>
-	<anchor name="aboveAR1ST" x="340" y="570"/>
-	<anchor name="aboveAR2ND" x="120" y="360"/>
-	<anchor name="belowAR1ST" x="360" y="-180"/>
-	<anchor name="belowAR2ND" x="100" y="-280"/>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>0.9855,0.0093,0.9992,1</string>
-		</dict>
-	</lib>
+  <advance width="508"/>
+  <anchor x="330" y="600" name="aboveAR1ST"/>
+  <anchor x="120" y="360" name="aboveAR2ND"/>
+  <anchor x="360" y="-180" name="belowAR1ST"/>
+  <anchor x="100" y="-280" name="belowAR2ND"/>
+  <outline>
+    <component base="arAlefMaksuraReh.f"/>
+    <component base="ar3A" xOffset="350" yOffset="340"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>0.9855,0.0093,0.9992,1</string>
+    </dict>
+  </lib>
 </glyph>

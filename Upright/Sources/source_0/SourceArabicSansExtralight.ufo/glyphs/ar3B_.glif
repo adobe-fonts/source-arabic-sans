@@ -1,23 +1,23 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <glyph name="ar3B" format="2">
-	<outline>
-		<component base="ar1A" xScale="0.9" yScale="0.9" xOffset="-56" yOffset="-120"/>
-		<component base="ar1A" xScale="0.9" yScale="0.9" xOffset="56" yOffset="-120"/>
-		<component base="ar1A" xScale="0.9" yScale="0.9" yOffset="-224"/>
-	</outline>
-	<anchor name="_belowAR" x="0" y="0"/>
-	<anchor name="belowAR" x="0" y="-220"/>
-	<lib>
-		<dict>
-			<key>com.typemytype.robofont.mark</key>
-			<array>
-				<integer>0</integer>
-				<integer>0</integer>
-				<integer>1</integer>
-				<integer>1</integer>
-			</array>
-			<key>public.markColor</key>
-			<string>0.4,0.8,0.9989,1</string>
-		</dict>
-	</lib>
+  <anchor x="0" y="0" name="_belowAR"/>
+  <anchor x="0" y="-260" name="belowAR"/>
+  <outline>
+    <component base="ar1A" xScale="0.9" yScale="0.9" xOffset="-56" yOffset="-120"/>
+    <component base="ar1A" xScale="0.9" yScale="0.9" xOffset="56" yOffset="-120"/>
+    <component base="ar1A" xScale="0.9" yScale="0.9" yOffset="-224"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.typemytype.robofont.mark</key>
+      <array>
+        <integer>0</integer>
+        <integer>0</integer>
+        <integer>1</integer>
+        <integer>1</integer>
+      </array>
+      <key>public.markColor</key>
+      <string>0.4,0.8,0.9989,1</string>
+    </dict>
+  </lib>
 </glyph>

@@ -1,23 +1,23 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <glyph name="arPeh.i" format="2">
-	<advance width="340"/>
-	<outline>
-		<component base="arAlefMaksura.i"/>
-		<component base="ar3B" xOffset="160" yOffset="-60"/>
-	</outline>
-	<anchor name="aboveAR" x="150" y="640"/>
-	<anchor name="belowAR" x="180" y="-400"/>
-	<lib>
-		<dict>
-			<key>com.typemytype.robofont.mark</key>
-			<array>
-				<integer>0</integer>
-				<integer>0</integer>
-				<integer>1</integer>
-				<integer>1</integer>
-			</array>
-			<key>public.markColor</key>
-			<string>0.0595,0.5019,0.9985,1</string>
-		</dict>
-	</lib>
+  <advance width="340"/>
+  <anchor x="150" y="640" name="aboveAR"/>
+  <anchor x="180" y="-420" name="belowAR"/>
+  <outline>
+    <component base="arAlefMaksura.i"/>
+    <component base="ar3B" xOffset="160" yOffset="-60"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.typemytype.robofont.mark</key>
+      <array>
+        <integer>0</integer>
+        <integer>0</integer>
+        <integer>1</integer>
+        <integer>1</integer>
+      </array>
+      <key>public.markColor</key>
+      <string>0.0595,0.5019,0.9985,1</string>
+    </dict>
+  </lib>
 </glyph>

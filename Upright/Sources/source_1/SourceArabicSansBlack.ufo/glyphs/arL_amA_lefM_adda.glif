@@ -1,18 +1,18 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <glyph name="arLamAlefMadda" format="2">
-	<advance width="592"/>
-	<outline>
-		<component base="arLamAlef"/>
-		<component base="arMaddaC" xOffset="100" yOffset="640"/>
-	</outline>
-	<anchor name="aboveAR1ST" x="410" y="720"/>
-	<anchor name="aboveAR2ND" x="100" y="820"/>
-	<anchor name="belowAR1ST" x="460" y="-180"/>
-	<anchor name="belowAR2ND" x="160" y="-180"/>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>0.9855,0.0093,0.9992,1</string>
-		</dict>
-	</lib>
+  <advance width="592"/>
+  <anchor x="410" y="720" name="aboveAR1ST"/>
+  <anchor x="100" y="820" name="aboveAR2ND"/>
+  <anchor x="460" y="-180" name="belowAR1ST"/>
+  <anchor x="160" y="-180" name="belowAR2ND"/>
+  <outline>
+    <component base="arLamAlef"/>
+    <component base="arMaddaC" xOffset="100" yOffset="640"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>0.9855,0.0093,0.9992,1</string>
+    </dict>
+  </lib>
 </glyph>

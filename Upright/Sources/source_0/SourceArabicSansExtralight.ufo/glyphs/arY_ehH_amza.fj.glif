@@ -1,16 +1,16 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <glyph name="arYehHamza.fj" format="2">
-	<advance width="1318"/>
-	<outline>
-		<component base="arAlefMaksura.fj"/>
-		<component base="arHamzaA" xOffset="700" yOffset="100"/>
-	</outline>
-	<anchor name="aboveAR" x="690" y="340"/>
-	<anchor name="belowAR" x="800" y="-400"/>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>0.0595,0.5019,0.9985,1</string>
-		</dict>
-	</lib>
+  <advance width="1318"/>
+  <anchor x="680" y="380" name="aboveAR"/>
+  <anchor x="800" y="-400" name="belowAR"/>
+  <outline>
+    <component base="arAlefMaksura.fj"/>
+    <component base="arHamzaA" xOffset="700" yOffset="100"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>0.0595,0.5019,0.9985,1</string>
+    </dict>
+  </lib>
 </glyph>

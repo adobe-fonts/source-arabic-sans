@@ -1,42 +1,42 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <glyph name="arNoon.f" format="2">
-	<advance width="598"/>
-	<outline>
-		<component base="arNoonGhunna.f"/>
-		<component base="ar1A" xOffset="260" yOffset="340"/>
-	</outline>
-	<anchor name="aboveAR" x="250" y="480"/>
-	<anchor name="belowAR" x="300" y="-320"/>
-	<lib>
-		<dict>
-			<key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
-			<array>
-				<dict>
-					<key>alignment</key>
-					<integer>-1</integer>
-					<key>index</key>
-					<integer>0</integer>
-					<key>name</key>
-					<string>arNoonGhunna.f</string>
-				</dict>
-				<dict>
-					<key>alignment</key>
-					<integer>-1</integer>
-					<key>index</key>
-					<integer>1</integer>
-					<key>name</key>
-					<string>arDotAboveCCMP</string>
-				</dict>
-			</array>
-			<key>com.typemytype.robofont.mark</key>
-			<array>
-				<integer>0</integer>
-				<integer>0</integer>
-				<integer>1</integer>
-				<integer>1</integer>
-			</array>
-			<key>public.markColor</key>
-			<string>0.0595,0.5019,0.9985,1</string>
-		</dict>
-	</lib>
+  <advance width="598"/>
+  <anchor x="240" y="520" name="aboveAR"/>
+  <anchor x="300" y="-320" name="belowAR"/>
+  <outline>
+    <component base="arNoonGhunna.f"/>
+    <component base="ar1A" xOffset="260" yOffset="340"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>arNoonGhunna.f</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>arDotAboveCCMP</string>
+        </dict>
+      </array>
+      <key>com.typemytype.robofont.mark</key>
+      <array>
+        <integer>0</integer>
+        <integer>0</integer>
+        <integer>1</integer>
+        <integer>1</integer>
+      </array>
+      <key>public.markColor</key>
+      <string>0.0595,0.5019,0.9985,1</string>
+    </dict>
+  </lib>
 </glyph>

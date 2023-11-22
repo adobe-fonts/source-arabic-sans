@@ -1,16 +1,16 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <glyph name="arFathaDotted" format="2">
-	<unicode hex="065E"/>
-	<outline>
-		<contour>
-			<point x="-82" y="778" type="line"/>
-			<point x="100" y="946" type="line"/>
-			<point x="82" y="964" type="line"/>
-			<point x="-100" y="796" type="line"/>
-		</contour>
-		<component base="ar1A" xOffset="80" yOffset="730"/>
-		<component base="ar1A" xOffset="-80" yOffset="890"/>
-	</outline>
-	<anchor name="_aboveAR" x="0" y="740"/>
-	<anchor name="aboveAR" x="0" y="1000"/>
+  <unicode hex="065E"/>
+  <anchor x="0" y="740" name="_aboveAR"/>
+  <anchor x="0" y="1000" name="aboveAR"/>
+  <outline>
+    <contour>
+      <point x="-82" y="778" type="line"/>
+      <point x="100" y="946" type="line"/>
+      <point x="82" y="964" type="line"/>
+      <point x="-100" y="796" type="line"/>
+    </contour>
+    <component base="ar1A" xOffset="80" yOffset="730"/>
+    <component base="ar1A" xOffset="-80" yOffset="890"/>
+  </outline>
 </glyph>

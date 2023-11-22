@@ -1,20 +1,20 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <glyph name="arFehYeh" format="2">
-	<advance width="634"/>
-	<outline>
-		<component base="arFehDotlessAlefMaksura"/>
-		<component base="ar1A" xOffset="380" yOffset="580"/>
-		<component base="ar1A" xOffset="380" yOffset="580"/>
-		<component base="ar2B" xOffset="340" yOffset="-320"/>
-	</outline>
-	<anchor name="aboveAR1ST" x="370" y="720"/>
-	<anchor name="aboveAR2ND" x="40" y="320"/>
-	<anchor name="belowAR1ST" x="620" y="-300"/>
-	<anchor name="belowAR2ND" x="340" y="-460"/>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>0.9855,0.0093,0.9992,1</string>
-		</dict>
-	</lib>
+  <advance width="634"/>
+  <anchor x="360" y="760" name="aboveAR1ST"/>
+  <anchor x="40" y="320" name="aboveAR2ND"/>
+  <anchor x="620" y="-300" name="belowAR1ST"/>
+  <anchor x="340" y="-460" name="belowAR2ND"/>
+  <outline>
+    <component base="arFehDotlessAlefMaksura"/>
+    <component base="ar1A" xOffset="380" yOffset="580"/>
+    <component base="ar1A" xOffset="380" yOffset="580"/>
+    <component base="ar2B" xOffset="340" yOffset="-320"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>0.9855,0.0093,0.9992,1</string>
+    </dict>
+  </lib>
 </glyph>

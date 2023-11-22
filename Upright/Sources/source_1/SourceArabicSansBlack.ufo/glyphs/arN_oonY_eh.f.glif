@@ -1,19 +1,19 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <glyph name="arNoonYeh.f" format="2">
-	<advance width="880"/>
-	<outline>
-		<component base="arAlefMaksuraAlefMaksura.f"/>
-		<component base="ar2B" xOffset="380" yOffset="-320"/>
-		<component base="ar1A" xOffset="720" yOffset="480"/>
-	</outline>
-	<anchor name="aboveAR1ST" x="700" y="720"/>
-	<anchor name="aboveAR2ND" x="300" y="460"/>
-	<anchor name="belowAR1ST" x="740" y="-340"/>
-	<anchor name="belowAR2ND" x="400" y="-560"/>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>0.9855,0.0093,0.9992,1</string>
-		</dict>
-	</lib>
+  <advance width="880"/>
+  <anchor x="700" y="720" name="aboveAR1ST"/>
+  <anchor x="300" y="460" name="aboveAR2ND"/>
+  <anchor x="740" y="-340" name="belowAR1ST"/>
+  <anchor x="400" y="-580" name="belowAR2ND"/>
+  <outline>
+    <component base="arAlefMaksuraAlefMaksura.f"/>
+    <component base="ar2B" xOffset="380" yOffset="-320"/>
+    <component base="ar1A" xOffset="720" yOffset="480"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>0.9855,0.0093,0.9992,1</string>
+    </dict>
+  </lib>
 </glyph>
