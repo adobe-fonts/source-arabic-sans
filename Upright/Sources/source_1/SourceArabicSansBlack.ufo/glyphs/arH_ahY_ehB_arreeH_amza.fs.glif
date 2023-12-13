@@ -1,18 +1,18 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arHahYehBarreeHamza.fs" format="2">
-  <advance width="762"/>
-  <anchor x="490" y="660" name="aboveAR1ST"/>
-  <anchor x="-30" y="430" name="aboveAR2ND"/>
-  <anchor x="580" y="-360" name="belowAR1ST"/>
-  <anchor x="260" y="-360" name="belowAR2ND"/>
-  <outline>
-    <component base="arHahYehBarree.fs"/>
-    <component base="arHamzaA" xOffset="-10" yOffset="150"/>
-  </outline>
-  <lib>
-    <dict>
-      <key>public.markColor</key>
-      <string>0.9855,0.0093,0.9992,1</string>
-    </dict>
-  </lib>
+	<advance width="762"/>
+	<outline>
+		<component base="arHahYehBarree.fs"/>
+		<component base="arHamzaA" xOffset="-20" yOffset="150"/>
+	</outline>
+	<anchor name="aboveAR1ST" x="490" y="660"/>
+	<anchor name="aboveAR2ND" x="-40" y="430"/>
+	<anchor name="belowAR1ST" x="580" y="-360"/>
+	<anchor name="belowAR2ND" x="260" y="-360"/>
+	<lib>
+		<dict>
+			<key>public.markColor</key>
+			<string>0.9855,0.0093,0.9992,1</string>
+		</dict>
+	</lib>
 </glyph>

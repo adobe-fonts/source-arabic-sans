@@ -1,25 +1,25 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arNgAlefMaksura.f" format="2">
-  <advance width="772"/>
-  <anchor x="400" y="940" name="aboveAR1ST"/>
-  <anchor x="40" y="320" name="aboveAR2ND"/>
-  <anchor x="660" y="-300" name="belowAR1ST"/>
-  <anchor x="340" y="-420" name="belowAR2ND"/>
-  <outline>
-    <component base="arKafAlefMaksura.f"/>
-    <component base="ar3A.UYG" xOffset="420" yOffset="680"/>
-  </outline>
-  <lib>
-    <dict>
-      <key>com.typemytype.robofont.mark</key>
-      <array>
-        <integer>0</integer>
-        <integer>0</integer>
-        <integer>1</integer>
-        <integer>1</integer>
-      </array>
-      <key>public.markColor</key>
-      <string>0.9855,0.0093,0.9992,1</string>
-    </dict>
-  </lib>
+	<advance width="772"/>
+	<outline>
+		<component base="arKafAlefMaksura.f"/>
+		<component base="ar3A" xOffset="420" yOffset="680"/>
+	</outline>
+	<anchor name="aboveAR1ST" x="400" y="940"/>
+	<anchor name="aboveAR2ND" x="40" y="320"/>
+	<anchor name="belowAR1ST" x="660" y="-300"/>
+	<anchor name="belowAR2ND" x="340" y="-420"/>
+	<lib>
+		<dict>
+			<key>com.typemytype.robofont.mark</key>
+			<array>
+				<integer>0</integer>
+				<integer>0</integer>
+				<integer>1</integer>
+				<integer>1</integer>
+			</array>
+			<key>public.markColor</key>
+			<string>0.9855,0.0093,0.9992,1</string>
+		</dict>
+	</lib>
 </glyph>

@@ -1,19 +1,19 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arENoon.f" format="2">
-  <advance width="828"/>
-  <anchor x="670" y="520" name="aboveAR1ST"/>
-  <anchor x="240" y="520" name="aboveAR2ND"/>
-  <anchor x="680" y="-360" name="belowAR1ST"/>
-  <anchor x="290" y="-340" name="belowAR2ND"/>
-  <outline>
-    <component base="arAlefMaksuraNoonGhunna.f"/>
-    <component base="ar1A" xOffset="260" yOffset="340"/>
-    <component base="ar2V.a" xOffset="680" yOffset="-100"/>
-  </outline>
-  <lib>
-    <dict>
-      <key>public.markColor</key>
-      <string>0.9855,0.0093,0.9992,1</string>
-    </dict>
-  </lib>
+	<advance width="828"/>
+	<outline>
+		<component base="arAlefMaksuraNoonGhunna.f"/>
+		<component base="ar1A" xOffset="260" yOffset="340"/>
+		<component base="ar2V" xOffset="680" yOffset="-100"/>
+	</outline>
+	<anchor name="aboveAR1ST" x="670" y="520"/>
+	<anchor name="aboveAR2ND" x="240" y="520"/>
+	<anchor name="belowAR1ST" x="680" y="-360"/>
+	<anchor name="belowAR2ND" x="290" y="-340"/>
+	<lib>
+		<dict>
+			<key>public.markColor</key>
+			<string>0.9855,0.0093,0.9992,1</string>
+		</dict>
+	</lib>
 </glyph>

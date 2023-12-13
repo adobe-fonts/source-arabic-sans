@@ -1,25 +1,25 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arZwarakay" format="2">
-  <unicode hex="0659"/>
-  <anchor x="0" y="720" name="_aboveAR"/>
-  <anchor x="0" y="870" name="aboveAR"/>
-  <outline>
-    <contour>
-      <point x="-146" y="747" type="line"/>
-      <point x="128" y="747" type="line"/>
-      <point x="146" y="845" type="line"/>
-      <point x="-130" y="845" type="line"/>
-    </contour>
-  </outline>
-  <lib>
-    <dict>
-      <key>com.typemytype.robofont.mark</key>
-      <array>
-        <integer>0</integer>
-        <integer>0</integer>
-        <integer>1</integer>
-        <integer>1</integer>
-      </array>
-    </dict>
-  </lib>
+	<unicode hex="0659"/>
+	<outline>
+		<contour>
+			<point x="-146" y="747" type="line"/>
+			<point x="128" y="747" type="line"/>
+			<point x="146" y="845" type="line"/>
+			<point x="-130" y="845" type="line"/>
+		</contour>
+	</outline>
+	<anchor name="_aboveAR" x="0" y="720"/>
+	<anchor name="aboveAR" x="0" y="870"/>
+	<lib>
+		<dict>
+			<key>com.typemytype.robofont.mark</key>
+			<array>
+				<integer>0</integer>
+				<integer>0</integer>
+				<integer>1</integer>
+				<integer>1</integer>
+			</array>
+		</dict>
+	</lib>
 </glyph>

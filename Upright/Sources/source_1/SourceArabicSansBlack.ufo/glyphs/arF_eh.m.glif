@@ -1,23 +1,23 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arFeh.m" format="2">
-  <advance width="504"/>
-  <anchor x="230" y="820" name="aboveAR"/>
-  <anchor x="260" y="-180" name="belowAR"/>
-  <outline>
-    <component base="arFehDotless.m"/>
-    <component base="ar1A" xOffset="250" yOffset="580"/>
-  </outline>
-  <lib>
-    <dict>
-      <key>com.typemytype.robofont.mark</key>
-      <array>
-        <integer>0</integer>
-        <integer>0</integer>
-        <integer>1</integer>
-        <integer>1</integer>
-      </array>
-      <key>public.markColor</key>
-      <string>0.0595,0.5019,0.9985,1</string>
-    </dict>
-  </lib>
+	<advance width="504"/>
+	<outline>
+		<component base="arFehDotless.m"/>
+		<component base="ar1A" xOffset="250" yOffset="580"/>
+	</outline>
+	<anchor name="aboveAR" x="230" y="820"/>
+	<anchor name="belowAR" x="260" y="-180"/>
+	<lib>
+		<dict>
+			<key>com.typemytype.robofont.mark</key>
+			<array>
+				<integer>0</integer>
+				<integer>0</integer>
+				<integer>1</integer>
+				<integer>1</integer>
+			</array>
+			<key>public.markColor</key>
+			<string>0.0595,0.5019,0.9985,1</string>
+		</dict>
+	</lib>
 </glyph>

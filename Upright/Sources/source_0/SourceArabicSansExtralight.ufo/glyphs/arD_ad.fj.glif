@@ -1,16 +1,16 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arDad.fj" format="2">
-  <advance width="2008"/>
-  <anchor x="1540" y="600" name="aboveAR"/>
-  <anchor x="1720" y="-180" name="belowAR"/>
-  <outline>
-    <component base="arSad.fj"/>
-    <component base="ar1A" xOffset="1560" yOffset="400"/>
-  </outline>
-  <lib>
-    <dict>
-      <key>public.markColor</key>
-      <string>0.0595,0.5019,0.9985,1</string>
-    </dict>
-  </lib>
+	<advance width="2008"/>
+	<outline>
+		<component base="arSad.fj"/>
+		<component base="ar1A" xOffset="1560" yOffset="400"/>
+	</outline>
+	<anchor name="aboveAR" x="1540" y="600"/>
+	<anchor name="belowAR" x="1720" y="-180"/>
+	<lib>
+		<dict>
+			<key>public.markColor</key>
+			<string>0.0595,0.5019,0.9985,1</string>
+		</dict>
+	</lib>
 </glyph>

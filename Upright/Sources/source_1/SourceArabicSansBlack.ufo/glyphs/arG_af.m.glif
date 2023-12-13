@@ -1,42 +1,42 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arGaf.m" format="2">
-  <advance width="476"/>
-  <anchor x="240" y="940" name="aboveAR"/>
-  <anchor x="270" y="-180" name="belowAR"/>
-  <outline>
-    <component base="arKaf.m"/>
-    <component base="arStroke" xOffset="260" yOffset="720"/>
-  </outline>
-  <lib>
-    <dict>
-      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
-      <array>
-        <dict>
-          <key>alignment</key>
-          <integer>-1</integer>
-          <key>index</key>
-          <integer>0</integer>
-          <key>name</key>
-          <string>arKaf.m</string>
-        </dict>
-        <dict>
-          <key>alignment</key>
-          <integer>-1</integer>
-          <key>index</key>
-          <integer>1</integer>
-          <key>name</key>
-          <string>arStrokeCCMP</string>
-        </dict>
-      </array>
-      <key>com.typemytype.robofont.mark</key>
-      <array>
-        <integer>0</integer>
-        <integer>0</integer>
-        <integer>1</integer>
-        <integer>1</integer>
-      </array>
-      <key>public.markColor</key>
-      <string>0.0595,0.5019,0.9985,1</string>
-    </dict>
-  </lib>
+	<advance width="476"/>
+	<outline>
+		<component base="arKaf.m"/>
+		<component base="arStroke" xOffset="260" yOffset="720"/>
+	</outline>
+	<anchor name="aboveAR" x="240" y="940"/>
+	<anchor name="belowAR" x="270" y="-180"/>
+	<lib>
+		<dict>
+			<key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+			<array>
+				<dict>
+					<key>alignment</key>
+					<integer>-1</integer>
+					<key>index</key>
+					<integer>0</integer>
+					<key>name</key>
+					<string>arKaf.m</string>
+				</dict>
+				<dict>
+					<key>alignment</key>
+					<integer>-1</integer>
+					<key>index</key>
+					<integer>1</integer>
+					<key>name</key>
+					<string>arStrokeCCMP</string>
+				</dict>
+			</array>
+			<key>com.typemytype.robofont.mark</key>
+			<array>
+				<integer>0</integer>
+				<integer>0</integer>
+				<integer>1</integer>
+				<integer>1</integer>
+			</array>
+			<key>public.markColor</key>
+			<string>0.0595,0.5019,0.9985,1</string>
+		</dict>
+	</lib>
 </glyph>

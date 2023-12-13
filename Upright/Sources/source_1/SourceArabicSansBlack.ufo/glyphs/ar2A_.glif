@@ -1,22 +1,22 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <glyph name="ar2A" format="2">
-  <anchor x="0" y="0" name="_aboveAR"/>
-  <anchor x="-20" y="200" name="aboveAR"/>
-  <outline>
-    <component base="ar1A" xScale="0.9" yScale="0.9" xOffset="-86"/>
-    <component base="ar1A" xScale="0.9" yScale="0.9" xOffset="86"/>
-  </outline>
-  <lib>
-    <dict>
-      <key>com.typemytype.robofont.mark</key>
-      <array>
-        <integer>0</integer>
-        <integer>0</integer>
-        <integer>1</integer>
-        <integer>1</integer>
-      </array>
-      <key>public.markColor</key>
-      <string>0.4,0.8,0.9989,1</string>
-    </dict>
-  </lib>
+	<outline>
+		<component base="ar1A" xScale="0.9" yScale="0.9" xOffset="-86"/>
+		<component base="ar1A" xScale="0.9" yScale="0.9" xOffset="86"/>
+	</outline>
+	<anchor name="_aboveAR" x="0" y="0"/>
+	<anchor name="aboveAR" x="-20" y="200"/>
+	<lib>
+		<dict>
+			<key>com.typemytype.robofont.mark</key>
+			<array>
+				<integer>0</integer>
+				<integer>0</integer>
+				<integer>1</integer>
+				<integer>1</integer>
+			</array>
+			<key>public.markColor</key>
+			<string>0.4,0.8,0.9989,1</string>
+		</dict>
+	</lib>
 </glyph>

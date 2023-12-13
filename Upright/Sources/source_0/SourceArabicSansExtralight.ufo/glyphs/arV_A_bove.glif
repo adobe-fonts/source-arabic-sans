@@ -1,33 +1,33 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arVAbove" format="2">
-  <unicode hex="065A"/>
-  <anchor x="0" y="740" name="_aboveAR"/>
-  <anchor x="0" y="1000" name="aboveAR"/>
-  <outline>
-    <contour>
-      <point x="-8" y="766" type="curve"/>
-      <point x="8" y="768" type="line"/>
-      <point x="86" y="940" type="line"/>
-      <point x="62" y="940" type="line"/>
-      <point x="0" y="800" type="line"/>
-      <point x="-2" y="800" type="line"/>
-      <point x="-16" y="834"/>
-      <point x="-46" y="896"/>
-      <point x="-74" y="942" type="curve"/>
-      <point x="-96" y="940" type="line"/>
-      <point x="-64" y="886"/>
-      <point x="-30" y="820"/>
-    </contour>
-  </outline>
-  <lib>
-    <dict>
-      <key>com.typemytype.robofont.mark</key>
-      <array>
-        <integer>0</integer>
-        <integer>0</integer>
-        <integer>1</integer>
-        <integer>1</integer>
-      </array>
-    </dict>
-  </lib>
+	<unicode hex="065A"/>
+	<outline>
+		<contour>
+			<point x="-8" y="766" type="curve"/>
+			<point x="8" y="768" type="line"/>
+			<point x="86" y="940" type="line"/>
+			<point x="62" y="940" type="line"/>
+			<point x="0" y="800" type="line"/>
+			<point x="-2" y="800" type="line"/>
+			<point x="-16" y="834"/>
+			<point x="-46" y="896"/>
+			<point x="-74" y="942" type="curve"/>
+			<point x="-96" y="940" type="line"/>
+			<point x="-64" y="886"/>
+			<point x="-30" y="820"/>
+		</contour>
+	</outline>
+	<anchor name="_aboveAR" x="0" y="740"/>
+	<anchor name="aboveAR" x="0" y="1000"/>
+	<lib>
+		<dict>
+			<key>com.typemytype.robofont.mark</key>
+			<array>
+				<integer>0</integer>
+				<integer>0</integer>
+				<integer>1</integer>
+				<integer>1</integer>
+			</array>
+		</dict>
+	</lib>
 </glyph>

@@ -1,25 +1,25 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arPehYehBarree" format="2">
-  <advance width="520"/>
-  <anchor x="340" y="640" name="aboveAR1ST"/>
-  <anchor x="70" y="360" name="aboveAR2ND"/>
-  <anchor x="360" y="-700" name="belowAR1ST"/>
-  <anchor x="40" y="-360" name="belowAR2ND"/>
-  <outline>
-    <component base="arAlefMaksuraYehBarree"/>
-    <component base="ar3B" xOffset="340" yOffset="-340"/>
-  </outline>
-  <lib>
-    <dict>
-      <key>com.typemytype.robofont.mark</key>
-      <array>
-        <real>0.8</real>
-        <real>0.8</real>
-        <real>0.6</real>
-        <integer>1</integer>
-      </array>
-      <key>public.markColor</key>
-      <string>0.9855,0.0093,0.9992,1</string>
-    </dict>
-  </lib>
+	<advance width="520"/>
+	<outline>
+		<component base="arAlefMaksuraYehBarree"/>
+		<component base="ar3B" xOffset="360" yOffset="-340"/>
+	</outline>
+	<anchor name="aboveAR1ST" x="340" y="640"/>
+	<anchor name="belowAR1ST" x="380" y="-700"/>
+	<anchor name="belowAR2ND" x="40" y="-560"/>
+	<anchor name="aboveAR2ND" x="80" y="460"/>
+	<lib>
+		<dict>
+			<key>com.typemytype.robofont.mark</key>
+			<array>
+				<real>0.8</real>
+				<real>0.8</real>
+				<real>0.6</real>
+				<integer>1</integer>
+			</array>
+			<key>public.markColor</key>
+			<string>0.9855,0.0093,0.9992,1</string>
+		</dict>
+	</lib>
 </glyph>

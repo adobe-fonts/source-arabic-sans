@@ -26,8 +26,8 @@
 @MARKS_ABOVE_ARAB = [arFatha arFathatan arDamma arDammatan arShadda arSukun arMadda arHamzaAbove arAlefAbove arDammaInverted arNoonGhunnaMark arTahAbove arZwarakay arVAbove arVInvertedAbove arDammaReversed arFathaDotted arShaddaAlefAbove arShaddaFatha arShaddaFathatan arShaddaDamma arShaddaDammatan arShaddaKasra arShaddaKasratan arHamzaAboveFatha arHamzaAboveFathatan arHamzaAboveDamma arHamzaAboveDammatan arHamzaAboveSukun];
 @MARKS_BELOW_ARAB = [arKasra arKasratan arHamzaB arAlefBelow arDotBelow arHamzaBelowKasra arHamzaBelowKasratan];
 @MARKS_ALL_ARAB = [@MARKS_ABOVE_ARAB @MARKS_BELOW_ARAB];
-@DOTS_ABOVE_ARAB = [arHamzaA ar1A ar2A ar3A ar3A.UYG arWasla arMaddaC arTahA arStroke arGoal];
-@DOTS_BELOW_ARAB = [ar1C ar3C ar3C.s arHamzaB ar1B ar2B ar2V ar2V.a ar3B];
+@DOTS_ABOVE_ARAB = [arHamzaA ar1A ar2A ar3A arWasla arMaddaC arTahA arStroke arGoal]; # ar3A.UYG 
+@DOTS_BELOW_ARAB = [ar1C arHamzaB ar1B ar2B ar2V ar2V.a ar3B]; # ar3C ar3C.s 
 @DOTS_ALL_ARAB = [@DOTS_ABOVE_ARAB @DOTS_BELOW_ARAB];
 
 @MARKS_LATN = [gravecmb acutecmb circumflexcmb caroncmb tildecmb dieresiscmb macroncmb brevecmb ringcmb hungarumlautcmb dotaccentcmb];
