@@ -36,22 +36,20 @@
 			<point x="-50" y="0"/>
 		</contour>
 		<contour>
-			<point x="128" y="-398" type="line"/>
-			<point x="205" y="-305" type="line"/>
-			<point x="112" y="-222" type="line"/>
-			<point x="35" y="-316" type="line"/>
+			<point x="148" y="-400" type="line"/>
+			<point x="225" y="-307" type="line"/>
+			<point x="132" y="-224" type="line"/>
+			<point x="55" y="-318" type="line"/>
 		</contour>
 		<contour>
-			<point x="28" y="-258" type="line"/>
-			<point x="105" y="-165" type="line"/>
-			<point x="12" y="-82" type="line"/>
-			<point x="-65" y="-176" type="line"/>
-		</contour>
-		<contour>
-			<point x="228" y="-258" type="line"/>
-			<point x="305" y="-165" type="line"/>
-			<point x="212" y="-82" type="line"/>
-			<point x="135" y="-176" type="line"/>
+			<point x="71" y="-260" type="line"/>
+			<point x="136" y="-181" type="line"/>
+			<point x="226" y="-260" type="line"/>
+			<point x="303" y="-166" type="line"/>
+			<point x="209" y="-82" type="line"/>
+			<point x="144" y="-162" type="line"/>
+			<point x="54" y="-82" type="line"/>
+			<point name="hintRef0001" x="-23" y="-177" type="line"/>
 		</contour>
 	</outline>
 	<lib>
@@ -65,14 +63,24 @@
 						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -155 -21</string>
+							<string>hstem -160 -21</string>
+							<string>hstem 0 176</string>
+							<string>vstem -90 536</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -156 -21</string>
 							<string>hstem 0 176</string>
 							<string>vstem -90 536</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>c40e5638deab035bd9ca4dee43cce561a623ca61e09a8b2fc343eace47f7f7e056fac9c07c5f0ca49338e5e3d4c0b82b8f8791b26519a629112671abef01d618</string>
+				<string>b21612d9c01b0d5d5d7a69867af69c285501383f60c0515d0ed48526e02d0f0a460670e9d4f378db76cd41f62dd2cc13cd7b860b2843bc4d805ca62828670bfc</string>
 			</dict>
 		</dict>
 	</lib>

@@ -57,8 +57,14 @@
 		</contour>
 		<component base="arGoal" xOffset="430" yOffset="-180"/>
 	</outline>
-	<anchor name="aboveAR1ST" x="410" y="500"/>
-	<anchor name="aboveAR2ND" x="110" y="250"/>
-	<anchor name="belowAR1ST" x="470" y="-540"/>
-	<anchor name="belowAR2ND" x="180" y="-360"/>
+	<anchor name="aboveAR1ST" x="410" y="520"/>
+	<anchor name="aboveAR2ND" x="120" y="250"/>
+	<anchor name="belowAR1ST" x="470" y="-560"/>
+	<anchor name="belowAR2ND" x="180" y="-420"/>
+	<lib>
+		<dict>
+			<key>public.markColor</key>
+			<string>0.4,1,0.8,1</string>
+		</dict>
+	</lib>
 </glyph>

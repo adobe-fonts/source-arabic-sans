@@ -1,26 +1,41 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arLamAlefMaksura.fj" format="2">
-	<advance width="1620"/>
+	<advance width="1619"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="1620" y="0" type="curve"/>
-			<point x="1649" y="0"/>
-			<point x="1672" y="21"/>
-			<point x="1672" y="51" type="curve"/>
-			<point x="1672" y="79"/>
-			<point x="1649" y="101"/>
-			<point x="1620" y="101" type="curve"/>
-			<point x="1581" y="101"/>
+			<point name="hintRef0000" x="708" y="-293" type="curve"/>
+			<point x="1008" y="-293"/>
+			<point x="1169" y="-266"/>
+			<point x="1280" y="-221" type="curve"/>
+			<point x="1384" y="-181"/>
+			<point x="1430" y="-116"/>
+			<point x="1430" y="-33" type="curve"/>
+			<point x="1430" y="0"/>
+			<point x="1422" y="25"/>
+			<point x="1396" y="45" type="curve"/>
+			<point x="1428" y="61"/>
+			<point x="1454" y="85"/>
+			<point x="1470" y="114" type="curve"/>
+			<point x="1492" y="36"/>
+			<point x="1553" y="0"/>
+			<point x="1619" y="0" type="curve"/>
+			<point x="1648" y="0"/>
+			<point x="1671" y="21"/>
+			<point x="1671" y="51" type="curve"/>
+			<point x="1671" y="79"/>
+			<point x="1648" y="101"/>
+			<point x="1619" y="101" type="curve"/>
+			<point name="hintRef0001" x="1580" y="101"/>
 			<point x="1538" y="118"/>
 			<point x="1538" y="193" type="curve"/>
 			<point x="1538" y="716" type="line"/>
 			<point x="1449" y="710" type="line"/>
-			<point x="1455" y="274" type="line"/>
-			<point x="1449" y="147"/>
-			<point x="1370" y="104"/>
+			<point x="1455" y="287" type="line"/>
+			<point x="1455" y="155"/>
+			<point x="1377" y="104"/>
 			<point x="1256" y="104" type="curve"/>
 			<point x="1226" y="14" type="line"/>
-			<point name="hintRef0001" x="1323" y="-8"/>
+			<point name="hintRef0002" x="1323" y="-8"/>
 			<point x="1358" y="-21"/>
 			<point x="1358" y="-51" type="curve"/>
 			<point x="1358" y="-98"/>
@@ -29,24 +44,9 @@
 			<point x="469" y="-192"/>
 			<point x="196" y="-147"/>
 			<point x="45" y="-113" type="curve"/>
-			<point name="hintRef0002" x="56" y="-212" type="line"/>
-			<point name="hintRef0003" x="198" y="-248"/>
+			<point name="hintRef0003" x="56" y="-212" type="line"/>
+			<point x="198" y="-248"/>
 			<point x="418" y="-293"/>
-			<point x="708" y="-293" type="curve"/>
-			<point x="1008" y="-293"/>
-			<point x="1169" y="-266"/>
-			<point x="1280" y="-221" type="curve"/>
-			<point x="1384" y="-181"/>
-			<point x="1430" y="-116"/>
-			<point x="1430" y="-33" type="curve"/>
-			<point x="1430" y="0"/>
-			<point x="1422" y="24"/>
-			<point x="1397" y="44" type="curve"/>
-			<point x="1427" y="60"/>
-			<point x="1451" y="82"/>
-			<point x="1467" y="110" type="curve"/>
-			<point x="1492" y="38"/>
-			<point x="1552" y="0"/>
 		</contour>
 	</outline>
 	<lib>
@@ -62,7 +62,7 @@
 						<array>
 							<string>hstem -293 101</string>
 							<string>hstem 0 101</string>
-							<string>vstem 1452 86</string>
+							<string>vstem 1358 72</string>
 						</array>
 					</dict>
 					<dict>
@@ -71,7 +71,8 @@
 						<key>stems</key>
 						<array>
 							<string>hstem -293 101</string>
-							<string>vstem 1358 72</string>
+							<string>hstem 0 101</string>
+							<string>vstem 1455 83</string>
 						</array>
 					</dict>
 					<dict>
@@ -79,7 +80,7 @@
 						<string>hintRef0002</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -191 -21</string>
+							<string>hstem -293 101</string>
 							<string>vstem 1358 72</string>
 						</array>
 					</dict>
@@ -88,13 +89,13 @@
 						<string>hintRef0003</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -293 101</string>
+							<string>hstem -191 -21</string>
 							<string>vstem 1358 72</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>78a0e79e225878a7c5e86305a33504d3a348da3b86b81d6f49783abc498bd951ad6de17a52f48be937f8fe6cd74f70d1ad668caaffbb4e511510ca5efe3381d0</string>
+				<string>3df8e6402aebf351e0eae40aa0ee465cb330d6e30e236160cd8c5d3fde791a2c3cca7171ea70c5b2efb615d362c4e8c26c84fa6639616c8d0ee97723038f0e92</string>
 			</dict>
 		</dict>
 	</lib>

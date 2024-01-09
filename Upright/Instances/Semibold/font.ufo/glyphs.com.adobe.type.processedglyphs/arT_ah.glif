@@ -4,21 +4,7 @@
 	<advance width="762"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="514" y="286" type="curve"/>
-			<point x="590" y="286"/>
-			<point x="644" y="238"/>
-			<point x="644" y="197" type="curve"/>
-			<point x="644" y="146"/>
-			<point x="584" y="118"/>
-			<point x="391" y="118" type="curve"/>
-			<point x="338" y="118"/>
-			<point x="292" y="118"/>
-			<point x="250" y="118" type="curve"/>
-			<point x="343" y="245"/>
-			<point x="440" y="286"/>
-		</contour>
-		<contour>
-			<point x="389" y="0" type="curve"/>
+			<point name="hintRef0000" x="389" y="0" type="curve"/>
 			<point x="540" y="0"/>
 			<point x="609" y="21"/>
 			<point x="655" y="62" type="curve"/>
@@ -28,24 +14,40 @@
 			<point x="718" y="292"/>
 			<point x="633" y="394"/>
 			<point x="529" y="394" type="curve"/>
-			<point x="451" y="394"/>
-			<point x="366" y="362"/>
-			<point x="282" y="278" type="curve"/>
+			<point x="454" y="394"/>
+			<point x="368" y="361"/>
+			<point x="282" y="272" type="curve"/>
 			<point x="285" y="360" type="line"/>
 			<point x="285" y="714" type="line"/>
 			<point x="183" y="708" type="line"/>
-			<point x="191" y="164" type="line"/>
-			<point x="182" y="150"/>
-			<point x="173" y="136"/>
-			<point x="164" y="120" type="curve"/>
-			<point x="123" y="122"/>
-			<point x="83" y="124"/>
-			<point x="42" y="128" type="curve"/>
-			<point x="47" y="29" type="line"/>
-			<point x="125" y="9"/>
+			<point x="191" y="162" type="line"/>
+			<point x="181" y="148"/>
+			<point x="172" y="133"/>
+			<point x="164" y="119" type="curve"/>
+			<point x="122" y="122"/>
+			<point x="83" y="125"/>
+			<point x="42" y="130" type="curve"/>
+			<point x="47" y="31" type="line"/>
+			<point x="125" y="8"/>
 			<point x="222" y="0"/>
 		</contour>
+		<contour>
+			<point x="391" y="112" type="curve"/>
+			<point x="338" y="112"/>
+			<point x="291" y="112"/>
+			<point x="248" y="114" type="curve"/>
+			<point x="343" y="244"/>
+			<point x="440" y="286"/>
+			<point x="514" y="286" type="curve"/>
+			<point x="590" y="286"/>
+			<point x="644" y="238"/>
+			<point x="644" y="197" type="curve"/>
+			<point x="644" y="145"/>
+			<point x="584" y="112"/>
+		</contour>
 	</outline>
+	<anchor name="aboveAR" x="496" y="604"/>
+	<anchor name="belowAR" x="448" y="-180"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -57,7 +59,7 @@
 						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 0 118</string>
+							<string>hstem 0 112</string>
 							<string>hstem 286 108</string>
 							<string>vstem 187 98</string>
 							<string>vstem 644 74</string>
@@ -65,7 +67,7 @@
 					</dict>
 				</array>
 				<key>id</key>
-				<string>b6932f52e9732d73f311d6fa0073e8f431e16e47ba600eeeb2c62071210ec9582870f5080300f6f4e44829bf15241ee290c19edb9d160cd6693deefab45631bc</string>
+				<string>36bfbec087a4f07046ec3071187847f2b0765e57a9b57392b27fc0c75646bd3d7cc8ec0c8b61b781888dd504f598b75f7533a3f69afa7694989a3c731ee75c85</string>
 			</dict>
 		</dict>
 	</lib>

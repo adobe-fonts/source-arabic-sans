@@ -31,7 +31,7 @@
 			<point x="880" y="176" type="curve"/>
 			<point x="838" y="176"/>
 			<point x="814" y="188"/>
-			<point x="794" y="248" type="curve"/>
+			<point x="795" y="248" type="curve"/>
 			<point x="762" y="350"/>
 			<point x="704" y="402"/>
 			<point x="580" y="402" type="curve"/>
@@ -41,7 +41,7 @@
 			<point x="316" y="57"/>
 			<point x="359" y="25"/>
 			<point x="432" y="4" type="curve"/>
-			<point x="496" y="-14" type="line"/>
+			<point x="496" y="-13" type="line"/>
 			<point x="553" y="-29"/>
 			<point x="562" y="-32"/>
 			<point x="562" y="-50" type="curve"/>
@@ -62,16 +62,16 @@
 			<point x="126" y="-288"/>
 		</contour>
 		<contour>
-			<point x="870" y="-300" type="line"/>
-			<point name="hintRef0001" x="966" y="-184" type="line"/>
-			<point x="850" y="-80" type="line"/>
-			<point x="754" y="-198" type="line"/>
+			<point x="750" y="-460" type="line"/>
+			<point x="846" y="-344" type="line"/>
+			<point x="730" y="-240" type="line"/>
+			<point x="634" y="-358" type="line"/>
 		</contour>
 	</outline>
 	<anchor name="aboveAR1ST" x="720" y="550"/>
 	<anchor name="aboveAR2ND" x="300" y="460"/>
+	<anchor name="belowAR1ST" x="760" y="-500"/>
 	<anchor name="belowAR2ND" x="380" y="-420"/>
-	<anchor name="belowAR1ST" x="880" y="-320"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -91,22 +91,9 @@
 							<string>vstem 562 122</string>
 						</array>
 					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintRef0001</string>
-						<key>stems</key>
-						<array>
-							<string>hstem -163 -21</string>
-							<string>hstem 0 176</string>
-							<string>hstem 244 158</string>
-							<string>vstem 40 122</string>
-							<string>vstem 316 112</string>
-							<string>vstem 562 122</string>
-						</array>
-					</dict>
 				</array>
 				<key>id</key>
-				<string>ab5c453f6f7dc86bd5359d52b2bf4a567782768252a84f99f05f14ee5d7da2923eaf83eeb8d41940ce914763d7d0b171fbf0849eb3ea9e486bcbc06c00babe0d</string>
+				<string>a3ea5344f7813ce024fe621f75bfd971adbb6fc9d2954379334da1fc0071d4aa893f3e4d6c3e2e2d4a745bf0835ad62f99f20a8f541f4159481bfc578f4e002f</string>
 			</dict>
 		</dict>
 	</lib>

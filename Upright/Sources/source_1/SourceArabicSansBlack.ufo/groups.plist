@@ -21,6 +21,7 @@
 			<string>arVInvertedAbove</string>
 			<string>arDammaReversed</string>
 			<string>arFathaDotted</string>
+			<string>arWasla</string>
 			<string>arShaddaAlefAbove</string>
 			<string>arShaddaFatha</string>
 			<string>arShaddaFathatan</string>
@@ -71,7 +72,6 @@
 			<string>ringcmb.cap</string>
 			<string>hungarumlautcmb.cap</string>
 			<string>dotaccentcmb.cap</string>
-			<string>cedillacmb.cap</string>
 			<string>ogonekcmb</string>
 			<string>tildeoverlaycmb</string>
 		</array>
@@ -812,6 +812,10 @@
 			<string>arKhah.f</string>
 			<string>arTcheh</string>
 			<string>arTcheh.f</string>
+			<string>arHah.a</string>
+			<string>arJeem.a</string>
+			<string>arKhah.a</string>
+			<string>arTcheh.a</string>
 		</array>
 		<key>public.kern1.ARA_HAMZA</key>
 		<array>
@@ -1052,7 +1056,6 @@
 			<string>arWawHamzaHigh.f</string>
 			<string>arUHamzaAbove</string>
 			<string>arUHamzaAbove.f</string>
-			<string>arWaw.fwide</string>
 		</array>
 		<key>public.kern1.ARA_YEH</key>
 		<array>
@@ -1340,7 +1343,6 @@
 			<string>arYeh.f</string>
 			<string>arE.f</string>
 			<string>arYehHamzaAbove.f</string>
-			<string>arAlefMaksura.fwide</string>
 			<string>arAlefMaksuraAlefMaksura</string>
 			<string>arAlefMaksuraAlefMaksura.f</string>
 			<string>arAlefMaksuraE</string>
@@ -1954,6 +1956,7 @@
 			<string>ellipsis</string>
 			<string>quotesinglbase</string>
 			<string>quotedblbase</string>
+			<string>arDecimal</string>
 		</array>
 		<key>public.kern1.PCT_EMDASH_LEFT</key>
 		<array>
@@ -2072,7 +2075,6 @@
 			<string>arE.i</string>
 			<string>arHehGoal.ic</string>
 			<string>arBeh.id</string>
-			<string>arHehGoal.ie</string>
 		</array>
 		<key>public.kern2.ARA_COLON</key>
 		<array>
@@ -2204,7 +2206,14 @@
 		<key>public.kern2.ARA_HEHGOAL_I</key>
 		<array>
 			<string>arHehGoal.i</string>
-			<string>arHehGoal.id</string>
+			<string>arHehGoalAlefMaksura</string>
+			<string>arHehGoalE</string>
+			<string>arHehGoalYeh</string>
+			<string>arHehGoalYehHamza</string>
+			<string>arHehGoalAlefMaksura.j</string>
+			<string>arHehGoalE.j</string>
+			<string>arHehGoalYeh.j</string>
+			<string>arHehGoalYehHamza.j</string>
 		</array>
 		<key>public.kern2.ARA_HEH_I</key>
 		<array>
@@ -2382,7 +2391,6 @@
 			<string>arSeenReh</string>
 			<string>arSeenAlefMaksura</string>
 			<string>arSeenAlefMaksura.j</string>
-			<string>arHehGoal.ia</string>
 			<string>arSeenE.j</string>
 			<string>arSeenYeh.j</string>
 			<string>arSeenYehHamza.j</string>
@@ -2932,6 +2940,7 @@
 			<string>ellipsis</string>
 			<string>quotesinglbase</string>
 			<string>quotedblbase</string>
+			<string>arDecimal</string>
 		</array>
 		<key>public.kern2.PCT_EMDASH_RIGHT</key>
 		<array>

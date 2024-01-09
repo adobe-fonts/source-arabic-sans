@@ -286,6 +286,13 @@
 			<key>public.kern2.ARA_TEH_I</key>
 			<integer>140</integer>
 		</dict>
+		<key>arMeem.a</key>
+		<dict>
+			<key>arNine</key>
+			<integer>-40</integer>
+			<key>arSix</key>
+			<integer>-100</integer>
+		</dict>
 		<key>arNine</key>
 		<dict>
 			<key>arSix</key>
@@ -812,6 +819,15 @@
 			<key>public.kern2.PCT_QUOTELEFT_RIGHT</key>
 			<integer>-20</integer>
 		</dict>
+		<key>public.kern1.ARA_HAMZA</key>
+		<dict>
+			<key>arNine</key>
+			<integer>-40</integer>
+			<key>arSeven</key>
+			<integer>-20</integer>
+			<key>arSix</key>
+			<integer>-100</integer>
+		</dict>
 		<key>public.kern1.ARA_HEH</key>
 		<dict>
 			<key>public.kern2.PCT_QUOTELEFT_RIGHT</key>
@@ -1083,8 +1099,14 @@
 		</dict>
 		<key>public.kern1.ARA_MEEM</key>
 		<dict>
+			<key>arNine</key>
+			<integer>-20</integer>
 			<key>arParenLeft</key>
 			<integer>20</integer>
+			<key>arSeven</key>
+			<integer>-20</integer>
+			<key>arSix</key>
+			<integer>-60</integer>
 			<key>public.kern2.PCT_QUOTELEFT_RIGHT</key>
 			<integer>-60</integer>
 			<key>public.kern2.PCT_QUOTE_RIGHT</key>

@@ -3,21 +3,7 @@
 	<advance width="534"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="222" y="304" type="curve"/>
-			<point x="222" y="380"/>
-			<point x="278" y="444"/>
-			<point x="338" y="444" type="curve"/>
-			<point x="400" y="444"/>
-			<point x="450" y="356"/>
-			<point x="450" y="220" type="curve"/>
-			<point x="423" y="212"/>
-			<point x="396" y="206"/>
-			<point x="342" y="206" type="curve"/>
-			<point x="269" y="206"/>
-			<point x="222" y="226"/>
-		</contour>
-		<contour>
-			<point x="288" y="-222" type="curve"/>
+			<point name="hintRef0000" x="288" y="-222" type="curve"/>
 			<point x="850" y="-222" type="line"/>
 			<point x="852" y="-192" type="line"/>
 			<point x="294" y="-192" type="line"/>
@@ -52,6 +38,20 @@
 			<point x="100" y="-222"/>
 		</contour>
 		<contour>
+			<point x="342" y="206" type="curve"/>
+			<point x="269" y="206"/>
+			<point x="222" y="226"/>
+			<point x="222" y="304" type="curve"/>
+			<point x="222" y="380"/>
+			<point x="278" y="444"/>
+			<point x="338" y="444" type="curve"/>
+			<point x="400" y="444"/>
+			<point x="450" y="356"/>
+			<point x="450" y="220" type="curve"/>
+			<point x="422" y="212"/>
+			<point x="396" y="206"/>
+		</contour>
+		<contour>
 			<point x="266" y="596" type="line"/>
 			<point x="300" y="634" type="line"/>
 			<point x="262" y="670" type="line"/>
@@ -64,6 +64,10 @@
 			<point x="340" y="632" type="line"/>
 		</contour>
 	</outline>
+	<anchor name="aboveAR1ST" x="300" y="760"/>
+	<anchor name="aboveAR2ND" x="0" y="240"/>
+	<anchor name="belowAR1ST" x="420" y="-360"/>
+	<anchor name="belowAR2ND" x="180" y="-360"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -85,7 +89,7 @@
 					</dict>
 				</array>
 				<key>id</key>
-				<string>93c046b55a5b55506091c57877a864ba646111aabc2b312754415c6ecf108929261cc488dc4dead6d76129e76f528c38250369f3b963ba409d009525c3630e24</string>
+				<string>fe1f73d74f02078f2fe731d24287c9ba359d54667695b313c9d9127990c325c299a1cf8456e78a75cb27c9bcaa7742282ec2e9a2d94ece2685447bbdb685d4c5</string>
 			</dict>
 		</dict>
 	</lib>

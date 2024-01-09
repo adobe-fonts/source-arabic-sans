@@ -1,27 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arFehDotless.i" format="2">
-	<advance width="462"/>
+	<advance width="490"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="135" y="376" type="curve"/>
-			<point x="135" y="411"/>
-			<point x="173" y="444"/>
-			<point x="211" y="444" type="curve"/>
-			<point x="258" y="444"/>
-			<point x="307" y="403"/>
-			<point x="322" y="333" type="curve"/>
-			<point x="294" y="330"/>
-			<point x="255" y="328"/>
-			<point x="237" y="328" type="curve"/>
-			<point x="174" y="328"/>
-			<point x="135" y="343"/>
-		</contour>
-		<contour>
-			<point x="0" y="0" type="curve"/>
+			<point name="hintRef0000" x="0" y="0" type="curve"/>
 			<point x="177" y="0"/>
 			<point x="291" y="27"/>
 			<point x="330" y="52" type="curve"/>
-			<point x="394" y="92"/>
+			<point x="394" y="93"/>
 			<point x="415" y="174"/>
 			<point x="415" y="316" type="curve"/>
 			<point x="415" y="467"/>
@@ -33,10 +19,10 @@
 			<point x="46" y="254"/>
 			<point x="110" y="204"/>
 			<point x="205" y="204" type="curve"/>
-			<point x="261" y="204"/>
-			<point x="287" y="214"/>
-			<point x="324" y="226" type="curve"/>
-			<point x="318" y="178"/>
+			<point x="260" y="204"/>
+			<point x="289" y="214"/>
+			<point x="323" y="227" type="curve"/>
+			<point x="318" y="179"/>
 			<point x="300" y="165"/>
 			<point x="253" y="159" type="curve"/>
 			<point x="181" y="150"/>
@@ -48,7 +34,23 @@
 			<point x="-79" y="35"/>
 			<point x="-45" y="0"/>
 		</contour>
+		<contour>
+			<point x="237" y="328" type="curve"/>
+			<point x="174" y="328"/>
+			<point x="135" y="343"/>
+			<point x="135" y="376" type="curve"/>
+			<point x="135" y="411"/>
+			<point x="173" y="444"/>
+			<point x="211" y="444" type="curve"/>
+			<point x="258" y="444"/>
+			<point x="304" y="404"/>
+			<point x="319" y="333" type="curve"/>
+			<point x="294" y="330"/>
+			<point x="264" y="328"/>
+		</contour>
 	</outline>
+	<anchor name="aboveAR" x="203" y="762"/>
+	<anchor name="belowAR" x="216" y="-180"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -64,12 +66,12 @@
 							<string>hstem 204 124</string>
 							<string>hstem 444 134</string>
 							<string>vstem 46 89</string>
-							<string>vstem 324 91</string>
+							<string>vstem 323 92</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>3419eef59e372e2541be4d08cb645cdb274b9b9820fcfea2f736308effcb066547324f0cdaac534db2fa516845b7fe414c5606d59e4a4bf1a013ca9916297f08</string>
+				<string>2dfce9f9e7dd03bcc27b954613347bb9caa5f6255f44fb26a3745e6636561010ed5b5977986ef77c5e658ecd46f415508e0c6fa29b20d986a3679c90be948ae6</string>
 			</dict>
 		</dict>
 	</lib>

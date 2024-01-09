@@ -3,21 +3,7 @@
 	<advance width="534"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="222" y="304" type="curve"/>
-			<point x="222" y="380"/>
-			<point x="278" y="444"/>
-			<point x="338" y="444" type="curve"/>
-			<point x="400" y="444"/>
-			<point x="450" y="356"/>
-			<point x="450" y="220" type="curve"/>
-			<point x="423" y="212"/>
-			<point x="396" y="206"/>
-			<point x="342" y="206" type="curve"/>
-			<point x="269" y="206"/>
-			<point x="222" y="226"/>
-		</contour>
-		<contour>
-			<point x="288" y="-222" type="curve"/>
+			<point name="hintRef0000" x="288" y="-222" type="curve"/>
 			<point x="850" y="-222" type="line"/>
 			<point x="852" y="-192" type="line"/>
 			<point x="294" y="-192" type="line"/>
@@ -52,12 +38,30 @@
 			<point x="100" y="-222"/>
 		</contour>
 		<contour>
+			<point x="342" y="206" type="curve"/>
+			<point x="269" y="206"/>
+			<point x="222" y="226"/>
+			<point x="222" y="304" type="curve"/>
+			<point x="222" y="380"/>
+			<point x="278" y="444"/>
+			<point x="338" y="444" type="curve"/>
+			<point x="400" y="444"/>
+			<point x="450" y="356"/>
+			<point x="450" y="220" type="curve"/>
+			<point x="422" y="212"/>
+			<point x="396" y="206"/>
+		</contour>
+		<contour>
 			<point x="322" y="598" type="line"/>
 			<point x="360" y="640" type="line"/>
 			<point x="318" y="680" type="line"/>
 			<point x="280" y="638" type="line"/>
 		</contour>
 	</outline>
+	<anchor name="aboveAR1ST" x="300" y="760"/>
+	<anchor name="aboveAR2ND" x="0" y="240"/>
+	<anchor name="belowAR1ST" x="420" y="-360"/>
+	<anchor name="belowAR2ND" x="180" y="-360"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -79,7 +83,7 @@
 					</dict>
 				</array>
 				<key>id</key>
-				<string>85461a5384d47c3c0f55a9b2ff993f87b9c6d35e034e6e96adcb3922fb9de3ae1cef0095e4ed55d98a14be4ea64b697fc2a40c7bbbb75031459c85bbd22752e2</string>
+				<string>9d022673794426fb422084501d09daf42172321bf3a568605fce1948b9eee29d209748a629604948f65cf408466e744c6893600871cf473bd52f42bac9f1ac4f</string>
 			</dict>
 		</dict>
 	</lib>

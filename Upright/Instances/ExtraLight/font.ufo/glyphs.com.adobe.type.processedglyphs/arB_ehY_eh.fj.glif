@@ -59,6 +59,12 @@
 			<point x="384" y="-272"/>
 		</contour>
 		<contour>
+			<point x="1402" y="-312" type="line"/>
+			<point x="1440" y="-270" type="line"/>
+			<point x="1398" y="-230" type="line"/>
+			<point x="1360" y="-272" type="line"/>
+		</contour>
+		<contour>
 			<point x="926" y="-424" type="line"/>
 			<point x="960" y="-386" type="line"/>
 			<point x="922" y="-350" type="line"/>
@@ -70,17 +76,11 @@
 			<point x="1034" y="-350" type="line"/>
 			<point x="1000" y="-388" type="line"/>
 		</contour>
-		<contour>
-			<point x="1462" y="-212" type="line"/>
-			<point x="1500" y="-170" type="line"/>
-			<point x="1458" y="-130" type="line"/>
-			<point x="1420" y="-172" type="line"/>
-		</contour>
 	</outline>
-	<anchor name="belowAR1ST" x="1460" y="-240"/>
+	<anchor name="aboveAR1ST" x="1360" y="520"/>
+	<anchor name="aboveAR2ND" x="640" y="420"/>
+	<anchor name="belowAR1ST" x="1400" y="-380"/>
 	<anchor name="belowAR2ND" x="980" y="-460"/>
-	<anchor name="aboveAR1ST" x="1360" y="460"/>
-	<anchor name="aboveAR2ND" x="640" y="400"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -101,7 +101,7 @@
 					</dict>
 				</array>
 				<key>id</key>
-				<string>f4aebff3eb96c40d047674438ba3551aa408816947245f9ec071f275a2f83e6536129990a4e68d8c3e083320101cde51d5139570be64eefa858c5cc6bbc94fc6</string>
+				<string>8a66506686b7039bd5d868d5fbd8c5bf28417c72f5d99fe91ddeb467d3f154a5912588e158a997772cba2f8ba2b62c35cfce4711fdabde7c3dd3e83428302ca8</string>
 			</dict>
 		</dict>
 	</lib>

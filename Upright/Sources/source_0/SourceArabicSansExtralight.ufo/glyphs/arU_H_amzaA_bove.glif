@@ -3,9 +3,8 @@
 	<unicode hex="0677"/>
 	<advance width="464"/>
 	<outline>
-		<component base="arWaw"/>
+		<component base="arWawHamzaHigh"/>
 		<component base="arDamma" xOffset="110" yOffset="-320"/>
-		<component base="arHamzaA" xOffset="350" yOffset="420"/>
 	</outline>
 	<anchor name="aboveAR" x="220" y="700"/>
 	<anchor name="belowAR" x="230" y="-240"/>
@@ -46,7 +45,7 @@
 				<integer>1</integer>
 			</array>
 			<key>public.markColor</key>
-			<string>0.0595,0.5019,0.9985,1</string>
+			<string>0.4,1,0.8,1</string>
 		</dict>
 	</lib>
 </glyph>

@@ -2,11 +2,66 @@
 <glyph name="arTahYehBarree.fs" format="2">
 	<advance width="919"/>
 	<outline>
-		<component base="arKashida" xOffset="623"/>
-		<component base="arTahYehBarree.s"/>
+		<contour>
+			<point x="280" y="-270" type="curve" smooth="yes"/>
+			<point x="1028" y="-270" type="line"/>
+			<point x="1035" y="-119" type="line"/>
+			<point x="232" y="-119" type="line" smooth="yes"/>
+			<point x="158" y="-119"/>
+			<point x="131" y="-113"/>
+			<point x="131" y="-77" type="curve" smooth="yes"/>
+			<point x="131" y="-33"/>
+			<point x="210" y="0"/>
+			<point x="309" y="0" type="curve" smooth="yes"/>
+			<point x="919" y="0" type="line" smooth="yes"/>
+			<point x="962" y="0"/>
+			<point x="996" y="31"/>
+			<point x="996" y="75" type="curve" smooth="yes"/>
+			<point x="996" y="118"/>
+			<point x="962" y="150"/>
+			<point x="919" y="150" type="curve" smooth="yes"/>
+			<point x="904" y="150" type="line"/>
+			<point x="822" y="147" type="line"/>
+			<point x="837" y="127" type="line"/>
+			<point x="868" y="165"/>
+			<point x="876" y="203"/>
+			<point x="876" y="232" type="curve" smooth="yes"/>
+			<point x="876" y="322"/>
+			<point x="784" y="431"/>
+			<point x="674" y="431" type="curve" smooth="yes"/>
+			<point x="598" y="431"/>
+			<point x="519" y="402"/>
+			<point x="441" y="329" type="curve"/>
+			<point x="445" y="412" type="line"/>
+			<point x="445" y="711" type="line"/>
+			<point x="314" y="702" type="line"/>
+			<point x="325" y="190" type="line"/>
+			<point x="316" y="177"/>
+			<point x="307" y="162"/>
+			<point x="300" y="150" type="curve"/>
+			<point x="173" y="144"/>
+			<point x="26" y="23"/>
+			<point x="26" y="-99" type="curve" smooth="yes"/>
+			<point x="26" y="-228"/>
+			<point x="103" y="-270"/>
+		</contour>
+		<contour>
+			<point x="525" y="142" type="curve" smooth="yes"/>
+			<point x="484" y="142"/>
+			<point x="443" y="142"/>
+			<point x="406" y="144" type="curve"/>
+			<point x="492" y="256"/>
+			<point x="581" y="294"/>
+			<point x="654" y="294" type="curve" smooth="yes"/>
+			<point x="730" y="294"/>
+			<point x="784" y="254"/>
+			<point x="784" y="217" type="curve" smooth="yes"/>
+			<point x="784" y="170"/>
+			<point x="724" y="142"/>
+		</contour>
 	</outline>
-	<anchor name="belowAR1ST" x="613" y="-360"/>
+	<anchor name="aboveAR1ST" x="646" y="635"/>
 	<anchor name="aboveAR2ND" x="116" y="339"/>
+	<anchor name="belowAR1ST" x="613" y="-360"/>
 	<anchor name="belowAR2ND" x="246" y="-360"/>
-	<anchor name="aboveAR1ST" x="371" y="724"/>
 </glyph>

@@ -3,7 +3,29 @@
 	<advance width="584"/>
 	<outline>
 		<contour>
-			<point x="241" y="107" type="curve"/>
+			<point x="48" y="-12" type="line"/>
+			<point x="291" y="-12"/>
+			<point x="400" y="46"/>
+			<point x="438" y="130" type="curve"/>
+			<point x="421" y="130" type="line"/>
+			<point x="443" y="42"/>
+			<point x="504" y="0"/>
+			<point x="580" y="0" type="curve" smooth="yes"/>
+			<point x="614" y="0"/>
+			<point x="641" y="24"/>
+			<point x="641" y="59" type="curve" smooth="yes"/>
+			<point x="641" y="92"/>
+			<point x="614" y="118"/>
+			<point x="580" y="118" type="curve" smooth="yes"/>
+			<point x="542" y="118"/>
+			<point x="501" y="134"/>
+			<point x="501" y="206" type="curve" smooth="yes"/>
+			<point x="501" y="714" type="line"/>
+			<point x="399" y="708" type="line"/>
+			<point x="406" y="281" type="line"/>
+			<point x="406" y="209"/>
+			<point x="379" y="159"/>
+			<point x="306" y="132" type="curve"/>
 			<point x="326" y="129" type="line"/>
 			<point x="263" y="299"/>
 			<point x="196" y="472"/>
@@ -11,21 +33,15 @@
 			<point x="34" y="604" type="line"/>
 			<point x="105" y="441"/>
 			<point x="177" y="273"/>
-		</contour>
-		<contour>
-			<point x="48" y="-12" type="line"/>
-			<point x="323" y="-12"/>
-			<point x="425" y="58"/>
-			<point x="451" y="152" type="curve"/>
-			<point x="409" y="292" type="line"/>
-			<point x="412" y="145"/>
-			<point x="316" y="104"/>
+			<point x="241" y="107" type="curve"/>
+			<point x="252" y="119" type="line"/>
+			<point x="182" y="105"/>
+			<point x="115" y="103"/>
 			<point x="38" y="103" type="curve"/>
 		</contour>
-		<component base="arAlef.f" xOffset="326"/>
 	</outline>
-	<anchor name="aboveAR2ND" x="72" y="652"/>
-	<anchor name="belowAR2ND" x="126" y="-180"/>
 	<anchor name="aboveAR1ST" x="444" y="728"/>
-	<anchor name="belowAR1ST" x="478" y="-180"/>
+	<anchor name="aboveAR2ND" x="84" y="652"/>
+	<anchor name="belowAR1ST" x="444" y="-180"/>
+	<anchor name="belowAR2ND" x="126" y="-180"/>
 </glyph>

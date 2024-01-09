@@ -2,14 +2,13 @@
 <glyph name="arBehYehBarreeHamza.fs" format="2">
 	<advance width="596"/>
 	<outline>
-		<component base="arAlefMaksuraYehBarree.fs"/>
-		<component base="ar1B" xOffset="360" yOffset="-340"/>
-		<component base="arHamzaA" xOffset="130" yOffset="210"/>
+		<component base="arBehYehBarree.fs"/>
+		<component base="arHamzaAbove" xOffset="120" yOffset="-520"/>
 	</outline>
 	<anchor name="aboveAR1ST" x="400" y="560"/>
-	<anchor name="aboveAR2ND" x="110" y="490"/>
-	<anchor name="belowAR1ST" x="380" y="-580"/>
-	<anchor name="belowAR2ND" x="60" y="-360"/>
+	<anchor name="aboveAR2ND" x="80" y="480"/>
+	<anchor name="belowAR1ST" x="400" y="-600"/>
+	<anchor name="belowAR2ND" x="60" y="-460"/>
 	<lib>
 		<dict>
 			<key>public.markColor</key>

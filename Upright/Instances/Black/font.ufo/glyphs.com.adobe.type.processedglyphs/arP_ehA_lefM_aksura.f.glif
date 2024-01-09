@@ -31,7 +31,7 @@
 			<point x="880" y="176" type="curve"/>
 			<point x="838" y="176"/>
 			<point x="814" y="188"/>
-			<point x="794" y="248" type="curve"/>
+			<point x="795" y="248" type="curve"/>
 			<point x="762" y="350"/>
 			<point x="704" y="402"/>
 			<point x="580" y="402" type="curve"/>
@@ -41,7 +41,7 @@
 			<point x="316" y="57"/>
 			<point x="359" y="25"/>
 			<point x="432" y="4" type="curve"/>
-			<point x="496" y="-14" type="line"/>
+			<point x="496" y="-13" type="line"/>
 			<point x="553" y="-29"/>
 			<point x="562" y="-32"/>
 			<point x="562" y="-50" type="curve"/>
@@ -62,28 +62,22 @@
 			<point x="126" y="-288"/>
 		</contour>
 		<contour>
-			<point x="768" y="-258" type="line"/>
-			<point x="845" y="-165" type="line"/>
-			<point x="752" y="-82" type="line"/>
-			<point name="hintRef0001" x="675" y="-176" type="line"/>
+			<point x="748" y="-560" type="line"/>
+			<point x="825" y="-467" type="line"/>
+			<point x="732" y="-384" type="line"/>
+			<point x="655" y="-478" type="line"/>
 		</contour>
 		<contour>
-			<point x="968" y="-258" type="line"/>
-			<point x="1045" y="-165" type="line"/>
-			<point x="952" y="-82" type="line"/>
-			<point x="875" y="-176" type="line"/>
-		</contour>
-		<contour>
-			<point x="868" y="-398" type="line"/>
-			<point x="945" y="-305" type="line"/>
-			<point x="852" y="-222" type="line"/>
-			<point x="775" y="-316" type="line"/>
+			<point x="671" y="-420" type="line"/>
+			<point x="736" y="-341" type="line"/>
+			<point x="826" y="-420" type="line"/>
+			<point x="903" y="-326" type="line"/>
+			<point x="809" y="-242" type="line"/>
+			<point x="744" y="-322" type="line"/>
+			<point x="654" y="-242" type="line"/>
+			<point x="577" y="-337" type="line"/>
 		</contour>
 	</outline>
-	<anchor name="belowAR2ND" x="380" y="-420"/>
-	<anchor name="aboveAR1ST" x="720" y="550"/>
-	<anchor name="aboveAR2ND" x="300" y="460"/>
-	<anchor name="belowAR1ST" x="880" y="-420"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -103,22 +97,9 @@
 							<string>vstem 562 122</string>
 						</array>
 					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintRef0001</string>
-						<key>stems</key>
-						<array>
-							<string>hstem -155 -21</string>
-							<string>hstem 0 176</string>
-							<string>hstem 244 158</string>
-							<string>vstem 40 122</string>
-							<string>vstem 316 112</string>
-							<string>vstem 562 122</string>
-						</array>
-					</dict>
 				</array>
 				<key>id</key>
-				<string>8a43f535c9aac970e811a1a30dc1d3e6958577d092ffdc14bf04c8da137ce1b15bfd6227aeaf5b1be269895dded33c5105a370d37407cb92ba931ca62c63d7d5</string>
+				<string>2276ccb3bc75ea2ffbfafc32ff178a0141c5e7f1da87b93c5d498bf6990764b6ea22196c4a212ef477480a19d8595c801fe0aec9b7ce89ecd24db02a9395171a</string>
 			</dict>
 		</dict>
 	</lib>

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arBeh.mg" format="2">
+	<advance width="321"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="0" y="0" type="curve"/>
+			<point x="67" y="0"/>
+			<point x="120" y="26"/>
+			<point x="155" y="89" type="curve"/>
+			<point x="178" y="27"/>
+			<point x="235" y="0"/>
+			<point x="321" y="0" type="curve"/>
+			<point x="350" y="0"/>
+			<point x="373" y="21"/>
+			<point x="373" y="52" type="curve"/>
+			<point x="373" y="81"/>
+			<point x="350" y="101"/>
+			<point x="321" y="101" type="curve"/>
+			<point name="hintRef0001" x="253" y="101"/>
+			<point x="206" y="131"/>
+			<point x="206" y="202" type="curve"/>
+			<point x="206" y="225"/>
+			<point x="206" y="253"/>
+			<point x="209" y="283" type="curve"/>
+			<point x="136" y="287" type="line"/>
+			<point x="132" y="249"/>
+			<point x="131" y="227"/>
+			<point x="116" y="187" type="curve"/>
+			<point x="95" y="125"/>
+			<point x="47" y="101"/>
+			<point x="0" y="101" type="curve"/>
+			<point name="hintRef0002" x="-29" y="101"/>
+			<point x="-52" y="81"/>
+			<point x="-52" y="51" type="curve"/>
+			<point x="-52" y="21"/>
+			<point x="-29" y="0"/>
+		</contour>
+		<contour>
+			<point x="146" y="-602" type="line"/>
+			<point x="212" y="-524" type="line"/>
+			<point x="134" y="-453" type="line"/>
+			<point x="68" y="-532" type="line"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 101</string>
+							<string>vstem -52 425</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 101</string>
+							<string>vstem 136 70</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0002</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 101</string>
+							<string>vstem -52 425</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>b471e10c2e9f9832a3282b5b80132241de7b3d8d2ce69f14ee627d1efb2a8947cb245a3645b1eea5fb7ab117b52db7f0c917c3585a1c5f9f9438f57e82e0ab32</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

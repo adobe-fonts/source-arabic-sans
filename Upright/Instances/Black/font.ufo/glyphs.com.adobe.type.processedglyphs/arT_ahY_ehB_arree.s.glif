@@ -3,19 +3,7 @@
 	<advance width="938"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="660" y="300" type="curve"/>
-			<point x="736" y="300"/>
-			<point x="790" y="266"/>
-			<point x="790" y="232" type="curve"/>
-			<point x="790" y="192"/>
-			<point x="740" y="176"/>
-			<point x="526" y="176" type="curve"/>
-			<point x="432" y="176" type="line"/>
-			<point x="508" y="269"/>
-			<point x="590" y="300"/>
-		</contour>
-		<contour>
-			<point x="274" y="-280" type="curve"/>
+			<point name="hintRef0000" x="274" y="-280" type="curve"/>
 			<point x="1046" y="-280" type="line"/>
 			<point x="1054" y="-104" type="line"/>
 			<point x="214" y="-104" type="line"/>
@@ -35,23 +23,41 @@
 			<point x="896" y="346"/>
 			<point x="798" y="460"/>
 			<point x="684" y="460" type="curve"/>
-			<point x="610" y="460"/>
-			<point x="534" y="435"/>
-			<point x="462" y="377" type="curve"/>
+			<point x="608" y="460"/>
+			<point x="534" y="434"/>
+			<point x="462" y="374" type="curve"/>
 			<point x="466" y="454" type="line"/>
 			<point x="466" y="708" type="line"/>
 			<point x="314" y="698" type="line"/>
-			<point x="326" y="213" type="line"/>
-			<point x="318" y="201"/>
-			<point x="311" y="189"/>
+			<point x="326" y="212" type="line"/>
+			<point x="318" y="200"/>
+			<point x="310" y="186"/>
 			<point x="304" y="176" type="curve"/>
-			<point x="173" y="168"/>
+			<point x="172" y="168"/>
 			<point x="24" y="31"/>
 			<point x="24" y="-94" type="curve"/>
 			<point x="24" y="-232"/>
 			<point x="102" y="-280"/>
 		</contour>
+		<contour>
+			<point x="526" y="166" type="curve"/>
+			<point x="490" y="166"/>
+			<point x="456" y="166"/>
+			<point x="426" y="168" type="curve"/>
+			<point x="506" y="266"/>
+			<point x="588" y="300"/>
+			<point x="660" y="300" type="curve"/>
+			<point x="736" y="300"/>
+			<point x="790" y="266"/>
+			<point x="790" y="232" type="curve"/>
+			<point x="790" y="190"/>
+			<point x="740" y="166"/>
+		</contour>
 	</outline>
+	<anchor name="aboveAR1ST" x="660" y="660"/>
+	<anchor name="aboveAR2ND" x="120" y="360"/>
+	<anchor name="belowAR1ST" x="620" y="-360"/>
+	<anchor name="belowAR2ND" x="260" y="-360"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -64,7 +70,7 @@
 						<key>stems</key>
 						<array>
 							<string>hstem -280 176</string>
-							<string>hstem 0 176</string>
+							<string>hstem 0 166</string>
 							<string>hstem 300 160</string>
 							<string>vstem 24 122</string>
 							<string>vstem 320 146</string>
@@ -73,7 +79,7 @@
 					</dict>
 				</array>
 				<key>id</key>
-				<string>5469d235309d350a162ac829a2a2d2176bb58624378942d0d7fc84ad2449c1db619b557ed40463c3e77115573e73497a17d3285c21fb2d224e7fa1c99d47e7bf</string>
+				<string>8a96cd4a57b9c0aa6882152a3f34abf4ee81f439561be4ba8821c9adb5e2c178a061fb3870ccf24f54ed45bcd66a0f897853edd2e984a729d62c562ddab95ce6</string>
 			</dict>
 		</dict>
 	</lib>

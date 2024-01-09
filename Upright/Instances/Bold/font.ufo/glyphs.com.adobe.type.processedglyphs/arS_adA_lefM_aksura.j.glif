@@ -1,23 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arSadAlefMaksura.j" format="2">
-	<advance width="2214"/>
+	<advance width="2217"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="1952" y="294" type="curve"/>
-			<point x="2029" y="294"/>
-			<point x="2082" y="254"/>
-			<point x="2082" y="217" type="curve"/>
-			<point x="2082" y="173"/>
-			<point x="2028" y="150"/>
-			<point x="1850" y="150" type="curve"/>
-			<point x="1801" y="150"/>
-			<point x="1762" y="151"/>
-			<point x="1730" y="153" type="curve"/>
-			<point x="1809" y="258"/>
-			<point x="1884" y="294"/>
-		</contour>
-		<contour>
-			<point x="724" y="-308" type="curve"/>
+			<point name="hintRef0000" x="724" y="-308" type="curve"/>
 			<point x="1045" y="-308"/>
 			<point x="1225" y="-275"/>
 			<point x="1329" y="-234" type="curve"/>
@@ -31,7 +17,7 @@
 			<point x="1200" y="152"/>
 			<point x="1183" y="156"/>
 			<point x="1183" y="183" type="curve"/>
-			<point name="hintRef0001" x="1183" y="216"/>
+			<point x="1183" y="216"/>
 			<point x="1257" y="246"/>
 			<point x="1355" y="246" type="curve"/>
 			<point x="1451" y="246"/>
@@ -46,16 +32,16 @@
 			<point x="2150" y="108"/>
 			<point x="2174" y="171"/>
 			<point x="2174" y="232" type="curve"/>
-			<point name="hintRef0002" x="2174" y="322"/>
+			<point name="hintRef0001" x="2174" y="322"/>
 			<point x="2082" y="431"/>
 			<point x="1972" y="431" type="curve"/>
-			<point x="1859" y="431"/>
-			<point x="1747" y="365"/>
-			<point x="1636" y="171" type="curve"/>
-			<point x="1613" y="182"/>
-			<point x="1605" y="201"/>
+			<point x="1848" y="431"/>
+			<point x="1737" y="351"/>
+			<point x="1635" y="166" type="curve"/>
+			<point x="1615" y="179"/>
+			<point x="1606" y="196"/>
 			<point x="1597" y="228" type="curve"/>
-			<point name="hintRef0003" x="1568" y="334"/>
+			<point name="hintRef0002" x="1567" y="334"/>
 			<point x="1514" y="382"/>
 			<point x="1365" y="382" type="curve"/>
 			<point x="1219" y="382"/>
@@ -78,6 +64,20 @@
 			<point x="236" y="-269"/>
 			<point x="442" y="-308"/>
 		</contour>
+		<contour>
+			<point x="1850" y="142" type="curve"/>
+			<point x="1805" y="142"/>
+			<point x="1770" y="142"/>
+			<point x="1725" y="146" type="curve"/>
+			<point name="hintRef0003" x="1809" y="262"/>
+			<point x="1889" y="294"/>
+			<point x="1952" y="294" type="curve"/>
+			<point x="2029" y="294"/>
+			<point x="2082" y="254"/>
+			<point x="2082" y="217" type="curve"/>
+			<point x="2082" y="170"/>
+			<point x="2028" y="142"/>
+		</contour>
 	</outline>
 	<lib>
 		<dict>
@@ -91,8 +91,8 @@
 						<key>stems</key>
 						<array>
 							<string>hstem -308 150</string>
-							<string>hstem 0 150</string>
-							<string>hstem 294 137</string>
+							<string>hstem 0 142</string>
+							<string>hstem 246 136</string>
 							<string>vstem 1086 97</string>
 							<string>vstem 1387 105</string>
 							<string>vstem 2082 92</string>
@@ -104,8 +104,8 @@
 						<key>stems</key>
 						<array>
 							<string>hstem -308 150</string>
-							<string>hstem 0 150</string>
-							<string>hstem 246 136</string>
+							<string>hstem 0 142</string>
+							<string>hstem 294 137</string>
 							<string>vstem 1086 97</string>
 							<string>vstem 1387 105</string>
 							<string>vstem 2082 92</string>
@@ -117,8 +117,8 @@
 						<key>stems</key>
 						<array>
 							<string>hstem -308 150</string>
-							<string>hstem 0 150</string>
-							<string>hstem 294 137</string>
+							<string>hstem 0 142</string>
+							<string>hstem 246 136</string>
 							<string>vstem 1086 97</string>
 							<string>vstem 1387 105</string>
 							<string>vstem 2082 92</string>
@@ -130,8 +130,8 @@
 						<key>stems</key>
 						<array>
 							<string>hstem -308 150</string>
-							<string>hstem 0 150</string>
-							<string>hstem 246 136</string>
+							<string>hstem 0 142</string>
+							<string>hstem 294 137</string>
 							<string>vstem 1086 97</string>
 							<string>vstem 1387 105</string>
 							<string>vstem 2082 92</string>
@@ -139,7 +139,7 @@
 					</dict>
 				</array>
 				<key>id</key>
-				<string>41c03de2c1db60a972cd22d16f537339f727e32a1bc7c8f53515080f10d9942aca76ffae88a2568ff732eecbc1d962ffdb253a3bdee79fa7b4719583a2bd8489</string>
+				<string>5e6fa1a77a040d64a58301841a6714dcf0caf9fc13e9dd56ad9b01702120b16e7dc3b82c5bd3a99537bd779446d30c78dbb4b61d2fe6f7c61071617180a5218a</string>
 			</dict>
 		</dict>
 	</lib>
