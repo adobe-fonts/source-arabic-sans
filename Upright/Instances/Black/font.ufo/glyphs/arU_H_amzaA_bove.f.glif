@@ -1,11 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arUHamzaAbove.f" format="2">
-	<advance width="590"/>
+	<advance width="600"/>
 	<outline>
-		<component base="arWaw.fwide"/>
-		<component base="arDamma" xOffset="100" yOffset="-280"/>
-		<component base="arHamzaA" xOffset="400" yOffset="460"/>
+		<component base="arWawHamzaHigh.f"/>
+		<component base="arDamma" xOffset="110" yOffset="-280"/>
 	</outline>
-	<anchor name="aboveAR" x="250" y="740"/>
-	<anchor name="belowAR" x="220" y="-380"/>
+	<anchor name="aboveAR" x="260" y="740"/>
+	<anchor name="belowAR" x="230" y="-380"/>
 </glyph>

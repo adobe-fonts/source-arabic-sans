@@ -55,9 +55,9 @@
 		</contour>
 	</outline>
 	<anchor name="aboveAR1ST" x="670" y="460"/>
-	<anchor name="aboveAR2ND" x="280" y="420"/>
+	<anchor name="aboveAR2ND" x="260" y="480"/>
 	<anchor name="belowAR1ST" x="680" y="-180"/>
-	<anchor name="belowAR2ND" x="290" y="-340"/>
+	<anchor name="belowAR2ND" x="300" y="-320"/>
 	<lib>
 		<dict>
 			<key>com.typemytype.robofont.mark</key>
@@ -67,6 +67,8 @@
 				<integer>1</integer>
 				<integer>1</integer>
 			</array>
+			<key>public.markColor</key>
+			<string>1,1,1,1</string>
 		</dict>
 	</lib>
 </glyph>

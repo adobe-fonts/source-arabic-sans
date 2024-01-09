@@ -37,22 +37,20 @@
 			<point x="454" y="-32"/>
 		</contour>
 		<contour>
-			<point x="1068" y="-398" type="line"/>
-			<point x="1145" y="-305" type="line"/>
-			<point x="1052" y="-222" type="line"/>
-			<point x="975" y="-316" type="line"/>
+			<point x="1068" y="-400" type="line"/>
+			<point x="1145" y="-307" type="line"/>
+			<point x="1052" y="-224" type="line"/>
+			<point x="975" y="-318" type="line"/>
 		</contour>
 		<contour>
-			<point x="968" y="-258" type="line"/>
-			<point x="1045" y="-165" type="line"/>
-			<point x="952" y="-82" type="line"/>
-			<point x="875" y="-176" type="line"/>
-		</contour>
-		<contour>
-			<point x="1168" y="-258" type="line"/>
-			<point x="1245" y="-165" type="line"/>
-			<point x="1152" y="-82" type="line"/>
-			<point x="1075" y="-176" type="line"/>
+			<point x="991" y="-260" type="line"/>
+			<point x="1056" y="-181" type="line"/>
+			<point x="1146" y="-260" type="line"/>
+			<point x="1223" y="-166" type="line"/>
+			<point x="1129" y="-82" type="line"/>
+			<point x="1064" y="-162" type="line"/>
+			<point x="974" y="-82" type="line"/>
+			<point name="hintRef0003" x="897" y="-177" type="line"/>
 		</contour>
 	</outline>
 	<lib>
@@ -66,7 +64,7 @@
 						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -155 -21</string>
+							<string>hstem -156 -21</string>
 							<string>hstem -32 176</string>
 							<string>vstem 42 1838</string>
 						</array>
@@ -76,7 +74,7 @@
 						<string>hintRef0001</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -155 -21</string>
+							<string>hstem -156 -21</string>
 							<string>hstem 0 176</string>
 							<string>vstem 42 1838</string>
 						</array>
@@ -86,14 +84,24 @@
 						<string>hintRef0002</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -155 -21</string>
+							<string>hstem -160 -21</string>
+							<string>hstem -32 176</string>
+							<string>vstem 42 1838</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0003</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -156 -21</string>
 							<string>hstem -32 176</string>
 							<string>vstem 42 1838</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>46ec9ac9fc4680d73a9c5b90cb821e59587f84f31d8f401446761a07263c0a71e8eeccf8d2a12867985c145ff2396dd5e49976fd3b63e76146008c3c4128c269</string>
+				<string>3caab6295b3297f1fbc5ff3566e75cf7d1d25f9a3125c9fa3c09fc9ce51e198a4f8fb44df0ded5e1a6e95a84515b03b5594fd137b3ca3cf3c4b2352ef1347c6c</string>
 			</dict>
 		</dict>
 	</lib>

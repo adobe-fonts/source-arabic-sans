@@ -2,9 +2,8 @@
 <glyph name="arUHamzaAbove.f" format="2">
 	<advance width="530"/>
 	<outline>
-		<component base="arWaw.fwide"/>
+		<component base="arWawHamzaHigh.f"/>
 		<component base="arDamma" xOffset="110" yOffset="-380"/>
-		<component base="arHamzaA" xOffset="350" yOffset="360"/>
 	</outline>
 	<anchor name="aboveAR" x="220" y="640"/>
 	<anchor name="belowAR" x="230" y="-300"/>
@@ -45,7 +44,7 @@
 				<integer>1</integer>
 			</array>
 			<key>public.markColor</key>
-			<string>0.0595,0.5019,0.9985,1</string>
+			<string>0.4,1,0.8,1</string>
 		</dict>
 	</lib>
 </glyph>

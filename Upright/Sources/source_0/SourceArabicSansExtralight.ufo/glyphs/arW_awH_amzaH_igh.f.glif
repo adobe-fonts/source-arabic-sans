@@ -2,8 +2,44 @@
 <glyph name="arWawHamzaHigh.f" format="2">
 	<advance width="530"/>
 	<outline>
-		<component base="arWaw.fwide"/>
-		<component base="arHamzaA" xOffset="350" yOffset="360"/>
+		<contour>
+			<point x="42" y="-268" type="line"/>
+			<point x="246" y="-240"/>
+			<point x="346" y="-104"/>
+			<point x="346" y="72" type="curve" smooth="yes"/>
+			<point x="346" y="204"/>
+			<point x="281" y="294"/>
+			<point x="206" y="294" type="curve" smooth="yes"/>
+			<point x="132" y="294"/>
+			<point x="62" y="220"/>
+			<point x="62" y="124" type="curve" smooth="yes"/>
+			<point x="62" y="30"/>
+			<point x="122" y="0"/>
+			<point x="206" y="0" type="curve" smooth="yes"/>
+			<point x="530" y="0" type="line" smooth="yes"/>
+			<point x="540" y="0"/>
+			<point x="546" y="6"/>
+			<point x="546" y="16" type="curve" smooth="yes"/>
+			<point x="546" y="24"/>
+			<point x="540" y="30"/>
+			<point x="530" y="30" type="curve" smooth="yes"/>
+			<point x="470" y="30"/>
+			<point x="270" y="30"/>
+			<point x="208" y="30" type="curve" smooth="yes"/>
+			<point x="134" y="30"/>
+			<point x="88" y="50"/>
+			<point x="88" y="124" type="curve" smooth="yes"/>
+			<point x="88" y="200"/>
+			<point x="144" y="264"/>
+			<point x="204" y="264" type="curve" smooth="yes"/>
+			<point x="268" y="264"/>
+			<point x="320" y="188"/>
+			<point x="320" y="70" type="curve" smooth="yes"/>
+			<point x="320" y="-86"/>
+			<point x="240" y="-214"/>
+			<point x="36" y="-238" type="curve"/>
+		</contour>
+		<component base="arHamzaHigh" xOffset="290" yOffset="-380"/>
 	</outline>
 	<anchor name="aboveAR" x="330" y="640"/>
 	<anchor name="belowAR" x="230" y="-300"/>
@@ -36,7 +72,7 @@
 				<integer>1</integer>
 			</array>
 			<key>public.markColor</key>
-			<string>0.0595,0.5019,0.9985,1</string>
+			<string>0.4,1,0.8,1</string>
 		</dict>
 	</lib>
 </glyph>

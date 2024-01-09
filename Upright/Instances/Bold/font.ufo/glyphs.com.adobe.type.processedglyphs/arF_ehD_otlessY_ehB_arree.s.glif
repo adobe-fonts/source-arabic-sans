@@ -3,21 +3,7 @@
 	<advance width="600"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="273" y="396" type="curve"/>
-			<point x="273" y="431"/>
-			<point x="311" y="464"/>
-			<point x="350" y="464" type="curve"/>
-			<point x="397" y="464"/>
-			<point x="445" y="423"/>
-			<point x="460" y="353" type="curve"/>
-			<point x="432" y="350"/>
-			<point x="393" y="348"/>
-			<point x="375" y="348" type="curve"/>
-			<point x="313" y="348"/>
-			<point x="273" y="363"/>
-		</contour>
-		<contour>
-			<point x="276" y="-270" type="curve"/>
+			<point name="hintRef0000" x="276" y="-270" type="curve"/>
 			<point x="709" y="-270" type="line"/>
 			<point x="716" y="-119" type="line"/>
 			<point x="238" y="-119" type="line"/>
@@ -39,11 +25,11 @@
 			<point x="184" y="274"/>
 			<point x="248" y="224"/>
 			<point x="343" y="224" type="curve"/>
-			<point x="400" y="224"/>
+			<point x="398" y="224"/>
 			<point x="425" y="234"/>
-			<point x="461" y="246" type="curve"/>
-			<point x="450" y="176"/>
-			<point x="408" y="161"/>
+			<point x="462" y="247" type="curve"/>
+			<point x="449" y="177"/>
+			<point x="407" y="160"/>
 			<point x="270" y="116" type="curve"/>
 			<point x="108" y="61"/>
 			<point x="26" y="3"/>
@@ -51,7 +37,25 @@
 			<point x="26" y="-228"/>
 			<point x="102" y="-270"/>
 		</contour>
+		<contour>
+			<point x="375" y="348" type="curve"/>
+			<point x="313" y="348"/>
+			<point x="273" y="363"/>
+			<point x="273" y="396" type="curve"/>
+			<point x="273" y="431"/>
+			<point x="311" y="464"/>
+			<point x="350" y="464" type="curve"/>
+			<point x="396" y="464"/>
+			<point x="442" y="424"/>
+			<point x="457" y="353" type="curve"/>
+			<point x="432" y="350"/>
+			<point x="403" y="348"/>
+		</contour>
 	</outline>
+	<anchor name="aboveAR1ST" x="341" y="775"/>
+	<anchor name="aboveAR2ND" x="-66" y="339"/>
+	<anchor name="belowAR1ST" x="453" y="-360"/>
+	<anchor name="belowAR2ND" x="246" y="-360"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -68,12 +72,11 @@
 							<string>hstem 464 134</string>
 							<string>vstem 26 115</string>
 							<string>vstem 184 89</string>
-							<string>vstem 460 93</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>2079b47933337de980a86e41658e06ae95d813560736239ca9e1aa6de3244eadd706f3104cd059910f4be4583f104c7e4effb20d535d222682d87f1dd112e372</string>
+				<string>46a20eb35102d235a250373720b385ccacb55cd9c14602660a26e89623d8b98a288c247dffb51a750b3c0ce291cd81a2ef55ac6248c347df4fac20434befab75</string>
 			</dict>
 		</dict>
 	</lib>

@@ -3,7 +3,16 @@
 	<advance width="1180"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="648" y="0" type="curve"/>
+			<point name="hintRef0000" x="314" y="-228" type="curve"/>
+			<point x="438" y="-228"/>
+			<point x="516" y="-186"/>
+			<point x="568" y="-108" type="curve"/>
+			<point x="586" y="-81"/>
+			<point x="602" y="-41"/>
+			<point x="608" y="5" type="curve"/>
+			<point x="623" y="1"/>
+			<point x="637" y="0"/>
+			<point x="648" y="0" type="curve"/>
 			<point x="701" y="0"/>
 			<point x="741" y="21"/>
 			<point x="772" y="72" type="curve"/>
@@ -43,10 +52,10 @@
 			<point x="694" y="176"/>
 			<point x="652" y="176" type="curve"/>
 			<point x="626" y="176"/>
-			<point x="606" y="188"/>
+			<point x="604" y="188"/>
 			<point x="598" y="228" type="curve"/>
 			<point x="592" y="264"/>
-			<point x="585" y="299"/>
+			<point x="586" y="296"/>
 			<point x="576" y="336" type="curve"/>
 			<point x="422" y="306" type="line"/>
 			<point x="468" y="172"/>
@@ -67,33 +76,22 @@
 			<point x="40" y="44" type="curve"/>
 			<point x="40" y="-120"/>
 			<point x="145" y="-228"/>
-			<point x="314" y="-228" type="curve"/>
-			<point x="438" y="-228"/>
-			<point x="516" y="-185"/>
-			<point x="568" y="-108" type="curve"/>
-			<point x="585" y="-81"/>
-			<point x="602" y="-41"/>
-			<point x="608" y="5" type="curve"/>
-			<point x="620" y="2"/>
-			<point x="633" y="0"/>
-		</contour>
-		<contour>
-			<point x="688" y="390" type="line"/>
-			<point x="765" y="483" type="line"/>
-			<point x="672" y="566" type="line"/>
-			<point x="595" y="472" type="line"/>
-		</contour>
-		<contour>
-			<point x="888" y="390" type="line"/>
-			<point x="965" y="483" type="line"/>
-			<point x="872" y="566" type="line"/>
-			<point x="795" y="472" type="line"/>
 		</contour>
 		<contour>
 			<point x="788" y="530" type="line"/>
 			<point x="865" y="623" type="line"/>
 			<point x="772" y="706" type="line"/>
 			<point x="695" y="612" type="line"/>
+		</contour>
+		<contour>
+			<point x="711" y="390" type="line"/>
+			<point x="776" y="469" type="line"/>
+			<point x="866" y="390" type="line"/>
+			<point x="943" y="484" type="line"/>
+			<point x="849" y="568" type="line"/>
+			<point x="784" y="488" type="line"/>
+			<point x="694" y="568" type="line"/>
+			<point x="617" y="473" type="line"/>
 		</contour>
 	</outline>
 	<lib>
@@ -115,7 +113,7 @@
 					</dict>
 				</array>
 				<key>id</key>
-				<string>67d43a4962795e50f5b26ab3889eea156f0f31541e10e6ffcc424ab58084f103bfb57b385247b5560cd794928581b7b1c740519488911107c5c6c829ac967e9f</string>
+				<string>d3126bc0e13425c589b767778970aaa8f6b2578da27f39fcb8c894acdedeed58e56d074c9538ed9f28645ee228cbbb7c35024bcd870b739ba264ddfd173dd50b</string>
 			</dict>
 		</dict>
 	</lib>

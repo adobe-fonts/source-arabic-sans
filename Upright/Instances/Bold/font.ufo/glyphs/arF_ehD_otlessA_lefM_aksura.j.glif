@@ -16,7 +16,7 @@
 			<point x="1306" y="18" type="line"/>
 			<point x="1381" y="84"/>
 			<point x="1424" y="131"/>
-			<point x="1424" y="336" type="curve" smooth="yes"/>
+			<point x="1424" y="336" type="curve"/>
 			<point x="1424" y="487"/>
 			<point x="1340" y="598"/>
 			<point x="1237" y="598" type="curve" smooth="yes"/>
@@ -26,24 +26,11 @@
 			<point x="1055" y="274"/>
 			<point x="1118" y="224"/>
 			<point x="1214" y="224" type="curve" smooth="yes"/>
-			<point x="1271" y="224"/>
-			<point x="1297" y="234"/>
-			<point x="1335" y="247" type="curve"/>
-			<point x="1356" y="357" type="line"/>
-			<point x="1336" y="352"/>
-			<point x="1271" y="348"/>
-			<point x="1246" y="348" type="curve" smooth="yes"/>
-			<point x="1183" y="348"/>
-			<point x="1144" y="363"/>
-			<point x="1144" y="396" type="curve" smooth="yes"/>
-			<point x="1144" y="431"/>
-			<point x="1182" y="464"/>
-			<point x="1220" y="464" type="curve" smooth="yes"/>
-			<point x="1277" y="464"/>
-			<point x="1335" y="405"/>
-			<point x="1335" y="306" type="curve" smooth="yes"/>
-			<point x="1335" y="173"/>
-			<point x="1269" y="130"/>
+			<point x="1268" y="224"/>
+			<point x="1294" y="233"/>
+			<point x="1329" y="245" type="curve"/>
+			<point x="1311" y="160"/>
+			<point x="1252" y="130"/>
 			<point x="1175" y="130" type="curve"/>
 			<point x="1136" y="11" type="line"/>
 			<point x="1349" y="-9"/>
@@ -59,9 +46,23 @@
 			<point x="236" y="-269"/>
 			<point x="442" y="-308"/>
 		</contour>
+		<contour>
+			<point x="1246" y="348" type="curve" smooth="yes"/>
+			<point x="1183" y="348"/>
+			<point x="1144" y="363"/>
+			<point x="1144" y="396" type="curve" smooth="yes"/>
+			<point x="1144" y="431"/>
+			<point x="1182" y="464"/>
+			<point x="1220" y="464" type="curve" smooth="yes"/>
+			<point x="1267" y="464"/>
+			<point x="1312" y="424"/>
+			<point x="1328" y="353" type="curve"/>
+			<point x="1299" y="350"/>
+			<point x="1265" y="348"/>
+		</contour>
 	</outline>
-	<anchor name="aboveAR2ND" x="706" y="433"/>
-	<anchor name="belowAR2ND" x="981" y="-436"/>
-	<anchor name="belowAR1ST" x="1495" y="-316"/>
-	<anchor name="aboveAR1ST" x="1344" y="713"/>
+	<anchor name="aboveAR1ST" x="1212" y="779"/>
+	<anchor name="aboveAR2ND" x="706" y="435"/>
+	<anchor name="belowAR1ST" x="1545" y="-333"/>
+	<anchor name="belowAR2ND" x="981" y="-433"/>
 </glyph>

@@ -22,6 +22,27 @@
 			<key>idieresis</key>
 			<integer>47</integer>
 		</dict>
+		<key>arComma</key>
+		<dict>
+			<key>arFive</key>
+			<integer>-27</integer>
+			<key>arFiveFAR</key>
+			<integer>-27</integer>
+			<key>arFour</key>
+			<integer>-27</integer>
+			<key>arNine</key>
+			<integer>-73</integer>
+			<key>arNineFAR</key>
+			<integer>-73</integer>
+			<key>arSeven</key>
+			<integer>-33</integer>
+			<key>arSevenFAR</key>
+			<integer>-33</integer>
+			<key>arSix</key>
+			<integer>-133</integer>
+			<key>arSixFAR</key>
+			<integer>-17</integer>
+		</dict>
 		<key>arDdal</key>
 		<dict>
 			<key>public.kern2.ARA_ALEFHAMZAHIGH</key>
@@ -53,7 +74,7 @@
 			<key>arSevenFAR</key>
 			<integer>-47</integer>
 			<key>arSixFAR</key>
-			<integer>-73</integer>
+			<integer>-33</integer>
 		</dict>
 		<key>arFive</key>
 		<dict>
@@ -78,6 +99,8 @@
 		</dict>
 		<key>arFourFAR</key>
 		<dict>
+			<key>arComma</key>
+			<integer>-78</integer>
 			<key>arEightFAR</key>
 			<integer>-85</integer>
 			<key>arFiveFAR</key>
@@ -95,6 +118,8 @@
 		</dict>
 		<key>arFourURD</key>
 		<dict>
+			<key>arComma</key>
+			<integer>-87</integer>
 			<key>arEightFAR</key>
 			<integer>-87</integer>
 			<key>arFiveFAR</key>
@@ -114,6 +139,8 @@
 		<dict>
 			<key>public.kern2.ARA_ALEF</key>
 			<integer>53</integer>
+			<key>public.kern2.ARA_FEH</key>
+			<integer>9</integer>
 			<key>public.kern2.ARA_KAF</key>
 			<integer>53</integer>
 			<key>public.kern2.ARA_KAF_I</key>
@@ -122,11 +149,13 @@
 			<integer>133</integer>
 			<key>public.kern2.ARA_LAM</key>
 			<integer>53</integer>
+			<key>public.kern2.ARA_NOON_I</key>
+			<integer>27</integer>
 		</dict>
-		<key>arLamAlefHamzaBelow</key>
+		<key>arLamAlefHamza.f</key>
 		<dict>
-			<key>arYeh.i</key>
-			<integer>0</integer>
+			<key>public.kern2.ARA_NOON_I</key>
+			<integer>27</integer>
 		</dict>
 		<key>arLamAlefHamzaBelow.f</key>
 		<dict>
@@ -135,10 +164,32 @@
 		</dict>
 		<key>arLamAlefMadda</key>
 		<dict>
+			<key>arGafYehBarree</key>
+			<integer>133</integer>
+			<key>arGafYehBarree.s</key>
+			<integer>133</integer>
+			<key>arKafYehBarree</key>
+			<integer>133</integer>
+			<key>arKafYehBarree.s</key>
+			<integer>133</integer>
+			<key>arKafYehBarreeHamza</key>
+			<integer>133</integer>
+			<key>arKafYehBarreeHamza.s</key>
+			<integer>133</integer>
+			<key>arNgYehBarree</key>
+			<integer>133</integer>
+			<key>arNgYehBarree.s</key>
+			<integer>133</integer>
+			<key>arNgYehBarreeHamza</key>
+			<integer>133</integer>
+			<key>arNgYehBarreeHamza.s</key>
+			<integer>133</integer>
 			<key>arTteh.i</key>
 			<integer>62</integer>
 			<key>public.kern2.ARA_ALEF</key>
 			<integer>73</integer>
+			<key>public.kern2.ARA_FEH</key>
+			<integer>9</integer>
 			<key>public.kern2.ARA_KAF</key>
 			<integer>73</integer>
 			<key>public.kern2.ARA_KAF_I</key>
@@ -147,11 +198,33 @@
 			<integer>133</integer>
 			<key>public.kern2.ARA_LAM</key>
 			<integer>73</integer>
+			<key>public.kern2.ARA_NOON_I</key>
+			<integer>35</integer>
 			<key>public.kern2.ARA_TEH_I</key>
 			<integer>89</integer>
 		</dict>
 		<key>arLamAlefMadda.f</key>
 		<dict>
+			<key>arGafYehBarree</key>
+			<integer>107</integer>
+			<key>arGafYehBarree.s</key>
+			<integer>107</integer>
+			<key>arKafYehBarree</key>
+			<integer>107</integer>
+			<key>arKafYehBarree.s</key>
+			<integer>107</integer>
+			<key>arKafYehBarreeHamza</key>
+			<integer>107</integer>
+			<key>arKafYehBarreeHamza.s</key>
+			<integer>107</integer>
+			<key>arNgYehBarree</key>
+			<integer>107</integer>
+			<key>arNgYehBarree.s</key>
+			<integer>107</integer>
+			<key>arNgYehBarreeHamza</key>
+			<integer>107</integer>
+			<key>arNgYehBarreeHamza.s</key>
+			<integer>107</integer>
 			<key>arTteh.i</key>
 			<integer>62</integer>
 			<key>public.kern2.ARA_ALEF</key>
@@ -165,7 +238,7 @@
 			<key>public.kern2.ARA_LAM</key>
 			<integer>47</integer>
 			<key>public.kern2.ARA_NOON_I</key>
-			<integer>22</integer>
+			<integer>47</integer>
 			<key>public.kern2.ARA_TEH_I</key>
 			<integer>72</integer>
 		</dict>
@@ -175,6 +248,8 @@
 			<integer>67</integer>
 			<key>public.kern2.ARA_ALEF</key>
 			<integer>73</integer>
+			<key>public.kern2.ARA_FEH</key>
+			<integer>9</integer>
 			<key>public.kern2.ARA_KAF</key>
 			<integer>73</integer>
 			<key>public.kern2.ARA_KAF_I</key>
@@ -183,6 +258,8 @@
 			<integer>139</integer>
 			<key>public.kern2.ARA_LAM</key>
 			<integer>73</integer>
+			<key>public.kern2.ARA_NOON_I</key>
+			<integer>35</integer>
 			<key>public.kern2.ARA_TEH_I</key>
 			<integer>64</integer>
 		</dict>
@@ -201,9 +278,16 @@
 			<key>public.kern2.ARA_LAM</key>
 			<integer>47</integer>
 			<key>public.kern2.ARA_NOON_I</key>
-			<integer>22</integer>
+			<integer>47</integer>
 			<key>public.kern2.ARA_TEH_I</key>
 			<integer>64</integer>
+		</dict>
+		<key>arMeem.a</key>
+		<dict>
+			<key>arNine</key>
+			<integer>-40</integer>
+			<key>arSix</key>
+			<integer>-100</integer>
 		</dict>
 		<key>arNine</key>
 		<dict>
@@ -234,6 +318,8 @@
 		</dict>
 		<key>arSeven</key>
 		<dict>
+			<key>arComma</key>
+			<integer>-33</integer>
 			<key>arEight</key>
 			<integer>-47</integer>
 			<key>arSeven</key>
@@ -243,6 +329,8 @@
 		</dict>
 		<key>arSevenFAR</key>
 		<dict>
+			<key>arComma</key>
+			<integer>-33</integer>
 			<key>arEightFAR</key>
 			<integer>-47</integer>
 			<key>arSevenFAR</key>
@@ -261,6 +349,8 @@
 		</dict>
 		<key>arSixFAR</key>
 		<dict>
+			<key>arComma</key>
+			<integer>-71</integer>
 			<key>arEightFAR</key>
 			<integer>-43</integer>
 			<key>arSevenURD</key>
@@ -271,11 +361,16 @@
 		<key>arThal</key>
 		<dict>
 			<key>public.kern2.ARA_ALEFHAMZAHIGH</key>
-			<integer>-29</integer>
+			<integer>-23</integer>
 			<key>public.kern2.ARA_KAF_I</key>
 			<integer>-27</integer>
 			<key>public.kern2.ARA_YEHHAMZAABOVE</key>
 			<integer>-67</integer>
+		</dict>
+		<key>arTwo</key>
+		<dict>
+			<key>arComma</key>
+			<integer>-113</integer>
 		</dict>
 		<key>arYehBarree</key>
 		<dict>
@@ -346,6 +441,8 @@
 			<integer>85</integer>
 			<key>public.kern2.ARA_KEHEH</key>
 			<integer>45</integer>
+			<key>public.kern2.ARA_REH</key>
+			<integer>1</integer>
 			<key>public.kern2.ARA_WAW</key>
 			<integer>-20</integer>
 		</dict>
@@ -598,6 +695,8 @@
 		</dict>
 		<key>public.kern1.ARA_AIN</key>
 		<dict>
+			<key>public.kern2.ARA_YEHYEH_LIGS</key>
+			<integer>85</integer>
 			<key>public.kern2.PCT_QUOTELEFT_RIGHT</key>
 			<integer>-40</integer>
 		</dict>
@@ -610,8 +709,69 @@
 			<key>public.kern2.PCT_QUOTE_RIGHT</key>
 			<integer>-53</integer>
 		</dict>
+		<key>public.kern1.ARA_ALEFHAMZA</key>
+		<dict>
+			<key>arGafYehBarree</key>
+			<integer>53</integer>
+			<key>arGafYehBarree.s</key>
+			<integer>53</integer>
+			<key>arKafYehBarree</key>
+			<integer>53</integer>
+			<key>arKafYehBarree.s</key>
+			<integer>53</integer>
+			<key>arKafYehBarreeHamza</key>
+			<integer>53</integer>
+			<key>arKafYehBarreeHamza.s</key>
+			<integer>53</integer>
+			<key>arNgYehBarree</key>
+			<integer>53</integer>
+			<key>arNgYehBarree.s</key>
+			<integer>53</integer>
+			<key>arNgYehBarreeHamza</key>
+			<integer>53</integer>
+			<key>arNgYehBarreeHamza.s</key>
+			<integer>53</integer>
+			<key>public.kern2.ARA_KAFYEH_LIGS</key>
+			<integer>53</integer>
+			<key>public.kern2.ARA_KAF_I</key>
+			<integer>53</integer>
+			<key>public.kern2.ARA_KEHEH</key>
+			<integer>53</integer>
+		</dict>
+		<key>public.kern1.ARA_ALEFHAMZABELOW</key>
+		<dict>
+			<key>public.kern2.ARA_BEHYEH_LIGS</key>
+			<integer>78</integer>
+			<key>public.kern2.ARA_LAMYEH_LIGS</key>
+			<integer>23</integer>
+			<key>public.kern2.ARA_YEHYEH_LIGS</key>
+			<integer>147</integer>
+		</dict>
+		<key>public.kern1.ARA_ALEFMADDA</key>
+		<dict>
+			<key>arGafYehBarree</key>
+			<integer>67</integer>
+			<key>arKafYehBarree</key>
+			<integer>67</integer>
+			<key>arKafYehBarreeHamza</key>
+			<integer>67</integer>
+			<key>arNgYehBarree</key>
+			<integer>67</integer>
+			<key>arNgYehBarreeHamza</key>
+			<integer>67</integer>
+			<key>public.kern2.ARA_KAFYEH_LIGS</key>
+			<integer>67</integer>
+			<key>public.kern2.ARA_KAF_I</key>
+			<integer>67</integer>
+			<key>public.kern2.ARA_KEHEH</key>
+			<integer>67</integer>
+			<key>public.kern2.ARA_YEHBARREE_S_LIGS</key>
+			<integer>67</integer>
+		</dict>
 		<key>public.kern1.ARA_ALEF_F</key>
 		<dict>
+			<key>public.kern2.ARA_FEHYEH_LIGS</key>
+			<integer>-14</integer>
 			<key>public.kern2.ARA_YEHBARREE</key>
 			<integer>-33</integer>
 		</dict>
@@ -621,6 +781,10 @@
 			<integer>-23</integer>
 			<key>public.kern2.ARA_ALEFHAMZAHIGH</key>
 			<integer>-69</integer>
+			<key>public.kern2.ARA_BEH_I</key>
+			<integer>-20</integer>
+			<key>public.kern2.ARA_FEHYEH_LIGS</key>
+			<integer>-7</integer>
 			<key>public.kern2.ARA_HAH</key>
 			<integer>-26</integer>
 			<key>public.kern2.ARA_HAH_I</key>
@@ -639,8 +803,6 @@
 			<integer>-33</integer>
 			<key>public.kern2.ARA_YEHHAMZAABOVE</key>
 			<integer>-95</integer>
-			<key>public.kern2.ARA_YEHYEH_LIGS</key>
-			<integer>-7</integer>
 			<key>public.kern2.PCT_QUOTELEFT_RIGHT</key>
 			<integer>-75</integer>
 			<key>public.kern2.PCT_QUOTE_RIGHT</key>
@@ -648,8 +810,19 @@
 		</dict>
 		<key>public.kern1.ARA_HAH</key>
 		<dict>
+			<key>public.kern2.ARA_YEHYEH_LIGS</key>
+			<integer>85</integer>
 			<key>public.kern2.PCT_QUOTELEFT_RIGHT</key>
 			<integer>-20</integer>
+		</dict>
+		<key>public.kern1.ARA_HAMZA</key>
+		<dict>
+			<key>arNine</key>
+			<integer>-40</integer>
+			<key>arSeven</key>
+			<integer>-20</integer>
+			<key>arSix</key>
+			<integer>-100</integer>
 		</dict>
 		<key>public.kern1.ARA_HEH</key>
 		<dict>
@@ -684,36 +857,52 @@
 		</dict>
 		<key>public.kern1.ARA_JEH</key>
 		<dict>
+			<key>arParenLeft</key>
+			<integer>120</integer>
+			<key>arPeriod</key>
+			<integer>-47</integer>
+			<key>arPeriodURD</key>
+			<integer>-40</integer>
+			<key>braceleft</key>
+			<integer>133</integer>
+			<key>bracketleft</key>
+			<integer>133</integer>
+			<key>exclam</key>
+			<integer>-20</integer>
+			<key>parenleft</key>
+			<integer>133</integer>
 			<key>public.kern2.ARA_AIN</key>
 			<integer>82</integer>
 			<key>public.kern2.ARA_AIN_I</key>
 			<integer>-20</integer>
-			<key>public.kern2.ARA_ALEF</key>
-			<integer>-10</integer>
 			<key>public.kern2.ARA_ALEFHAMZABELOW</key>
 			<integer>93</integer>
 			<key>public.kern2.ARA_ALEFHAMZAHIGH</key>
-			<integer>54</integer>
+			<integer>71</integer>
 			<key>public.kern2.ARA_BEH</key>
 			<integer>-20</integer>
+			<key>public.kern2.ARA_BEHYEH_LIGS</key>
+			<integer>178</integer>
 			<key>public.kern2.ARA_BEH_I</key>
-			<integer>39</integer>
+			<integer>73</integer>
+			<key>public.kern2.ARA_COLON</key>
+			<integer>-25</integer>
 			<key>public.kern2.ARA_DAL</key>
-			<integer>-26</integer>
+			<integer>-20</integer>
 			<key>public.kern2.ARA_FEH</key>
 			<integer>-16</integer>
+			<key>public.kern2.ARA_FEHYEH_LIGS</key>
+			<integer>80</integer>
 			<key>public.kern2.ARA_HAH</key>
-			<integer>35</integer>
-			<key>public.kern2.ARA_HAH_I</key>
-			<integer>-20</integer>
+			<integer>47</integer>
 			<key>public.kern2.ARA_HAMZA</key>
 			<integer>-33</integer>
 			<key>public.kern2.ARA_HEH</key>
-			<integer>-40</integer>
+			<integer>-20</integer>
+			<key>public.kern2.ARA_HEHGOAL_I</key>
+			<integer>33</integer>
 			<key>public.kern2.ARA_HEH_I</key>
 			<integer>-20</integer>
-			<key>public.kern2.ARA_KAF</key>
-			<integer>-10</integer>
 			<key>public.kern2.ARA_KAFYEH_LIGS</key>
 			<integer>47</integer>
 			<key>public.kern2.ARA_KAF_I</key>
@@ -722,8 +911,6 @@
 			<integer>-20</integer>
 			<key>public.kern2.ARA_KEHEH</key>
 			<integer>47</integer>
-			<key>public.kern2.ARA_LAM</key>
-			<integer>-10</integer>
 			<key>public.kern2.ARA_LAMALEF</key>
 			<integer>-20</integer>
 			<key>public.kern2.ARA_LAMYEH_LIGS</key>
@@ -731,23 +918,33 @@
 			<key>public.kern2.ARA_MEEM</key>
 			<integer>-33</integer>
 			<key>public.kern2.ARA_MEEM_I</key>
-			<integer>-27</integer>
-			<key>public.kern2.ARA_NOON_I</key>
-			<integer>-16</integer>
+			<integer>-20</integer>
+			<key>public.kern2.ARA_REH</key>
+			<integer>20</integer>
 			<key>public.kern2.ARA_SAD</key>
 			<integer>-20</integer>
 			<key>public.kern2.ARA_SEEN</key>
 			<integer>-16</integer>
-			<key>public.kern2.ARA_YEH</key>
-			<integer>-20</integer>
+			<key>public.kern2.ARA_TEH_I</key>
+			<integer>35</integer>
+			<key>public.kern2.ARA_WAW</key>
+			<integer>33</integer>
 			<key>public.kern2.ARA_YEHBARREE</key>
 			<integer>-20</integer>
 			<key>public.kern2.ARA_YEHBARREE_S_LIGS</key>
-			<integer>213</integer>
+			<integer>246</integer>
+			<key>public.kern2.ARA_YEHHAMZAABOVE</key>
+			<integer>27</integer>
 			<key>public.kern2.ARA_YEHYEH_LIGS</key>
-			<integer>47</integer>
+			<integer>227</integer>
 			<key>public.kern2.ARA_YEH_I</key>
-			<integer>100</integer>
+			<integer>120</integer>
+			<key>public.kern2.PCT_GUILRIGHT_RIGHT</key>
+			<integer>-20</integer>
+			<key>public.kern2.PCT_QUOTELEFT_RIGHT</key>
+			<integer>-21</integer>
+			<key>public.kern2.PCT_QUOTE_RIGHT</key>
+			<integer>-35</integer>
 		</dict>
 		<key>public.kern1.ARA_KAF</key>
 		<dict>
@@ -772,21 +969,25 @@
 			<key>public.kern2.ARA_AIN</key>
 			<integer>-78</integer>
 			<key>public.kern2.ARA_AIN_I</key>
-			<integer>-65</integer>
+			<integer>-40</integer>
 			<key>public.kern2.ARA_BEH</key>
 			<integer>-46</integer>
 			<key>public.kern2.ARA_BEH_I</key>
 			<integer>-46</integer>
 			<key>public.kern2.ARA_DAL</key>
-			<integer>-53</integer>
+			<integer>-33</integer>
 			<key>public.kern2.ARA_FEH</key>
-			<integer>-45</integer>
+			<integer>-33</integer>
+			<key>public.kern2.ARA_FEHYEH_LIGS</key>
+			<integer>-40</integer>
 			<key>public.kern2.ARA_HAH</key>
 			<integer>-83</integer>
 			<key>public.kern2.ARA_HAH_I</key>
 			<integer>-85</integer>
 			<key>public.kern2.ARA_HEH</key>
 			<integer>-59</integer>
+			<key>public.kern2.ARA_HEHGOAL_I</key>
+			<integer>-40</integer>
 			<key>public.kern2.ARA_HEH_I</key>
 			<integer>-49</integer>
 			<key>public.kern2.ARA_KAF_SWASH</key>
@@ -794,17 +995,21 @@
 			<key>public.kern2.ARA_LAMALEF</key>
 			<integer>-40</integer>
 			<key>public.kern2.ARA_MEEM</key>
-			<integer>-69</integer>
+			<integer>-43</integer>
 			<key>public.kern2.ARA_MEEM_I</key>
 			<integer>-53</integer>
 			<key>public.kern2.ARA_NOON</key>
 			<integer>-49</integer>
+			<key>public.kern2.ARA_NOON_I</key>
+			<integer>-20</integer>
 			<key>public.kern2.ARA_QAF</key>
 			<integer>-49</integer>
+			<key>public.kern2.ARA_REH</key>
+			<integer>-20</integer>
 			<key>public.kern2.ARA_SAD</key>
 			<integer>-49</integer>
 			<key>public.kern2.ARA_SEEN</key>
-			<integer>-45</integer>
+			<integer>-40</integer>
 			<key>public.kern2.ARA_TEH_I</key>
 			<integer>35</integer>
 			<key>public.kern2.ARA_WAW</key>
@@ -813,8 +1018,6 @@
 			<integer>-52</integer>
 			<key>public.kern2.ARA_YEHBARREE</key>
 			<integer>-73</integer>
-			<key>public.kern2.ARA_YEHYEH_LIGS</key>
-			<integer>-40</integer>
 		</dict>
 		<key>public.kern1.ARA_LAMALEF_F</key>
 		<dict>
@@ -829,9 +1032,11 @@
 			<key>public.kern2.ARA_HAH</key>
 			<integer>-45</integer>
 			<key>public.kern2.ARA_HAH_I</key>
-			<integer>-45</integer>
+			<integer>-33</integer>
 			<key>public.kern2.ARA_MEEM</key>
-			<integer>-39</integer>
+			<integer>-16</integer>
+			<key>public.kern2.ARA_NOON_I</key>
+			<integer>-20</integer>
 			<key>public.kern2.ARA_TEH_I</key>
 			<integer>35</integer>
 			<key>public.kern2.ARA_YEH</key>
@@ -846,8 +1051,14 @@
 		</dict>
 		<key>public.kern1.ARA_MEEM</key>
 		<dict>
+			<key>arNine</key>
+			<integer>-20</integer>
 			<key>arParenLeft</key>
 			<integer>20</integer>
+			<key>arSeven</key>
+			<integer>-20</integer>
+			<key>arSix</key>
+			<integer>-60</integer>
 			<key>public.kern2.PCT_QUOTELEFT_RIGHT</key>
 			<integer>-47</integer>
 			<key>public.kern2.PCT_QUOTE_RIGHT</key>
@@ -883,10 +1094,8 @@
 			<integer>133</integer>
 			<key>exclam</key>
 			<integer>-20</integer>
-			<key>guilsinglright</key>
-			<integer>-13</integer>
 			<key>guilsinglright.a</key>
-			<integer>-7</integer>
+			<integer>-20</integer>
 			<key>parenleft</key>
 			<integer>133</integer>
 			<key>public.kern2.ARA_AIN</key>
@@ -894,41 +1103,45 @@
 			<key>public.kern2.ARA_AIN_I</key>
 			<integer>-20</integer>
 			<key>public.kern2.ARA_ALEF</key>
-			<integer>-40</integer>
+			<integer>-20</integer>
 			<key>public.kern2.ARA_ALEFHAMZABELOW</key>
 			<integer>93</integer>
 			<key>public.kern2.ARA_ALEFHAMZAHIGH</key>
 			<integer>-55</integer>
 			<key>public.kern2.ARA_BEH</key>
 			<integer>-20</integer>
+			<key>public.kern2.ARA_BEHYEH_LIGS</key>
+			<integer>178</integer>
 			<key>public.kern2.ARA_BEH_I</key>
-			<integer>39</integer>
+			<integer>73</integer>
 			<key>public.kern2.ARA_COLON</key>
 			<integer>-47</integer>
 			<key>public.kern2.ARA_DAL</key>
-			<integer>-26</integer>
+			<integer>-20</integer>
 			<key>public.kern2.ARA_FEH</key>
 			<integer>-20</integer>
+			<key>public.kern2.ARA_FEHYEH_LIGS</key>
+			<integer>80</integer>
 			<key>public.kern2.ARA_HAH</key>
-			<integer>35</integer>
-			<key>public.kern2.ARA_HAH_I</key>
-			<integer>-20</integer>
+			<integer>47</integer>
 			<key>public.kern2.ARA_HAMZA</key>
 			<integer>-33</integer>
 			<key>public.kern2.ARA_HEH</key>
-			<integer>-40</integer>
+			<integer>-20</integer>
+			<key>public.kern2.ARA_HEHGOAL_I</key>
+			<integer>33</integer>
 			<key>public.kern2.ARA_HEH_I</key>
 			<integer>-20</integer>
 			<key>public.kern2.ARA_KAF</key>
-			<integer>-40</integer>
+			<integer>-20</integer>
 			<key>public.kern2.ARA_KAFYEH_LIGS</key>
-			<integer>27</integer>
+			<integer>44</integer>
 			<key>public.kern2.ARA_KAF_I</key>
-			<integer>-67</integer>
+			<integer>-47</integer>
 			<key>public.kern2.ARA_KAF_SWASH</key>
 			<integer>-20</integer>
 			<key>public.kern2.ARA_KEHEH</key>
-			<integer>-60</integer>
+			<integer>-40</integer>
 			<key>public.kern2.ARA_LAM</key>
 			<integer>-20</integer>
 			<key>public.kern2.ARA_LAMALEF</key>
@@ -940,23 +1153,29 @@
 			<key>public.kern2.ARA_MEEM_I</key>
 			<integer>-27</integer>
 			<key>public.kern2.ARA_NOON_I</key>
-			<integer>-20</integer>
+			<integer>-14</integer>
+			<key>public.kern2.ARA_REH</key>
+			<integer>20</integer>
 			<key>public.kern2.ARA_SAD</key>
 			<integer>-20</integer>
 			<key>public.kern2.ARA_SEEN</key>
 			<integer>-16</integer>
-			<key>public.kern2.ARA_YEH</key>
-			<integer>-20</integer>
+			<key>public.kern2.ARA_TEH_I</key>
+			<integer>-14</integer>
+			<key>public.kern2.ARA_WAW</key>
+			<integer>33</integer>
 			<key>public.kern2.ARA_YEHBARREE</key>
 			<integer>-20</integer>
 			<key>public.kern2.ARA_YEHBARREE_S_LIGS</key>
-			<integer>213</integer>
+			<integer>253</integer>
 			<key>public.kern2.ARA_YEHHAMZAABOVE</key>
 			<integer>-53</integer>
 			<key>public.kern2.ARA_YEHYEH_LIGS</key>
-			<integer>47</integer>
+			<integer>227</integer>
 			<key>public.kern2.ARA_YEH_I</key>
-			<integer>100</integer>
+			<integer>120</integer>
+			<key>public.kern2.PCT_GUILRIGHT_RIGHT</key>
+			<integer>-20</integer>
 			<key>public.kern2.PCT_QUOTELEFT_RIGHT</key>
 			<integer>-21</integer>
 			<key>public.kern2.PCT_QUOTE_RIGHT</key>
@@ -964,66 +1183,104 @@
 		</dict>
 		<key>public.kern1.ARA_RREH</key>
 		<dict>
+			<key>arParenLeft</key>
+			<integer>120</integer>
+			<key>arPeriod</key>
+			<integer>-47</integer>
+			<key>arPeriodURD</key>
+			<integer>-40</integer>
+			<key>arQuestion</key>
+			<integer>-60</integer>
+			<key>braceleft</key>
+			<integer>133</integer>
+			<key>bracketleft</key>
+			<integer>133</integer>
+			<key>guilsinglright.a</key>
+			<integer>-20</integer>
+			<key>parenleft</key>
+			<integer>133</integer>
 			<key>public.kern2.ARA_AIN</key>
 			<integer>82</integer>
 			<key>public.kern2.ARA_AIN_I</key>
 			<integer>-20</integer>
 			<key>public.kern2.ARA_ALEF</key>
-			<integer>7</integer>
+			<integer>33</integer>
 			<key>public.kern2.ARA_ALEFHAMZABELOW</key>
 			<integer>93</integer>
 			<key>public.kern2.ARA_ALEFHAMZAHIGH</key>
 			<integer>71</integer>
 			<key>public.kern2.ARA_BEH</key>
 			<integer>-20</integer>
+			<key>public.kern2.ARA_BEHYEH_LIGS</key>
+			<integer>178</integer>
 			<key>public.kern2.ARA_BEH_I</key>
-			<integer>39</integer>
+			<integer>73</integer>
+			<key>public.kern2.ARA_COLON</key>
+			<integer>-47</integer>
 			<key>public.kern2.ARA_DAL</key>
-			<integer>-26</integer>
+			<integer>-20</integer>
 			<key>public.kern2.ARA_FEH</key>
 			<integer>-20</integer>
+			<key>public.kern2.ARA_FEHYEH_LIGS</key>
+			<integer>80</integer>
 			<key>public.kern2.ARA_HAH</key>
-			<integer>35</integer>
-			<key>public.kern2.ARA_HAH_I</key>
-			<integer>-20</integer>
+			<integer>47</integer>
 			<key>public.kern2.ARA_HAMZA</key>
 			<integer>-33</integer>
 			<key>public.kern2.ARA_HEH</key>
-			<integer>-40</integer>
+			<integer>-20</integer>
+			<key>public.kern2.ARA_HEHGOAL_I</key>
+			<integer>33</integer>
 			<key>public.kern2.ARA_HEH_I</key>
 			<integer>-20</integer>
 			<key>public.kern2.ARA_KAF</key>
-			<integer>10</integer>
+			<integer>33</integer>
 			<key>public.kern2.ARA_KAFYEH_LIGS</key>
-			<integer>53</integer>
+			<integer>69</integer>
 			<key>public.kern2.ARA_KAF_I</key>
-			<integer>53</integer>
+			<integer>65</integer>
 			<key>public.kern2.ARA_KAF_SWASH</key>
 			<integer>-20</integer>
 			<key>public.kern2.ARA_KEHEH</key>
-			<integer>53</integer>
+			<integer>65</integer>
 			<key>public.kern2.ARA_LAM</key>
-			<integer>10</integer>
+			<integer>33</integer>
+			<key>public.kern2.ARA_LAMALEF</key>
+			<integer>-20</integer>
 			<key>public.kern2.ARA_LAMYEH_LIGS</key>
 			<integer>47</integer>
 			<key>public.kern2.ARA_MEEM</key>
 			<integer>-33</integer>
 			<key>public.kern2.ARA_MEEM_I</key>
 			<integer>-27</integer>
+			<key>public.kern2.ARA_REH</key>
+			<integer>20</integer>
 			<key>public.kern2.ARA_SAD</key>
 			<integer>-20</integer>
 			<key>public.kern2.ARA_SEEN</key>
 			<integer>-16</integer>
+			<key>public.kern2.ARA_TEH_I</key>
+			<integer>47</integer>
+			<key>public.kern2.ARA_WAW</key>
+			<integer>33</integer>
 			<key>public.kern2.ARA_YEH</key>
-			<integer>-20</integer>
+			<integer>4</integer>
 			<key>public.kern2.ARA_YEHBARREE</key>
 			<integer>-20</integer>
 			<key>public.kern2.ARA_YEHBARREE_S_LIGS</key>
-			<integer>213</integer>
+			<integer>253</integer>
+			<key>public.kern2.ARA_YEHHAMZAABOVE</key>
+			<integer>33</integer>
 			<key>public.kern2.ARA_YEHYEH_LIGS</key>
-			<integer>47</integer>
+			<integer>227</integer>
 			<key>public.kern2.ARA_YEH_I</key>
-			<integer>63</integer>
+			<integer>120</integer>
+			<key>public.kern2.PCT_GUILRIGHT_RIGHT</key>
+			<integer>-20</integer>
+			<key>public.kern2.PCT_QUOTELEFT_RIGHT</key>
+			<integer>-21</integer>
+			<key>public.kern2.PCT_QUOTE_RIGHT</key>
+			<integer>-35</integer>
 		</dict>
 		<key>public.kern1.ARA_TAH</key>
 		<dict>
@@ -1046,16 +1303,26 @@
 			<integer>33</integer>
 			<key>parenleft</key>
 			<integer>33</integer>
+			<key>public.kern2.ARA_ALEFHAMZABELOW</key>
+			<integer>20</integer>
 			<key>public.kern2.ARA_ALEFHAMZAHIGH</key>
 			<integer>-82</integer>
+			<key>public.kern2.ARA_BEHYEH_LIGS</key>
+			<integer>73</integer>
 			<key>public.kern2.ARA_COLON</key>
 			<integer>-40</integer>
 			<key>public.kern2.ARA_HAH</key>
 			<integer>-40</integer>
 			<key>public.kern2.ARA_KAF_I</key>
-			<integer>-41</integer>
+			<integer>-27</integer>
 			<key>public.kern2.ARA_KEHEH</key>
 			<integer>-34</integer>
+			<key>public.kern2.ARA_MEEM</key>
+			<integer>-27</integer>
+			<key>public.kern2.ARA_MEEM_I</key>
+			<integer>-4</integer>
+			<key>public.kern2.ARA_QAF</key>
+			<integer>20</integer>
 			<key>public.kern2.ARA_YEH</key>
 			<integer>-26</integer>
 			<key>public.kern2.ARA_YEHBARREE</key>
@@ -1064,6 +1331,8 @@
 			<integer>113</integer>
 			<key>public.kern2.ARA_YEHHAMZAABOVE</key>
 			<integer>-100</integer>
+			<key>public.kern2.ARA_YEHYEH_LIGS</key>
+			<integer>95</integer>
 			<key>public.kern2.PCT_QUOTELEFT_RIGHT</key>
 			<integer>-27</integer>
 			<key>public.kern2.PCT_QUOTE_RIGHT</key>
@@ -1083,7 +1352,7 @@
 			<key>arMeem</key>
 			<integer>-85</integer>
 			<key>arMeem.i</key>
-			<integer>-20</integer>
+			<integer>-47</integer>
 			<key>public.kern2.ARA_AIN_I</key>
 			<integer>-20</integer>
 			<key>public.kern2.ARA_ALEF</key>
@@ -1095,19 +1364,29 @@
 			<key>public.kern2.ARA_FEH</key>
 			<integer>-47</integer>
 			<key>public.kern2.ARA_HAH_I</key>
-			<integer>-95</integer>
+			<integer>-107</integer>
 			<key>public.kern2.ARA_HAMZA</key>
 			<integer>-91</integer>
+			<key>public.kern2.ARA_HEH_I</key>
+			<integer>-47</integer>
 			<key>public.kern2.ARA_KAF</key>
 			<integer>-80</integer>
 			<key>public.kern2.ARA_KAF_I</key>
 			<integer>-107</integer>
+			<key>public.kern2.ARA_KEHEH</key>
+			<integer>-87</integer>
 			<key>public.kern2.ARA_NOON_I</key>
 			<integer>-47</integer>
+			<key>public.kern2.ARA_REH</key>
+			<integer>-42</integer>
 			<key>public.kern2.ARA_SAD</key>
 			<integer>-60</integer>
 			<key>public.kern2.ARA_SEEN</key>
 			<integer>-60</integer>
+			<key>public.kern2.ARA_TEH_I</key>
+			<integer>-47</integer>
+			<key>public.kern2.ARA_YEHBARREE_S_LIGS</key>
+			<integer>155</integer>
 		</dict>
 		<key>public.kern1.ARA_YEH_F</key>
 		<dict>
@@ -1118,6 +1397,20 @@
 		</dict>
 		<key>public.kern1.ARA_ZAIN</key>
 		<dict>
+			<key>arParenLeft</key>
+			<integer>120</integer>
+			<key>arPeriod</key>
+			<integer>-47</integer>
+			<key>arPeriodURD</key>
+			<integer>-40</integer>
+			<key>arQuestion</key>
+			<integer>-20</integer>
+			<key>braceleft</key>
+			<integer>133</integer>
+			<key>bracketleft</key>
+			<integer>133</integer>
+			<key>parenleft</key>
+			<integer>133</integer>
 			<key>public.kern2.ARA_AIN</key>
 			<integer>82</integer>
 			<key>public.kern2.ARA_AIN_I</key>
@@ -1130,26 +1423,32 @@
 			<integer>-2</integer>
 			<key>public.kern2.ARA_BEH</key>
 			<integer>-20</integer>
+			<key>public.kern2.ARA_BEHYEH_LIGS</key>
+			<integer>178</integer>
 			<key>public.kern2.ARA_BEH_I</key>
-			<integer>39</integer>
+			<integer>73</integer>
 			<key>public.kern2.ARA_DAL</key>
 			<integer>-26</integer>
 			<key>public.kern2.ARA_FEH</key>
 			<integer>-20</integer>
+			<key>public.kern2.ARA_FEHYEH_LIGS</key>
+			<integer>80</integer>
 			<key>public.kern2.ARA_HAH</key>
-			<integer>35</integer>
+			<integer>47</integer>
 			<key>public.kern2.ARA_HAH_I</key>
 			<integer>-20</integer>
 			<key>public.kern2.ARA_HAMZA</key>
 			<integer>-33</integer>
 			<key>public.kern2.ARA_HEH</key>
 			<integer>-40</integer>
+			<key>public.kern2.ARA_HEHGOAL_I</key>
+			<integer>33</integer>
 			<key>public.kern2.ARA_HEH_I</key>
 			<integer>-20</integer>
 			<key>public.kern2.ARA_KAF</key>
 			<integer>-14</integer>
 			<key>public.kern2.ARA_KAFYEH_LIGS</key>
-			<integer>27</integer>
+			<integer>44</integer>
 			<key>public.kern2.ARA_KAF_SWASH</key>
 			<integer>-20</integer>
 			<key>public.kern2.ARA_LAM</key>
@@ -1168,18 +1467,24 @@
 			<integer>-20</integer>
 			<key>public.kern2.ARA_SEEN</key>
 			<integer>-16</integer>
+			<key>public.kern2.ARA_WAW</key>
+			<integer>33</integer>
 			<key>public.kern2.ARA_YEH</key>
 			<integer>-20</integer>
 			<key>public.kern2.ARA_YEHBARREE</key>
 			<integer>-20</integer>
 			<key>public.kern2.ARA_YEHBARREE_S_LIGS</key>
-			<integer>213</integer>
+			<integer>253</integer>
 			<key>public.kern2.ARA_YEHHAMZAABOVE</key>
 			<integer>-20</integer>
 			<key>public.kern2.ARA_YEHYEH_LIGS</key>
-			<integer>47</integer>
+			<integer>227</integer>
 			<key>public.kern2.ARA_YEH_I</key>
-			<integer>100</integer>
+			<integer>120</integer>
+			<key>public.kern2.PCT_EXCLAM_RIGHT</key>
+			<integer>-20</integer>
+			<key>public.kern2.PCT_GUILRIGHT_RIGHT</key>
+			<integer>-20</integer>
 		</dict>
 		<key>public.kern1.GRK_DELTA_UC_LEFT</key>
 		<dict>
@@ -2935,8 +3240,10 @@
 			<key>trademark</key>
 			<integer>20</integer>
 		</dict>
-		<key>public.kern1.NUM_TWO_ARAB</key>
+		<key>public.kern1.NUM_TWO_ARBIC</key>
 		<dict>
+			<key>arComma</key>
+			<integer>-113</integer>
 			<key>arEight</key>
 			<integer>-109</integer>
 			<key>arFive</key>
@@ -3306,7 +3613,7 @@
 			<key>public.kern2.PCT_QUOTELEFT_RIGHT</key>
 			<integer>34</integer>
 			<key>public.kern2.PCT_QUOTERIGHT_RIGHT</key>
-			<integer>-7</integer>
+			<integer>18</integer>
 			<key>registered</key>
 			<integer>62</integer>
 			<key>slash</key>

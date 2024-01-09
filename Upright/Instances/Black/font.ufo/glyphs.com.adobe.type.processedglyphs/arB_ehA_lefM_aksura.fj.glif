@@ -59,16 +59,16 @@
 			<point x="454" y="-316"/>
 		</contour>
 		<contour>
-			<point x="1710" y="-300" type="line"/>
-			<point name="hintRef0001" x="1806" y="-184" type="line"/>
-			<point x="1690" y="-80" type="line"/>
-			<point x="1594" y="-198" type="line"/>
+			<point x="1590" y="-460" type="line"/>
+			<point x="1686" y="-344" type="line"/>
+			<point x="1570" y="-240" type="line"/>
+			<point x="1474" y="-358" type="line"/>
 		</contour>
 	</outline>
-	<anchor name="belowAR1ST" x="1720" y="-320"/>
 	<anchor name="aboveAR1ST" x="1560" y="550"/>
+	<anchor name="aboveAR2ND" x="720" y="460"/>
+	<anchor name="belowAR1ST" x="1600" y="-500"/>
 	<anchor name="belowAR2ND" x="1020" y="-440"/>
-	<anchor name="aboveAR2ND" x="720" y="440"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -87,21 +87,9 @@
 							<string>vstem 1402 122</string>
 						</array>
 					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintRef0001</string>
-						<key>stems</key>
-						<array>
-							<string>hstem -163 -21</string>
-							<string>hstem 0 176</string>
-							<string>hstem 244 158</string>
-							<string>vstem 1096 112</string>
-							<string>vstem 1402 122</string>
-						</array>
-					</dict>
 				</array>
 				<key>id</key>
-				<string>c63d45750e975650411c95fef9e7f69dcc257865f8f4b3cbb380f6ed4805183025404ef07b8dc8857fd2fe6d00fe3791dc7042293eaa8f36c16eca3b060794fb</string>
+				<string>f228f6d06a56e3dd989ac11ccfbbebe8b780fd59e60a778fecca24f3d8832fd9dc8ccb020ea94c3cafe9f6ed0ab328bfb6c9d8da8923c1ee5d2206734f67ec78</string>
 			</dict>
 		</dict>
 	</lib>

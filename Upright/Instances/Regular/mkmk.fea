@@ -15,23 +15,24 @@ lookup MKMK_MARK_above {
 lookup MKMK_MARK_aboveAR {
 	lookupflag RightToLeft MarkAttachmentType @MC_aboveAR;
 
-	pos mark arFatha <anchor -20 880> mark @MC_aboveAR;
 	pos mark arFathatan <anchor -20 995> mark @MC_aboveAR;
+	pos mark arDammatan <anchor -14 1015> mark @MC_aboveAR;
+	pos mark arFatha <anchor -20 880> mark @MC_aboveAR;
 	pos mark arDamma <anchor -4 1015> mark @MC_aboveAR;
 	pos mark arDammaInverted <anchor -4 1015> mark @MC_aboveAR;
-	pos mark arDammatan <anchor -14 1015> mark @MC_aboveAR;
 	pos mark arShadda <anchor 0 960> mark @MC_aboveAR;
 	pos mark arSukun <anchor -4 987> mark @MC_aboveAR;
 	pos mark arMadda <anchor 0 887> mark @MC_aboveAR;
-	pos mark arHamzaAbove <anchor -7 987> mark @MC_aboveAR;
-	pos mark arAlefAbove <anchor -4 1004> mark @MC_aboveAR;
+	pos mark arHamzaAbove <anchor -20 1013> mark @MC_aboveAR;
 	pos mark arNoonGhunnaMark <anchor 0 978> mark @MC_aboveAR;
-	pos mark arTahAbove <anchor -60 1027> mark @MC_aboveAR;
 	pos mark arZwarakay <anchor 0 851> mark @MC_aboveAR;
 	pos mark arVAbove <anchor 0 1000> mark @MC_aboveAR;
 	pos mark arVInvertedAbove <anchor 0 1000> mark @MC_aboveAR;
 	pos mark arDammaReversed <anchor 0 1015> mark @MC_aboveAR;
 	pos mark arFathaDotted <anchor -4 1000> mark @MC_aboveAR;
+	pos mark arAlefAbove <anchor -4 1004> mark @MC_aboveAR;
+	pos mark arTahAbove <anchor -60 1047> mark @MC_aboveAR;
+	pos mark arWasla <anchor -10 935> mark @MC_aboveAR;
 	pos mark arShaddaAlefAbove <anchor 0 1127> mark @MC_aboveAR;
 	pos mark arShaddaFatha <anchor -7 1101> mark @MC_aboveAR;
 	pos mark arShaddaFathatan <anchor -7 1215> mark @MC_aboveAR;
@@ -52,10 +53,10 @@ lookup MKMK_MARK_belowAR {
 
 	pos mark arKasra <anchor 20 -135> mark @MC_belowAR;
 	pos mark arKasratan <anchor 20 -237> mark @MC_belowAR;
-	pos mark arHamzaBelow <anchor 6 -255> mark @MC_belowAR;
+	pos mark arHamzaBelow <anchor 0 -255> mark @MC_belowAR;
 	pos mark arAlefBelow <anchor 4 -278> mark @MC_belowAR;
-	pos mark arDotBelow <anchor 4 -166> mark @MC_belowAR;
-	pos mark arHamzaBelowKasra <anchor 20 -409> mark @MC_belowAR;
-	pos mark arHamzaBelowKasratan <anchor 20 -517> mark @MC_belowAR;
+	pos mark arDotBelow <anchor 7 -209> mark @MC_belowAR;
+	pos mark arHamzaBelowKasra <anchor 20 -389> mark @MC_belowAR;
+	pos mark arHamzaBelowKasratan <anchor 20 -484> mark @MC_belowAR;
 } MKMK_MARK_belowAR;
 

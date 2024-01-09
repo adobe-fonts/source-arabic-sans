@@ -3,16 +3,16 @@
 	<advance width="650"/>
 	<outline>
 		<component base="arHehYehBarree.fa"/>
-		<component base="arHamzaA" xOffset="80" yOffset="80"/>
+		<component base="arHamzaAbove" xOffset="80" yOffset="-640"/>
 	</outline>
 	<anchor name="aboveAR1ST" x="460" y="600"/>
-	<anchor name="aboveAR2ND" x="60" y="360"/>
+	<anchor name="aboveAR2ND" x="60" y="380"/>
 	<anchor name="belowAR1ST" x="520" y="-460"/>
 	<anchor name="belowAR2ND" x="140" y="-460"/>
 	<lib>
 		<dict>
 			<key>public.markColor</key>
-			<string>0.9855,0.0093,0.9992,1</string>
+			<string>0.9958,0.8001,0.4,1</string>
 		</dict>
 	</lib>
 </glyph>

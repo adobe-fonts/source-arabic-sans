@@ -1,24 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arFeh" format="2">
 	<unicode hex="0641"/>
-	<advance width="947"/>
+	<advance width="960"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="627" y="338" type="curve"/>
-			<point x="627" y="390"/>
-			<point x="672" y="436"/>
-			<point x="719" y="436" type="curve"/>
-			<point x="773" y="436"/>
-			<point x="824" y="376"/>
-			<point x="832" y="278" type="curve"/>
-			<point x="806" y="273"/>
-			<point x="768" y="270"/>
-			<point x="736" y="270" type="curve"/>
-			<point x="669" y="270"/>
-			<point x="627" y="287"/>
-		</contour>
-		<contour>
-			<point x="403" y="-27" type="curve"/>
+			<point name="hintRef0000" x="403" y="-27" type="curve"/>
 			<point x="640" y="-27"/>
 			<point x="746" y="8"/>
 			<point x="808" y="42" type="curve"/>
@@ -34,14 +20,14 @@
 			<point x="564" y="227"/>
 			<point x="626" y="185"/>
 			<point x="717" y="185" type="curve"/>
-			<point x="770" y="185"/>
+			<point name="hintRef0001" x="769" y="185"/>
 			<point x="799" y="194"/>
-			<point x="832" y="206" type="curve"/>
-			<point x="829" y="146"/>
-			<point x="815" y="130"/>
-			<point x="765" y="113" type="curve"/>
-			<point x="682" y="87"/>
-			<point x="590" y="74"/>
+			<point x="831" y="206" type="curve"/>
+			<point x="828" y="145"/>
+			<point x="818" y="131"/>
+			<point x="756" y="111" type="curve"/>
+			<point x="686" y="88"/>
+			<point x="591" y="74"/>
 			<point x="417" y="74" type="curve"/>
 			<point x="211" y="74"/>
 			<point x="124" y="112"/>
@@ -57,12 +43,28 @@
 			<point x="166" y="-27"/>
 		</contour>
 		<contour>
+			<point x="736" y="270" type="curve"/>
+			<point x="669" y="270"/>
+			<point x="627" y="287"/>
+			<point x="627" y="338" type="curve"/>
+			<point x="627" y="390"/>
+			<point x="672" y="436"/>
+			<point x="719" y="436" type="curve"/>
+			<point name="hintRef0002" x="772" y="436"/>
+			<point x="820" y="376"/>
+			<point x="829" y="279" type="curve"/>
+			<point x="803" y="274"/>
+			<point x="774" y="270"/>
+		</contour>
+		<contour>
 			<point x="720" y="612" type="line"/>
 			<point x="786" y="690" type="line"/>
 			<point x="708" y="761" type="line"/>
-			<point x="642" y="683" type="line"/>
+			<point x="642" y="682" type="line"/>
 		</contour>
 	</outline>
+	<anchor name="aboveAR" x="694" y="818"/>
+	<anchor name="belowAR" x="470" y="-180"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -79,12 +81,38 @@
 							<string>hstem 436 91</string>
 							<string>vstem 50 74</string>
 							<string>vstem 564 63</string>
-							<string>vstem 832 64</string>
+							<string>vstem 829 67</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -27 101</string>
+							<string>hstem 185 85</string>
+							<string>hstem 436 91</string>
+							<string>vstem 50 74</string>
+							<string>vstem 564 63</string>
+							<string>vstem 831 65</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0002</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -27 101</string>
+							<string>hstem 185 85</string>
+							<string>hstem 436 91</string>
+							<string>vstem 50 74</string>
+							<string>vstem 564 63</string>
+							<string>vstem 829 67</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>594245e9ad17e684ab788f7de42d79ace103949a3078bf9d227c71bfa7485eff1e5d7d053d084f821b45dc9cb88831823f194f741fda45233c259cce986782ee</string>
+				<string>b67170d9cec2793f2ba19e410f642c353fc785362e796365d148278f770d6de3c7b520bb2f71a8efaf1ee6b6307cd9c50893ec66b5b4029ad1c791905b07d4b2</string>
 			</dict>
 		</dict>
 	</lib>
