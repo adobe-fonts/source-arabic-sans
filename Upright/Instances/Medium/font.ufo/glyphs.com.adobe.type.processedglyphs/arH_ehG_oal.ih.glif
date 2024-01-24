@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arHehGoal.ih" format="2">
+	<advance width="298"/>
+	<outline>
+		<contour>
+			<point name="hintRef0000" x="0" y="0" type="curve"/>
+			<point x="81" y="0"/>
+			<point x="148" y="17"/>
+			<point x="190" y="62" type="curve"/>
+			<point x="219" y="91"/>
+			<point x="234" y="128"/>
+			<point x="234" y="177" type="curve"/>
+			<point x="234" y="255"/>
+			<point x="224" y="346"/>
+			<point x="210" y="414" type="curve"/>
+			<point x="122" y="396" type="line"/>
+			<point x="143" y="325"/>
+			<point x="158" y="231"/>
+			<point x="158" y="163" type="curve"/>
+			<point x="158" y="124"/>
+			<point x="110" y="101"/>
+			<point x="0" y="101" type="curve"/>
+			<point x="-32" y="101"/>
+			<point x="-54" y="81"/>
+			<point x="-54" y="54" type="curve"/>
+			<point x="-54" y="20"/>
+			<point x="-33" y="0"/>
+		</contour>
+		<contour>
+			<point x="186" y="-785" type="curve"/>
+			<point x="209" y="-727" type="line"/>
+			<point name="hintRef0001" x="169" y="-717"/>
+			<point x="148" y="-690"/>
+			<point x="148" y="-656" type="curve"/>
+			<point x="148" y="-620"/>
+			<point x="164" y="-590"/>
+			<point x="203" y="-564" type="curve"/>
+			<point x="176" y="-522" type="line"/>
+			<point x="118" y="-555"/>
+			<point x="86" y="-599"/>
+			<point x="86" y="-664" type="curve"/>
+			<point x="86" y="-735"/>
+			<point x="132" y="-773"/>
+		</contour>
+	</outline>
+	<anchor name="aboveAR" x="135" y="619"/>
+	<anchor name="belowAR" x="184" y="-827"/>
+	<lib>
+		<dict>
+			<key>com.adobe.type.autohint.v2</key>
+			<dict>
+				<key>hintSetList</key>
+				<array>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0000</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 101</string>
+							<string>vstem 158 76</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 101</string>
+							<string>vstem 86 62</string>
+						</array>
+					</dict>
+				</array>
+				<key>id</key>
+				<string>c10358e3208e522b730de3cfeb118743a418998ab3a59cda34e5d4aa51f632ace691d53298d2fc1389e10b0a886088047b68698e2c9ba6552f668609b1e140a2</string>
+			</dict>
+		</dict>
+	</lib>
+</glyph>

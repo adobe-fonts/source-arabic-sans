@@ -1,17 +1,3 @@
-lookup MKMK_MARK_above {
-	lookupflag MarkAttachmentType @MC_above;
-
-	pos mark circumflexcmb <anchor 0 735> mark @MC_above;
-	pos mark caroncmb <anchor 0 717> mark @MC_above;
-	pos mark dieresiscmb <anchor 0 700> mark @MC_above;
-	pos mark dotaccentcmb <anchor 0 700> mark @MC_above;
-	pos mark macroncmb <anchor 0 664> mark @MC_above;
-	pos mark ringcmb <anchor 0 749> mark @MC_above;
-	pos mark caroncmb.cap <anchor 0 846> mark @MC_above;
-	pos mark macroncmb.cap <anchor 0 800> mark @MC_above;
-} MKMK_MARK_above;
-
-
 lookup MKMK_MARK_aboveAR {
 	lookupflag RightToLeft MarkAttachmentType @MC_aboveAR;
 
@@ -46,6 +32,26 @@ lookup MKMK_MARK_aboveAR {
 	pos mark arHamzaAboveDammatan <anchor -21 1255> mark @MC_aboveAR;
 	pos mark arHamzaAboveSukun <anchor -11 1227> mark @MC_aboveAR;
 } MKMK_MARK_aboveAR;
+
+
+lookup MKMK_MARK_aboveLC {
+	lookupflag MarkAttachmentType @MC_aboveLC;
+
+	pos mark circumflexcmb <anchor 0 735> mark @MC_aboveLC;
+	pos mark caroncmb <anchor 0 717> mark @MC_aboveLC;
+	pos mark dieresiscmb <anchor 0 700> mark @MC_aboveLC;
+	pos mark dotaccentcmb <anchor 0 700> mark @MC_aboveLC;
+	pos mark macroncmb <anchor 0 664> mark @MC_aboveLC;
+	pos mark ringcmb <anchor 0 749> mark @MC_aboveLC;
+} MKMK_MARK_aboveLC;
+
+
+lookup MKMK_MARK_aboveUC {
+	lookupflag MarkAttachmentType @MC_aboveUC;
+
+	pos mark caroncmb.cap <anchor 0 846> mark @MC_aboveUC;
+	pos mark macroncmb.cap <anchor 0 800> mark @MC_aboveUC;
+} MKMK_MARK_aboveUC;
 
 
 lookup MKMK_MARK_belowAR {

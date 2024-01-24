@@ -25,8 +25,8 @@
 					<string>arBeh.m</string>
 					<string>arBeh.f</string>
 					<string>arBeh.id</string>
-					<string>arBeh.md</string>
 					<string>arBeh.ig</string>
+					<string>arBeh.md</string>
 					<string>arBeh.mg</string>
 					<string>arTeh</string>
 					<string>arTeh.i</string>
@@ -45,8 +45,8 @@
 					<string>arPeh.m</string>
 					<string>arPeh.f</string>
 					<string>arPeh.id</string>
-					<string>arPeh.md</string>
 					<string>arPeh.ig</string>
+					<string>arPeh.md</string>
 					<string>arPeh.mg</string>
 					<string>arHah</string>
 					<string>arHah.i</string>
@@ -178,7 +178,7 @@
 					<string>arHeh.i</string>
 					<string>arHeh.m</string>
 					<string>arHeh.f</string>
-					<string>arHeh.fUYG</string>
+					<string>arHehUYG.f</string>
 					<string>arHeh.mc</string>
 					<string>arTehMarbuta</string>
 					<string>arTehMarbuta.f</string>
@@ -191,6 +191,10 @@
 					<string>arHehGoal.m</string>
 					<string>arHehGoal.f</string>
 					<string>arHehGoal.ic</string>
+					<string>arHehGoal.id</string>
+					<string>arHehGoal.ig</string>
+					<string>arHehGoal.ie</string>
+					<string>arHehGoal.ih</string>
 					<string>arHehGoalHamza</string>
 					<string>arHehGoalHamza.f</string>
 					<string>arTehMarbutaGoal</string>
@@ -226,8 +230,8 @@
 					<string>arYeh.m</string>
 					<string>arYeh.f</string>
 					<string>arYeh.id</string>
-					<string>arYeh.md</string>
 					<string>arYeh.ig</string>
+					<string>arYeh.md</string>
 					<string>arYeh.mg</string>
 					<string>arE</string>
 					<string>arE.i</string>
@@ -1476,8 +1480,27 @@
 					<string>dollar</string>
 					<string>sterling</string>
 					<string>yen</string>
+					<string>yuan</string>
 					<string>Euro</string>
 					<string>cent</string>
+					<string>colonmonetary</string>
+					<string>lira</string>
+					<string>naira</string>
+					<string>peseta</string>
+					<string>won</string>
+					<string>newsheqel.pnum</string>
+					<string>newsheqel</string>
+					<string>dong</string>
+					<string>peso</string>
+					<string>guarani</string>
+					<string>hryvnia</string>
+					<string>cedi</string>
+					<string>rupeeindian</string>
+					<string>liraturkish</string>
+					<string>tugrik</string>
+					<string>tenge</string>
+					<string>ruble</string>
+					<string>franc</string>
 					<string>florin</string>
 					<string>fraction</string>
 					<string>divisionslash</string>
@@ -1808,16 +1831,10 @@
 					<string>ar3A.UYG</string>
 					<string>ar3C</string>
 					<string>ar3C.s</string>
-					<string>arAlefMaksura.fwide</string>
-					<string>arAlefMaksura.mwide</string>
 					<string>arHamzaA</string>
 					<string>arHamzaB</string>
-					<string>arHehGoal.ia</string>
 					<string>arMaddaC</string>
-					<string>arPeriodURD.alt</string>
 					<string>arTahA</string>
-					<string>arWaw.fwide</string>
-					<string>cedillacmb.cap</string>
 				</array>
 				<key>type</key>
 				<string>glyphList</string>
@@ -5186,8 +5203,8 @@
 			<string>arBeh.m</string>
 			<string>arBeh.f</string>
 			<string>arBeh.id</string>
-			<string>arBeh.md</string>
 			<string>arBeh.ig</string>
+			<string>arBeh.md</string>
 			<string>arBeh.mg</string>
 			<string>arTeh</string>
 			<string>arTeh.i</string>
@@ -5206,8 +5223,8 @@
 			<string>arPeh.m</string>
 			<string>arPeh.f</string>
 			<string>arPeh.id</string>
-			<string>arPeh.md</string>
 			<string>arPeh.ig</string>
+			<string>arPeh.md</string>
 			<string>arPeh.mg</string>
 			<string>arHah</string>
 			<string>arHah.i</string>
@@ -5339,7 +5356,7 @@
 			<string>arHeh.i</string>
 			<string>arHeh.m</string>
 			<string>arHeh.f</string>
-			<string>arHeh.fUYG</string>
+			<string>arHehUYG.f</string>
 			<string>arHeh.mc</string>
 			<string>arTehMarbuta</string>
 			<string>arTehMarbuta.f</string>
@@ -5352,6 +5369,10 @@
 			<string>arHehGoal.m</string>
 			<string>arHehGoal.f</string>
 			<string>arHehGoal.ic</string>
+			<string>arHehGoal.id</string>
+			<string>arHehGoal.ig</string>
+			<string>arHehGoal.ie</string>
+			<string>arHehGoal.ih</string>
 			<string>arHehGoalHamza</string>
 			<string>arHehGoalHamza.f</string>
 			<string>arTehMarbutaGoal</string>
@@ -5387,8 +5408,8 @@
 			<string>arYeh.m</string>
 			<string>arYeh.f</string>
 			<string>arYeh.id</string>
-			<string>arYeh.md</string>
 			<string>arYeh.ig</string>
+			<string>arYeh.md</string>
 			<string>arYeh.mg</string>
 			<string>arE</string>
 			<string>arE.i</string>
@@ -6637,8 +6658,27 @@
 			<string>dollar</string>
 			<string>sterling</string>
 			<string>yen</string>
+			<string>yuan</string>
 			<string>Euro</string>
 			<string>cent</string>
+			<string>colonmonetary</string>
+			<string>lira</string>
+			<string>naira</string>
+			<string>peseta</string>
+			<string>won</string>
+			<string>newsheqel.pnum</string>
+			<string>newsheqel</string>
+			<string>dong</string>
+			<string>peso</string>
+			<string>guarani</string>
+			<string>hryvnia</string>
+			<string>cedi</string>
+			<string>rupeeindian</string>
+			<string>liraturkish</string>
+			<string>tugrik</string>
+			<string>tenge</string>
+			<string>ruble</string>
+			<string>franc</string>
 			<string>florin</string>
 			<string>fraction</string>
 			<string>divisionslash</string>
@@ -6969,16 +7009,10 @@
 			<string>ar3A.UYG</string>
 			<string>ar3C</string>
 			<string>ar3C.s</string>
-			<string>arAlefMaksura.fwide</string>
-			<string>arAlefMaksura.mwide</string>
 			<string>arHamzaA</string>
 			<string>arHamzaB</string>
-			<string>arHehGoal.ia</string>
 			<string>arMaddaC</string>
-			<string>arPeriodURD.alt</string>
 			<string>arTahA</string>
-			<string>arWaw.fwide</string>
-			<string>cedillacmb.cap</string>
 		</array>
 		<key>public.postscriptNames</key>
 		<dict>
@@ -7043,23 +7077,37 @@
 			<key>Zlinebelow</key>
 			<string>uni1E94</string>
 			<key>acutecmb</key>
-			<string>acutecomb</string>
+			<string>uni0301</string>
 			<key>acutecmb.cap</key>
-			<string>acutecomb.c</string>
+			<string>uni0301.C</string>
 			<key>alphalatin</key>
 			<string>uni0251</string>
 			<key>alphalatinturned</key>
 			<string>uni0252</string>
 			<key>apostrophemod</key>
 			<string>uni02BC</string>
-			<key>ar3A.UYG</key>
-			<string>ar3A.u</string>
+			<key>ar1A</key>
+			<string>uniFBB2</string>
+			<key>ar1B</key>
+			<string>uniFBB3</string>
+			<key>ar2A</key>
+			<string>uniFBB4</string>
+			<key>ar2B</key>
+			<string>uniFBB5</string>
+			<key>ar2V</key>
+			<string>uniFBBE</string>
+			<key>ar3A</key>
+			<string>uniFBB6</string>
+			<key>ar3B</key>
+			<string>uniFBB9</string>
 			<key>arAe</key>
 			<string>uni06D5</string>
 			<key>arAe.f</key>
 			<string>uni06D5.f</string>
 			<key>arAin</key>
 			<string>uni0639</string>
+			<key>arAin.a</key>
+			<string>uni0639.a</string>
 			<key>arAin.f</key>
 			<string>uni0639.f</string>
 			<key>arAin.i</key>
@@ -7071,7 +7119,7 @@
 			<key>arAinYehBarree.f</key>
 			<string>uni063906D2.f</string>
 			<key>arAinYehBarree.fs</key>
-			<string>uni063906D2.fs</string>
+			<string>uni063906D2.t</string>
 			<key>arAinYehBarree.s</key>
 			<string>uni063906D2.s</string>
 			<key>arAinYehBarreeHamza</key>
@@ -7079,7 +7127,7 @@
 			<key>arAinYehBarreeHamza.f</key>
 			<string>uni063906D3.f</string>
 			<key>arAinYehBarreeHamza.fs</key>
-			<string>uni063906D3.fs</string>
+			<string>uni063906D3.t</string>
 			<key>arAinYehBarreeHamza.s</key>
 			<string>uni063906D3.s</string>
 			<key>arAlef</key>
@@ -7113,43 +7161,55 @@
 			<key>arAlefMaksura.f</key>
 			<string>uni0649.f</string>
 			<key>arAlefMaksura.fj</key>
-			<string>uni0649.fj</string>
-			<key>arAlefMaksura.fwide</key>
-			<string>arAlefMaksura.w</string>
+			<string>uni0649.k</string>
+			<key>arAlefMaksura.fs</key>
+			<string>uni0649.t</string>
 			<key>arAlefMaksura.i</key>
 			<string>uni0649.i</string>
 			<key>arAlefMaksura.j</key>
 			<string>uni0649.j</string>
 			<key>arAlefMaksura.m</key>
 			<string>uni0649.m</string>
-			<key>arAlefMaksura.mwide</key>
-			<string>arAlefMaksura.v</string>
+			<key>arAlefMaksura.s</key>
+			<string>uni0649.s</string>
 			<key>arAlefMaksuraAlefMaksura</key>
 			<string>uni06490649</string>
 			<key>arAlefMaksuraAlefMaksura.f</key>
 			<string>uni06490649.f</string>
 			<key>arAlefMaksuraAlefMaksura.fj</key>
-			<string>uni06490649.fj</string>
+			<string>uni06490649.k</string>
+			<key>arAlefMaksuraAlefMaksura.fs</key>
+			<string>uni06490649.t</string>
 			<key>arAlefMaksuraAlefMaksura.j</key>
 			<string>uni06490649.j</string>
+			<key>arAlefMaksuraAlefMaksura.s</key>
+			<string>uni06490649.s</string>
 			<key>arAlefMaksuraE</key>
 			<string>uni064906D0</string>
 			<key>arAlefMaksuraE.f</key>
 			<string>uni064906D0.f</string>
 			<key>arAlefMaksuraE.fj</key>
-			<string>uni064906D0.fj</string>
+			<string>uni064906D0.k</string>
+			<key>arAlefMaksuraE.fs</key>
+			<string>uni064906D0.t</string>
 			<key>arAlefMaksuraE.j</key>
 			<string>uni064906D0.j</string>
+			<key>arAlefMaksuraE.s</key>
+			<string>uni064906D0.s</string>
 			<key>arAlefMaksuraJeh.f</key>
 			<string>uni06490698.f</string>
 			<key>arAlefMaksuraNoon.f</key>
 			<string>uni06490646.f</string>
 			<key>arAlefMaksuraNoon.fj</key>
-			<string>uni06490646.fj</string>
+			<string>uni06490646.k</string>
+			<key>arAlefMaksuraNoon.fs</key>
+			<string>uni06490646.t</string>
 			<key>arAlefMaksuraNoonGhunna.f</key>
 			<string>uni064906BA.f</string>
 			<key>arAlefMaksuraNoonGhunna.fj</key>
-			<string>uni064906BA.fj</string>
+			<string>uni064906BA.k</string>
+			<key>arAlefMaksuraNoonGhunna.fs</key>
+			<string>uni064906BA.t</string>
 			<key>arAlefMaksuraReh.f</key>
 			<string>uni06490631.f</string>
 			<key>arAlefMaksuraRreh.f</key>
@@ -7159,15 +7219,19 @@
 			<key>arAlefMaksuraYeh.f</key>
 			<string>uni0649064A.f</string>
 			<key>arAlefMaksuraYeh.fj</key>
-			<string>uni0649064A.fj</string>
+			<string>uni0649064A.k</string>
+			<key>arAlefMaksuraYeh.fs</key>
+			<string>uni0649064A.t</string>
 			<key>arAlefMaksuraYeh.j</key>
 			<string>uni0649064A.j</string>
+			<key>arAlefMaksuraYeh.s</key>
+			<string>uni0649064A.s</string>
 			<key>arAlefMaksuraYehBarree</key>
 			<string>uni064906D2</string>
 			<key>arAlefMaksuraYehBarree.f</key>
 			<string>uni064906D2.f</string>
 			<key>arAlefMaksuraYehBarree.fs</key>
-			<string>uni064906D2.fs</string>
+			<string>uni064906D2.t</string>
 			<key>arAlefMaksuraYehBarree.s</key>
 			<string>uni064906D2.s</string>
 			<key>arAlefMaksuraYehBarreeHamza</key>
@@ -7175,7 +7239,7 @@
 			<key>arAlefMaksuraYehBarreeHamza.f</key>
 			<string>uni064906D3.f</string>
 			<key>arAlefMaksuraYehBarreeHamza.fs</key>
-			<string>uni064906D3.fs</string>
+			<string>uni064906D3.t</string>
 			<key>arAlefMaksuraYehBarreeHamza.s</key>
 			<string>uni064906D3.s</string>
 			<key>arAlefMaksuraYehHamza</key>
@@ -7183,9 +7247,13 @@
 			<key>arAlefMaksuraYehHamza.f</key>
 			<string>uni06490626.f</string>
 			<key>arAlefMaksuraYehHamza.fj</key>
-			<string>uni06490626.fj</string>
+			<string>uni06490626.k</string>
+			<key>arAlefMaksuraYehHamza.fs</key>
+			<string>uni06490626.t</string>
 			<key>arAlefMaksuraYehHamza.j</key>
 			<string>uni06490626.j</string>
+			<key>arAlefMaksuraYehHamza.s</key>
+			<string>uni06490626.s</string>
 			<key>arAlefMaksuraZain.f</key>
 			<string>uni06490632.f</string>
 			<key>arAlefWasla</key>
@@ -7199,47 +7267,75 @@
 			<key>arBeh.f</key>
 			<string>uni0628.f</string>
 			<key>arBeh.fj</key>
-			<string>uni0628.fj</string>
+			<string>uni0628.k</string>
+			<key>arBeh.fs</key>
+			<string>uni0628.t</string>
 			<key>arBeh.i</key>
 			<string>uni0628.i</string>
+			<key>arBeh.id</key>
+			<string>uni0628.p</string>
+			<key>arBeh.ig</key>
+			<string>uni0628.g</string>
 			<key>arBeh.j</key>
 			<string>uni0628.j</string>
 			<key>arBeh.m</key>
 			<string>uni0628.m</string>
+			<key>arBeh.md</key>
+			<string>uni0628.q</string>
+			<key>arBeh.mg</key>
+			<string>uni0628.y</string>
+			<key>arBeh.s</key>
+			<string>uni0628.s</string>
 			<key>arBehAlefMaksura</key>
 			<string>uni06280649</string>
 			<key>arBehAlefMaksura.f</key>
 			<string>uni06280649.f</string>
 			<key>arBehAlefMaksura.fj</key>
-			<string>uni06280649.fj</string>
+			<string>uni06280649.k</string>
+			<key>arBehAlefMaksura.fs</key>
+			<string>uni06280649.t</string>
 			<key>arBehAlefMaksura.j</key>
 			<string>uni06280649.j</string>
+			<key>arBehAlefMaksura.s</key>
+			<string>uni06280649.s</string>
 			<key>arBehDotless</key>
 			<string>uni066E</string>
 			<key>arBehDotless.f</key>
 			<string>uni066E.f</string>
 			<key>arBehDotless.fj</key>
-			<string>uni066E.fj</string>
+			<string>uni066E.k</string>
+			<key>arBehDotless.fs</key>
+			<string>uni066E.t</string>
 			<key>arBehDotless.j</key>
 			<string>uni066E.j</string>
+			<key>arBehDotless.s</key>
+			<string>uni066E.s</string>
 			<key>arBehE</key>
 			<string>uni062806D0</string>
 			<key>arBehE.f</key>
 			<string>uni062806D0.f</string>
 			<key>arBehE.fj</key>
-			<string>uni062806D0.fj</string>
+			<string>uni062806D0.k</string>
+			<key>arBehE.fs</key>
+			<string>uni062806D0.t</string>
 			<key>arBehE.j</key>
 			<string>uni062806D0.j</string>
+			<key>arBehE.s</key>
+			<string>uni062806D0.s</string>
 			<key>arBehJeh.f</key>
 			<string>uni06280698.f</string>
 			<key>arBehNoon.f</key>
 			<string>uni06280646.f</string>
 			<key>arBehNoon.fj</key>
-			<string>uni06280646.fj</string>
+			<string>uni06280646.k</string>
+			<key>arBehNoon.fs</key>
+			<string>uni06280646.t</string>
 			<key>arBehNoonGhunna.f</key>
 			<string>uni062806BA.f</string>
 			<key>arBehNoonGhunna.fj</key>
-			<string>uni062806BA.fj</string>
+			<string>uni062806BA.k</string>
+			<key>arBehNoonGhunna.fs</key>
+			<string>uni062806BA.t</string>
 			<key>arBehReh.f</key>
 			<string>uni06280631.f</string>
 			<key>arBehRreh.f</key>
@@ -7249,15 +7345,19 @@
 			<key>arBehYeh.f</key>
 			<string>uni0628064A.f</string>
 			<key>arBehYeh.fj</key>
-			<string>uni0628064A.fj</string>
+			<string>uni0628064A.k</string>
+			<key>arBehYeh.fs</key>
+			<string>uni0628064A.t</string>
 			<key>arBehYeh.j</key>
 			<string>uni0628064A.j</string>
+			<key>arBehYeh.s</key>
+			<string>uni0628064A.s</string>
 			<key>arBehYehBarree</key>
 			<string>uni062806D2</string>
 			<key>arBehYehBarree.f</key>
 			<string>uni062806D2.f</string>
 			<key>arBehYehBarree.fs</key>
-			<string>uni062806D2.fs</string>
+			<string>uni062806D2.t</string>
 			<key>arBehYehBarree.s</key>
 			<string>uni062806D2.s</string>
 			<key>arBehYehBarreeHamza</key>
@@ -7265,7 +7365,7 @@
 			<key>arBehYehBarreeHamza.f</key>
 			<string>uni062806D3.f</string>
 			<key>arBehYehBarreeHamza.fs</key>
-			<string>uni062806D3.fs</string>
+			<string>uni062806D3.t</string>
 			<key>arBehYehBarreeHamza.s</key>
 			<string>uni062806D3.s</string>
 			<key>arBehYehHamza</key>
@@ -7273,9 +7373,13 @@
 			<key>arBehYehHamza.f</key>
 			<string>uni06280626.f</string>
 			<key>arBehYehHamza.fj</key>
-			<string>uni06280626.fj</string>
+			<string>uni06280626.k</string>
+			<key>arBehYehHamza.fs</key>
+			<string>uni06280626.t</string>
 			<key>arBehYehHamza.j</key>
 			<string>uni06280626.j</string>
+			<key>arBehYehHamza.s</key>
+			<string>uni06280626.s</string>
 			<key>arBehZain.f</key>
 			<string>uni06280632.f</string>
 			<key>arColon</key>
@@ -7287,29 +7391,41 @@
 			<key>arDad.f</key>
 			<string>uni0636.f</string>
 			<key>arDad.fj</key>
-			<string>uni0636.fj</string>
+			<string>uni0636.k</string>
+			<key>arDad.fs</key>
+			<string>uni0636.t</string>
 			<key>arDad.i</key>
 			<string>uni0636.i</string>
 			<key>arDad.j</key>
 			<string>uni0636.j</string>
 			<key>arDad.m</key>
 			<string>uni0636.m</string>
+			<key>arDad.s</key>
+			<string>uni0636.s</string>
 			<key>arDadAlefMaksura</key>
 			<string>uni06360649</string>
 			<key>arDadAlefMaksura.f</key>
 			<string>uni06360649.f</string>
 			<key>arDadAlefMaksura.fj</key>
-			<string>uni06360649.fj</string>
+			<string>uni06360649.k</string>
+			<key>arDadAlefMaksura.fs</key>
+			<string>uni06360649.t</string>
 			<key>arDadAlefMaksura.j</key>
 			<string>uni06360649.j</string>
+			<key>arDadAlefMaksura.s</key>
+			<string>uni06360649.s</string>
 			<key>arDadE</key>
 			<string>uni063606D0</string>
 			<key>arDadE.f</key>
 			<string>uni063606D0.f</string>
 			<key>arDadE.fj</key>
-			<string>uni063606D0.fj</string>
+			<string>uni063606D0.k</string>
+			<key>arDadE.fs</key>
+			<string>uni063606D0.t</string>
 			<key>arDadE.j</key>
 			<string>uni063606D0.j</string>
+			<key>arDadE.s</key>
+			<string>uni063606D0.s</string>
 			<key>arDadJeh</key>
 			<string>uni06360698</string>
 			<key>arDadJeh.f</key>
@@ -7327,15 +7443,19 @@
 			<key>arDadYeh.f</key>
 			<string>uni0636064A.f</string>
 			<key>arDadYeh.fj</key>
-			<string>uni0636064A.fj</string>
+			<string>uni0636064A.k</string>
+			<key>arDadYeh.fs</key>
+			<string>uni0636064A.t</string>
 			<key>arDadYeh.j</key>
 			<string>uni0636064A.j</string>
+			<key>arDadYeh.s</key>
+			<string>uni0636064A.s</string>
 			<key>arDadYehBarree</key>
 			<string>uni063606D2</string>
 			<key>arDadYehBarree.f</key>
 			<string>uni063606D2.f</string>
 			<key>arDadYehBarree.fs</key>
-			<string>uni063606D2.fs</string>
+			<string>uni063606D2.t</string>
 			<key>arDadYehBarree.s</key>
 			<string>uni063606D2.s</string>
 			<key>arDadYehBarreeHamza</key>
@@ -7343,7 +7463,7 @@
 			<key>arDadYehBarreeHamza.f</key>
 			<string>uni063606D3.f</string>
 			<key>arDadYehBarreeHamza.fs</key>
-			<string>uni063606D3.fs</string>
+			<string>uni063606D3.t</string>
 			<key>arDadYehBarreeHamza.s</key>
 			<string>uni063606D3.s</string>
 			<key>arDadYehHamza</key>
@@ -7351,9 +7471,13 @@
 			<key>arDadYehHamza.f</key>
 			<string>uni06360626.f</string>
 			<key>arDadYehHamza.fj</key>
-			<string>uni06360626.fj</string>
+			<string>uni06360626.k</string>
+			<key>arDadYehHamza.fs</key>
+			<string>uni06360626.t</string>
 			<key>arDadYehHamza.j</key>
 			<string>uni06360626.j</string>
+			<key>arDadYehHamza.s</key>
+			<string>uni06360626.s</string>
 			<key>arDadZain</key>
 			<string>uni06360632</string>
 			<key>arDadZain.f</key>
@@ -7370,6 +7494,8 @@
 			<string>uni065D</string>
 			<key>arDammatan</key>
 			<string>uni064C</string>
+			<key>arDate</key>
+			<string>uni060D</string>
 			<key>arDdal</key>
 			<string>uni0688</string>
 			<key>arDdal.f</key>
@@ -7383,19 +7509,25 @@
 			<key>arE.f</key>
 			<string>uni06D0.f</string>
 			<key>arE.fj</key>
-			<string>uni06D0.fj</string>
+			<string>uni06D0.k</string>
+			<key>arE.fs</key>
+			<string>uni06D0.t</string>
 			<key>arE.i</key>
 			<string>uni06D0.i</string>
 			<key>arE.j</key>
 			<string>uni06D0.j</string>
 			<key>arE.m</key>
 			<string>uni06D0.m</string>
+			<key>arE.s</key>
+			<string>uni06D0.s</string>
 			<key>arEJeh.f</key>
 			<string>uni06D00698.f</string>
 			<key>arENoon.f</key>
 			<string>uni06D00646.f</string>
 			<key>arENoon.fj</key>
-			<string>uni06D00646.fj</string>
+			<string>uni06D00646.k</string>
+			<key>arENoon.fs</key>
+			<string>uni06D00646.t</string>
 			<key>arEReh.f</key>
 			<string>uni06D00631.f</string>
 			<key>arEZain.f</key>
@@ -7419,39 +7551,51 @@
 			<key>arFeh.f</key>
 			<string>uni0641.f</string>
 			<key>arFeh.fj</key>
-			<string>uni0641.fj</string>
+			<string>uni0641.k</string>
+			<key>arFeh.fs</key>
+			<string>uni0641.t</string>
 			<key>arFeh.i</key>
 			<string>uni0641.i</string>
 			<key>arFeh.j</key>
 			<string>uni0641.j</string>
 			<key>arFeh.m</key>
 			<string>uni0641.m</string>
+			<key>arFeh.s</key>
+			<string>uni0641.s</string>
 			<key>arFehAlefMaksura</key>
 			<string>uni06410649</string>
 			<key>arFehAlefMaksura.j</key>
 			<string>uni06410649.j</string>
+			<key>arFehAlefMaksura.s</key>
+			<string>uni06410649.s</string>
 			<key>arFehDotless</key>
 			<string>uni06A1</string>
 			<key>arFehDotless.f</key>
 			<string>uni06A1.f</string>
 			<key>arFehDotless.fj</key>
-			<string>uni06A1.fj</string>
+			<string>uni06A1.k</string>
+			<key>arFehDotless.fs</key>
+			<string>uni06A1.t</string>
 			<key>arFehDotless.i</key>
 			<string>uni06A1.i</string>
 			<key>arFehDotless.j</key>
 			<string>uni06A1.j</string>
 			<key>arFehDotless.m</key>
 			<string>uni06A1.m</string>
+			<key>arFehDotless.s</key>
+			<string>uni06A1.s</string>
 			<key>arFehDotlessAlefMaksura</key>
 			<string>uni06A10649</string>
 			<key>arFehDotlessAlefMaksura.j</key>
 			<string>uni06A10649.j</string>
+			<key>arFehDotlessAlefMaksura.s</key>
+			<string>uni06A10649.s</string>
 			<key>arFehDotlessYehBarree</key>
 			<string>uni06A106D2</string>
 			<key>arFehDotlessYehBarree.f</key>
 			<string>uni06A106D2.f</string>
 			<key>arFehDotlessYehBarree.fs</key>
-			<string>uni06A106D2.fs</string>
+			<string>uni06A106D2.t</string>
 			<key>arFehDotlessYehBarree.s</key>
 			<string>uni06A106D2.s</string>
 			<key>arFehDotlessYehBarreeHamza</key>
@@ -7459,23 +7603,27 @@
 			<key>arFehDotlessYehBarreeHamza.f</key>
 			<string>uni06A106D3.f</string>
 			<key>arFehDotlessYehBarreeHamza.fs</key>
-			<string>uni06A106D3.fs</string>
+			<string>uni06A106D3.t</string>
 			<key>arFehDotlessYehBarreeHamza.s</key>
 			<string>uni06A106D3.s</string>
 			<key>arFehE</key>
 			<string>uni064106D0</string>
 			<key>arFehE.j</key>
 			<string>uni064106D0.j</string>
+			<key>arFehE.s</key>
+			<string>uni064106D0.s</string>
 			<key>arFehYeh</key>
 			<string>uni0641064A</string>
 			<key>arFehYeh.j</key>
 			<string>uni0641064A.j</string>
+			<key>arFehYeh.s</key>
+			<string>uni0641064A.s</string>
 			<key>arFehYehBarree</key>
 			<string>uni064106D2</string>
 			<key>arFehYehBarree.f</key>
 			<string>uni064106D2.f</string>
 			<key>arFehYehBarree.fs</key>
-			<string>uni064106D2.fs</string>
+			<string>uni064106D2.t</string>
 			<key>arFehYehBarree.s</key>
 			<string>uni064106D2.s</string>
 			<key>arFehYehBarreeHamza</key>
@@ -7483,13 +7631,15 @@
 			<key>arFehYehBarreeHamza.f</key>
 			<string>uni064106D3.f</string>
 			<key>arFehYehBarreeHamza.fs</key>
-			<string>uni064106D3.fs</string>
+			<string>uni064106D3.t</string>
 			<key>arFehYehBarreeHamza.s</key>
 			<string>uni064106D3.s</string>
 			<key>arFehYehHamza</key>
 			<string>uni06410626</string>
 			<key>arFehYehHamza.j</key>
 			<string>uni06410626.j</string>
+			<key>arFehYehHamza.s</key>
+			<string>uni06410626.s</string>
 			<key>arFive</key>
 			<string>uni0665</string>
 			<key>arFive.tnum</key>
@@ -7507,59 +7657,75 @@
 			<key>arFourFAR.tnum</key>
 			<string>uni06F4.t</string>
 			<key>arFourURD</key>
-			<string>uni06F4.U</string>
+			<string>uni06F4.u</string>
 			<key>arFourURD.tnum</key>
-			<string>uni06F4.Ut</string>
+			<string>uni06F4.v</string>
 			<key>arGaf</key>
 			<string>uni06AF</string>
 			<key>arGaf.f</key>
 			<string>uni06AF.f</string>
 			<key>arGaf.fj</key>
-			<string>uni06AF.fj</string>
+			<string>uni06AF.k</string>
+			<key>arGaf.fs</key>
+			<string>uni06AF.t</string>
 			<key>arGaf.i</key>
 			<string>uni06AF.i</string>
 			<key>arGaf.il</key>
-			<string>uni06AF.il</string>
+			<string>uni06AF.c</string>
 			<key>arGaf.is</key>
-			<string>uni06AF.is</string>
+			<string>uni06AF.a</string>
 			<key>arGaf.j</key>
 			<string>uni06AF.j</string>
 			<key>arGaf.m</key>
 			<string>uni06AF.m</string>
 			<key>arGaf.ml</key>
-			<string>uni06AF.ml</string>
+			<string>uni06AF.d</string>
 			<key>arGaf.ms</key>
-			<string>uni06AF.ms</string>
+			<string>uni06AF.b</string>
+			<key>arGaf.s</key>
+			<string>uni06AF.s</string>
 			<key>arGafAlefMaksura</key>
 			<string>uni06AF0649</string>
 			<key>arGafAlefMaksura.f</key>
 			<string>uni06AF0649.f</string>
 			<key>arGafAlefMaksura.fj</key>
-			<string>uni06AF0649.fj</string>
+			<string>uni06AF0649.k</string>
+			<key>arGafAlefMaksura.fs</key>
+			<string>uni06AF0649.t</string>
 			<key>arGafAlefMaksura.j</key>
 			<string>uni06AF0649.j</string>
+			<key>arGafAlefMaksura.s</key>
+			<string>uni06AF0649.s</string>
 			<key>arGafE</key>
 			<string>uni06AF06D0</string>
 			<key>arGafE.f</key>
 			<string>uni06AF06D0.f</string>
 			<key>arGafE.fj</key>
-			<string>uni06AF06D0.fj</string>
+			<string>uni06AF06D0.k</string>
+			<key>arGafE.fs</key>
+			<string>uni06AF06D0.t</string>
 			<key>arGafE.j</key>
 			<string>uni06AF06D0.j</string>
+			<key>arGafE.s</key>
+			<string>uni06AF06D0.s</string>
 			<key>arGafYeh</key>
 			<string>uni06AF064A</string>
 			<key>arGafYeh.f</key>
 			<string>uni06AF064A.f</string>
 			<key>arGafYeh.fj</key>
-			<string>uni06AF064A.fj</string>
+			<string>uni06AF064A.k</string>
+			<key>arGafYeh.fs</key>
+			<string>uni06AF064A.t</string>
 			<key>arGafYeh.j</key>
 			<string>uni06AF064A.j</string>
+			<key>arGafYeh.s</key>
+			<string>uni06AF064A.s</string>
 			<key>arGafYehBarree</key>
 			<string>uni06AF06D2</string>
 			<key>arGafYehBarree.f</key>
 			<string>uni06AF06D2.f</string>
 			<key>arGafYehBarree.fs</key>
-			<string>uni06AF06D2.fs</string>
+			<string>uni06AF06D2.t</string>
 			<key>arGafYehBarree.s</key>
 			<string>uni06AF06D2.s</string>
 			<key>arGafYehBarreeHamza</key>
@@ -7567,7 +7733,7 @@
 			<key>arGafYehBarreeHamza.f</key>
 			<string>uni06AF06D3.f</string>
 			<key>arGafYehBarreeHamza.fs</key>
-			<string>uni06AF06D3.fs</string>
+			<string>uni06AF06D3.t</string>
 			<key>arGafYehBarreeHamza.s</key>
 			<string>uni06AF06D3.s</string>
 			<key>arGafYehHamza</key>
@@ -7575,11 +7741,17 @@
 			<key>arGafYehHamza.f</key>
 			<string>uni06AF0626.f</string>
 			<key>arGafYehHamza.fj</key>
-			<string>uni06AF0626.fj</string>
+			<string>uni06AF0626.k</string>
+			<key>arGafYehHamza.fs</key>
+			<string>uni06AF0626.t</string>
 			<key>arGafYehHamza.j</key>
 			<string>uni06AF0626.j</string>
+			<key>arGafYehHamza.s</key>
+			<string>uni06AF0626.s</string>
 			<key>arGhain</key>
 			<string>uni063A</string>
+			<key>arGhain.a</key>
+			<string>uni063A.a</string>
 			<key>arGhain.f</key>
 			<string>uni063A.f</string>
 			<key>arGhain.i</key>
@@ -7591,7 +7763,7 @@
 			<key>arGhainYehBarree.f</key>
 			<string>uni063A06D2.f</string>
 			<key>arGhainYehBarree.fs</key>
-			<string>uni063A06D2.fs</string>
+			<string>uni063A06D2.t</string>
 			<key>arGhainYehBarree.s</key>
 			<string>uni063A06D2.s</string>
 			<key>arGhainYehBarreeHamza</key>
@@ -7599,11 +7771,13 @@
 			<key>arGhainYehBarreeHamza.f</key>
 			<string>uni063A06D3.f</string>
 			<key>arGhainYehBarreeHamza.fs</key>
-			<string>uni063A06D3.fs</string>
+			<string>uni063A06D3.t</string>
 			<key>arGhainYehBarreeHamza.s</key>
 			<string>uni063A06D3.s</string>
 			<key>arHah</key>
 			<string>uni062D</string>
+			<key>arHah.a</key>
+			<string>uni062D.a</string>
 			<key>arHah.f</key>
 			<string>uni062D.f</string>
 			<key>arHah.i</key>
@@ -7615,7 +7789,7 @@
 			<key>arHahYehBarree.f</key>
 			<string>uni062D06D2.f</string>
 			<key>arHahYehBarree.fs</key>
-			<string>uni062D06D2.fs</string>
+			<string>uni062D06D2.t</string>
 			<key>arHahYehBarree.s</key>
 			<string>uni062D06D2.s</string>
 			<key>arHahYehBarreeHamza</key>
@@ -7623,7 +7797,7 @@
 			<key>arHahYehBarreeHamza.f</key>
 			<string>uni062D06D3.f</string>
 			<key>arHahYehBarreeHamza.fs</key>
-			<string>uni062D06D3.fs</string>
+			<string>uni062D06D3.t</string>
 			<key>arHahYehBarreeHamza.s</key>
 			<string>uni062D06D3.s</string>
 			<key>arHamza</key>
@@ -7652,8 +7826,6 @@
 			<string>uni0647</string>
 			<key>arHeh.f</key>
 			<string>uni0647.f</string>
-			<key>arHeh.fUYG</key>
-			<string>uni0647.u</string>
 			<key>arHeh.i</key>
 			<string>uni0647.i</string>
 			<key>arHeh.m</key>
@@ -7672,22 +7844,38 @@
 			<string>uni06C1.f</string>
 			<key>arHehGoal.i</key>
 			<string>uni06C1.i</string>
-			<key>arHehGoal.ia</key>
-			<string>uni06C1.ia</string>
 			<key>arHehGoal.ic</key>
-			<string>uni06C1.ic</string>
+			<string>uni06C1.c</string>
 			<key>arHehGoal.m</key>
 			<string>uni06C1.m</string>
+			<key>arHehGoalAlefMaksura</key>
+			<string>uni06C10649</string>
+			<key>arHehGoalAlefMaksura.j</key>
+			<string>uni06C10649.j</string>
+			<key>arHehGoalAlefMaksura.s</key>
+			<string>uni06C10649.s</string>
+			<key>arHehGoalE</key>
+			<string>uni06C106D0</string>
+			<key>arHehGoalE.j</key>
+			<string>uni06C106D0.j</string>
+			<key>arHehGoalE.s</key>
+			<string>uni06C106D0.s</string>
 			<key>arHehGoalHamza</key>
 			<string>uni06C2</string>
 			<key>arHehGoalHamza.f</key>
 			<string>uni06C2.f</string>
+			<key>arHehGoalYeh</key>
+			<string>uni06C1064A</string>
+			<key>arHehGoalYeh.j</key>
+			<string>uni06C1064A.j</string>
+			<key>arHehGoalYeh.s</key>
+			<string>uni06C1064A.s</string>
 			<key>arHehGoalYehBarree</key>
 			<string>uni06C106D2</string>
 			<key>arHehGoalYehBarree.f</key>
 			<string>uni06C106D2.f</string>
 			<key>arHehGoalYehBarree.fs</key>
-			<string>uni06C106D2.fs</string>
+			<string>uni06C106D2.t</string>
 			<key>arHehGoalYehBarree.s</key>
 			<string>uni06C106D2.s</string>
 			<key>arHehGoalYehBarreeHamza</key>
@@ -7695,9 +7883,17 @@
 			<key>arHehGoalYehBarreeHamza.f</key>
 			<string>uni06C106D3.f</string>
 			<key>arHehGoalYehBarreeHamza.fs</key>
-			<string>uni06C106D3.fs</string>
+			<string>uni06C106D3.t</string>
 			<key>arHehGoalYehBarreeHamza.s</key>
 			<string>uni06C106D3.s</string>
+			<key>arHehGoalYehHamza</key>
+			<string>uni06C10626</string>
+			<key>arHehGoalYehHamza.j</key>
+			<string>uni06C10626.j</string>
+			<key>arHehGoalYehHamza.s</key>
+			<string>uni06C10626.s</string>
+			<key>arHehUYG.f</key>
+			<string>uni0647.u</string>
 			<key>arHehYeh</key>
 			<string>uni06C0</string>
 			<key>arHehYeh.f</key>
@@ -7707,11 +7903,11 @@
 			<key>arHehYehBarree.f</key>
 			<string>uni064706D2.f</string>
 			<key>arHehYehBarree.fa</key>
-			<string>uni064706D2.fa</string>
+			<string>uni064706D2.g</string>
 			<key>arHehYehBarree.fs</key>
-			<string>uni064706D2.fs</string>
+			<string>uni064706D2.t</string>
 			<key>arHehYehBarree.fsa</key>
-			<string>uni064706D2.fsa</string>
+			<string>uni064706D2.h</string>
 			<key>arHehYehBarree.s</key>
 			<string>uni064706D2.s</string>
 			<key>arHehYehBarreeHamza</key>
@@ -7719,27 +7915,33 @@
 			<key>arHehYehBarreeHamza.f</key>
 			<string>uni064706D3.f</string>
 			<key>arHehYehBarreeHamza.fa</key>
-			<string>uni064706D3.fa</string>
+			<string>uni064706D3.g</string>
 			<key>arHehYehBarreeHamza.fs</key>
-			<string>uni064706D3.fs</string>
+			<string>uni064706D3.t</string>
 			<key>arHehYehBarreeHamza.fsa</key>
-			<string>uni064706D3.fsa</string>
+			<string>uni064706D3.h</string>
 			<key>arHehYehBarreeHamza.s</key>
 			<string>uni064706D3.s</string>
 			<key>arJeem</key>
 			<string>uni062C</string>
+			<key>arJeem.a</key>
+			<string>uni062C.a</string>
 			<key>arJeem.f</key>
 			<string>uni062C.f</string>
 			<key>arJeem.i</key>
 			<string>uni062C.i</string>
+			<key>arJeem.id</key>
+			<string>uni062C.p</string>
 			<key>arJeem.m</key>
 			<string>uni062C.m</string>
+			<key>arJeem.md</key>
+			<string>uni062C.q</string>
 			<key>arJeemYehBarree</key>
 			<string>uni062C06D2</string>
 			<key>arJeemYehBarree.f</key>
 			<string>uni062C06D2.f</string>
 			<key>arJeemYehBarree.fs</key>
-			<string>uni062C06D2.fs</string>
+			<string>uni062C06D2.t</string>
 			<key>arJeemYehBarree.s</key>
 			<string>uni062C06D2.s</string>
 			<key>arJeemYehBarreeHamza</key>
@@ -7747,7 +7949,7 @@
 			<key>arJeemYehBarreeHamza.f</key>
 			<string>uni062C06D3.f</string>
 			<key>arJeemYehBarreeHamza.fs</key>
-			<string>uni062C06D3.fs</string>
+			<string>uni062C06D3.t</string>
 			<key>arJeemYehBarreeHamza.s</key>
 			<string>uni062C06D3.s</string>
 			<key>arJeh</key>
@@ -7759,15 +7961,17 @@
 			<key>arKaf.f</key>
 			<string>uni0643.f</string>
 			<key>arKaf.fj</key>
-			<string>uni0643.fj</string>
+			<string>uni0643.k</string>
+			<key>arKaf.fs</key>
+			<string>uni0643.t</string>
 			<key>arKaf.fz</key>
 			<string>uni0643.y</string>
 			<key>arKaf.i</key>
 			<string>uni0643.i</string>
 			<key>arKaf.il</key>
-			<string>uni0643.il</string>
+			<string>uni0643.c</string>
 			<key>arKaf.is</key>
-			<string>uni0643.is</string>
+			<string>uni0643.a</string>
 			<key>arKaf.iz</key>
 			<string>uni0643.w</string>
 			<key>arKaf.j</key>
@@ -7775,11 +7979,13 @@
 			<key>arKaf.m</key>
 			<string>uni0643.m</string>
 			<key>arKaf.ml</key>
-			<string>uni0643.ml</string>
+			<string>uni0643.d</string>
 			<key>arKaf.ms</key>
-			<string>uni0643.ms</string>
+			<string>uni0643.b</string>
 			<key>arKaf.mz</key>
 			<string>uni0643.x</string>
+			<key>arKaf.s</key>
+			<string>uni0643.s</string>
 			<key>arKaf.z</key>
 			<string>uni0643.z</string>
 			<key>arKafAlefMaksura</key>
@@ -7787,31 +7993,43 @@
 			<key>arKafAlefMaksura.f</key>
 			<string>uni06430649.f</string>
 			<key>arKafAlefMaksura.fj</key>
-			<string>uni06430649.fj</string>
+			<string>uni06430649.k</string>
+			<key>arKafAlefMaksura.fs</key>
+			<string>uni06430649.t</string>
 			<key>arKafAlefMaksura.j</key>
 			<string>uni06430649.j</string>
+			<key>arKafAlefMaksura.s</key>
+			<string>uni06430649.s</string>
 			<key>arKafE</key>
 			<string>uni064306D0</string>
 			<key>arKafE.f</key>
 			<string>uni064306D0.f</string>
 			<key>arKafE.fj</key>
-			<string>uni064306D0.fj</string>
+			<string>uni064306D0.k</string>
+			<key>arKafE.fs</key>
+			<string>uni064306D0.t</string>
 			<key>arKafE.j</key>
 			<string>uni064306D0.j</string>
+			<key>arKafE.s</key>
+			<string>uni064306D0.s</string>
 			<key>arKafYeh</key>
 			<string>uni0643064A</string>
 			<key>arKafYeh.f</key>
 			<string>uni0643064A.f</string>
 			<key>arKafYeh.fj</key>
-			<string>uni0643064A.fj</string>
+			<string>uni0643064A.k</string>
+			<key>arKafYeh.fs</key>
+			<string>uni0643064A.t</string>
 			<key>arKafYeh.j</key>
 			<string>uni0643064A.j</string>
+			<key>arKafYeh.s</key>
+			<string>uni0643064A.s</string>
 			<key>arKafYehBarree</key>
 			<string>uni064306D2</string>
 			<key>arKafYehBarree.f</key>
 			<string>uni064306D2.f</string>
 			<key>arKafYehBarree.fs</key>
-			<string>uni064306D2.fs</string>
+			<string>uni064306D2.t</string>
 			<key>arKafYehBarree.s</key>
 			<string>uni064306D2.s</string>
 			<key>arKafYehBarreeHamza</key>
@@ -7819,7 +8037,7 @@
 			<key>arKafYehBarreeHamza.f</key>
 			<string>uni064306D3.f</string>
 			<key>arKafYehBarreeHamza.fs</key>
-			<string>uni064306D3.fs</string>
+			<string>uni064306D3.t</string>
 			<key>arKafYehBarreeHamza.s</key>
 			<string>uni064306D3.s</string>
 			<key>arKafYehHamza</key>
@@ -7827,9 +8045,13 @@
 			<key>arKafYehHamza.f</key>
 			<string>uni06430626.f</string>
 			<key>arKafYehHamza.fj</key>
-			<string>uni06430626.fj</string>
+			<string>uni06430626.k</string>
+			<key>arKafYehHamza.fs</key>
+			<string>uni06430626.t</string>
 			<key>arKafYehHamza.j</key>
 			<string>uni06430626.j</string>
+			<key>arKafYehHamza.s</key>
+			<string>uni06430626.s</string>
 			<key>arKashida</key>
 			<string>uni0640</string>
 			<key>arKashida.l</key>
@@ -7845,11 +8067,17 @@
 			<key>arKeheh.f</key>
 			<string>uni06A9.f</string>
 			<key>arKeheh.fj</key>
-			<string>uni06A9.fj</string>
+			<string>uni06A9.k</string>
+			<key>arKeheh.fs</key>
+			<string>uni06A9.t</string>
 			<key>arKeheh.j</key>
 			<string>uni06A9.j</string>
+			<key>arKeheh.s</key>
+			<string>uni06A9.s</string>
 			<key>arKhah</key>
 			<string>uni062E</string>
+			<key>arKhah.a</key>
+			<string>uni062E.a</string>
 			<key>arKhah.f</key>
 			<string>uni062E.f</string>
 			<key>arKhah.i</key>
@@ -7861,7 +8089,7 @@
 			<key>arKhahYehBarree.f</key>
 			<string>uni062E06D2.f</string>
 			<key>arKhahYehBarree.fs</key>
-			<string>uni062E06D2.fs</string>
+			<string>uni062E06D2.t</string>
 			<key>arKhahYehBarree.s</key>
 			<string>uni062E06D2.s</string>
 			<key>arKhahYehBarreeHamza</key>
@@ -7869,7 +8097,7 @@
 			<key>arKhahYehBarreeHamza.f</key>
 			<string>uni062E06D3.f</string>
 			<key>arKhahYehBarreeHamza.fs</key>
-			<string>uni062E06D3.fs</string>
+			<string>uni062E06D3.t</string>
 			<key>arKhahYehBarreeHamza.s</key>
 			<string>uni062E06D3.s</string>
 			<key>arLam</key>
@@ -7877,13 +8105,17 @@
 			<key>arLam.f</key>
 			<string>uni0644.f</string>
 			<key>arLam.fj</key>
-			<string>uni0644.fj</string>
+			<string>uni0644.k</string>
+			<key>arLam.fs</key>
+			<string>uni0644.t</string>
 			<key>arLam.i</key>
 			<string>uni0644.i</string>
 			<key>arLam.j</key>
 			<string>uni0644.j</string>
 			<key>arLam.m</key>
 			<string>uni0644.m</string>
+			<key>arLam.s</key>
+			<string>uni0644.s</string>
 			<key>arLamAlef</key>
 			<string>uni06440627</string>
 			<key>arLamAlef.f</key>
@@ -7905,9 +8137,13 @@
 			<key>arLamAlefMaksura.f</key>
 			<string>uni06440649.f</string>
 			<key>arLamAlefMaksura.fj</key>
-			<string>uni06440649.fj</string>
+			<string>uni06440649.k</string>
+			<key>arLamAlefMaksura.fs</key>
+			<string>uni06440649.t</string>
 			<key>arLamAlefMaksura.j</key>
 			<string>uni06440649.j</string>
+			<key>arLamAlefMaksura.s</key>
+			<string>uni06440649.s</string>
 			<key>arLamAlefWasla</key>
 			<string>uni06440671</string>
 			<key>arLamAlefWasla.f</key>
@@ -7917,9 +8153,13 @@
 			<key>arLamE.f</key>
 			<string>uni064406D0.f</string>
 			<key>arLamE.fj</key>
-			<string>uni064406D0.fj</string>
+			<string>uni064406D0.k</string>
+			<key>arLamE.fs</key>
+			<string>uni064406D0.t</string>
 			<key>arLamE.j</key>
 			<string>uni064406D0.j</string>
+			<key>arLamE.s</key>
+			<string>uni064406D0.s</string>
 			<key>arLamLamHeh</key>
 			<string>uni064406440647</string>
 			<key>arLamYeh</key>
@@ -7927,15 +8167,19 @@
 			<key>arLamYeh.f</key>
 			<string>uni0644064A.f</string>
 			<key>arLamYeh.fj</key>
-			<string>uni0644064A.fj</string>
+			<string>uni0644064A.k</string>
+			<key>arLamYeh.fs</key>
+			<string>uni0644064A.t</string>
 			<key>arLamYeh.j</key>
 			<string>uni0644064A.j</string>
+			<key>arLamYeh.s</key>
+			<string>uni0644064A.s</string>
 			<key>arLamYehBarree</key>
 			<string>uni064406D2</string>
 			<key>arLamYehBarree.f</key>
 			<string>uni064406D2.f</string>
 			<key>arLamYehBarree.fs</key>
-			<string>uni064406D2.fs</string>
+			<string>uni064406D2.t</string>
 			<key>arLamYehBarree.s</key>
 			<string>uni064406D2.s</string>
 			<key>arLamYehBarreeHamza</key>
@@ -7943,7 +8187,7 @@
 			<key>arLamYehBarreeHamza.f</key>
 			<string>uni064406D3.f</string>
 			<key>arLamYehBarreeHamza.fs</key>
-			<string>uni064406D3.fs</string>
+			<string>uni064406D3.t</string>
 			<key>arLamYehBarreeHamza.s</key>
 			<string>uni064406D3.s</string>
 			<key>arLamYehHamza</key>
@@ -7951,9 +8195,13 @@
 			<key>arLamYehHamza.f</key>
 			<string>uni06440626.f</string>
 			<key>arLamYehHamza.fj</key>
-			<string>uni06440626.fj</string>
+			<string>uni06440626.k</string>
+			<key>arLamYehHamza.fs</key>
+			<string>uni06440626.t</string>
 			<key>arLamYehHamza.j</key>
 			<string>uni06440626.j</string>
+			<key>arLamYehHamza.s</key>
+			<string>uni06440626.s</string>
 			<key>arMadda</key>
 			<string>uni0653</string>
 			<key>arMeem</key>
@@ -7971,7 +8219,7 @@
 			<key>arMeemYehBarree.f</key>
 			<string>uni064506D2.f</string>
 			<key>arMeemYehBarree.fs</key>
-			<string>uni064506D2.fs</string>
+			<string>uni064506D2.t</string>
 			<key>arMeemYehBarree.s</key>
 			<string>uni064506D2.s</string>
 			<key>arMeemYehBarreeHamza</key>
@@ -7979,7 +8227,7 @@
 			<key>arMeemYehBarreeHamza.f</key>
 			<string>uni064506D3.f</string>
 			<key>arMeemYehBarreeHamza.fs</key>
-			<string>uni064506D3.fs</string>
+			<string>uni064506D3.t</string>
 			<key>arMeemYehBarreeHamza.s</key>
 			<string>uni064506D3.s</string>
 			<key>arNg</key>
@@ -7987,51 +8235,67 @@
 			<key>arNg.f</key>
 			<string>uni06AD.f</string>
 			<key>arNg.fj</key>
-			<string>uni06AD.fj</string>
+			<string>uni06AD.k</string>
+			<key>arNg.fs</key>
+			<string>uni06AD.t</string>
 			<key>arNg.i</key>
 			<string>uni06AD.i</string>
 			<key>arNg.il</key>
-			<string>uni06AD.il</string>
+			<string>uni06AD.c</string>
 			<key>arNg.is</key>
-			<string>uni06AD.is</string>
+			<string>uni06AD.a</string>
 			<key>arNg.j</key>
 			<string>uni06AD.j</string>
 			<key>arNg.m</key>
 			<string>uni06AD.m</string>
 			<key>arNg.ml</key>
-			<string>uni06AD.ml</string>
+			<string>uni06AD.d</string>
 			<key>arNg.ms</key>
-			<string>uni06AD.ms</string>
+			<string>uni06AD.b</string>
+			<key>arNg.s</key>
+			<string>uni06AD.s</string>
 			<key>arNgAlefMaksura</key>
 			<string>uni06AD0649</string>
 			<key>arNgAlefMaksura.f</key>
 			<string>uni06AD0649.f</string>
 			<key>arNgAlefMaksura.fj</key>
-			<string>uni06AD0649.fj</string>
+			<string>uni06AD0649.k</string>
+			<key>arNgAlefMaksura.fs</key>
+			<string>uni06AD0649.t</string>
 			<key>arNgAlefMaksura.j</key>
 			<string>uni06AD0649.j</string>
+			<key>arNgAlefMaksura.s</key>
+			<string>uni06AD0649.s</string>
 			<key>arNgE</key>
 			<string>uni06AD06D0</string>
 			<key>arNgE.f</key>
 			<string>uni06AD06D0.f</string>
 			<key>arNgE.fj</key>
-			<string>uni06AD06D0.fj</string>
+			<string>uni06AD06D0.k</string>
+			<key>arNgE.fs</key>
+			<string>uni06AD06D0.t</string>
 			<key>arNgE.j</key>
 			<string>uni06AD06D0.j</string>
+			<key>arNgE.s</key>
+			<string>uni06AD06D0.s</string>
 			<key>arNgYeh</key>
 			<string>uni06AD064A</string>
 			<key>arNgYeh.f</key>
 			<string>uni06AD064A.f</string>
 			<key>arNgYeh.fj</key>
-			<string>uni06AD064A.fj</string>
+			<string>uni06AD064A.k</string>
+			<key>arNgYeh.fs</key>
+			<string>uni06AD064A.t</string>
 			<key>arNgYeh.j</key>
 			<string>uni06AD064A.j</string>
+			<key>arNgYeh.s</key>
+			<string>uni06AD064A.s</string>
 			<key>arNgYehBarree</key>
 			<string>uni06AD06D2</string>
 			<key>arNgYehBarree.f</key>
 			<string>uni06AD06D2.f</string>
 			<key>arNgYehBarree.fs</key>
-			<string>uni06AD06D2.fs</string>
+			<string>uni06AD06D2.t</string>
 			<key>arNgYehBarree.s</key>
 			<string>uni06AD06D2.s</string>
 			<key>arNgYehBarreeHamza</key>
@@ -8039,7 +8303,7 @@
 			<key>arNgYehBarreeHamza.f</key>
 			<string>uni06AD06D3.f</string>
 			<key>arNgYehBarreeHamza.fs</key>
-			<string>uni06AD06D3.fs</string>
+			<string>uni06AD06D3.t</string>
 			<key>arNgYehBarreeHamza.s</key>
 			<string>uni06AD06D3.s</string>
 			<key>arNgYehHamza</key>
@@ -8047,9 +8311,13 @@
 			<key>arNgYehHamza.f</key>
 			<string>uni06AD0626.f</string>
 			<key>arNgYehHamza.fj</key>
-			<string>uni06AD0626.fj</string>
+			<string>uni06AD0626.k</string>
+			<key>arNgYehHamza.fs</key>
+			<string>uni06AD0626.t</string>
 			<key>arNgYehHamza.j</key>
 			<string>uni06AD0626.j</string>
+			<key>arNgYehHamza.s</key>
+			<string>uni06AD0626.s</string>
 			<key>arNine</key>
 			<string>uni0669</string>
 			<key>arNine.tnum</key>
@@ -8063,37 +8331,53 @@
 			<key>arNoon.f</key>
 			<string>uni0646.f</string>
 			<key>arNoon.fj</key>
-			<string>uni0646.fj</string>
+			<string>uni0646.k</string>
+			<key>arNoon.fs</key>
+			<string>uni0646.t</string>
 			<key>arNoon.i</key>
 			<string>uni0646.i</string>
 			<key>arNoon.j</key>
 			<string>uni0646.j</string>
 			<key>arNoon.m</key>
 			<string>uni0646.m</string>
+			<key>arNoon.s</key>
+			<string>uni0646.s</string>
 			<key>arNoonAlefMaksura</key>
 			<string>uni06460649</string>
 			<key>arNoonAlefMaksura.f</key>
 			<string>uni06460649.f</string>
 			<key>arNoonAlefMaksura.fj</key>
-			<string>uni06460649.fj</string>
+			<string>uni06460649.k</string>
+			<key>arNoonAlefMaksura.fs</key>
+			<string>uni06460649.t</string>
 			<key>arNoonAlefMaksura.j</key>
 			<string>uni06460649.j</string>
+			<key>arNoonAlefMaksura.s</key>
+			<string>uni06460649.s</string>
 			<key>arNoonE</key>
 			<string>uni064606D0</string>
 			<key>arNoonE.f</key>
 			<string>uni064606D0.f</string>
 			<key>arNoonE.fj</key>
-			<string>uni064606D0.fj</string>
+			<string>uni064606D0.k</string>
+			<key>arNoonE.fs</key>
+			<string>uni064606D0.t</string>
 			<key>arNoonE.j</key>
 			<string>uni064606D0.j</string>
+			<key>arNoonE.s</key>
+			<string>uni064606D0.s</string>
 			<key>arNoonGhunna</key>
 			<string>uni06BA</string>
 			<key>arNoonGhunna.f</key>
 			<string>uni06BA.f</string>
 			<key>arNoonGhunna.fj</key>
-			<string>uni06BA.fj</string>
+			<string>uni06BA.k</string>
+			<key>arNoonGhunna.fs</key>
+			<string>uni06BA.t</string>
 			<key>arNoonGhunna.j</key>
 			<string>uni06BA.j</string>
+			<key>arNoonGhunna.s</key>
+			<string>uni06BA.s</string>
 			<key>arNoonGhunnaMark</key>
 			<string>uni0658</string>
 			<key>arNoonJeh.f</key>
@@ -8101,11 +8385,15 @@
 			<key>arNoonNoon.f</key>
 			<string>uni06460646.f</string>
 			<key>arNoonNoon.fj</key>
-			<string>uni06460646.fj</string>
+			<string>uni06460646.k</string>
+			<key>arNoonNoon.fs</key>
+			<string>uni06460646.t</string>
 			<key>arNoonNoonGhunna.f</key>
 			<string>uni064606BA.f</string>
 			<key>arNoonNoonGhunna.fj</key>
-			<string>uni064606BA.fj</string>
+			<string>uni064606BA.k</string>
+			<key>arNoonNoonGhunna.fs</key>
+			<string>uni064606BA.t</string>
 			<key>arNoonReh.f</key>
 			<string>uni06460631.f</string>
 			<key>arNoonRreh.f</key>
@@ -8115,15 +8403,19 @@
 			<key>arNoonYeh.f</key>
 			<string>uni0646064A.f</string>
 			<key>arNoonYeh.fj</key>
-			<string>uni0646064A.fj</string>
+			<string>uni0646064A.k</string>
+			<key>arNoonYeh.fs</key>
+			<string>uni0646064A.t</string>
 			<key>arNoonYeh.j</key>
 			<string>uni0646064A.j</string>
+			<key>arNoonYeh.s</key>
+			<string>uni0646064A.s</string>
 			<key>arNoonYehBarree</key>
 			<string>uni064606D2</string>
 			<key>arNoonYehBarree.f</key>
 			<string>uni064606D2.f</string>
 			<key>arNoonYehBarree.fs</key>
-			<string>uni064606D2.fs</string>
+			<string>uni064606D2.t</string>
 			<key>arNoonYehBarree.s</key>
 			<string>uni064606D2.s</string>
 			<key>arNoonYehBarreeHamza</key>
@@ -8131,7 +8423,7 @@
 			<key>arNoonYehBarreeHamza.f</key>
 			<string>uni064606D3.f</string>
 			<key>arNoonYehBarreeHamza.fs</key>
-			<string>uni064606D3.fs</string>
+			<string>uni064606D3.t</string>
 			<key>arNoonYehBarreeHamza.s</key>
 			<string>uni064606D3.s</string>
 			<key>arNoonYehHamza</key>
@@ -8139,9 +8431,13 @@
 			<key>arNoonYehHamza.f</key>
 			<string>uni06460626.f</string>
 			<key>arNoonYehHamza.fj</key>
-			<string>uni06460626.fj</string>
+			<string>uni06460626.k</string>
+			<key>arNoonYehHamza.fs</key>
+			<string>uni06460626.t</string>
 			<key>arNoonYehHamza.j</key>
 			<string>uni06460626.j</string>
+			<key>arNoonYehHamza.s</key>
+			<string>uni06460626.s</string>
 			<key>arNoonZain.f</key>
 			<string>uni06460632.f</string>
 			<key>arOe</key>
@@ -8169,39 +8465,63 @@
 			<key>arPeh.f</key>
 			<string>uni067E.f</string>
 			<key>arPeh.fj</key>
-			<string>uni067E.fj</string>
+			<string>uni067E.k</string>
+			<key>arPeh.fs</key>
+			<string>uni067E.t</string>
 			<key>arPeh.i</key>
 			<string>uni067E.i</string>
+			<key>arPeh.id</key>
+			<string>uni067E.p</string>
+			<key>arPeh.ig</key>
+			<string>uni067E.g</string>
 			<key>arPeh.j</key>
 			<string>uni067E.j</string>
 			<key>arPeh.m</key>
 			<string>uni067E.m</string>
+			<key>arPeh.md</key>
+			<string>uni067E.q</string>
+			<key>arPeh.mg</key>
+			<string>uni067E.y</string>
+			<key>arPeh.s</key>
+			<string>uni067E.s</string>
 			<key>arPehAlefMaksura</key>
 			<string>uni067E0649</string>
 			<key>arPehAlefMaksura.f</key>
 			<string>uni067E0649.f</string>
 			<key>arPehAlefMaksura.fj</key>
-			<string>uni067E0649.fj</string>
+			<string>uni067E0649.k</string>
+			<key>arPehAlefMaksura.fs</key>
+			<string>uni067E0649.t</string>
 			<key>arPehAlefMaksura.j</key>
 			<string>uni067E0649.j</string>
+			<key>arPehAlefMaksura.s</key>
+			<string>uni067E0649.s</string>
 			<key>arPehE</key>
 			<string>uni067E06D0</string>
 			<key>arPehE.f</key>
 			<string>uni067E06D0.f</string>
 			<key>arPehE.fj</key>
-			<string>uni067E06D0.fj</string>
+			<string>uni067E06D0.k</string>
+			<key>arPehE.fs</key>
+			<string>uni067E06D0.t</string>
 			<key>arPehE.j</key>
 			<string>uni067E06D0.j</string>
+			<key>arPehE.s</key>
+			<string>uni067E06D0.s</string>
 			<key>arPehJeh.f</key>
 			<string>uni067E0698.f</string>
 			<key>arPehNoon.f</key>
 			<string>uni067E0646.f</string>
 			<key>arPehNoon.fj</key>
-			<string>uni067E0646.fj</string>
+			<string>uni067E0646.k</string>
+			<key>arPehNoon.fs</key>
+			<string>uni067E0646.t</string>
 			<key>arPehNoonGhunna.f</key>
 			<string>uni067E06BA.f</string>
 			<key>arPehNoonGhunna.fj</key>
-			<string>uni067E06BA.fj</string>
+			<string>uni067E06BA.k</string>
+			<key>arPehNoonGhunna.fs</key>
+			<string>uni067E06BA.t</string>
 			<key>arPehReh.f</key>
 			<string>uni067E0631.f</string>
 			<key>arPehRreh.f</key>
@@ -8211,7 +8531,7 @@
 			<key>arPehYehBarree.f</key>
 			<string>uni067E06D2.f</string>
 			<key>arPehYehBarree.fs</key>
-			<string>uni067E06D2.fs</string>
+			<string>uni067E06D2.t</string>
 			<key>arPehYehBarree.s</key>
 			<string>uni067E06D2.s</string>
 			<key>arPehYehBarreeHamza</key>
@@ -8219,7 +8539,7 @@
 			<key>arPehYehBarreeHamza.f</key>
 			<string>uni067E06D3.f</string>
 			<key>arPehYehBarreeHamza.fs</key>
-			<string>uni067E06D3.fs</string>
+			<string>uni067E06D3.t</string>
 			<key>arPehYehBarreeHamza.s</key>
 			<string>uni067E06D3.s</string>
 			<key>arPehYehHamza</key>
@@ -8227,57 +8547,75 @@
 			<key>arPehYehHamza.f</key>
 			<string>uni067E0626.f</string>
 			<key>arPehYehHamza.fj</key>
-			<string>uni067E0626.fj</string>
+			<string>uni067E0626.k</string>
+			<key>arPehYehHamza.fs</key>
+			<string>uni067E0626.t</string>
 			<key>arPehYehHamza.j</key>
 			<string>uni067E0626.j</string>
+			<key>arPehYehHamza.s</key>
+			<string>uni067E0626.s</string>
 			<key>arPehZain.f</key>
 			<string>uni067E0632.f</string>
 			<key>arPercent</key>
 			<string>uni066A</string>
 			<key>arPeriod</key>
-			<string>period.ar</string>
+			<string>period.a</string>
 			<key>arPeriodURD</key>
 			<string>uni06D4</string>
-			<key>arPeriodURD.alt</key>
-			<string>uni06D4.a</string>
+			<key>arPermille</key>
+			<string>uni0609</string>
 			<key>arQaf</key>
 			<string>uni0642</string>
 			<key>arQaf.f</key>
 			<string>uni0642.f</string>
 			<key>arQaf.fj</key>
-			<string>uni0642.fj</string>
+			<string>uni0642.k</string>
+			<key>arQaf.fs</key>
+			<string>uni0642.t</string>
 			<key>arQaf.i</key>
 			<string>uni0642.i</string>
 			<key>arQaf.j</key>
 			<string>uni0642.j</string>
 			<key>arQaf.m</key>
 			<string>uni0642.m</string>
+			<key>arQaf.s</key>
+			<string>uni0642.s</string>
 			<key>arQafAlefMaksura</key>
 			<string>uni06420649</string>
 			<key>arQafAlefMaksura.j</key>
 			<string>uni06420649.j</string>
+			<key>arQafAlefMaksura.s</key>
+			<string>uni06420649.s</string>
 			<key>arQafDotless</key>
 			<string>uni066F</string>
 			<key>arQafDotless.f</key>
 			<string>uni066F.f</string>
 			<key>arQafDotless.fj</key>
-			<string>uni066F.fj</string>
+			<string>uni066F.k</string>
+			<key>arQafDotless.fs</key>
+			<string>uni066F.t</string>
 			<key>arQafDotless.j</key>
 			<string>uni066F.j</string>
+			<key>arQafDotless.s</key>
+			<string>uni066F.s</string>
 			<key>arQafE</key>
 			<string>uni064206D0</string>
 			<key>arQafE.j</key>
 			<string>uni064206D0.j</string>
+			<key>arQafE.s</key>
+			<string>uni064206D0.s</string>
 			<key>arQafYeh</key>
 			<string>uni0642064A</string>
 			<key>arQafYeh.j</key>
 			<string>uni0642064A.j</string>
+			<key>arQafYeh.s</key>
+			<string>uni0642064A.s</string>
 			<key>arQafYehBarree</key>
 			<string>uni064206D2</string>
 			<key>arQafYehBarree.f</key>
 			<string>uni064206D2.f</string>
 			<key>arQafYehBarree.fs</key>
-			<string>uni064206D2.fs</string>
+			<string>uni064206D2.t</string>
 			<key>arQafYehBarree.s</key>
 			<string>uni064206D2.s</string>
 			<key>arQafYehBarreeHamza</key>
@@ -8285,13 +8623,15 @@
 			<key>arQafYehBarreeHamza.f</key>
 			<string>uni064206D3.f</string>
 			<key>arQafYehBarreeHamza.fs</key>
-			<string>uni064206D3.fs</string>
+			<string>uni064206D3.t</string>
 			<key>arQafYehBarreeHamza.s</key>
 			<string>uni064206D3.s</string>
 			<key>arQafYehHamza</key>
 			<string>uni06420626</string>
 			<key>arQafYehHamza.j</key>
 			<string>uni06420626.j</string>
+			<key>arQafYehHamza.s</key>
+			<string>uni06420626.s</string>
 			<key>arQuestion</key>
 			<string>uni061F</string>
 			<key>arReh</key>
@@ -8299,7 +8639,7 @@
 			<key>arReh.f</key>
 			<string>uni0631.f</string>
 			<key>arRial</key>
-			<string>uniFDFC</string>
+			<string>uni063106CC06270644</string>
 			<key>arRreh</key>
 			<string>uni0691</string>
 			<key>arRreh.f</key>
@@ -8309,29 +8649,41 @@
 			<key>arSad.f</key>
 			<string>uni0635.f</string>
 			<key>arSad.fj</key>
-			<string>uni0635.fj</string>
+			<string>uni0635.k</string>
+			<key>arSad.fs</key>
+			<string>uni0635.t</string>
 			<key>arSad.i</key>
 			<string>uni0635.i</string>
 			<key>arSad.j</key>
 			<string>uni0635.j</string>
 			<key>arSad.m</key>
 			<string>uni0635.m</string>
+			<key>arSad.s</key>
+			<string>uni0635.s</string>
 			<key>arSadAlefMaksura</key>
 			<string>uni06350649</string>
 			<key>arSadAlefMaksura.f</key>
 			<string>uni06350649.f</string>
 			<key>arSadAlefMaksura.fj</key>
-			<string>uni06350649.fj</string>
+			<string>uni06350649.k</string>
+			<key>arSadAlefMaksura.fs</key>
+			<string>uni06350649.t</string>
 			<key>arSadAlefMaksura.j</key>
 			<string>uni06350649.j</string>
+			<key>arSadAlefMaksura.s</key>
+			<string>uni06350649.s</string>
 			<key>arSadE</key>
 			<string>uni063506D0</string>
 			<key>arSadE.f</key>
 			<string>uni063506D0.f</string>
 			<key>arSadE.fj</key>
-			<string>uni063506D0.fj</string>
+			<string>uni063506D0.k</string>
+			<key>arSadE.fs</key>
+			<string>uni063506D0.t</string>
 			<key>arSadE.j</key>
 			<string>uni063506D0.j</string>
+			<key>arSadE.s</key>
+			<string>uni063506D0.s</string>
 			<key>arSadJeh</key>
 			<string>uni06350698</string>
 			<key>arSadJeh.f</key>
@@ -8349,15 +8701,19 @@
 			<key>arSadYeh.f</key>
 			<string>uni0635064A.f</string>
 			<key>arSadYeh.fj</key>
-			<string>uni0635064A.fj</string>
+			<string>uni0635064A.k</string>
+			<key>arSadYeh.fs</key>
+			<string>uni0635064A.t</string>
 			<key>arSadYeh.j</key>
 			<string>uni0635064A.j</string>
+			<key>arSadYeh.s</key>
+			<string>uni0635064A.s</string>
 			<key>arSadYehBarree</key>
 			<string>uni063506D2</string>
 			<key>arSadYehBarree.f</key>
 			<string>uni063506D2.f</string>
 			<key>arSadYehBarree.fs</key>
-			<string>uni063506D2.fs</string>
+			<string>uni063506D2.t</string>
 			<key>arSadYehBarree.s</key>
 			<string>uni063506D2.s</string>
 			<key>arSadYehBarreeHamza</key>
@@ -8365,7 +8721,7 @@
 			<key>arSadYehBarreeHamza.f</key>
 			<string>uni063506D3.f</string>
 			<key>arSadYehBarreeHamza.fs</key>
-			<string>uni063506D3.fs</string>
+			<string>uni063506D3.t</string>
 			<key>arSadYehBarreeHamza.s</key>
 			<string>uni063506D3.s</string>
 			<key>arSadYehHamza</key>
@@ -8373,9 +8729,13 @@
 			<key>arSadYehHamza.f</key>
 			<string>uni06350626.f</string>
 			<key>arSadYehHamza.fj</key>
-			<string>uni06350626.fj</string>
+			<string>uni06350626.k</string>
+			<key>arSadYehHamza.fs</key>
+			<string>uni06350626.t</string>
 			<key>arSadYehHamza.j</key>
 			<string>uni06350626.j</string>
+			<key>arSadYehHamza.s</key>
+			<string>uni06350626.s</string>
 			<key>arSadZain</key>
 			<string>uni06350632</string>
 			<key>arSadZain.f</key>
@@ -8385,29 +8745,41 @@
 			<key>arSeen.f</key>
 			<string>uni0633.f</string>
 			<key>arSeen.fj</key>
-			<string>uni0633.fj</string>
+			<string>uni0633.k</string>
+			<key>arSeen.fs</key>
+			<string>uni0633.t</string>
 			<key>arSeen.i</key>
 			<string>uni0633.i</string>
 			<key>arSeen.j</key>
 			<string>uni0633.j</string>
 			<key>arSeen.m</key>
 			<string>uni0633.m</string>
+			<key>arSeen.s</key>
+			<string>uni0633.s</string>
 			<key>arSeenAlefMaksura</key>
 			<string>uni06330649</string>
 			<key>arSeenAlefMaksura.f</key>
 			<string>uni06330649.f</string>
 			<key>arSeenAlefMaksura.fj</key>
-			<string>uni06330649.fj</string>
+			<string>uni06330649.k</string>
+			<key>arSeenAlefMaksura.fs</key>
+			<string>uni06330649.t</string>
 			<key>arSeenAlefMaksura.j</key>
 			<string>uni06330649.j</string>
+			<key>arSeenAlefMaksura.s</key>
+			<string>uni06330649.s</string>
 			<key>arSeenE</key>
 			<string>uni063306D0</string>
 			<key>arSeenE.f</key>
 			<string>uni063306D0.f</string>
 			<key>arSeenE.fj</key>
-			<string>uni063306D0.fj</string>
+			<string>uni063306D0.k</string>
+			<key>arSeenE.fs</key>
+			<string>uni063306D0.t</string>
 			<key>arSeenE.j</key>
 			<string>uni063306D0.j</string>
+			<key>arSeenE.s</key>
+			<string>uni063306D0.s</string>
 			<key>arSeenJeh</key>
 			<string>uni06330698</string>
 			<key>arSeenJeh.f</key>
@@ -8425,15 +8797,19 @@
 			<key>arSeenYeh.f</key>
 			<string>uni0633064A.f</string>
 			<key>arSeenYeh.fj</key>
-			<string>uni0633064A.fj</string>
+			<string>uni0633064A.k</string>
+			<key>arSeenYeh.fs</key>
+			<string>uni0633064A.t</string>
 			<key>arSeenYeh.j</key>
 			<string>uni0633064A.j</string>
+			<key>arSeenYeh.s</key>
+			<string>uni0633064A.s</string>
 			<key>arSeenYehBarree</key>
 			<string>uni063306D2</string>
 			<key>arSeenYehBarree.f</key>
 			<string>uni063306D2.f</string>
 			<key>arSeenYehBarree.fs</key>
-			<string>uni063306D2.fs</string>
+			<string>uni063306D2.t</string>
 			<key>arSeenYehBarree.s</key>
 			<string>uni063306D2.s</string>
 			<key>arSeenYehBarreeHamza</key>
@@ -8441,7 +8817,7 @@
 			<key>arSeenYehBarreeHamza.f</key>
 			<string>uni063306D3.f</string>
 			<key>arSeenYehBarreeHamza.fs</key>
-			<string>uni063306D3.fs</string>
+			<string>uni063306D3.t</string>
 			<key>arSeenYehBarreeHamza.s</key>
 			<string>uni063306D3.s</string>
 			<key>arSeenYehHamza</key>
@@ -8449,9 +8825,13 @@
 			<key>arSeenYehHamza.f</key>
 			<string>uni06330626.f</string>
 			<key>arSeenYehHamza.fj</key>
-			<string>uni06330626.fj</string>
+			<string>uni06330626.k</string>
+			<key>arSeenYehHamza.fs</key>
+			<string>uni06330626.t</string>
 			<key>arSeenYehHamza.j</key>
 			<string>uni06330626.j</string>
+			<key>arSeenYehHamza.s</key>
+			<string>uni06330626.s</string>
 			<key>arSeenZain</key>
 			<string>uni06330632</string>
 			<key>arSeenZain.f</key>
@@ -8467,9 +8847,9 @@
 			<key>arSevenFAR.tnum</key>
 			<string>uni06F7.t</string>
 			<key>arSevenURD</key>
-			<string>uni06F7.U</string>
+			<string>uni06F7.u</string>
 			<key>arSevenURD.tnum</key>
-			<string>uni06F7.Ut</string>
+			<string>uni06F7.v</string>
 			<key>arShadda</key>
 			<string>uni0651</string>
 			<key>arShaddaAlefAbove</key>
@@ -8491,29 +8871,41 @@
 			<key>arSheen.f</key>
 			<string>uni0634.f</string>
 			<key>arSheen.fj</key>
-			<string>uni0634.fj</string>
+			<string>uni0634.k</string>
+			<key>arSheen.fs</key>
+			<string>uni0634.t</string>
 			<key>arSheen.i</key>
 			<string>uni0634.i</string>
 			<key>arSheen.j</key>
 			<string>uni0634.j</string>
 			<key>arSheen.m</key>
 			<string>uni0634.m</string>
+			<key>arSheen.s</key>
+			<string>uni0634.s</string>
 			<key>arSheenAlefMaksura</key>
 			<string>uni06340649</string>
 			<key>arSheenAlefMaksura.f</key>
 			<string>uni06340649.f</string>
 			<key>arSheenAlefMaksura.fj</key>
-			<string>uni06340649.fj</string>
+			<string>uni06340649.k</string>
+			<key>arSheenAlefMaksura.fs</key>
+			<string>uni06340649.t</string>
 			<key>arSheenAlefMaksura.j</key>
 			<string>uni06340649.j</string>
+			<key>arSheenAlefMaksura.s</key>
+			<string>uni06340649.s</string>
 			<key>arSheenE</key>
 			<string>uni063406D0</string>
 			<key>arSheenE.f</key>
 			<string>uni063406D0.f</string>
 			<key>arSheenE.fj</key>
-			<string>uni063406D0.fj</string>
+			<string>uni063406D0.k</string>
+			<key>arSheenE.fs</key>
+			<string>uni063406D0.t</string>
 			<key>arSheenE.j</key>
 			<string>uni063406D0.j</string>
+			<key>arSheenE.s</key>
+			<string>uni063406D0.s</string>
 			<key>arSheenJeh</key>
 			<string>uni06340698</string>
 			<key>arSheenJeh.f</key>
@@ -8531,15 +8923,19 @@
 			<key>arSheenYeh.f</key>
 			<string>uni0634064A.f</string>
 			<key>arSheenYeh.fj</key>
-			<string>uni0634064A.fj</string>
+			<string>uni0634064A.k</string>
+			<key>arSheenYeh.fs</key>
+			<string>uni0634064A.t</string>
 			<key>arSheenYeh.j</key>
 			<string>uni0634064A.j</string>
+			<key>arSheenYeh.s</key>
+			<string>uni0634064A.s</string>
 			<key>arSheenYehBarree</key>
 			<string>uni063406D2</string>
 			<key>arSheenYehBarree.f</key>
 			<string>uni063406D2.f</string>
 			<key>arSheenYehBarree.fs</key>
-			<string>uni063406D2.fs</string>
+			<string>uni063406D2.t</string>
 			<key>arSheenYehBarree.s</key>
 			<string>uni063406D2.s</string>
 			<key>arSheenYehBarreeHamza</key>
@@ -8547,7 +8943,7 @@
 			<key>arSheenYehBarreeHamza.f</key>
 			<string>uni063406D3.f</string>
 			<key>arSheenYehBarreeHamza.fs</key>
-			<string>uni063406D3.fs</string>
+			<string>uni063406D3.t</string>
 			<key>arSheenYehBarreeHamza.s</key>
 			<string>uni063406D3.s</string>
 			<key>arSheenYehHamza</key>
@@ -8555,9 +8951,13 @@
 			<key>arSheenYehHamza.f</key>
 			<string>uni06340626.f</string>
 			<key>arSheenYehHamza.fj</key>
-			<string>uni06340626.fj</string>
+			<string>uni06340626.k</string>
+			<key>arSheenYehHamza.fs</key>
+			<string>uni06340626.t</string>
 			<key>arSheenYehHamza.j</key>
 			<string>uni06340626.j</string>
+			<key>arSheenYehHamza.s</key>
+			<string>uni06340626.s</string>
 			<key>arSheenZain</key>
 			<string>uni06340632</string>
 			<key>arSheenZain.f</key>
@@ -8583,13 +8983,13 @@
 			<key>arTah.m</key>
 			<string>uni0637.m</string>
 			<key>arTahAbove</key>
-			<string>uni0615</string>
+			<string>uniFBC0</string>
 			<key>arTahYehBarree</key>
 			<string>uni063706D2</string>
 			<key>arTahYehBarree.f</key>
 			<string>uni063706D2.f</string>
 			<key>arTahYehBarree.fs</key>
-			<string>uni063706D2.fs</string>
+			<string>uni063706D2.t</string>
 			<key>arTahYehBarree.s</key>
 			<string>uni063706D2.s</string>
 			<key>arTahYehBarreeHamza</key>
@@ -8597,23 +8997,29 @@
 			<key>arTahYehBarreeHamza.f</key>
 			<string>uni063706D3.f</string>
 			<key>arTahYehBarreeHamza.fs</key>
-			<string>uni063706D3.fs</string>
+			<string>uni063706D3.t</string>
 			<key>arTahYehBarreeHamza.s</key>
 			<string>uni063706D3.s</string>
 			<key>arTcheh</key>
 			<string>uni0686</string>
+			<key>arTcheh.a</key>
+			<string>uni0686.a</string>
 			<key>arTcheh.f</key>
 			<string>uni0686.f</string>
 			<key>arTcheh.i</key>
 			<string>uni0686.i</string>
+			<key>arTcheh.id</key>
+			<string>uni0686.p</string>
 			<key>arTcheh.m</key>
 			<string>uni0686.m</string>
+			<key>arTcheh.md</key>
+			<string>uni0686.q</string>
 			<key>arTchehYehBarree</key>
 			<string>uni068606D2</string>
 			<key>arTchehYehBarree.f</key>
 			<string>uni068606D2.f</string>
 			<key>arTchehYehBarree.fs</key>
-			<string>uni068606D2.fs</string>
+			<string>uni068606D2.t</string>
 			<key>arTchehYehBarree.s</key>
 			<string>uni068606D2.s</string>
 			<key>arTchehYehBarreeHamza</key>
@@ -8621,7 +9027,7 @@
 			<key>arTchehYehBarreeHamza.f</key>
 			<string>uni068606D3.f</string>
 			<key>arTchehYehBarreeHamza.fs</key>
-			<string>uni068606D3.fs</string>
+			<string>uni068606D3.t</string>
 			<key>arTchehYehBarreeHamza.s</key>
 			<string>uni068606D3.s</string>
 			<key>arTeh</key>
@@ -8629,29 +9035,41 @@
 			<key>arTeh.f</key>
 			<string>uni062A.f</string>
 			<key>arTeh.fj</key>
-			<string>uni062A.fj</string>
+			<string>uni062A.k</string>
+			<key>arTeh.fs</key>
+			<string>uni062A.t</string>
 			<key>arTeh.i</key>
 			<string>uni062A.i</string>
 			<key>arTeh.j</key>
 			<string>uni062A.j</string>
 			<key>arTeh.m</key>
 			<string>uni062A.m</string>
+			<key>arTeh.s</key>
+			<string>uni062A.s</string>
 			<key>arTehAlefMaksura</key>
 			<string>uni062A0649</string>
 			<key>arTehAlefMaksura.f</key>
 			<string>uni062A0649.f</string>
 			<key>arTehAlefMaksura.fj</key>
-			<string>uni062A0649.fj</string>
+			<string>uni062A0649.k</string>
+			<key>arTehAlefMaksura.fs</key>
+			<string>uni062A0649.t</string>
 			<key>arTehAlefMaksura.j</key>
 			<string>uni062A0649.j</string>
+			<key>arTehAlefMaksura.s</key>
+			<string>uni062A0649.s</string>
 			<key>arTehE</key>
 			<string>uni062A06D0</string>
 			<key>arTehE.f</key>
 			<string>uni062A06D0.f</string>
 			<key>arTehE.fj</key>
-			<string>uni062A06D0.fj</string>
+			<string>uni062A06D0.k</string>
+			<key>arTehE.fs</key>
+			<string>uni062A06D0.t</string>
 			<key>arTehE.j</key>
 			<string>uni062A06D0.j</string>
+			<key>arTehE.s</key>
+			<string>uni062A06D0.s</string>
 			<key>arTehJeh.f</key>
 			<string>uni062A0698.f</string>
 			<key>arTehMarbuta</key>
@@ -8665,11 +9083,15 @@
 			<key>arTehNoon.f</key>
 			<string>uni062A0646.f</string>
 			<key>arTehNoon.fj</key>
-			<string>uni062A0646.fj</string>
+			<string>uni062A0646.k</string>
+			<key>arTehNoon.fs</key>
+			<string>uni062A0646.t</string>
 			<key>arTehNoonGhunna.f</key>
 			<string>uni062A06BA.f</string>
 			<key>arTehNoonGhunna.fj</key>
-			<string>uni062A06BA.fj</string>
+			<string>uni062A06BA.k</string>
+			<key>arTehNoonGhunna.fs</key>
+			<string>uni062A06BA.t</string>
 			<key>arTehReh.f</key>
 			<string>uni062A0631.f</string>
 			<key>arTehRreh.f</key>
@@ -8679,15 +9101,19 @@
 			<key>arTehYeh.f</key>
 			<string>uni062A064A.f</string>
 			<key>arTehYeh.fj</key>
-			<string>uni062A064A.fj</string>
+			<string>uni062A064A.k</string>
+			<key>arTehYeh.fs</key>
+			<string>uni062A064A.t</string>
 			<key>arTehYeh.j</key>
 			<string>uni062A064A.j</string>
+			<key>arTehYeh.s</key>
+			<string>uni062A064A.s</string>
 			<key>arTehYehBarree</key>
 			<string>uni062A06D2</string>
 			<key>arTehYehBarree.f</key>
 			<string>uni062A06D2.f</string>
 			<key>arTehYehBarree.fs</key>
-			<string>uni062A06D2.fs</string>
+			<string>uni062A06D2.t</string>
 			<key>arTehYehBarree.s</key>
 			<string>uni062A06D2.s</string>
 			<key>arTehYehBarreeHamza</key>
@@ -8695,7 +9121,7 @@
 			<key>arTehYehBarreeHamza.f</key>
 			<string>uni062A06D3.f</string>
 			<key>arTehYehBarreeHamza.fs</key>
-			<string>uni062A06D3.fs</string>
+			<string>uni062A06D3.t</string>
 			<key>arTehYehBarreeHamza.s</key>
 			<string>uni062A06D3.s</string>
 			<key>arTehYehHamza</key>
@@ -8703,9 +9129,13 @@
 			<key>arTehYehHamza.f</key>
 			<string>uni062A0626.f</string>
 			<key>arTehYehHamza.fj</key>
-			<string>uni062A0626.fj</string>
+			<string>uni062A0626.k</string>
+			<key>arTehYehHamza.fs</key>
+			<string>uni062A0626.t</string>
 			<key>arTehYehHamza.j</key>
 			<string>uni062A0626.j</string>
+			<key>arTehYehHamza.s</key>
+			<string>uni062A0626.s</string>
 			<key>arTehZain.f</key>
 			<string>uni062A0632.f</string>
 			<key>arThal</key>
@@ -8717,39 +9147,55 @@
 			<key>arTheh.f</key>
 			<string>uni062B.f</string>
 			<key>arTheh.fj</key>
-			<string>uni062B.fj</string>
+			<string>uni062B.k</string>
+			<key>arTheh.fs</key>
+			<string>uni062B.t</string>
 			<key>arTheh.i</key>
 			<string>uni062B.i</string>
 			<key>arTheh.j</key>
 			<string>uni062B.j</string>
 			<key>arTheh.m</key>
 			<string>uni062B.m</string>
+			<key>arTheh.s</key>
+			<string>uni062B.s</string>
 			<key>arThehAlefMaksura</key>
 			<string>uni062B0649</string>
 			<key>arThehAlefMaksura.f</key>
 			<string>uni062B0649.f</string>
 			<key>arThehAlefMaksura.fj</key>
-			<string>uni062B0649.fj</string>
+			<string>uni062B0649.k</string>
+			<key>arThehAlefMaksura.fs</key>
+			<string>uni062B0649.t</string>
 			<key>arThehAlefMaksura.j</key>
 			<string>uni062B0649.j</string>
+			<key>arThehAlefMaksura.s</key>
+			<string>uni062B0649.s</string>
 			<key>arThehE</key>
 			<string>uni062B06D0</string>
 			<key>arThehE.f</key>
 			<string>uni062B06D0.f</string>
 			<key>arThehE.fj</key>
-			<string>uni062B06D0.fj</string>
+			<string>uni062B06D0.k</string>
+			<key>arThehE.fs</key>
+			<string>uni062B06D0.t</string>
 			<key>arThehE.j</key>
 			<string>uni062B06D0.j</string>
+			<key>arThehE.s</key>
+			<string>uni062B06D0.s</string>
 			<key>arThehJeh.f</key>
 			<string>uni062B0698.f</string>
 			<key>arThehNoon.f</key>
 			<string>uni062B0646.f</string>
 			<key>arThehNoon.fj</key>
-			<string>uni062B0646.fj</string>
+			<string>uni062B0646.k</string>
+			<key>arThehNoon.fs</key>
+			<string>uni062B0646.t</string>
 			<key>arThehNoonGhunna.f</key>
 			<string>uni062B06BA.f</string>
 			<key>arThehNoonGhunna.fj</key>
-			<string>uni062B06BA.fj</string>
+			<string>uni062B06BA.k</string>
+			<key>arThehNoonGhunna.fs</key>
+			<string>uni062B06BA.t</string>
 			<key>arThehReh.f</key>
 			<string>uni062B0631.f</string>
 			<key>arThehRreh.f</key>
@@ -8759,15 +9205,19 @@
 			<key>arThehYeh.f</key>
 			<string>uni062B064A.f</string>
 			<key>arThehYeh.fj</key>
-			<string>uni062B064A.fj</string>
+			<string>uni062B064A.k</string>
+			<key>arThehYeh.fs</key>
+			<string>uni062B064A.t</string>
 			<key>arThehYeh.j</key>
 			<string>uni062B064A.j</string>
+			<key>arThehYeh.s</key>
+			<string>uni062B064A.s</string>
 			<key>arThehYehBarree</key>
 			<string>uni062B06D2</string>
 			<key>arThehYehBarree.f</key>
 			<string>uni062B06D2.f</string>
 			<key>arThehYehBarree.fs</key>
-			<string>uni062B06D2.fs</string>
+			<string>uni062B06D2.t</string>
 			<key>arThehYehBarree.s</key>
 			<string>uni062B06D2.s</string>
 			<key>arThehYehBarreeHamza</key>
@@ -8775,7 +9225,7 @@
 			<key>arThehYehBarreeHamza.f</key>
 			<string>uni062B06D3.f</string>
 			<key>arThehYehBarreeHamza.fs</key>
-			<string>uni062B06D3.fs</string>
+			<string>uni062B06D3.t</string>
 			<key>arThehYehBarreeHamza.s</key>
 			<string>uni062B06D3.s</string>
 			<key>arThehYehHamza</key>
@@ -8783,9 +9233,13 @@
 			<key>arThehYehHamza.f</key>
 			<string>uni062B0626.f</string>
 			<key>arThehYehHamza.fj</key>
-			<string>uni062B0626.fj</string>
+			<string>uni062B0626.k</string>
+			<key>arThehYehHamza.fs</key>
+			<string>uni062B0626.t</string>
 			<key>arThehYehHamza.j</key>
 			<string>uni062B0626.j</string>
+			<key>arThehYehHamza.s</key>
+			<string>uni062B0626.s</string>
 			<key>arThehZain.f</key>
 			<string>uni062B0632.f</string>
 			<key>arThousands</key>
@@ -8803,39 +9257,55 @@
 			<key>arTteh.f</key>
 			<string>uni0679.f</string>
 			<key>arTteh.fj</key>
-			<string>uni0679.fj</string>
+			<string>uni0679.k</string>
+			<key>arTteh.fs</key>
+			<string>uni0679.t</string>
 			<key>arTteh.i</key>
 			<string>uni0679.i</string>
 			<key>arTteh.j</key>
 			<string>uni0679.j</string>
 			<key>arTteh.m</key>
 			<string>uni0679.m</string>
+			<key>arTteh.s</key>
+			<string>uni0679.s</string>
 			<key>arTtehAlefMaksura</key>
 			<string>uni06790649</string>
 			<key>arTtehAlefMaksura.f</key>
 			<string>uni06790649.f</string>
 			<key>arTtehAlefMaksura.fj</key>
-			<string>uni06790649.fj</string>
+			<string>uni06790649.k</string>
+			<key>arTtehAlefMaksura.fs</key>
+			<string>uni06790649.t</string>
 			<key>arTtehAlefMaksura.j</key>
 			<string>uni06790649.j</string>
+			<key>arTtehAlefMaksura.s</key>
+			<string>uni06790649.s</string>
 			<key>arTtehE</key>
 			<string>uni067906D0</string>
 			<key>arTtehE.f</key>
 			<string>uni067906D0.f</string>
 			<key>arTtehE.fj</key>
-			<string>uni067906D0.fj</string>
+			<string>uni067906D0.k</string>
+			<key>arTtehE.fs</key>
+			<string>uni067906D0.t</string>
 			<key>arTtehE.j</key>
 			<string>uni067906D0.j</string>
+			<key>arTtehE.s</key>
+			<string>uni067906D0.s</string>
 			<key>arTtehJeh.f</key>
 			<string>uni06790698.f</string>
 			<key>arTtehNoon.f</key>
 			<string>uni06790646.f</string>
 			<key>arTtehNoon.fj</key>
-			<string>uni06790646.fj</string>
+			<string>uni06790646.k</string>
+			<key>arTtehNoon.fs</key>
+			<string>uni06790646.t</string>
 			<key>arTtehNoonGhunna.f</key>
 			<string>uni067906BA.f</string>
 			<key>arTtehNoonGhunna.fj</key>
-			<string>uni067906BA.fj</string>
+			<string>uni067906BA.k</string>
+			<key>arTtehNoonGhunna.fs</key>
+			<string>uni067906BA.t</string>
 			<key>arTtehReh.f</key>
 			<string>uni06790631.f</string>
 			<key>arTtehRreh.f</key>
@@ -8845,15 +9315,19 @@
 			<key>arTtehYeh.f</key>
 			<string>uni0679064A.f</string>
 			<key>arTtehYeh.fj</key>
-			<string>uni0679064A.fj</string>
+			<string>uni0679064A.k</string>
+			<key>arTtehYeh.fs</key>
+			<string>uni0679064A.t</string>
 			<key>arTtehYeh.j</key>
 			<string>uni0679064A.j</string>
+			<key>arTtehYeh.s</key>
+			<string>uni0679064A.s</string>
 			<key>arTtehYehBarree</key>
 			<string>uni067906D2</string>
 			<key>arTtehYehBarree.f</key>
 			<string>uni067906D2.f</string>
 			<key>arTtehYehBarree.fs</key>
-			<string>uni067906D2.fs</string>
+			<string>uni067906D2.t</string>
 			<key>arTtehYehBarree.s</key>
 			<string>uni067906D2.s</string>
 			<key>arTtehYehBarreeHamza</key>
@@ -8861,7 +9335,7 @@
 			<key>arTtehYehBarreeHamza.f</key>
 			<string>uni067906D3.f</string>
 			<key>arTtehYehBarreeHamza.fs</key>
-			<string>uni067906D3.fs</string>
+			<string>uni067906D3.t</string>
 			<key>arTtehYehBarreeHamza.s</key>
 			<string>uni067906D3.s</string>
 			<key>arTtehYehHamza</key>
@@ -8869,9 +9343,13 @@
 			<key>arTtehYehHamza.f</key>
 			<string>uni06790626.f</string>
 			<key>arTtehYehHamza.fj</key>
-			<string>uni06790626.fj</string>
+			<string>uni06790626.k</string>
+			<key>arTtehYehHamza.fs</key>
+			<string>uni06790626.t</string>
 			<key>arTtehYehHamza.j</key>
 			<string>uni06790626.j</string>
+			<key>arTtehYehHamza.s</key>
+			<string>uni06790626.s</string>
 			<key>arTtehZain.f</key>
 			<string>uni06790632.f</string>
 			<key>arTwo</key>
@@ -8903,31 +9381,41 @@
 			<key>arVeh.f</key>
 			<string>uni06A4.f</string>
 			<key>arVeh.fj</key>
-			<string>uni06A4.fj</string>
+			<string>uni06A4.k</string>
+			<key>arVeh.fs</key>
+			<string>uni06A4.t</string>
 			<key>arVeh.i</key>
 			<string>uni06A4.i</string>
 			<key>arVeh.j</key>
 			<string>uni06A4.j</string>
 			<key>arVeh.m</key>
 			<string>uni06A4.m</string>
+			<key>arVeh.s</key>
+			<string>uni06A4.s</string>
 			<key>arVehAlefMaksura</key>
 			<string>uni06A40649</string>
 			<key>arVehAlefMaksura.j</key>
 			<string>uni06A40649.j</string>
+			<key>arVehAlefMaksura.s</key>
+			<string>uni06A40649.s</string>
 			<key>arVehE</key>
 			<string>uni06A406D0</string>
 			<key>arVehE.j</key>
 			<string>uni06A406D0.j</string>
+			<key>arVehE.s</key>
+			<string>uni06A406D0.s</string>
 			<key>arVehYeh</key>
 			<string>uni06A4064A</string>
 			<key>arVehYeh.j</key>
 			<string>uni06A4064A.j</string>
+			<key>arVehYeh.s</key>
+			<string>uni06A4064A.s</string>
 			<key>arVehYehBarree</key>
 			<string>uni06A406D2</string>
 			<key>arVehYehBarree.f</key>
 			<string>uni06A406D2.f</string>
 			<key>arVehYehBarree.fs</key>
-			<string>uni06A406D2.fs</string>
+			<string>uni06A406D2.t</string>
 			<key>arVehYehBarree.s</key>
 			<string>uni06A406D2.s</string>
 			<key>arVehYehBarreeHamza</key>
@@ -8935,19 +9423,21 @@
 			<key>arVehYehBarreeHamza.f</key>
 			<string>uni06A406D3.f</string>
 			<key>arVehYehBarreeHamza.fs</key>
-			<string>uni06A406D3.fs</string>
+			<string>uni06A406D3.t</string>
 			<key>arVehYehBarreeHamza.s</key>
 			<string>uni06A406D3.s</string>
 			<key>arVehYehHamza</key>
 			<string>uni06A40626</string>
 			<key>arVehYehHamza.j</key>
 			<string>uni06A40626.j</string>
+			<key>arVehYehHamza.s</key>
+			<string>uni06A40626.s</string>
+			<key>arWasla</key>
+			<string>uniFBC2</string>
 			<key>arWaw</key>
 			<string>uni0648</string>
 			<key>arWaw.f</key>
 			<string>uni0648.f</string>
-			<key>arWaw.fwide</key>
-			<string>arWaw.w</string>
 			<key>arWawHamza</key>
 			<string>uni0624</string>
 			<key>arWawHamza.f</key>
@@ -8961,33 +9451,49 @@
 			<key>arYeh.f</key>
 			<string>uni064A.f</string>
 			<key>arYeh.fj</key>
-			<string>uni064A.fj</string>
+			<string>uni064A.k</string>
+			<key>arYeh.fs</key>
+			<string>uni064A.t</string>
 			<key>arYeh.i</key>
 			<string>uni064A.i</string>
+			<key>arYeh.id</key>
+			<string>uni064A.p</string>
+			<key>arYeh.ig</key>
+			<string>uni064A.g</string>
 			<key>arYeh.j</key>
 			<string>uni064A.j</string>
 			<key>arYeh.m</key>
 			<string>uni064A.m</string>
+			<key>arYeh.md</key>
+			<string>uni064A.q</string>
+			<key>arYeh.mg</key>
+			<string>uni064A.y</string>
+			<key>arYeh.s</key>
+			<string>uni064A.s</string>
 			<key>arYehAlefMaksura</key>
 			<string>uni064A0649</string>
 			<key>arYehAlefMaksura.f</key>
 			<string>uni064A0649.f</string>
 			<key>arYehAlefMaksura.fj</key>
-			<string>uni064A0649.fj</string>
+			<string>uni064A0649.k</string>
+			<key>arYehAlefMaksura.fs</key>
+			<string>uni064A0649.t</string>
 			<key>arYehAlefMaksura.j</key>
 			<string>uni064A0649.j</string>
+			<key>arYehAlefMaksura.s</key>
+			<string>uni064A0649.s</string>
 			<key>arYehBarree</key>
 			<string>uni06D2</string>
 			<key>arYehBarree.f</key>
 			<string>uni06D2.f</string>
 			<key>arYehBarree.fa</key>
-			<string>uni06D2.fa</string>
+			<string>uni06D2.g</string>
 			<key>arYehBarreeHamza</key>
 			<string>uni06D3</string>
 			<key>arYehBarreeHamza.f</key>
 			<string>uni06D3.f</string>
 			<key>arYehBarreeHamza.fa</key>
-			<string>uni06D3.fa</string>
+			<string>uni06D3.g</string>
 			<key>arYehFAR</key>
 			<string>uni06CC</string>
 			<key>arYehHamza</key>
@@ -8995,13 +9501,17 @@
 			<key>arYehHamza.f</key>
 			<string>uni0626.f</string>
 			<key>arYehHamza.fj</key>
-			<string>uni0626.fj</string>
+			<string>uni0626.k</string>
+			<key>arYehHamza.fs</key>
+			<string>uni0626.t</string>
 			<key>arYehHamza.i</key>
 			<string>uni0626.i</string>
 			<key>arYehHamza.j</key>
 			<string>uni0626.j</string>
 			<key>arYehHamza.m</key>
 			<string>uni0626.m</string>
+			<key>arYehHamza.s</key>
+			<string>uni0626.s</string>
 			<key>arYehHamzaAbove</key>
 			<string>uni0678</string>
 			<key>arYehHamzaAbove.f</key>
@@ -9015,27 +9525,39 @@
 			<key>arYehHamzaAlefMaksura.f</key>
 			<string>uni06260649.f</string>
 			<key>arYehHamzaAlefMaksura.fj</key>
-			<string>uni06260649.fj</string>
+			<string>uni06260649.k</string>
+			<key>arYehHamzaAlefMaksura.fs</key>
+			<string>uni06260649.t</string>
 			<key>arYehHamzaAlefMaksura.j</key>
 			<string>uni06260649.j</string>
+			<key>arYehHamzaAlefMaksura.s</key>
+			<string>uni06260649.s</string>
 			<key>arYehHamzaE</key>
 			<string>uni062606D0</string>
 			<key>arYehHamzaE.f</key>
 			<string>uni062606D0.f</string>
 			<key>arYehHamzaE.fj</key>
-			<string>uni062606D0.fj</string>
+			<string>uni062606D0.k</string>
+			<key>arYehHamzaE.fs</key>
+			<string>uni062606D0.t</string>
 			<key>arYehHamzaE.j</key>
 			<string>uni062606D0.j</string>
+			<key>arYehHamzaE.s</key>
+			<string>uni062606D0.s</string>
 			<key>arYehHamzaJeh.f</key>
 			<string>uni06260698.f</string>
 			<key>arYehHamzaNoon.f</key>
 			<string>uni06260646.f</string>
 			<key>arYehHamzaNoon.fj</key>
-			<string>uni06260646.fj</string>
+			<string>uni06260646.k</string>
+			<key>arYehHamzaNoon.fs</key>
+			<string>uni06260646.t</string>
 			<key>arYehHamzaNoonGhunna.f</key>
 			<string>uni062606BA.f</string>
 			<key>arYehHamzaNoonGhunna.fj</key>
-			<string>uni062606BA.fj</string>
+			<string>uni062606BA.k</string>
+			<key>arYehHamzaNoonGhunna.fs</key>
+			<string>uni062606BA.t</string>
 			<key>arYehHamzaReh.f</key>
 			<string>uni06260631.f</string>
 			<key>arYehHamzaRreh.f</key>
@@ -9045,15 +9567,19 @@
 			<key>arYehHamzaYeh.f</key>
 			<string>uni0626064A.f</string>
 			<key>arYehHamzaYeh.fj</key>
-			<string>uni0626064A.fj</string>
+			<string>uni0626064A.k</string>
+			<key>arYehHamzaYeh.fs</key>
+			<string>uni0626064A.t</string>
 			<key>arYehHamzaYeh.j</key>
 			<string>uni0626064A.j</string>
+			<key>arYehHamzaYeh.s</key>
+			<string>uni0626064A.s</string>
 			<key>arYehHamzaYehBarree</key>
 			<string>uni062606D2</string>
 			<key>arYehHamzaYehBarree.f</key>
 			<string>uni062606D2.f</string>
 			<key>arYehHamzaYehBarree.fs</key>
-			<string>uni062606D2.fs</string>
+			<string>uni062606D2.t</string>
 			<key>arYehHamzaYehBarree.s</key>
 			<string>uni062606D2.s</string>
 			<key>arYehHamzaYehBarreeHamza</key>
@@ -9061,7 +9587,7 @@
 			<key>arYehHamzaYehBarreeHamza.f</key>
 			<string>uni062606D3.f</string>
 			<key>arYehHamzaYehBarreeHamza.fs</key>
-			<string>uni062606D3.fs</string>
+			<string>uni062606D3.t</string>
 			<key>arYehHamzaYehBarreeHamza.s</key>
 			<string>uni062606D3.s</string>
 			<key>arYehHamzaZain.f</key>
@@ -9071,11 +9597,15 @@
 			<key>arYehNoon.f</key>
 			<string>uni064A0646.f</string>
 			<key>arYehNoon.fj</key>
-			<string>uni064A0646.fj</string>
+			<string>uni064A0646.k</string>
+			<key>arYehNoon.fs</key>
+			<string>uni064A0646.t</string>
 			<key>arYehNoonGhunna.f</key>
 			<string>uni064A06BA.f</string>
 			<key>arYehNoonGhunna.fj</key>
-			<string>uni064A06BA.fj</string>
+			<string>uni064A06BA.k</string>
+			<key>arYehNoonGhunna.fs</key>
+			<string>uni064A06BA.t</string>
 			<key>arYehReh.f</key>
 			<string>uni064A0631.f</string>
 			<key>arYehRreh.f</key>
@@ -9085,15 +9615,19 @@
 			<key>arYehYeh.f</key>
 			<string>uni064A064A.f</string>
 			<key>arYehYeh.fj</key>
-			<string>uni064A064A.fj</string>
+			<string>uni064A064A.k</string>
+			<key>arYehYeh.fs</key>
+			<string>uni064A064A.t</string>
 			<key>arYehYeh.j</key>
 			<string>uni064A064A.j</string>
+			<key>arYehYeh.s</key>
+			<string>uni064A064A.s</string>
 			<key>arYehYehBarree</key>
 			<string>uni06CC06D2</string>
 			<key>arYehYehBarree.f</key>
 			<string>uni06CC06D2.f</string>
 			<key>arYehYehBarree.fs</key>
-			<string>uni06CC06D2.fs</string>
+			<string>uni06CC06D2.t</string>
 			<key>arYehYehBarree.s</key>
 			<string>uni06CC06D2.s</string>
 			<key>arYehYehBarreeHamza</key>
@@ -9101,7 +9635,7 @@
 			<key>arYehYehBarreeHamza.f</key>
 			<string>uni06CC06D3.f</string>
 			<key>arYehYehBarreeHamza.fs</key>
-			<string>uni06CC06D3.fs</string>
+			<string>uni06CC06D3.t</string>
 			<key>arYehYehBarreeHamza.s</key>
 			<string>uni06CC06D3.s</string>
 			<key>arYehZain.f</key>
@@ -9127,7 +9661,7 @@
 			<key>arZahYehBarree.f</key>
 			<string>uni063806D2.f</string>
 			<key>arZahYehBarree.fs</key>
-			<string>uni063806D2.fs</string>
+			<string>uni063806D2.t</string>
 			<key>arZahYehBarree.s</key>
 			<string>uni063806D2.s</string>
 			<key>arZahYehBarreeHamza</key>
@@ -9135,7 +9669,7 @@
 			<key>arZahYehBarreeHamza.f</key>
 			<string>uni063806D3.f</string>
 			<key>arZahYehBarreeHamza.fs</key>
-			<string>uni063806D3.fs</string>
+			<string>uni063806D3.t</string>
 			<key>arZahYehBarreeHamza.s</key>
 			<string>uni063806D3.s</string>
 			<key>arZain</key>
@@ -9181,7 +9715,7 @@
 			<key>brevecmb</key>
 			<string>uni0306</string>
 			<key>brevecmb.cap</key>
-			<string>uni0306.c</string>
+			<string>uni0306.C</string>
 			<key>breveinverteddoublecmb</key>
 			<string>uni0361</string>
 			<key>bridgebelowcmb</key>
@@ -9191,11 +9725,11 @@
 			<key>caroncmb</key>
 			<string>uni030C</string>
 			<key>caroncmb.cap</key>
-			<string>uni030C.c</string>
+			<string>uni030C.C</string>
+			<key>cedi</key>
+			<string>uni20B5</string>
 			<key>cedillacmb</key>
 			<string>uni0327</string>
-			<key>cedillacmb.cap</key>
-			<string>uni0327.c</string>
 			<key>chilatin</key>
 			<string>uniAB53</string>
 			<key>circledotted</key>
@@ -9203,7 +9737,7 @@
 			<key>circumflexcmb</key>
 			<string>uni0302</string>
 			<key>circumflexcmb.cap</key>
-			<string>uni0302.c</string>
+			<string>uni0302.C</string>
 			<key>colontriangularmod</key>
 			<string>uni02D0</string>
 			<key>comma.dnom</key>
@@ -9227,7 +9761,7 @@
 			<key>dieresiscmb</key>
 			<string>uni0308</string>
 			<key>dieresiscmb.cap</key>
-			<string>uni0308.c</string>
+			<string>uni0308.C</string>
 			<key>divisionslash</key>
 			<string>uni2215</string>
 			<key>dlinebelow</key>
@@ -9235,7 +9769,7 @@
 			<key>dotaccentcmb</key>
 			<string>uni0307</string>
 			<key>dotaccentcmb.cap</key>
-			<string>uni0307.c</string>
+			<string>uni0307.C</string>
 			<key>dotbelowcmb</key>
 			<string>uni0323</string>
 			<key>dtail</key>
@@ -9297,13 +9831,15 @@
 			<key>gmacron</key>
 			<string>uni1E21</string>
 			<key>gravecmb</key>
-			<string>gravecomb</string>
+			<string>uni0300</string>
 			<key>gravecmb.cap</key>
-			<string>gravecomb.c</string>
+			<string>uni0300.C</string>
 			<key>gscript</key>
 			<string>uni0261</string>
 			<key>gsmall</key>
 			<string>uni0262</string>
+			<key>guarani</key>
+			<string>uni20B2</string>
 			<key>h.sups</key>
 			<string>uni02B0</string>
 			<key>hbrevebelow</key>
@@ -9316,16 +9852,20 @@
 			<string>uni02B1</string>
 			<key>hlinebelow</key>
 			<string>uni1E96</string>
+			<key>hryvnia</key>
+			<string>uni20B4</string>
 			<key>hungarumlautcmb</key>
 			<string>uni030B</string>
 			<key>hungarumlautcmb.cap</key>
-			<string>uni030B.c</string>
+			<string>uni030B.C</string>
 			<key>ismall</key>
 			<string>uni026A</string>
 			<key>kdotbelow</key>
 			<string>uni1E33</string>
 			<key>klinebelow</key>
 			<string>uni1E35</string>
+			<key>liraturkish</key>
+			<string>uni20BA</string>
 			<key>litre</key>
 			<string>uni2113</string>
 			<key>macronbelowcmb</key>
@@ -9333,9 +9873,11 @@
 			<key>macroncmb</key>
 			<string>uni0304</string>
 			<key>macroncmb.cap</key>
-			<string>uni0304.c</string>
+			<string>uni0304.C</string>
 			<key>macrondoublebelowcmb</key>
 			<string>uni035F</string>
+			<key>macronmod</key>
+			<string>uni02C9</string>
 			<key>minus.subs</key>
 			<string>minus.b</string>
 			<key>minus.sups</key>
@@ -9344,8 +9886,14 @@
 			<string>uni00B5</string>
 			<key>n.sups</key>
 			<string>uni207F</string>
+			<key>naira</key>
+			<string>uni20A6</string>
 			<key>ndotaccent</key>
 			<string>uni1E45</string>
+			<key>newsheqel</key>
+			<string>uni20AA</string>
+			<key>newsheqel.pnum</key>
+			<string>uni20AA.p</string>
 			<key>nine.dnom</key>
 			<string>nine.d</string>
 			<key>nine.numr</key>
@@ -9396,6 +9944,8 @@
 			<string>period.b</string>
 			<key>period.sups</key>
 			<string>period.u</string>
+			<key>peso</key>
+			<string>uni20B1</string>
 			<key>philatin</key>
 			<string>uni0278</string>
 			<key>plus.subs</key>
@@ -9411,7 +9961,7 @@
 			<key>ringcmb</key>
 			<string>uni030A</string>
 			<key>ringcmb.cap</key>
-			<string>uni030A.c</string>
+			<string>uni030A.C</string>
 			<key>ringhalfleftmod</key>
 			<string>uni02BF</string>
 			<key>ringhalfrightmod</key>
@@ -9420,6 +9970,10 @@
 			<string>uni0281</string>
 			<key>rtail</key>
 			<string>uni027D</string>
+			<key>ruble</key>
+			<string>uni20BD</string>
+			<key>rupeeindian</key>
+			<string>uni20B9</string>
 			<key>scedilla</key>
 			<string>uni015F</string>
 			<key>schwa</key>
@@ -9446,12 +10000,16 @@
 			<string>six.b</string>
 			<key>six.sups</key>
 			<string>six.u</string>
+			<key>space.frac</key>
+			<string>space.f</string>
 			<key>tcedilla</key>
 			<string>uni0163</string>
 			<key>tdieresis</key>
 			<string>uni1E97</string>
 			<key>tdotbelow</key>
 			<string>uni1E6D</string>
+			<key>tenge</key>
+			<string>uni20B8</string>
 			<key>tesh</key>
 			<string>uni02A7</string>
 			<key>three.dnom</key>
@@ -9467,15 +10025,17 @@
 			<key>tildebelowcmb</key>
 			<string>uni0330</string>
 			<key>tildecmb</key>
-			<string>tildecomb</string>
+			<string>uni0303</string>
 			<key>tildecmb.cap</key>
-			<string>tildecomb.c</string>
+			<string>uni0303.C</string>
 			<key>tildeoverlaycmb</key>
 			<string>uni0334</string>
 			<key>tlinebelow</key>
 			<string>uni1E6F</string>
 			<key>tretroflex</key>
 			<string>uni0288</string>
+			<key>tugrik</key>
+			<string>uni20AE</string>
 			<key>two.dnom</key>
 			<string>two.d</string>
 			<key>two.numr</key>
@@ -9496,6 +10056,10 @@
 			<string>uni028B</string>
 			<key>w.sups</key>
 			<string>uni02B7</string>
+			<key>won</key>
+			<string>uni20A9</string>
+			<key>yuan</key>
+			<string>yen.z</string>
 			<key>zcircumflex</key>
 			<string>uni1E91</string>
 			<key>zdotbelow</key>

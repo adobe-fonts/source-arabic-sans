@@ -42,7 +42,7 @@
 			<point x="172" y="645" type="line"/>
 			<point x="233" y="717" type="line"/>
 			<point x="160" y="783" type="line"/>
-			<point x="99" y="709" type="line"/>
+			<point name="hintRef0001" x="99" y="709" type="line"/>
 		</contour>
 	</outline>
 	<anchor name="aboveAR" x="146" y="828"/>
@@ -59,6 +59,17 @@
 						<key>stems</key>
 						<array>
 							<string>hstem 0 118</string>
+							<string>hstem 717 -20</string>
+							<string>vstem 156 88</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 118</string>
+							<string>hstem 709 -20</string>
 							<string>vstem 156 88</string>
 						</array>
 					</dict>

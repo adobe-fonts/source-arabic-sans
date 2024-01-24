@@ -1,6 +1,5 @@
 # PS Name: SourceArabicSans-Black
 # MinKern: +/- 3 inclusive
-# exported from Defcon
 
 @MMK_L_ARA_AIN = [arAin arGhain];
 @MMK_L_ARA_AIN_F = [arAin.f arGhain.f];
@@ -102,7 +101,7 @@
 @MMK_R_ARA_ALEFHAMZAHIGH = [arAlefHamzaHigh];
 @MMK_R_ARA_BEH = [arBeh arBeh.j arTeh arTeh.j arTheh arTheh.j arTteh arTteh.j arPeh arPeh.j arBehDotless arBehDotless.j arAlefMaksura.i];
 @MMK_R_ARA_BEHYEH_LIGS = [arBehAlefMaksura arBehAlefMaksura.j arBehE arBehE.j arBehYeh arBehYeh.j arBehYehHamza arBehYehHamza.j];
-@MMK_R_ARA_BEH_I = [arBeh.i arE.i arHehGoal.ic arBeh.id];
+@MMK_R_ARA_BEH_I = [arBeh.i arE.i arHehGoal.ic arBeh.id arHehGoal.ie arHehGoal.ih];
 @MMK_R_ARA_COLON = [arColon arSemicolon arComma];
 @MMK_R_ARA_DAL = [arDal arThal arDdal];
 @MMK_R_ARA_FEH = [arFeh arFeh.i arFeh.j arVeh arVeh.i arVeh.j arQaf.i arFehDotless arFehDotless.i arFehDotless.j];
@@ -111,7 +110,7 @@
 @MMK_R_ARA_HAH_I = [arHah.i arJeem.i arKhah.i arTcheh.i];
 @MMK_R_ARA_HAMZA = [arHamza];
 @MMK_R_ARA_HEH = [arHeh arTehMarbuta arHehYeh arHehGoal arHehGoalHamza arTehMarbutaGoal arAe];
-@MMK_R_ARA_HEHGOAL_I = [arHehGoal.i arHehGoalAlefMaksura.j arHehGoalE.j arHehGoalYeh.j arHehGoalYehHamza.j arHehGoalAlefMaksura arHehGoalE arHehGoalYeh arHehGoalYehHamza];
+@MMK_R_ARA_HEHGOAL_I = [arHehGoal.i arHehGoalAlefMaksura.j arHehGoalE.j arHehGoalYeh.j arHehGoalYehHamza.j arHehGoalAlefMaksura arHehGoalE arHehGoalYeh arHehGoalYehHamza arHehGoal.id arHehGoal.ig];
 @MMK_R_ARA_HEH_I = [arHeh.s arHeh.i arHehDoachashmee];
 @MMK_R_ARA_KAF = [arKaf arKaf.j arNg arNg.j];
 @MMK_R_ARA_KAFYEH_LIGS = [arKafAlefMaksura arKafAlefMaksura.j arGafAlefMaksura.j arGafE.j arGafYeh.j arGafYehHamza.j arKafE.j arKafYeh.j arKafYehHamza.j arNgAlefMaksura.j arNgE.j arNgYeh.j arNgYehHamza.j arGafAlefMaksura arGafE arGafYeh arGafYehHamza arKafE arKafYeh arKafYehHamza arNgAlefMaksura arNgE arNgYeh arNgYehHamza];
@@ -1345,7 +1344,27 @@ lookupflag RightToLeft IgnoreMarks;
 
 
 # RTL glyph, glyph exceptions:
+pos arLamAlefMadda arGafYehBarree <120 0 120 0>;
+pos arLamAlefMadda arGafYehBarree.s <120 0 120 0>;
+pos arLamAlefMadda arKafYehBarree <120 0 120 0>;
+pos arLamAlefMadda arKafYehBarree.s <120 0 120 0>;
+pos arLamAlefMadda arKafYehBarreeHamza <120 0 120 0>;
+pos arLamAlefMadda arKafYehBarreeHamza.s <120 0 120 0>;
+pos arLamAlefMadda arNgYehBarree <120 0 120 0>;
+pos arLamAlefMadda arNgYehBarree.s <120 0 120 0>;
+pos arLamAlefMadda arNgYehBarreeHamza <120 0 120 0>;
+pos arLamAlefMadda arNgYehBarreeHamza.s <120 0 120 0>;
 pos arLamAlefMadda arTteh.i <100 0 100 0>;
+pos arLamAlefMadda.f arGafYehBarree <120 0 120 0>;
+pos arLamAlefMadda.f arGafYehBarree.s <120 0 120 0>;
+pos arLamAlefMadda.f arKafYehBarree <120 0 120 0>;
+pos arLamAlefMadda.f arKafYehBarree.s <120 0 120 0>;
+pos arLamAlefMadda.f arKafYehBarreeHamza <120 0 120 0>;
+pos arLamAlefMadda.f arKafYehBarreeHamza.s <120 0 120 0>;
+pos arLamAlefMadda.f arNgYehBarree <120 0 120 0>;
+pos arLamAlefMadda.f arNgYehBarree.s <120 0 120 0>;
+pos arLamAlefMadda.f arNgYehBarreeHamza <120 0 120 0>;
+pos arLamAlefMadda.f arNgYehBarreeHamza.s <120 0 120 0>;
 pos arLamAlefMadda.f arTteh.i <100 0 100 0>;
 pos arLamAlefWasla arTteh.i <80 0 80 0>;
 pos arLamAlefWasla.f arTteh.i <80 0 80 0>;

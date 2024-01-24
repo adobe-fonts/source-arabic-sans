@@ -66,15 +66,15 @@
 		</contour>
 		<contour>
 			<point x="283" y="-63" type="line"/>
-			<point x="331" y="-7" type="line"/>
+			<point name="hintRef0001" x="331" y="-7" type="line"/>
 			<point x="275" y="45" type="line"/>
-			<point x="226" y="-12" type="line"/>
+			<point name="hintRef0002" x="226" y="-12" type="line"/>
 		</contour>
 		<contour>
 			<point x="405" y="-63" type="line"/>
-			<point x="454" y="-7" type="line"/>
+			<point name="hintRef0003" x="454" y="-7" type="line"/>
 			<point x="397" y="45" type="line"/>
-			<point x="349" y="-12" type="line"/>
+			<point name="hintRef0004" x="349" y="-12" type="line"/>
 		</contour>
 	</outline>
 	<lib>
@@ -90,6 +90,54 @@
 						<array>
 							<string>hstem -339 74</string>
 							<string>hstem 0 84</string>
+							<string>hstem 332 76</string>
+							<string>vstem 46 63</string>
+							<string>vstem 430 49</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -339 74</string>
+							<string>hstem 14 -21</string>
+							<string>hstem 332 76</string>
+							<string>vstem 46 63</string>
+							<string>vstem 430 49</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0002</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -339 74</string>
+							<string>hstem 9 -21</string>
+							<string>hstem 332 76</string>
+							<string>vstem 46 63</string>
+							<string>vstem 430 49</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0003</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -339 74</string>
+							<string>hstem 14 -21</string>
+							<string>hstem 332 76</string>
+							<string>vstem 46 63</string>
+							<string>vstem 430 49</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0004</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -339 74</string>
+							<string>hstem 9 -21</string>
 							<string>hstem 332 76</string>
 							<string>vstem 46 63</string>
 							<string>vstem 430 49</string>

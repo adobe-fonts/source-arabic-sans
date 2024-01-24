@@ -31,7 +31,7 @@
 			<point x="29" y="26"/>
 			<point x="2" y="22" type="curve"/>
 			<point x="5" y="-22" type="line"/>
-			<point x="32" y="-18"/>
+			<point name="hintRef0002" x="32" y="-18"/>
 			<point x="56" y="-12"/>
 			<point x="77" y="-8" type="curve"/>
 			<point x="87" y="-147"/>
@@ -39,11 +39,11 @@
 		</contour>
 		<contour>
 			<point x="284" y="-215" type="curve"/>
-			<point x="188" y="-215"/>
+			<point name="hintRef0003" x="188" y="-215"/>
 			<point x="119" y="-124"/>
 			<point x="110" y="0" type="curve"/>
 			<point x="174" y="0" type="line"/>
-			<point name="hintRef0002" x="319" y="0"/>
+			<point x="319" y="0"/>
 			<point x="366" y="-90"/>
 			<point x="366" y="-146" type="curve"/>
 			<point x="366" y="-184"/>
@@ -54,7 +54,7 @@
 			<point x="116" y="220"/>
 			<point x="203" y="355"/>
 			<point x="278" y="355" type="curve"/>
-			<point name="hintRef0003" x="313" y="355"/>
+			<point name="hintRef0004" x="313" y="355"/>
 			<point x="345" y="292"/>
 			<point x="345" y="211" type="curve"/>
 			<point x="345" y="140"/>
@@ -85,7 +85,7 @@
 						<key>stems</key>
 						<array>
 							<string>hstem -255 40</string>
-							<string>hstem 0 45</string>
+							<string>hstem 21 -21</string>
 							<string>hstem 355 43</string>
 							<string>vstem 76 34</string>
 							<string>vstem 345 35</string>
@@ -97,6 +97,18 @@
 						<key>stems</key>
 						<array>
 							<string>hstem -255 40</string>
+							<string>hstem 13 -21</string>
+							<string>hstem 355 43</string>
+							<string>vstem 76 34</string>
+							<string>vstem 345 35</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0003</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -255 40</string>
 							<string>hstem 0 45</string>
 							<string>hstem 355 43</string>
 							<string>vstem 76 34</string>
@@ -105,7 +117,7 @@
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintRef0003</string>
+						<string>hintRef0004</string>
 						<key>stems</key>
 						<array>
 							<string>hstem -255 40</string>
