@@ -4,10 +4,10 @@
 	<outline>
 		<contour>
 			<point name="hintRef0000" x="288" y="-222" type="curve"/>
-			<point x="612" y="-222" type="line"/>
-			<point x="614" y="-192" type="line"/>
+			<point x="532" y="-222" type="line"/>
+			<point x="534" y="-192" type="line"/>
 			<point x="294" y="-192" type="line"/>
-			<point x="142" y="-192"/>
+			<point x="141" y="-192"/>
 			<point x="60" y="-194"/>
 			<point x="60" y="-128" type="curve"/>
 			<point x="60" y="-72"/>
@@ -42,7 +42,7 @@
 			<point x="34" y="-56"/>
 			<point x="34" y="-132" type="curve"/>
 			<point x="34" y="-209"/>
-			<point x="100" y="-222"/>
+			<point x="99" y="-222"/>
 		</contour>
 		<contour>
 			<point x="270" y="360" type="line"/>
@@ -88,6 +88,7 @@
 						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
+							<string>hstem -222 30</string>
 							<string>hstem 0 30</string>
 							<string>hstem 390 26</string>
 							<string>hstem 526 26</string>
@@ -101,6 +102,7 @@
 						<string>hintRef0001</string>
 						<key>stems</key>
 						<array>
+							<string>hstem -222 30</string>
 							<string>hstem 0 30</string>
 							<string>hstem 390 26</string>
 							<string>hstem 526 26</string>
@@ -111,7 +113,7 @@
 					</dict>
 				</array>
 				<key>id</key>
-				<string>5abb6796a157b9375ef461729b7511a7e1429a3aec0b70111d0b219dd817f2b0b60510baa5898a18f3d5052a0e6c71aed29d58c5aea0ad9249c1f4750cbeb371</string>
+				<string>02106c8446b3ef77dee3333989709a224ba101d52de790fac12fa8bbaab5849f9907da7c4ff0b2ca52a87e85e740148f1c92181b251aac1c02ebf22320893a9d</string>
 			</dict>
 		</dict>
 	</lib>

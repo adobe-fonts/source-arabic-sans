@@ -4,8 +4,8 @@
 	<outline>
 		<contour>
 			<point name="hintRef0000" x="276" y="-270" type="curve"/>
-			<point x="1081" y="-270" type="line"/>
-			<point x="1088" y="-119" type="line"/>
+			<point x="1067" y="-270" type="line"/>
+			<point x="1074" y="-119" type="line"/>
 			<point x="228" y="-119" type="line"/>
 			<point x="158" y="-119"/>
 			<point x="133" y="-112"/>
@@ -68,7 +68,7 @@
 			<point x="26" y="10"/>
 			<point x="26" y="-101" type="curve"/>
 			<point x="26" y="-228"/>
-			<point x="102" y="-270"/>
+			<point x="101" y="-270"/>
 		</contour>
 		<contour>
 			<point name="hintRef0001" x="1" y="209" type="line"/>
@@ -116,6 +116,8 @@
 						<array>
 							<string>hstem -270 151</string>
 							<string>hstem 0 150</string>
+							<string>hstem 236 69</string>
+							<string>hstem 367 69</string>
 							<string>vstem 26 107</string>
 							<string>vstem 356 101</string>
 							<string>vstem 817 111</string>
@@ -127,7 +129,9 @@
 						<key>stems</key>
 						<array>
 							<string>hstem -270 151</string>
+							<string>hstem 0 150</string>
 							<string>hstem 236 69</string>
+							<string>hstem 367 69</string>
 							<string>vstem 3.5 80.5</string>
 							<string>vstem 817 111</string>
 						</array>
@@ -138,6 +142,8 @@
 						<key>stems</key>
 						<array>
 							<string>hstem -270 151</string>
+							<string>hstem 0 150</string>
+							<string>hstem 236 69</string>
 							<string>hstem 367 69</string>
 							<string>vstem 22 62</string>
 							<string>vstem 817 111</string>
@@ -149,14 +155,16 @@
 						<key>stems</key>
 						<array>
 							<string>hstem -270 151</string>
+							<string>hstem 0 150</string>
 							<string>hstem 236 64</string>
+							<string>hstem 367 69</string>
 							<string>vstem 3.5 80.5</string>
 							<string>vstem 817 111</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>80d9178c503f06f5f1f753ae995c9b3680929882fc84ec5744bc070242b24c28cf629bc1be239aa503ffcaedd17bf90327cf34757f155be1b2f0145fdd27720e</string>
+				<string>7ad49b4d1ea6c333f71aa24106b6494163adff9971bef2ee03391c41eb0cbc7b1c65c4bed8222e65d85c0ae6377f5103a34d4d82a6009b3f4cee941b3ec5a184</string>
 			</dict>
 		</dict>
 	</lib>

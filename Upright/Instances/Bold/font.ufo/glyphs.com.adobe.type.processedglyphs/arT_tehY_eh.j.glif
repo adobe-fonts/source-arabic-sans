@@ -51,7 +51,7 @@
 			<point x="1449" y="687"/>
 			<point x="1411" y="731"/>
 			<point x="1364" y="731" type="curve"/>
-			<point x="1342" y="731"/>
+			<point name="hintRef0004" x="1342" y="731"/>
 			<point x="1320" y="725"/>
 			<point x="1295" y="708" type="curve"/>
 			<point x="1297" y="738" type="line"/>
@@ -73,7 +73,7 @@
 			<point x="1299" y="616"/>
 			<point x="1285" y="616"/>
 			<point x="1273" y="617" type="curve"/>
-			<point x="1303" y="654"/>
+			<point name="hintRef0005" x="1303" y="654"/>
 			<point x="1332" y="667"/>
 			<point x="1355" y="667" type="curve"/>
 			<point x="1379" y="667"/>
@@ -108,6 +108,7 @@
 						<array>
 							<string>hstem -308 150</string>
 							<string>hstem 550 66</string>
+							<string>hstem 708 -20</string>
 							<string>vstem 1228.5 68.5</string>
 							<string>vstem 1387 105</string>
 						</array>
@@ -119,6 +120,7 @@
 						<array>
 							<string>hstem -308 150</string>
 							<string>hstem 550 66</string>
+							<string>hstem 708 -20</string>
 							<string>vstem 1294 111</string>
 						</array>
 					</dict>
@@ -129,6 +131,7 @@
 						<array>
 							<string>hstem -308 150</string>
 							<string>hstem 550 66</string>
+							<string>hstem 708 -20</string>
 							<string>vstem 1228.5 68.5</string>
 							<string>vstem 1387 105</string>
 						</array>
@@ -136,6 +139,29 @@
 					<dict>
 						<key>pointTag</key>
 						<string>hintRef0003</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -308 150</string>
+							<string>hstem 550 66</string>
+							<string>hstem 667 64</string>
+							<string>vstem 1228.5 68.5</string>
+							<string>vstem 1392 57</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0004</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -308 150</string>
+							<string>hstem 550 66</string>
+							<string>hstem 708 -20</string>
+							<string>vstem 1228.5 68.5</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0005</string>
 						<key>stems</key>
 						<array>
 							<string>hstem -308 150</string>

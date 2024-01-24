@@ -4,8 +4,8 @@
 	<outline>
 		<contour>
 			<point name="hintRef0000" x="280" y="-257" type="curve"/>
-			<point x="893" y="-257" type="line"/>
-			<point x="899" y="-139" type="line"/>
+			<point x="861" y="-257" type="line"/>
+			<point x="867" y="-139" type="line"/>
 			<point x="253" y="-139" type="line"/>
 			<point x="160" y="-139"/>
 			<point x="119" y="-136"/>
@@ -55,13 +55,13 @@
 			<point x="276" y="640" type="line"/>
 			<point x="342" y="718" type="line"/>
 			<point x="264" y="789" type="line"/>
-			<point x="198" y="710" type="line"/>
+			<point name="hintRef0002" x="198" y="710" type="line"/>
 		</contour>
 		<contour>
 			<point x="424" y="640" type="line"/>
-			<point x="490" y="718" type="line"/>
+			<point name="hintRef0003" x="490" y="718" type="line"/>
 			<point x="412" y="789" type="line"/>
-			<point x="346" y="710" type="line"/>
+			<point name="hintRef0004" x="346" y="710" type="line"/>
 		</contour>
 	</outline>
 	<anchor name="aboveAR1ST" x="324" y="856"/>
@@ -82,6 +82,7 @@
 							<string>hstem -257 118</string>
 							<string>hstem 212 97</string>
 							<string>hstem 458 106</string>
+							<string>hstem 718 -20</string>
 							<string>vstem 28 91</string>
 							<string>vstem 188 71</string>
 							<string>vstem 458 74</string>
@@ -95,6 +96,49 @@
 							<string>hstem -257 118</string>
 							<string>hstem 212 97</string>
 							<string>hstem 458 106</string>
+							<string>hstem 718 -20</string>
+							<string>vstem 28 91</string>
+							<string>vstem 188 71</string>
+							<string>vstem 455 77</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0002</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -257 118</string>
+							<string>hstem 212 97</string>
+							<string>hstem 458 106</string>
+							<string>hstem 710 -20</string>
+							<string>vstem 28 91</string>
+							<string>vstem 188 71</string>
+							<string>vstem 455 77</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0003</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -257 118</string>
+							<string>hstem 212 97</string>
+							<string>hstem 458 106</string>
+							<string>hstem 718 -20</string>
+							<string>vstem 28 91</string>
+							<string>vstem 188 71</string>
+							<string>vstem 458 74</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0004</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -257 118</string>
+							<string>hstem 212 97</string>
+							<string>hstem 458 106</string>
+							<string>hstem 710 -20</string>
 							<string>vstem 28 91</string>
 							<string>vstem 188 71</string>
 							<string>vstem 455 77</string>
@@ -102,7 +146,7 @@
 					</dict>
 				</array>
 				<key>id</key>
-				<string>f2963be7fb69e4fe6b63bcb75623d10a808fb3f901d000bf853e45a5a335595c20ebcf595ed2e6ff91535819db67e0658fa9d25823fb2c37958d6f24909c7916</string>
+				<string>d06b6fe7598198524b51ca90c07c31db589d9bfe25742c35b09c4d51fab5a01aefbec2084adffbab88f6fb731660e3cedb928e19d2484cd1f5017158e08dde50</string>
 			</dict>
 		</dict>
 	</lib>

@@ -16,7 +16,7 @@
 			<point name="hintRef0001" x="1724" y="0"/>
 			<point x="1764" y="36"/>
 			<point x="1764" y="90" type="curve"/>
-			<point x="1764" y="142"/>
+			<point name="hintRef0002" x="1764" y="142"/>
 			<point x="1724" y="176"/>
 			<point x="1674" y="176" type="curve"/>
 			<point x="1631" y="176"/>
@@ -26,13 +26,13 @@
 			<point x="1564" y="305"/>
 			<point x="1556" y="336" type="curve"/>
 			<point x="1402" y="306" type="line"/>
-			<point name="hintRef0002" x="1442" y="188"/>
+			<point name="hintRef0003" x="1442" y="188"/>
 			<point x="1460" y="116"/>
 			<point x="1460" y="62" type="curve"/>
 			<point x="1460" y="-22"/>
 			<point x="1208" y="-90"/>
 			<point x="754" y="-90" type="curve"/>
-			<point name="hintRef0003" x="554" y="-90"/>
+			<point name="hintRef0004" x="554" y="-90"/>
 			<point x="266" y="-62"/>
 			<point x="42" y="-14" type="curve"/>
 			<point x="62" y="-184" type="line"/>
@@ -52,7 +52,7 @@
 						<key>stems</key>
 						<array>
 							<string>hstem -266 176</string>
-							<string>hstem 0 176</string>
+							<string>hstem 21 -21</string>
 							<string>vstem 1460 128</string>
 						</array>
 					</dict>
@@ -62,7 +62,7 @@
 						<key>stems</key>
 						<array>
 							<string>hstem -266 176</string>
-							<string>hstem 0 176</string>
+							<string>hstem 21 -21</string>
 							<string>vstem 42 1722</string>
 						</array>
 					</dict>
@@ -73,12 +73,22 @@
 						<array>
 							<string>hstem -266 176</string>
 							<string>hstem 0 176</string>
-							<string>vstem 1460 128</string>
+							<string>vstem 42 1722</string>
 						</array>
 					</dict>
 					<dict>
 						<key>pointTag</key>
 						<string>hintRef0003</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -266 176</string>
+							<string>hstem 0 176</string>
+							<string>vstem 1460 128</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0004</string>
 						<key>stems</key>
 						<array>
 							<string>hstem -266 176</string>

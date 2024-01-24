@@ -10,7 +10,7 @@
 			<point x="404" y="637" type="line"/>
 			<point x="260" y="108" type="line"/>
 			<point x="257" y="108" type="line"/>
-			<point x="210" y="303"/>
+			<point name="hintRef0001" x="210" y="303"/>
 			<point x="151" y="483"/>
 			<point x="95" y="643" type="curve"/>
 			<point x="9" y="636" type="line"/>
@@ -29,7 +29,18 @@
 						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -8 651</string>
+							<string>hstem 13 -21</string>
+							<string>hstem 637 -20</string>
+							<string>vstem 9 477</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 13 -21</string>
+							<string>hstem 643 -20</string>
 							<string>vstem 9 477</string>
 						</array>
 					</dict>

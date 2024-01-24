@@ -16,7 +16,7 @@
 			<point x="1700" y="0"/>
 			<point x="1740" y="37"/>
 			<point x="1740" y="88" type="curve"/>
-			<point x="1740" y="138"/>
+			<point name="hintRef0002" x="1740" y="138"/>
 			<point x="1700" y="176"/>
 			<point x="1650" y="176" type="curve"/>
 			<point x="1618" y="176"/>
@@ -25,7 +25,7 @@
 			<point x="1578" y="708" type="line"/>
 			<point x="1426" y="698" type="line"/>
 			<point x="1440" y="98" type="line"/>
-			<point name="hintRef0002" x="1440" y="32"/>
+			<point name="hintRef0003" x="1440" y="32"/>
 			<point x="1207" y="-12"/>
 			<point x="744" y="-12" type="curve"/>
 			<point x="554" y="-12"/>
@@ -48,6 +48,7 @@
 						<key>stems</key>
 						<array>
 							<string>hstem -188 176</string>
+							<string>hstem 708 -20</string>
 							<string>vstem 1440 138</string>
 						</array>
 					</dict>
@@ -56,7 +57,8 @@
 						<string>hintRef0001</string>
 						<key>stems</key>
 						<array>
-							<string>hstem 0 176</string>
+							<string>hstem 21 -21</string>
+							<string>hstem 708 -20</string>
 							<string>vstem 1440 138</string>
 						</array>
 					</dict>
@@ -65,7 +67,18 @@
 						<string>hintRef0002</string>
 						<key>stems</key>
 						<array>
+							<string>hstem 0 176</string>
+							<string>hstem 708 -20</string>
+							<string>vstem 1440 138</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0003</string>
+						<key>stems</key>
+						<array>
 							<string>hstem -188 176</string>
+							<string>hstem 708 -20</string>
 							<string>vstem 1440 138</string>
 						</array>
 					</dict>

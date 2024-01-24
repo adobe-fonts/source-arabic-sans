@@ -45,14 +45,14 @@
 		</contour>
 		<contour>
 			<point name="hintRef0001" x="62" y="270" type="line"/>
-			<point x="98" y="282"/>
+			<point name="hintRef0002" x="98" y="282"/>
 			<point x="222" y="296"/>
 			<point x="282" y="296" type="curve"/>
 			<point x="288" y="374" type="line"/>
 			<point x="259" y="374"/>
 			<point x="226" y="370"/>
 			<point x="199" y="370" type="curve"/>
-			<point name="hintRef0002" x="164" y="370"/>
+			<point name="hintRef0003" x="164" y="370"/>
 			<point x="154" y="386"/>
 			<point x="154" y="400" type="curve"/>
 			<point x="154" y="418"/>
@@ -71,7 +71,7 @@
 			<point x="84" y="395"/>
 			<point x="94" y="375"/>
 			<point x="110" y="360" type="curve"/>
-			<point name="hintRef0003" x="88" y="357"/>
+			<point name="hintRef0004" x="88" y="357"/>
 			<point x="74" y="353"/>
 			<point x="67" y="350" type="curve"/>
 		</contour>
@@ -104,7 +104,7 @@
 							<string>hstem 0 176</string>
 							<string>hstem 296 74</string>
 							<string>hstem 426 78</string>
-							<string>vstem 64.5 220.5</string>
+							<string>vstem 64.5 89.5</string>
 							<string>vstem 562 122</string>
 						</array>
 					</dict>
@@ -117,7 +117,7 @@
 							<string>hstem 0 176</string>
 							<string>hstem 296 74</string>
 							<string>hstem 426 78</string>
-							<string>vstem 84 70</string>
+							<string>vstem 64.5 220.5</string>
 							<string>vstem 562 122</string>
 						</array>
 					</dict>
@@ -130,7 +130,20 @@
 							<string>hstem 0 176</string>
 							<string>hstem 296 74</string>
 							<string>hstem 426 78</string>
-							<string>vstem 64.5 220.5</string>
+							<string>vstem 84 70</string>
+							<string>vstem 562 122</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0004</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -268 170</string>
+							<string>hstem 0 176</string>
+							<string>hstem 296 74</string>
+							<string>hstem 426 78</string>
+							<string>vstem 64.5 89.5</string>
 							<string>vstem 562 122</string>
 						</array>
 					</dict>

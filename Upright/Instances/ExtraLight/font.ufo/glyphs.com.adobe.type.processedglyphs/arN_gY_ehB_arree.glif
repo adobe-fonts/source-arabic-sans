@@ -4,10 +4,10 @@
 	<outline>
 		<contour>
 			<point name="hintRef0000" x="288" y="-222" type="curve"/>
-			<point x="800" y="-222" type="line"/>
-			<point x="802" y="-192" type="line"/>
+			<point x="720" y="-222" type="line"/>
+			<point x="722" y="-192" type="line"/>
 			<point x="294" y="-192" type="line"/>
-			<point x="142" y="-192"/>
+			<point x="141" y="-192"/>
 			<point x="60" y="-194"/>
 			<point x="60" y="-128" type="curve"/>
 			<point x="60" y="-84"/>
@@ -17,17 +17,17 @@
 			<point x="386" y="38"/>
 			<point x="386" y="140" type="curve"/>
 			<point x="386" y="220"/>
-			<point x="290" y="338"/>
-			<point x="120" y="530" type="curve"/>
-			<point x="232" y="586"/>
-			<point x="378" y="638"/>
-			<point x="508" y="690" type="curve"/>
-			<point x="510" y="718" type="line"/>
-			<point x="364" y="658"/>
-			<point x="224" y="608"/>
-			<point x="102" y="550" type="curve"/>
-			<point x="96" y="520" type="line"/>
-			<point x="270" y="322"/>
+			<point x="291" y="342"/>
+			<point x="120" y="536" type="curve"/>
+			<point x="232" y="592"/>
+			<point x="378" y="644"/>
+			<point x="508" y="696" type="curve"/>
+			<point x="510" y="724" type="line"/>
+			<point x="364" y="664"/>
+			<point x="224" y="614"/>
+			<point x="102" y="556" type="curve"/>
+			<point x="96" y="526" type="line"/>
+			<point x="272" y="326"/>
 			<point x="362" y="206"/>
 			<point x="362" y="132" type="curve"/>
 			<point x="362" y="61"/>
@@ -37,19 +37,19 @@
 			<point x="34" y="-70"/>
 			<point x="34" y="-132" type="curve"/>
 			<point x="34" y="-209"/>
-			<point x="100" y="-222"/>
+			<point x="99" y="-222"/>
 		</contour>
 		<contour>
 			<point x="136" y="696" type="line"/>
-			<point x="170" y="734" type="line"/>
+			<point name="hintRef0001" x="170" y="734" type="line"/>
 			<point x="132" y="770" type="line"/>
-			<point x="98" y="732" type="line"/>
+			<point name="hintRef0002" x="98" y="732" type="line"/>
 		</contour>
 		<contour>
 			<point x="248" y="696" type="line"/>
-			<point x="282" y="734" type="line"/>
+			<point name="hintRef0003" x="282" y="734" type="line"/>
 			<point x="244" y="770" type="line"/>
-			<point x="210" y="732" type="line"/>
+			<point name="hintRef0004" x="210" y="732" type="line"/>
 		</contour>
 		<contour>
 			<point x="192" y="798" type="line"/>
@@ -74,13 +74,58 @@
 						<key>stems</key>
 						<array>
 							<string>hstem -222 29.9967</string>
+							<string>hstem 724 -20</string>
+							<string>vstem 34 26</string>
+							<string>vstem 362 24</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -222 29.9967</string>
+							<string>hstem 734 -20</string>
+							<string>vstem 34 26</string>
+							<string>vstem 362 24</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0002</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -222 29.9967</string>
+							<string>hstem 732 -20</string>
+							<string>vstem 34 26</string>
+							<string>vstem 362 24</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0003</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -222 29.9967</string>
+							<string>hstem 734 -20</string>
+							<string>vstem 34 26</string>
+							<string>vstem 362 24</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0004</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -222 29.9967</string>
+							<string>hstem 732 -20</string>
 							<string>vstem 34 26</string>
 							<string>vstem 362 24</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>6ea4c8a69ed49a936056afae47e845f9699f0b7aa8b8478cd0b7acaa1c792b248e44170f998cb587560521631aca9c392d8b975c2394f3afade04023044d9ba7</string>
+				<string>e0a4ca609ae02511b7db1870e8f8063e503600f207be78cb794c65bd9795faceb0fe3797c8658c4793382afc8693333bc82de105c943f3bef98d53621b4e158e</string>
 			</dict>
 		</dict>
 	</lib>

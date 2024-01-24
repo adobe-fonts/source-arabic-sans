@@ -33,14 +33,14 @@
 		</contour>
 		<contour>
 			<point name="hintRef0001" x="122" y="520" type="line"/>
-			<point x="158" y="532"/>
+			<point name="hintRef0002" x="158" y="532"/>
 			<point x="282" y="546"/>
 			<point x="342" y="546" type="curve"/>
 			<point x="348" y="624" type="line"/>
 			<point x="319" y="624"/>
 			<point x="286" y="620"/>
 			<point x="259" y="620" type="curve"/>
-			<point name="hintRef0002" x="224" y="620"/>
+			<point name="hintRef0003" x="224" y="620"/>
 			<point x="214" y="636"/>
 			<point x="214" y="650" type="curve"/>
 			<point x="214" y="668"/>
@@ -59,7 +59,7 @@
 			<point x="144" y="645"/>
 			<point x="154" y="625"/>
 			<point x="170" y="610" type="curve"/>
-			<point name="hintRef0003" x="148" y="607"/>
+			<point name="hintRef0004" x="148" y="607"/>
 			<point x="134" y="603"/>
 			<point x="127" y="600" type="curve"/>
 		</contour>
@@ -92,12 +92,25 @@
 							<string>hstem 304 160</string>
 							<string>hstem 546 74</string>
 							<string>hstem 676 78</string>
-							<string>vstem 124.5 220.5</string>
+							<string>vstem 124.5 89.5</string>
+							<string>vstem 332 102</string>
 						</array>
 					</dict>
 					<dict>
 						<key>pointTag</key>
 						<string>hintRef0002</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -12 160</string>
+							<string>hstem 304 160</string>
+							<string>hstem 546 74</string>
+							<string>hstem 676 78</string>
+							<string>vstem 124.5 220.5</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0003</string>
 						<key>stems</key>
 						<array>
 							<string>hstem -12 160</string>
@@ -110,14 +123,15 @@
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintRef0003</string>
+						<string>hintRef0004</string>
 						<key>stems</key>
 						<array>
 							<string>hstem -12 160</string>
 							<string>hstem 304 160</string>
 							<string>hstem 546 74</string>
 							<string>hstem 676 78</string>
-							<string>vstem 124.5 220.5</string>
+							<string>vstem 124.5 89.5</string>
+							<string>vstem 332 102</string>
 						</array>
 					</dict>
 				</array>

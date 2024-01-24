@@ -4,10 +4,10 @@
 	<outline>
 		<contour>
 			<point name="hintRef0000" x="281" y="-250" type="curve"/>
-			<point x="553" y="-250" type="line"/>
-			<point x="558" y="-149" type="line"/>
+			<point x="512" y="-250" type="line"/>
+			<point x="517" y="-149" type="line"/>
 			<point x="261" y="-149" type="line"/>
-			<point x="157" y="-149"/>
+			<point x="156" y="-149"/>
 			<point x="108" y="-147"/>
 			<point x="108" y="-104" type="curve"/>
 			<point x="108" y="-62"/>
@@ -30,7 +30,7 @@
 			<point x="29" y="-29"/>
 			<point x="29" y="-114" type="curve"/>
 			<point x="29" y="-220"/>
-			<point x="101" y="-250"/>
+			<point x="100" y="-250"/>
 		</contour>
 		<contour>
 			<point x="199" y="523" type="line"/>
@@ -50,8 +50,8 @@
 			<point x="335" y="685"/>
 			<point x="354" y="680"/>
 			<point x="369" y="671" type="curve"/>
-			<point x="391" y="711" type="line"/>
-			<point x="368" y="728"/>
+			<point name="hintRef0001" x="391" y="711" type="line"/>
+			<point name="hintRef0002" x="368" y="728"/>
 			<point x="347" y="736"/>
 			<point x="317" y="736" type="curve"/>
 			<point x="262" y="736"/>
@@ -73,7 +73,7 @@
 			<point x="143" y="223"/>
 			<point x="107" y="218"/>
 			<point x="85" y="218" type="curve"/>
-			<point name="hintRef0001" x="44" y="218"/>
+			<point x="44" y="218"/>
 			<point x="24" y="239"/>
 			<point x="24" y="263" type="curve"/>
 			<point x="24" y="289"/>
@@ -127,6 +127,21 @@
 							<string>hstem 171 52</string>
 							<string>hstem 305 51</string>
 							<string>hstem 551 52</string>
+							<string>hstem 711 -20</string>
+							<string>vstem 29 79</string>
+							<string>vstem 218 45</string>
+							<string>vstem 317 76</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0002</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -250 101</string>
+							<string>hstem 171 52</string>
+							<string>hstem 305 51</string>
+							<string>hstem 551 52</string>
 							<string>hstem 685 51</string>
 							<string>vstem -21 45</string>
 							<string>vstem 218 45</string>
@@ -135,7 +150,7 @@
 					</dict>
 				</array>
 				<key>id</key>
-				<string>81be523aecee77099783f7188c44b33bd5ba54b046f61efb8433905e3022545d746f153a09be9d6d7417aa21a106c67f3be5ddec6d2be63d745ad30598db150f</string>
+				<string>23578995d2352a6e9df69baf9fc359567a026e5e5288396a0b22c56e9b7a079975ab9f59504f716d1e1bd8c9ce5284d3e41174745ab16994f4f868b05a1ea017</string>
 			</dict>
 		</dict>
 	</lib>

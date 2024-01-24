@@ -53,14 +53,14 @@
 		</contour>
 		<contour>
 			<point name="hintRef0001" x="12" y="220" type="line"/>
-			<point x="48" y="232"/>
+			<point name="hintRef0002" x="48" y="232"/>
 			<point x="172" y="246"/>
 			<point x="232" y="246" type="curve"/>
 			<point x="238" y="324" type="line"/>
 			<point x="209" y="324"/>
 			<point x="176" y="320"/>
 			<point x="149" y="320" type="curve"/>
-			<point name="hintRef0002" x="114" y="320"/>
+			<point name="hintRef0003" x="114" y="320"/>
 			<point x="104" y="336"/>
 			<point x="104" y="350" type="curve"/>
 			<point x="104" y="368"/>
@@ -79,7 +79,7 @@
 			<point x="34" y="345"/>
 			<point x="44" y="325"/>
 			<point x="60" y="310" type="curve"/>
-			<point name="hintRef0003" x="38" y="307"/>
+			<point name="hintRef0004" x="38" y="307"/>
 			<point x="24" y="303"/>
 			<point x="17" y="300" type="curve"/>
 		</contour>
@@ -108,8 +108,10 @@
 						<key>stems</key>
 						<array>
 							<string>hstem -280 176</string>
+							<string>hstem 0 154</string>
 							<string>hstem 246 74</string>
-							<string>vstem 14.5 220.5</string>
+							<string>hstem 376 78</string>
+							<string>vstem 14.5 89.5</string>
 							<string>vstem 612 118</string>
 						</array>
 					</dict>
@@ -119,9 +121,10 @@
 						<key>stems</key>
 						<array>
 							<string>hstem -280 176</string>
+							<string>hstem 0 154</string>
 							<string>hstem 246 74</string>
 							<string>hstem 376 78</string>
-							<string>vstem 34 70</string>
+							<string>vstem 14.5 220.5</string>
 							<string>vstem 612 118</string>
 						</array>
 					</dict>
@@ -131,8 +134,23 @@
 						<key>stems</key>
 						<array>
 							<string>hstem -280 176</string>
+							<string>hstem 0 154</string>
 							<string>hstem 246 74</string>
-							<string>vstem 14.5 220.5</string>
+							<string>hstem 376 78</string>
+							<string>vstem 34 70</string>
+							<string>vstem 612 118</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0004</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -280 176</string>
+							<string>hstem 0 154</string>
+							<string>hstem 246 74</string>
+							<string>hstem 376 78</string>
+							<string>vstem 14.5 89.5</string>
 							<string>vstem 612 118</string>
 						</array>
 					</dict>
