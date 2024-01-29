@@ -49,6 +49,7 @@ lookup MARK_BASE_aboveAR {
 	@bGC_arLam_aboveAR = [ arLam arLam.f ];
 	@bGC_arMeem.i_aboveAR = [ arMeem.i arMeem.m ];
 	@bGC_arMeem.f_aboveAR = [ arMeem.f arMeem.a ];
+	@bGC_arNoonGhunna.f_aboveAR = [ arNoonGhunna.f arYehBarreeHamza.fa ];
 	@bGC_arHeh_aboveAR = [ arHeh arHehGoal arAe ];
 	@bGC_arHeh.s_aboveAR = [ arHeh.s arHehDoachashmee ];
 	@bGC_arHeh.i_aboveAR = [ arHeh.i arHeh.mc arFehDotless.m ];
@@ -107,6 +108,7 @@ lookup MARK_BASE_aboveAR {
 	pos base @bGC_arLam_aboveAR <anchor 502 728> mark @MC_aboveAR;
 	pos base @bGC_arMeem.i_aboveAR <anchor 234 628> mark @MC_aboveAR;
 	pos base @bGC_arMeem.f_aboveAR <anchor 260 628> mark @MC_aboveAR;
+	pos base @bGC_arNoonGhunna.f_aboveAR <anchor 272 492> mark @MC_aboveAR;
 	pos base @bGC_arHeh_aboveAR <anchor 208 660> mark @MC_aboveAR;
 	pos base @bGC_arHeh.s_aboveAR <anchor 288 660> mark @MC_aboveAR;
 	pos base @bGC_arHeh.i_aboveAR <anchor 212 660> mark @MC_aboveAR;
@@ -207,7 +209,6 @@ lookup MARK_BASE_aboveAR {
 	pos base arGaf.ml <anchor 260 876> mark @MC_aboveAR;
 	pos base arMeem <anchor 252 660> mark @MC_aboveAR;
 	pos base arNoonGhunna <anchor 272 556> mark @MC_aboveAR;
-	pos base arNoonGhunna.f <anchor 272 492> mark @MC_aboveAR;
 	pos base arNoon <anchor 252 644> mark @MC_aboveAR;
 	pos base arNoon.i <anchor 146 736> mark @MC_aboveAR;
 	pos base arNoon.f <anchor 252 580> mark @MC_aboveAR;
@@ -248,7 +249,6 @@ lookup MARK_BASE_aboveAR {
 	pos base arYehBarree.fa <anchor 260 312> mark @MC_aboveAR;
 	pos base arYehBarreeHamza <anchor 152 760> mark @MC_aboveAR;
 	pos base arYehBarreeHamza.f <anchor 148 480> mark @MC_aboveAR;
-	pos base arYehBarreeHamza.fa <anchor 312 492> mark @MC_aboveAR;
 	pos base arFehDotless <anchor 392 708> mark @MC_aboveAR;
 	pos base arFehDotless.i <anchor 194 740> mark @MC_aboveAR;
 	pos base arFehDotless.f <anchor 424 660> mark @MC_aboveAR;

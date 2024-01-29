@@ -1,31 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arYehBarree.fa" format="2">
-	<advance width="492"/>
+	<advance width="414"/>
 	<outline>
 		<contour>
 			<point name="hintRef0000" x="305" y="-228" type="curve"/>
-			<point x="508" y="-228" type="line"/>
-			<point x="511" y="-183" type="line"/>
+			<point x="386" y="-228" type="line"/>
+			<point x="389" y="-183" type="line"/>
 			<point x="304" y="-183" type="line"/>
-			<point x="151" y="-183"/>
+			<point x="151" y="-182"/>
 			<point x="69" y="-184"/>
 			<point x="69" y="-113" type="curve"/>
 			<point x="69" y="-48"/>
-			<point x="171" y="0"/>
-			<point x="258" y="0" type="curve"/>
-			<point x="492" y="0" type="line"/>
-			<point x="506" y="0"/>
-			<point x="515" y="9"/>
-			<point x="515" y="23" type="curve"/>
-			<point x="515" y="35"/>
-			<point x="506" y="45"/>
-			<point x="492" y="45" type="curve"/>
-			<point x="273" y="45" type="line"/>
-			<point x="149" y="45"/>
+			<point x="166" y="1"/>
+			<point x="296" y="0" type="curve"/>
+			<point x="414" y="0" type="line"/>
+			<point x="428" y="0"/>
+			<point x="437" y="9"/>
+			<point x="437" y="23" type="curve"/>
+			<point x="437" y="35"/>
+			<point x="428" y="45"/>
+			<point x="414" y="45" type="curve"/>
+			<point x="311" y="45" type="line"/>
+			<point x="144" y="45"/>
 			<point x="33" y="-23"/>
 			<point x="33" y="-119" type="curve"/>
 			<point x="33" y="-210"/>
-			<point x="106" y="-228"/>
+			<point x="106" y="-227"/>
 		</contour>
 	</outline>
 	<anchor name="aboveAR" x="260" y="252"/>
@@ -41,13 +41,14 @@
 						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
+							<string>hstem -228 45</string>
 							<string>hstem 0 45</string>
 							<string>vstem 33 36</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>83e22f125fbe2927deb2c2e37b311eb5abf94ea4ed1fe62c086a40910a439bcb789c6f15557b5649a05aec0e77035f955d5da51f70c7ceecba0a3e5e2ab2db12</string>
+				<string>7e605c0dbc4e4ee1248c3abefb70f51b1494b747e1a938085c5fed06c433721614ce987eadb9b7a1805897138daca2085d5f9e77fe9602b5b75152615f74c3b8</string>
 			</dict>
 		</dict>
 	</lib>
