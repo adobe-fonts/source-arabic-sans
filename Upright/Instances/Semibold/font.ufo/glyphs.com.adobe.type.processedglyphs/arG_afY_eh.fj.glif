@@ -26,20 +26,20 @@
 			<point x="1681" y="118"/>
 			<point x="1646" y="118" type="curve"/>
 			<point x="1598" y="118"/>
-			<point x="1560" y="135"/>
+			<point x="1561" y="134"/>
 			<point x="1515" y="199" type="curve"/>
-			<point x="1420" y="334"/>
-			<point x="1358" y="403"/>
-			<point x="1269" y="489" type="curve"/>
-			<point x="1362" y="532"/>
-			<point x="1539" y="597"/>
-			<point x="1620" y="626" type="curve"/>
-			<point x="1628" y="734" type="line"/>
-			<point x="1503" y="689"/>
-			<point x="1313" y="618"/>
-			<point x="1201" y="563" type="curve"/>
-			<point x="1185" y="440" type="line"/>
-			<point x="1242" y="385"/>
+			<point x="1419" y="333"/>
+			<point x="1358" y="404"/>
+			<point x="1269" y="491" type="curve"/>
+			<point x="1362" y="534"/>
+			<point x="1539" y="599"/>
+			<point x="1620" y="629" type="curve"/>
+			<point x="1628" y="736" type="line"/>
+			<point x="1503" y="691"/>
+			<point x="1313" y="620"/>
+			<point x="1201" y="565" type="curve"/>
+			<point x="1185" y="443" type="line"/>
+			<point x="1242" y="387"/>
 			<point x="1285" y="340"/>
 			<point x="1341" y="275" type="curve"/>
 			<point x="1370" y="241"/>
@@ -48,7 +48,7 @@
 			<point x="1380" y="150"/>
 			<point x="1344" y="127"/>
 			<point x="1215" y="127" type="curve"/>
-			<point x="1180" y="22" type="line"/>
+			<point name="hintRef0001" x="1180" y="22" type="line"/>
 			<point x="1324" y="0"/>
 			<point x="1368" y="-15"/>
 			<point x="1368" y="-54" type="curve"/>
@@ -98,12 +98,24 @@
 						<array>
 							<string>hstem -298 117</string>
 							<string>hstem 0 118</string>
+							<string>hstem 716 -20</string>
+							<string>vstem 1368 83</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -298 117</string>
+							<string>hstem 21 -21</string>
+							<string>hstem 716 -20</string>
 							<string>vstem 1368 83</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>9672161206118256d5d615664ad6f061f670143866d0db4e1ea87ee3c83dd571bb197cbde7bf3014814b3f974b42b11e6e048023a85d61e7dbe49e91ee418e07</string>
+				<string>fab9adaa0f16ec9f13445d7c06bd95bd7f579e2da5ee332920a7e296e766b8e48e437ebb1ec492ec17a9ca02704c7b91a4429c972c8c0bc701760a5c01c219f6</string>
 			</dict>
 		</dict>
 	</lib>

@@ -4,8 +4,8 @@
 	<outline>
 		<contour>
 			<point name="hintRef0000" x="276" y="-270" type="curve"/>
-			<point x="688" y="-270" type="line"/>
-			<point x="695" y="-119" type="line"/>
+			<point x="674" y="-270" type="line"/>
+			<point x="681" y="-119" type="line"/>
 			<point x="228" y="-119" type="line"/>
 			<point x="158" y="-119"/>
 			<point x="133" y="-112"/>
@@ -42,7 +42,7 @@
 			<point x="26" y="10"/>
 			<point x="26" y="-101" type="curve"/>
 			<point x="26" y="-228"/>
-			<point x="102" y="-270"/>
+			<point x="101" y="-270"/>
 		</contour>
 		<contour>
 			<point name="hintRef0001" x="1" y="201" type="line"/>
@@ -90,6 +90,8 @@
 						<array>
 							<string>hstem -270 151</string>
 							<string>hstem 0 150</string>
+							<string>hstem 228 69</string>
+							<string>hstem 359 69</string>
 							<string>vstem 26 107</string>
 						</array>
 					</dict>
@@ -99,7 +101,9 @@
 						<key>stems</key>
 						<array>
 							<string>hstem -270 151</string>
+							<string>hstem 0 150</string>
 							<string>hstem 228 69</string>
+							<string>hstem 359 69</string>
 							<string>vstem 3.5 80.5</string>
 						</array>
 					</dict>
@@ -109,6 +113,8 @@
 						<key>stems</key>
 						<array>
 							<string>hstem -270 151</string>
+							<string>hstem 0 150</string>
+							<string>hstem 228 69</string>
 							<string>hstem 359 69</string>
 							<string>vstem 22 62</string>
 						</array>
@@ -119,13 +125,15 @@
 						<key>stems</key>
 						<array>
 							<string>hstem -270 151</string>
+							<string>hstem 0 150</string>
 							<string>hstem 228 64</string>
+							<string>hstem 359 69</string>
 							<string>vstem 3.5 80.5</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>4db438f3702cb8dd7f6829bc25314ff63c8484d5bcd04e84825fd2557085a2c34168957427c5963000f1fd6eaafe3a19003cae6753264b68edf5b39829c63074</string>
+				<string>ffd3a36acd3717d909c2435a4e15bdcaf04608d397e1a11f24a99a19ed1cb6a656fd295df6d89d9037f439e24b63a0c5d15e6a5ee57219d0a22aa3f053c10565</string>
 			</dict>
 		</dict>
 	</lib>

@@ -61,7 +61,7 @@
 			<point x="18" y="852"/>
 			<point x="-24" y="818"/>
 			<point x="-24" y="768" type="curve"/>
-			<point x="-24" y="742"/>
+			<point name="hintRef0003" x="-24" y="742"/>
 			<point x="-8" y="717"/>
 			<point x="22" y="702" type="curve"/>
 			<point x="-6" y="697"/>
@@ -81,7 +81,7 @@
 						<key>stems</key>
 						<array>
 							<string>hstem -12 32</string>
-							<string>hstem 690 26</string>
+							<string>hstem 724 -20</string>
 							<string>hstem 826 26</string>
 							<string>vstem -24 22</string>
 							<string>vstem 414 26</string>
@@ -93,7 +93,7 @@
 						<key>stems</key>
 						<array>
 							<string>hstem 0 30</string>
-							<string>hstem 690 26</string>
+							<string>hstem 724 -20</string>
 							<string>hstem 826 26</string>
 							<string>vstem -24 22</string>
 							<string>vstem 414 26</string>
@@ -106,6 +106,18 @@
 						<array>
 							<string>hstem -12 32</string>
 							<string>hstem 690 26</string>
+							<string>hstem 826 26</string>
+							<string>vstem -24 22</string>
+							<string>vstem 414 26</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0003</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -12 32</string>
+							<string>hstem 724 -20</string>
 							<string>hstem 826 26</string>
 							<string>vstem -24 22</string>
 							<string>vstem 414 26</string>

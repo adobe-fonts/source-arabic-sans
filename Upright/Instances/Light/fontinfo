@@ -34,15 +34,15 @@ begin FDDict UPPERCASE
 end FDDict UPPERCASE
 
 
-begin FDDict SMALLCAPS
+begin FDDict ARABIC
 	BaselineYCoord 0
 	BaselineOvershoot -12
-	CapHeight 512
-	CapOvershoot 12
-	DominantV [44]
-	DominantH [40]
+	AscenderHeight 719
+	AscenderOvershoot 12
+	DominantV [38]
+	DominantH [46]
 	FlexOK false
-end FDDict SMALLCAPS
+end FDDict ARABIC
 
 
 begin FDDict FIGURES
@@ -55,54 +55,57 @@ begin FDDict FIGURES
 	FlexOK false
 end FDDict FIGURES
 
-begin FDDict TEXT_FIGURES
+
+begin FDDict ARABICFIGURES
 	BaselineYCoord 0
 	BaselineOvershoot -12
-	FigHeight 571
+	FigHeight 639
 	FigOvershoot 12
-	DominantV [48]
-	DominantH [40]
+	DominantV [38]
+	DominantH [46]
 	FlexOK false
-end FDDict TEXT_FIGURES
+end FDDict ARABICFIGURES
 
 #------------------------------------------------------
 
 begin GlyphSet UPPERCASE
-	#Latin
-		^[A-Z][A-Z]?(macron|breve|circumflex|dieresis|horn|dotbelow)?(grave|acute|circumflex|tilde|dieresis|ring|caron|slash|cedilla|horn|breve|macron|ogonek|croat|dotaccent|commaaccent|hungarumlaut|dot|bar|th|line|hook|stroke)?(above|below|dotaccent)?$
-		^(Germandbls|Schwa)$
-	#Punctuation
-		^(exclam|question)$
-		^(trademark|registered|servicemark)$
-		^(ampersand|section|paragraph)$
-	#Math
-		^(Delta|Omega).math$
+#Latin
+	^[A-Z][A-Z]?(macron|breve|circumflex|dieresis|horn|dotbelow)?(grave|acute|circumflex|tilde|dieresis|ring|caron|slash|cedilla|horn|breve|macron|ogonek|croat|dotaccent|commaaccent|hungarumlaut|dot|bar|th|line|hook|stroke)?(above|below|dotaccent)?$
+	^(Germandbls|Schwa)$
+#Punctuation
+	^(exclam|question)$
+	^(trademark|registered|servicemark)$
+	^(ampersand|section|paragraph)$
+#Math
+	^(Delta|Omega).math$
 end GlyphSet UPPERCASE
 
 
 begin GlyphSet LOWERCASE
-	#Latin
-		^(dotless|germandbl|schw)?[a-z](macron|breve|circumflex|dieresis|horn|dotbelow)?(grave|acute|circumflex|tilde|dieresis|ring|caron|slash|cedilla|horn|breve|macron|ogonek|croat|dotaccent|commaaccent|hungarumlaut|dot|bar|th|line|hook|stroke|tail|ng|script|greenlandic|apostrophe)?(above|below|dotaccent)?(\.)?(alt|d|trk)?$
-		^[afo][eil]$
-		^(f)_(f|t)$
-	#Punctuation
-		^(exclam|question)down$
-		^(dagger|daggerdbl)$
+#Latin
+	^(dotless|germandbl|schw)?[a-z](macron|breve|circumflex|dieresis|horn|dotbelow)?(grave|acute|circumflex|tilde|dieresis|ring|caron|slash|cedilla|horn|breve|macron|ogonek|croat|dotaccent|commaaccent|hungarumlaut|dot|bar|th|line|hook|stroke|tail|ng|script|greenlandic|apostrophe)?(above|below|dotaccent)?(\.)?(alt|d|trk)?$
+	^[afo][eil]$
+	^(f)_(f|t)$
+#Punctuation
+	^(exclam|question)down$
+	^(dagger|daggerdbl)$
 end GlyphSet LOWERCASE
 
 
-begin GlyphSet SMALLCAPS
-		^.+\.sc$
-end GlyphSet SMALLCAPS
+begin GlyphSet ARABIC
+	^ar(Alef(Maksura|Madda|Wasla|Hamza(Above|Below|High)?)?|(B|T|P|Y|F|V|R|H|J|K)(c|r|e)?(t|h)?eh|(H|K)(h)?ah|(J|M)eem|(D|T)(d|h)?al|(A|G|Z)(h)?(a)?in|S(h)?een|(S|D)ad|(T|Z)ah|(K|Q|G)af|Ng|Lam|Noon(Ghoona)?|(A|O)e|Waw|Yu(KIR)?|Ve)(Hamza(Above|Below|High)?)?(.+)?(\.(i|m|f)?(j)?)?$
+	^ar(Hamza|E((R|J)eh|Zain|Noon|)?|U(HamzaAbove)?|Allah|Kashida)(\.(i|m|f|s|l)?(j)?)?$
+end GlyphSet ARABIC
 
 
 begin GlyphSet FIGURES
-		^(zero|one|two|three|four|five|six|seven|eight|nine)(\.)?(slash)?(pnum)?$
-		^(dollar|cent|sterling|yen|Euro|florin|colonmonetary|lira|naira|peseta|dong|peso|guarani|cedi|rupeeindian|numero)(turkish)?$
-		^(percent|perthousand|numbersign)$
-		^(one|two|three|five|seven)(half|quarter|third|eighth)(s)?$
+	^(zero|one|two|three|four|five|six|seven|eight|nine)(\.)?(0)?(pnum|p)?$
+	^(dollar|cent|sterling|yen|Euro|florin|colonmonetary|lira|naira|peseta|dong|peso|guarani|cedi|rupeeindian|numero|tugrik|tenge|yuan|won|newsheqel|hryvnia|ruble|franc)(\.)?(turkish|pnum)?$
+	^(percent|perthousand|numbersign)$
+	^(one|two|three|five|seven)(half|quarter|third|eighth)(s)?$
 end GlyphSet FIGURES
 
-begin GlyphSet TEXT_FIGURES
-		^(zero|one|two|three|four|five|six|seven|eight|nine)(\.)?(slash)?(onum|tnum)$
-end GlyphSet TEXT_FIGURES
+
+begin GlyphSet ARABICFIGURES
+	^(ar)(Zero|One|Two|Three|Four|Five|Six|Seven|Eight|Nine|Percent|Permille|Rial)(FAR|URD)?(\.)?(tnum)?$
+end GlyphSet ARABICFIGURES

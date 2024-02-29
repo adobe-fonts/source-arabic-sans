@@ -31,7 +31,7 @@
 			<point name="hintRef0002" x="655" y="118"/>
 			<point x="598" y="58"/>
 			<point x="465" y="58" type="curve"/>
-			<point x="451" y="20" type="line"/>
+			<point name="hintRef0003" x="451" y="20" type="line"/>
 			<point x="548" y="0"/>
 			<point x="575" y="-19"/>
 			<point x="575" y="-52" type="curve"/>
@@ -60,7 +60,7 @@
 			<point x="233" y="284"/>
 			<point x="194" y="278"/>
 			<point x="176" y="278" type="curve"/>
-			<point name="hintRef0003" x="130" y="278"/>
+			<point name="hintRef0004" x="130" y="278"/>
 			<point x="104" y="303"/>
 			<point x="104" y="335" type="curve"/>
 			<point x="104" y="367"/>
@@ -99,6 +99,7 @@
 							<string>hstem 0 45</string>
 							<string>hstem 253 31</string>
 							<string>hstem 388 31</string>
+							<string>hstem 722 -20</string>
 							<string>vstem 58 37</string>
 							<string>vstem 575 35</string>
 							<string>vstem 658 34</string>
@@ -113,6 +114,7 @@
 							<string>hstem 0 45</string>
 							<string>hstem 253 31</string>
 							<string>hstem 388 31</string>
+							<string>hstem 722 -20</string>
 							<string>vstem 58 37</string>
 							<string>vstem 575 35</string>
 							<string>vstem 655 37</string>
@@ -127,6 +129,7 @@
 							<string>hstem 20 38</string>
 							<string>hstem 253 31</string>
 							<string>hstem 388 31</string>
+							<string>hstem 722 -20</string>
 							<string>vstem 58 37</string>
 							<string>vstem 575 35</string>
 							<string>vstem 655 37</string>
@@ -138,9 +141,25 @@
 						<key>stems</key>
 						<array>
 							<string>hstem -247 44</string>
+							<string>hstem 21 -21</string>
+							<string>hstem 253 31</string>
+							<string>hstem 388 31</string>
+							<string>hstem 722 -20</string>
+							<string>vstem 58 37</string>
+							<string>vstem 575 35</string>
+							<string>vstem 655 37</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0004</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -247 44</string>
 							<string>hstem 0 45</string>
 							<string>hstem 253 31</string>
 							<string>hstem 388 31</string>
+							<string>hstem 722 -20</string>
 							<string>vstem 77 27</string>
 							<string>vstem 575 35</string>
 							<string>vstem 655 37</string>

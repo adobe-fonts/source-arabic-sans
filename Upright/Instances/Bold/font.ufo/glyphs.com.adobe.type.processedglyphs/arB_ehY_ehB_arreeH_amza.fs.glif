@@ -4,8 +4,8 @@
 	<outline>
 		<contour>
 			<point name="hintRef0000" x="276" y="-270" type="curve"/>
-			<point x="688" y="-270" type="line"/>
-			<point x="695" y="-119" type="line"/>
+			<point x="674" y="-270" type="line"/>
+			<point x="681" y="-119" type="line"/>
 			<point x="228" y="-119" type="line"/>
 			<point x="158" y="-119"/>
 			<point x="133" y="-112"/>
@@ -42,7 +42,7 @@
 			<point x="26" y="10"/>
 			<point x="26" y="-101" type="curve"/>
 			<point x="26" y="-228"/>
-			<point x="102" y="-270"/>
+			<point x="101" y="-270"/>
 		</contour>
 		<contour>
 			<point x="384" y="-527" type="line"/>
@@ -96,6 +96,8 @@
 						<array>
 							<string>hstem -270 151</string>
 							<string>hstem 0 150</string>
+							<string>hstem 228 69</string>
+							<string>hstem 359 69</string>
 							<string>vstem 26 107</string>
 						</array>
 					</dict>
@@ -105,7 +107,9 @@
 						<key>stems</key>
 						<array>
 							<string>hstem -270 151</string>
+							<string>hstem 0 150</string>
 							<string>hstem 228 69</string>
+							<string>hstem 359 69</string>
 							<string>vstem 3.5 80.5</string>
 						</array>
 					</dict>
@@ -115,6 +119,8 @@
 						<key>stems</key>
 						<array>
 							<string>hstem -270 151</string>
+							<string>hstem 0 150</string>
+							<string>hstem 228 69</string>
 							<string>hstem 359 69</string>
 							<string>vstem 22 62</string>
 						</array>
@@ -125,13 +131,15 @@
 						<key>stems</key>
 						<array>
 							<string>hstem -270 151</string>
+							<string>hstem 0 150</string>
 							<string>hstem 228 64</string>
+							<string>hstem 359 69</string>
 							<string>vstem 3.5 80.5</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>1cf0cd8e435759bf9eda2650c578462e7651ad2417ed4e5131d813544e93c8f84013d212449cb14b49f8dbfedf1e4b32e25273a87fc54e37262f4276c43ae5a8</string>
+				<string>6249203b6977102027c0885d2f914ac7ffc056bcb0edf31ed27e5c0cc14d97b587cb863a448f31c27de70a376d2c67920e6f616a63553a1dffb214b45faaf32a</string>
 			</dict>
 		</dict>
 	</lib>

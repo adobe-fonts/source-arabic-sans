@@ -4,8 +4,8 @@
 	<outline>
 		<contour>
 			<point name="hintRef0000" x="276" y="-270" type="curve"/>
-			<point x="888" y="-270" type="line"/>
-			<point x="895" y="-119" type="line"/>
+			<point x="874" y="-270" type="line"/>
+			<point x="881" y="-119" type="line"/>
 			<point x="228" y="-119" type="line"/>
 			<point x="158" y="-119"/>
 			<point x="133" y="-112"/>
@@ -42,7 +42,7 @@
 			<point x="26" y="10"/>
 			<point x="26" y="-101" type="curve"/>
 			<point x="26" y="-228"/>
-			<point x="102" y="-270"/>
+			<point x="101" y="-270"/>
 		</contour>
 		<contour>
 			<point x="338" y="399" type="line"/>
@@ -102,6 +102,8 @@
 						<array>
 							<string>hstem -270 151</string>
 							<string>hstem 0 150</string>
+							<string>hstem 228 69</string>
+							<string>hstem 359 69</string>
 							<string>vstem 26 107</string>
 						</array>
 					</dict>
@@ -111,7 +113,9 @@
 						<key>stems</key>
 						<array>
 							<string>hstem -270 151</string>
+							<string>hstem 0 150</string>
 							<string>hstem 228 69</string>
+							<string>hstem 359 69</string>
 							<string>vstem 3.5 80.5</string>
 						</array>
 					</dict>
@@ -121,6 +125,8 @@
 						<key>stems</key>
 						<array>
 							<string>hstem -270 151</string>
+							<string>hstem 0 150</string>
+							<string>hstem 228 69</string>
 							<string>hstem 359 69</string>
 							<string>vstem 22 62</string>
 						</array>
@@ -131,13 +137,15 @@
 						<key>stems</key>
 						<array>
 							<string>hstem -270 151</string>
+							<string>hstem 0 150</string>
 							<string>hstem 228 64</string>
+							<string>hstem 359 69</string>
 							<string>vstem 3.5 80.5</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>76434da73242df18eb83869b8b51642e25ab99a7550a0d91c0298f64ae6d6584170b8fb8274c0852ba8c2bab50653232d40097276905f81e9aaa6d75ada7cbce</string>
+				<string>333b45fedec1434635b6686d9443773ab38436a9908ce8f79ca8a9fb26110a12f428fda65aa7ffe10293d91a4d23858de97b92cfb7149d6d4369949a99429c4a</string>
 			</dict>
 		</dict>
 	</lib>

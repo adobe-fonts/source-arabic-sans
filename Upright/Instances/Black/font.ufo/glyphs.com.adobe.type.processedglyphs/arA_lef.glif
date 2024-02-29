@@ -5,7 +5,7 @@
 	<outline>
 		<contour>
 			<point name="hintRef0000" x="82" y="-4" type="line"/>
-			<point x="216" y="0" type="line"/>
+			<point name="hintRef0001" x="216" y="0" type="line"/>
 			<point x="216" y="708" type="line"/>
 			<point x="64" y="698" type="line"/>
 		</contour>
@@ -23,7 +23,18 @@
 						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -4 712</string>
+							<string>hstem 17 -21</string>
+							<string>hstem 708 -20</string>
+							<string>vstem 73 143</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 21 -21</string>
+							<string>hstem 708 -20</string>
 							<string>vstem 73 143</string>
 						</array>
 					</dict>
