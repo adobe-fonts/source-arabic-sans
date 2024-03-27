@@ -4,7 +4,7 @@ set -e
 
 family=SourceArabicSans
 upright_weights=(Black Bold ExtraLight Light Medium Regular Semibold)
-# italic_weights=(BlackIt BoldIt ExtraLightIt LightIt It SemiboldIt)
+# italic_weights=(BlackIt BoldIt ExtraLightIt LightIt MediumIt It SemiboldIt)
 
 # get absolute path to bash script
 DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" >/dev/null && pwd )"
