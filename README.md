@@ -1,6 +1,8 @@
 # Source Arabic Sans
 
-[Source Arabic Sans](http://adobe-fonts.github.io/source-arabic-sans/) is a set of OpenType fonts that have been designed to work well in user interface (UI) environments.
+[Source Arabic Sans](http://adobe-fonts.github.io/source-arabic-sans/) 
+is a set of OpenType fonts that have been designed to work well
+in user interface (UI) environments.
 
 ## Open source files
 
