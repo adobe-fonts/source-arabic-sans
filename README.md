@@ -1,16 +1,16 @@
 # Source Arabic Sans
 
-[Source Arabic Sans](http://adobe-fonts.github.io/source-arabic-sans/)
+[Source Arabic Sans](https://adobe-typelibrary.github.io/SourceArabicSans/)
 is a set of OpenType fonts that have been designed to work well
 in user interface (UI) environments.
 
 ## Open source files
 
-The fonts' source files and build instructions are available in the [repository's `main` branch](https://github.com/adobe-fonts/source-arabic-sans/tree/main).
+The fonts' source files and build instructions are available in the [repository's `main` branch](https://github.com/Adobe-TypeLibrary/SourceArabicSans/tree/main).
 
 ## Getting involved
 
-[Open an issue](https://github.com/adobe-fonts/source-arabic-sans/issues) or send a suggestion to Source Sans’ designer [Paul D. Hunt](mailto:opensourcefonts@adobe.com?subject=[GitHub]%20Source%20arabic%20Sans), for consideration.
+[Open an issue](https://github.com/Adobe-TypeLibrary/SourceArabicSans/issues) or send a suggestion to Source Arabic Sans’ designer [Paul D. Hunt](mailto:opensourcefonts@adobe.com?subject=[GitHub]%20Source%20Arabic%20Sans), for consideration.
 
 ## Releases
 
