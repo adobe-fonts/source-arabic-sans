@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="naira" format="2">
+	<unicode hex="20A6"/>
 	<advance width="513"/>
 	<outline>
 		<contour>
@@ -39,8 +40,8 @@
 			<point x="79" y="227" type="line"/>
 		</contour>
 		<contour>
-			<point name="hintRef0002" x="165" y="289" type="line"/>
-			<point x="160" y="347" type="line"/>
+			<point x="165" y="289" type="line"/>
+			<point name="hintRef0002" x="160" y="347" type="line"/>
 			<point x="206" y="347" type="line"/>
 			<point x="221" y="296" type="line"/>
 			<point x="223" y="289" type="line"/>
@@ -74,7 +75,7 @@
 							<string>hstem 227 62</string>
 							<string>hstem 347 62</string>
 							<string>hstem 544 92</string>
-							<string>vstem 79 70.5</string>
+							<string>vstem 79 71</string>
 							<string>vstem 348 86</string>
 						</array>
 					</dict>
@@ -100,8 +101,8 @@
 							<string>hstem 227 62</string>
 							<string>hstem 347 62</string>
 							<string>hstem 544 92</string>
-							<string>vstem 79 83.5</string>
-							<string>vstem 350.5 83.5</string>
+							<string>vstem 79 83</string>
+							<string>vstem 350 84</string>
 						</array>
 					</dict>
 					<dict>
@@ -114,7 +115,7 @@
 							<string>hstem 347 62</string>
 							<string>hstem 544 92</string>
 							<string>vstem 79 86</string>
-							<string>vstem 363.5 70.5</string>
+							<string>vstem 364 70</string>
 						</array>
 					</dict>
 				</array>

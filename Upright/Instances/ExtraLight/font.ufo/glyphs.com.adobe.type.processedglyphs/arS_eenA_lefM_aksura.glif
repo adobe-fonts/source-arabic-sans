@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arSeenAlefMaksura" format="2">
+	<unicode hex="FCFB"/>
 	<advance width="1132"/>
 	<outline>
 		<contour>
@@ -26,8 +27,9 @@
 			<point x="819" y="0"/>
 			<point x="849" y="29"/>
 			<point x="874" y="91" type="curve"/>
-			<point x="884" y="30"/>
-			<point x="923" y="0"/>
+			<point x="875" y="87" type="line"/>
+			<point x="886" y="29"/>
+			<point x="925" y="0"/>
 			<point x="976" y="0" type="curve"/>
 			<point x="1019" y="0"/>
 			<point x="1046" y="28"/>
@@ -51,7 +53,7 @@
 			<point x="894" y="152"/>
 			<point x="894" y="174"/>
 			<point x="898" y="202" type="curve"/>
-			<point name="hintRef0001" x="876" y="204" type="line"/>
+			<point x="876" y="204" type="line"/>
 			<point x="866" y="110"/>
 			<point x="838" y="30"/>
 			<point x="768" y="30" type="curve"/>
@@ -109,24 +111,9 @@
 							<string>vstem 1048 24</string>
 						</array>
 					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintRef0001</string>
-						<key>stems</key>
-						<array>
-							<string>hstem -242 30</string>
-							<string>hstem 0 30</string>
-							<string>hstem 256 30</string>
-							<string>vstem 60 28</string>
-							<string>vstem 340 26</string>
-							<string>vstem 576 26</string>
-							<string>vstem 876 18</string>
-							<string>vstem 1048 24</string>
-						</array>
-					</dict>
 				</array>
 				<key>id</key>
-				<string>edc399a1436f4f12d75d0da0006967d1b301709d0455def1b3470e9dc62b38733c6d9fa5a98e172beae79cf929f63b40358cbc075962cface2b0000520f4b1c3</string>
+				<string>8a524ef25b3b47df2e9f86796b374cb16b786825e81bc2cd08c19a8241df4f4462adeb7b4e9140d2ee49f018428a9f598e0af0f3f03816c90764912fb47ea4e8</string>
 			</dict>
 		</dict>
 	</lib>

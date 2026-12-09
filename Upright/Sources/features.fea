@@ -1,0 +1,6 @@
+# Compile VF layout after the master outlines have been merged.
+include (../../../familyTables.fea);
+
+table name {
+	include (../../../familynameIDsVF.fea);
+} name;

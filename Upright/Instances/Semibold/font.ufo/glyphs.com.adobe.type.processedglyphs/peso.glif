@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="peso" format="2">
+	<unicode hex="20B1"/>
 	<advance width="513"/>
 	<outline>
 		<contour>
@@ -13,8 +14,9 @@
 			<point x="502" y="350" type="line"/>
 			<point x="502" y="399" type="line"/>
 			<point x="443" y="399" type="line"/>
-			<point x="443" y="408"/>
-			<point x="444" y="418"/>
+			<point x="443" y="401" type="line"/>
+			<point x="444" y="410"/>
+			<point x="444" y="419"/>
 			<point x="444" y="428" type="curve"/>
 			<point name="hintRef0001" x="444" y="439"/>
 			<point x="444" y="449"/>
@@ -36,17 +38,6 @@
 			<point x="74" y="350" type="line"/>
 		</contour>
 		<contour>
-			<point x="336" y="428" type="curve"/>
-			<point x="336" y="418"/>
-			<point x="335" y="408"/>
-			<point x="334" y="399" type="curve"/>
-			<point x="183" y="399" type="line"/>
-			<point x="183" y="458" type="line"/>
-			<point x="334" y="458" type="line"/>
-			<point x="335" y="449"/>
-			<point x="336" y="439"/>
-		</contour>
-		<contour>
 			<point x="183" y="562" type="line"/>
 			<point x="212" y="562" type="line"/>
 			<point x="264" y="562"/>
@@ -61,6 +52,18 @@
 			<point x="299" y="313"/>
 			<point x="263" y="293"/>
 			<point x="212" y="293" type="curve"/>
+		</contour>
+		<contour>
+			<point x="335" y="453" type="line"/>
+			<point x="336" y="445"/>
+			<point x="336" y="437"/>
+			<point x="336" y="428" type="curve"/>
+			<point x="336" y="418"/>
+			<point x="335" y="408"/>
+			<point x="334" y="399" type="curve"/>
+			<point x="183" y="399" type="line"/>
+			<point x="183" y="458" type="line"/>
+			<point x="334" y="458" type="line"/>
 		</contour>
 	</outline>
 	<lib>
@@ -148,12 +151,12 @@
 							<string>hstem 458 49</string>
 							<string>hstem 562 74</string>
 							<string>vstem 74 109</string>
-							<string>vstem 336 166</string>
+							<string>vstem 336 108</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>086a43d250a7ab2875bdaa48787dc6ae2e38098b7e5ba9316ff3c6de2e0b98bbc649c8617b855234d4b3d3774ccfe634d3074eaeb580f2d0b33d2fb8a0c1e6b8</string>
+				<string>d64e43366db0fbcf271bc13090af38b5d0dfd320db2efd0fdf0b335508516d617743738ffd7a2b32164e888bd2427c4188c501170d482c46caccc5b5da3f0aaa</string>
 			</dict>
 		</dict>
 	</lib>

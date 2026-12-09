@@ -14,9 +14,10 @@
 			<point x="1532" y="23"/>
 			<point x="1528" y="30"/>
 			<point x="1516" y="30" type="curve"/>
-			<point x="1450" y="30" type="line"/>
-			<point x="1451" y="50"/>
-			<point x="1451" y="64"/>
+			<point name="hintRef0001" x="1450" y="30" type="line"/>
+			<point x="1450" y="35" type="line"/>
+			<point x="1451" y="52"/>
+			<point x="1451" y="65"/>
 			<point x="1451" y="72" type="curve"/>
 			<point x="1451" y="204"/>
 			<point x="1386" y="294"/>
@@ -27,7 +28,7 @@
 			<point x="1167" y="30"/>
 			<point x="1227" y="1"/>
 			<point x="1311" y="0" type="curve"/>
-			<point x="1422" y="0" type="line"/>
+			<point name="hintRef0002" x="1422" y="0" type="line"/>
 			<point x="1410" y="-164"/>
 			<point x="1334" y="-242"/>
 			<point x="792" y="-242" type="curve"/>
@@ -46,7 +47,7 @@
 			<point x="1193" y="200"/>
 			<point x="1249" y="264"/>
 			<point x="1309" y="264" type="curve"/>
-			<point x="1373" y="264"/>
+			<point name="hintRef0003" x="1373" y="264"/>
 			<point x="1425" y="188"/>
 			<point x="1425" y="70" type="curve"/>
 			<point x="1425" y="30" type="line"/>
@@ -67,12 +68,48 @@
 							<string>hstem 0 30</string>
 							<string>hstem 264 30</string>
 							<string>vstem 1167 26</string>
+							<string>vstem 1422 25</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -272 30</string>
+							<string>hstem 0 30</string>
+							<string>hstem 264 30</string>
+							<string>vstem 1167 26</string>
+							<string>vstem 1425 26</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0002</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -272 30</string>
+							<string>hstem 0 30</string>
+							<string>hstem 264 30</string>
+							<string>vstem 1167 26</string>
+							<string>vstem 1422 25</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0003</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -272 30</string>
+							<string>hstem 0 30</string>
+							<string>hstem 264 30</string>
+							<string>vstem 1167 26</string>
 							<string>vstem 1425 26</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>81285893024b16005e2f0486d0d4b9d3574956372eae60fcfb19de3cfca95bc915b48dcb8b4fa961ace3b2e2e0467aef4467864d738edaa8d915b92817491147</string>
+				<string>5124ebca1a1fc293416cf5d5e6accacc5a4c627840d43c55935d8b4583e900b095b6b7612e3d5455807b5fc3c9ed33c8c5c74ceeae5be09c5ac8d0d74819a986</string>
 			</dict>
 		</dict>
 	</lib>

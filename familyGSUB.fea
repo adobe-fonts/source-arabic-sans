@@ -7,35 +7,129 @@
 # Roman comment: #-[ roman ]
 # Italic comment: #-[ italic ]
 
-@INIT_MEDI1 = [ arAlefMaksura arYehHamza arYeh arE arYehFAR arBehDotless arBeh arTeh arTheh arTteh arPeh arHah arJeem arKhah arTcheh arSeen arSheen arSad arDad arTah arZah arAin arGhain arFehDotless arFeh arVeh arQafDotless arQaf arKaf arNg arLam arMeem arNoon arNoonGhunna arHeh arHehDoachashmee arHehGoal arYehHamzaAbove arKeheh arGaf arKaf.z ];
-
-@INIT2 = [ arAlefMaksura.i arYehHamza.i arYeh.i arE.i arYeh.i arAlefMaksura.i arBeh.i arTeh.i arTheh.i arTteh.i arPeh.i arHah.i arJeem.i arKhah.i arTcheh.i arSeen.i arSheen.i arSad.i arDad.i arTah.i arZah.i arAin.i arGhain.i arFehDotless.i arFeh.i arVeh.i arFehDotless.i arQaf.i arKaf.i arNg.i arLam.i arMeem.i arNoon.i arNoon.i arHeh.i arHeh.i arHehGoal.i arYehHamzaAbove.i arKaf.i arGaf.i arKaf.iz ];
-@MEDI2 = [ arAlefMaksura.m arYehHamza.m arYeh.m arE.m arYeh.m arAlefMaksura.m arBeh.m arTeh.m arTheh.m arTteh.m arPeh.m arHah.m arJeem.m arKhah.m arTcheh.m arSeen.m arSheen.m arSad.m arDad.m arTah.m arZah.m arAin.m arGhain.m arFehDotless.m arFeh.m arVeh.m arFehDotless.m arQaf.m arKaf.m arNg.m arLam.m arMeem.m arNoon.m arNoon.m arHeh.m arHeh.m arHehGoal.m arYehHamzaAbove.m arKaf.m arGaf.m arKaf.mz ];
-
-@FINA1 = [ arAlef arAlefMadda arAlefHamza arAlefHamzaBelow arAlefWasla arAlefMaksura arYehHamza arYeh arE arYehFAR arBehDotless arBeh arTeh arTheh arTteh arPeh arHah arJeem arKhah arTcheh arDal arThal arDdal arReh arZain arRreh arJeh arSeen arSheen arSad arDad arTah arZah arAin arGhain arFehDotless arFeh arVeh arQafDotless arQaf arKaf arNg arLam arMeem arNoonGhunna arNoon arHeh arTehMarbuta arHehDoachashmee arHehYeh arHehGoal arHehGoalHamza arTehMarbutaGoal arAe arWaw arWawHamza arOe arU arYu arYuKIR arVe arOeKIR arAlefHamzaHigh arWawHamzaHigh arUHamzaAbove arYehHamzaAbove arKeheh arGaf arYehBarree arYehBarreeHamza arKaf.z ];
-@FINA2 = [ arAlef.f arAlefMadda.f arAlefHamza.f arAlefHamzaBelow.f arAlefWasla.f arAlefMaksura.f arYehHamza.f arYeh.f arE.f arAlefMaksura.f arBehDotless.f arBeh.f arTeh.f arTheh.f arTteh.f arPeh.f arHah.f arJeem.f arKhah.f arTcheh.f arDal.f arThal.f arDdal.f arReh.f arZain.f arRreh.f arJeh.f arSeen.f arSheen.f arSad.f arDad.f arTah.f arZah.f arAin.f arGhain.f arFehDotless.f arFeh.f arVeh.f arQafDotless.f arQaf.f arKaf.f arNg.f arLam.f arMeem.f arNoonGhunna.f arNoon.f arHeh.f arTehMarbuta.f arHehDoachashmee.f arHehYeh.f arHehGoal.f arHehGoalHamza.f arTehMarbutaGoal.f arAe.f arWaw.f arWawHamza.f arOe.f arU.f arYu.f arYuKIR.f arVe.f arOeKIR.f arAlefHamzaHigh.f arWawHamzaHigh.f arUHamzaAbove.f arYehHamzaAbove.f arKeheh.f arGaf.f arYehBarree.f arYehBarreeHamza.f arKaf.fz ];
-
-@JALT1 = [ arBeh arBeh.f arTeh arTeh.f arTheh arTheh.f arTteh arTteh.f arPeh arPeh.f arSeen arSeen.f arSheen arSheen.f arSad arSad.f arDad arDad.f arFeh arFeh.f arVeh arVeh.f arQaf arQaf.f arKaf arKaf.f arNg arNg.f arKeheh arKeheh.f arGaf arGaf.f arLam arLam.f arNoonGhunna arNoonGhunna.f arNoon arNoon.f arAlefMaksura arAlefMaksura.f arYehHamza arYehHamza.f arYeh arYeh.f arE arE.f arBehDotless arBehDotless.f arFehDotless arFehDotless.f arQafDotless arQafDotless.f ];
-@JALT2 = [ arBeh.j arBeh.fj arTeh.j arTeh.fj arTheh.j arTheh.fj arTteh.j arTteh.fj arPeh.j arPeh.fj arSeen.j arSeen.fj arSheen.j arSheen.fj arSad.j arSad.fj arDad.j arDad.fj arFeh.j arFeh.fj arVeh.j arVeh.fj arQaf.j arQaf.fj arKaf.j arKaf.fj arNg.j arNg.fj arKeheh.j arKeheh.fj arGaf.j arGaf.fj arLam.j arLam.fj arNoonGhunna.j arNoonGhunna.fj arNoon.j arNoon.fj arAlefMaksura.j arAlefMaksura.fj arYehHamza.j arYehHamza.fj arYeh.j arYeh.fj arE.j arE.fj arBehDotless.j arBehDotless.fj arFehDotless.j arFehDotless.fj arQafDotless.j arQafDotless.fj ];
-#@JALT3 = [ arBeh.s arBeh.fs arTeh.s arTeh.fs arTheh.s arTheh.fs arTteh.s arTteh.fs arPeh.s arPeh.fs arSeen.s arSeen.fs arSheen.s arSheen.fs arSad.s arSad.fs arDad.s arDad.fs arFeh.s arFeh.fs arVeh.s arVeh.fs arQaf.s arQaf.fs arKaf.s arKaf.fs arNg.s arNg.fs arKeheh.s arKeheh.fs arGaf.s arGaf.fs arLam.s arLam.fs arNoonGhunna.s arNoonGhunna.fs arNoon.s arNoon.fs arAlefMaksura.s arAlefMaksura.fs arYehHamza.s arYehHamza.fs arYeh.s arYeh.fs arE.s arE.fs arBehDotless.s arBehDotless.fs arFehDotless.s arFehDotless.fs arQafDotless.s arQafDotless.fs ];
-
-@JALT_LIGS1 = [ arSeenAlefMaksura arSeenAlefMaksura.f arSeenYehHamza arSeenYehHamza.f arSeenYeh arSeenYeh.f arSeenE arSeenE.f arSheenAlefMaksura arSheenAlefMaksura.f arSheenYehHamza arSheenYehHamza.f arSheenYeh arSheenYeh.f arSheenE arSheenE.f arSadAlefMaksura arSadAlefMaksura.f arSadYehHamza arSadYehHamza.f arSadYeh arSadYeh.f arSadE arSadE.f arDadAlefMaksura arDadAlefMaksura.f arDadYehHamza arDadYehHamza.f arDadYeh arDadYeh.f arDadE arDadE.f arFehDotlessAlefMaksura arFehAlefMaksura arFehYehHamza arFehYeh arFehE arVehAlefMaksura arVehYehHamza arVehYeh arVehE arQafAlefMaksura arQafYehHamza arQafYeh arQafE arKafAlefMaksura arKafAlefMaksura.f arKafYehHamza arKafYehHamza.f arKafYeh arKafYeh.f arKafE arKafE.f arNgAlefMaksura arNgAlefMaksura.f arNgYehHamza arNgYehHamza.f arNgYeh arNgYeh.f arNgE arNgE.f arGafAlefMaksura arGafAlefMaksura.f arGafYehHamza arGafYehHamza.f arGafYeh arGafYeh.f arGafE arGafE.f arLamAlefMaksura arLamAlefMaksura.f arLamYehHamza arLamYehHamza.f arLamYeh arLamYeh.f arLamE arLamE.f arAlefMaksuraNoonGhunna.f arBehNoonGhunna.f arTehNoonGhunna.f arThehNoonGhunna.f arTtehNoonGhunna.f arPehNoonGhunna.f arNoonNoonGhunna.f arYehHamzaNoonGhunna.f arYehNoonGhunna.f arAlefMaksuraNoon.f arBehNoon.f arTehNoon.f arThehNoon.f arTtehNoon.f arPehNoon.f arNoonNoon.f arYehHamzaNoon.f arYehNoon.f arENoon.f arAlefMaksuraAlefMaksura arAlefMaksuraAlefMaksura.f arAlefMaksuraYehHamza arAlefMaksuraYehHamza.f arAlefMaksuraYeh arAlefMaksuraYeh.f arAlefMaksuraE arAlefMaksuraE.f arBehAlefMaksura arBehAlefMaksura.f arBehYehHamza arBehYehHamza.f arBehYeh arBehYeh.f arBehE arBehE.f arTehAlefMaksura arTehAlefMaksura.f arTehYehHamza arTehYehHamza.f arTehYeh arTehYeh.f arTehE arTehE.f arThehAlefMaksura arThehAlefMaksura.f arThehYehHamza arThehYehHamza.f arThehYeh arThehYeh.f arThehE arThehE.f arTtehAlefMaksura arTtehAlefMaksura.f arTtehYehHamza arTtehYehHamza.f arTtehYeh arTtehYeh.f arTtehE arTtehE.f arPehAlefMaksura arPehAlefMaksura.f arPehYehHamza arPehYehHamza.f arPehE arPehE.f arNoonAlefMaksura arNoonAlefMaksura.f arNoonYehHamza arNoonYehHamza.f arNoonYeh arNoonYeh.f arNoonE arNoonE.f arHehGoalAlefMaksura arHehGoalYehHamza arHehGoalYeh arHehGoalE arYehHamzaAlefMaksura arYehHamzaAlefMaksura.f arYehHamzaYeh arYehHamzaYeh.f arYehHamzaE arYehHamzaE.f arYehAlefMaksura arYehAlefMaksura.f arYehYeh arYehYeh.f ];
-@JALT_LIGS2 = [ arSeenAlefMaksura.j arSeenAlefMaksura.fj arSeenYehHamza.j arSeenYehHamza.fj arSeenYeh.j arSeenYeh.fj arSeenE.j arSeenE.fj arSheenAlefMaksura.j arSheenAlefMaksura.fj arSheenYehHamza.j arSheenYehHamza.fj arSheenYeh.j arSheenYeh.fj arSheenE.j arSheenE.fj arSadAlefMaksura.j arSadAlefMaksura.fj arSadYehHamza.j arSadYehHamza.fj arSadYeh.j arSadYeh.fj arSadE.j arSadE.fj arDadAlefMaksura.j arDadAlefMaksura.fj arDadYehHamza.j arDadYehHamza.fj arDadYeh.j arDadYeh.fj arDadE.j arDadE.fj arFehDotlessAlefMaksura.j arFehAlefMaksura.j arFehYehHamza.j arFehYeh.j arFehE.j arVehAlefMaksura.j arVehYehHamza.j arVehYeh.j arVehE.j arQafAlefMaksura.j arQafYehHamza.j arQafYeh.j arQafE.j arKafAlefMaksura.j arKafAlefMaksura.fj arKafYehHamza.j arKafYehHamza.fj arKafYeh.j arKafYeh.fj arKafE.j arKafE.fj arNgAlefMaksura.j arNgAlefMaksura.fj arNgYehHamza.j arNgYehHamza.fj arNgYeh.j arNgYeh.fj arNgE.j arNgE.fj arGafAlefMaksura.j arGafAlefMaksura.fj arGafYehHamza.j arGafYehHamza.fj arGafYeh.j arGafYeh.fj arGafE.j arGafE.fj arLamAlefMaksura.j arLamAlefMaksura.fj arLamYehHamza.j arLamYehHamza.fj arLamYeh.j arLamYeh.fj arLamE.j arLamE.fj arAlefMaksuraNoonGhunna.fj arBehNoonGhunna.fj arTehNoonGhunna.fj arThehNoonGhunna.fj arTtehNoonGhunna.fj arPehNoonGhunna.fj arNoonNoonGhunna.fj arYehHamzaNoonGhunna.fj arYehNoonGhunna.fj arAlefMaksuraNoon.fj arBehNoon.fj arTehNoon.fj arThehNoon.fj arTtehNoon.fj arPehNoon.fj arNoonNoon.fj arYehHamzaNoon.fj arYehNoon.fj arENoon.fj arAlefMaksuraAlefMaksura.j arAlefMaksuraAlefMaksura.fj arAlefMaksuraYehHamza.j arAlefMaksuraYehHamza.fj arAlefMaksuraYeh.j arAlefMaksuraYeh.fj arAlefMaksuraE.j arAlefMaksuraE.fj arBehAlefMaksura.j arBehAlefMaksura.fj arBehYehHamza.j arBehYehHamza.fj arBehYeh.j arBehYeh.fj arBehE.j arBehE.fj arTehAlefMaksura.j arTehAlefMaksura.fj arTehYehHamza.j arTehYehHamza.fj arTehYeh.j arTehYeh.fj arTehE.j arTehE.fj arThehAlefMaksura.j arThehAlefMaksura.fj arThehYehHamza.j arThehYehHamza.fj arThehYeh.j arThehYeh.fj arThehE.j arThehE.fj arTtehAlefMaksura.j arTtehAlefMaksura.fj arTtehYehHamza.j arTtehYehHamza.fj arTtehYeh.j arTtehYeh.fj arTtehE.j arTtehE.fj arPehAlefMaksura.j arPehAlefMaksura.fj arPehYehHamza.j arPehYehHamza.fj arPehE.j arPehE.fj arNoonAlefMaksura.j arNoonAlefMaksura.fj arNoonYehHamza.j arNoonYehHamza.fj arNoonYeh.j arNoonYeh.fj arNoonE.j arNoonE.fj arHehGoalAlefMaksura.j arHehGoalYehHamza.j arHehGoalYeh.j arHehGoalE.j arYehHamzaAlefMaksura.j arYehHamzaAlefMaksura.fj arYehHamzaYeh.j arYehHamzaYeh.fj arYehHamzaE.j arYehHamzaE.fj arYehAlefMaksura.j arYehAlefMaksura.fj arYehYeh.j arYehYeh.fj ];
-#@JALT_LIGS3 = [ arSeenAlefMaksura.s arSeenAlefMaksura.fs arSeenYehHamza.s arSeenYehHamza.fs arSeenYeh.s arSeenYeh.fs arSeenE.s arSeenE.fs arSheenAlefMaksura.s arSheenAlefMaksura.fs arSheenYehHamza.s arSheenYehHamza.fs arSheenYeh.s arSheenYeh.fs arSheenE.s arSheenE.fs arSadAlefMaksura.s arSadAlefMaksura.fs arSadYehHamza.s arSadYehHamza.fs arSadYeh.s arSadYeh.fs arSadE.s arSadE.fs arDadAlefMaksura.s arDadAlefMaksura.fs arDadYehHamza.s arDadYehHamza.fs arDadYeh.s arDadYeh.fs arDadE.s arDadE.fs arFehDotlessAlefMaksura.s arFehAlefMaksura.s arFehYehHamza.s arFehYeh.s arFehE.s arVehAlefMaksura.s arVehYehHamza.s arVehYeh.s arVehE.s arQafAlefMaksura.s arQafYehHamza.s arQafYeh.s arQafE.s arKafAlefMaksura.s arKafAlefMaksura.fs arKafYehHamza.s arKafYehHamza.fs arKafYeh.s arKafYeh.fs arKafE.s arKafE.fs arNgAlefMaksura.s arNgAlefMaksura.fs arNgYehHamza.s arNgYehHamza.fs arNgYeh.s arNgYeh.fs arNgE.s arNgE.fs arGafAlefMaksura.s arGafAlefMaksura.fs arGafYehHamza.s arGafYehHamza.fs arGafYeh.s arGafYeh.fs arGafE.s arGafE.fs arLamAlefMaksura.s arLamAlefMaksura.fs arLamYehHamza.s arLamYehHamza.fs arLamYeh.s arLamYeh.fs arLamE.s arLamE.fs arAlefMaksuraNoonGhunna.fs arBehNoonGhunna.fs arTehNoonGhunna.fs arThehNoonGhunna.fs arTtehNoonGhunna.fs arPehNoonGhunna.fs arNoonNoonGhunna.fs arYehHamzaNoonGhunna.fs arYehNoonGhunna.fs arAlefMaksuraNoon.fs arBehNoon.fs arTehNoon.fs arThehNoon.fs arTtehNoon.fs arPehNoon.fs arNoonNoon.fs arYehHamzaNoon.fs arYehNoon.fs arENoon.fs arAlefMaksuraAlefMaksura.s arAlefMaksuraAlefMaksura.fs arAlefMaksuraYehHamza.s arAlefMaksuraYehHamza.fs arAlefMaksuraYeh.s arAlefMaksuraYeh.fs arAlefMaksuraE.s arAlefMaksuraE.fs arBehAlefMaksura.s arBehAlefMaksura.fs arBehYehHamza.s arBehYehHamza.fs arBehYeh.s arBehYeh.fs arBehE.s arBehE.fs arTehAlefMaksura.s arTehAlefMaksura.fs arTehYehHamza.s arTehYehHamza.fs arTehYeh.s arTehYeh.fs arTehE.s arTehE.fs arThehAlefMaksura.s arThehAlefMaksura.fs arThehYehHamza.s arThehYehHamza.fs arThehYeh.s arThehYeh.fs arThehE.s arThehE.fs arTtehAlefMaksura.s arTtehAlefMaksura.fs arTtehYehHamza.s arTtehYehHamza.fs arTtehYeh.s arTtehYeh.fs arTtehE.s arTtehE.fs arPehAlefMaksura.s arPehAlefMaksura.fs arPehYehHamza.s arPehYehHamza.fs arPehE.s arPehE.fs arNoonAlefMaksura.s arNoonAlefMaksura.fs arNoonYehHamza.s arNoonYehHamza.fs arNoonYeh.s arNoonYeh.fs arNoonE.s arNoonE.fs arHehGoalAlefMaksura.s arHehGoalYehHamza.s arHehGoalYeh.s arHehGoalE.s arYehHamzaAlefMaksura.s arYehHamzaAlefMaksura.fs arYehHamzaYeh.s arYehHamzaYeh.fs arYehHamzaE.s arYehHamzaE.fs arYehAlefMaksura.s arYehAlefMaksura.fs arYehYeh.s arYehYeh.fs ];
-
-@DISCONNECT = [ arAlef arAlef.f arAlefMadda arAlefMadda.f arAlefHamza arAlefHamza.f arAlefHamzaBelow arAlefHamzaBelow.f arAlefWasla arAlefWasla.f arDal arDal.f arThal arThal.f arDdal arDdal.f arReh arReh.f arZain arZain.f arRreh arRreh.f arJeh arJeh.f arWaw arWaw.f arWawHamza arWawHamza.f arOe arOe.f arU arU.f arYu arYu.f arYuKIR arYuKIR.f arVe arVe.f arOeKIR arOeKIR.f arWawHamzaHigh arWawHamzaHigh.f arUHamzaAbove arUHamzaAbove.f arYehBarree arYehBarree.f arYehBarreeHamza arYehBarreeHamza.f ];
-
+#--------------------------------------
+# Arabic Diacritics
 @MARKS_ABOVE_ARAB = [ arFatha arFathatan arDamma arDammatan arShadda arSukun arMadda arHamzaAbove arAlefAbove arDammaInverted arNoonGhunnaMark arTahAbove arZwarakay arVAbove arVInvertedAbove arDammaReversed arFathaDotted arShaddaAlefAbove arShaddaFatha arShaddaFathatan arShaddaDamma arShaddaDammatan arShaddaKasra arShaddaKasratan arHamzaAboveFatha arHamzaAboveFathatan arHamzaAboveDamma arHamzaAboveDammatan arHamzaAboveSukun ];
 @MARKS_BELOW_ARAB = [ arKasra arKasratan arHamzaBelow arAlefBelow arDotBelow arHamzaBelowKasra arHamzaBelowKasratan ];
 @MARKS_ALL_ARAB = [@MARKS_ABOVE_ARAB @MARKS_BELOW_ARAB ];
-#@DOTS_ABOVE_ARAB = [ arHamzaA ar1A ar2A ar3A arWasla arMaddaC arTahA arStroke arGoal ]; # ar3A.UYG 
-#@DOTS_BELOW_ARAB = [ ar1C arHamzaB ar1B ar2B ar2V ar2V.a ar3B ]; # ar3C ar3C.s 
-#@DOTS_ALL_ARAB = [@DOTS_ABOVE_ARAB @DOTS_BELOW_ARAB ];
 
-@ASCENDERS = [
-arAlef.f arAlefMadda.f arAlefHamza.f arAlefHamzaBelow.f arAlefWasla.f 
-arKaf.f arNg.f 
-arLam.m arLam.f ];
+#--------------------------------------
+# Positional Forms
+# isolated forms
+@ALEF_CLONES = [ arAlef arAlefMadda arAlefHamza arAlefHamzaBelow arAlefWasla ];
+@BEH_CLONES = [ arBeh arTeh arTheh arTteh arPeh arBehDotless ];
+@HAH_CLONES = [ arHah arJeem arKhah arTcheh ];
+@DAL_CLONES = [ arDal arThal arDdal ];
+@REH_CLONES = [ arReh arZain arRreh arJeh ];
+@SEEN_CLONES = [ arSeen arSheen ];
+@SAD_CLONES = [ arSad arDad ];
+@TAH_CLONES = [ arTah arZah ];
+@AIN_CLONES = [ arAin arGhain ];
+@FEH_CLONES = [ arFeh arVeh arFehDotless ];
+@QAF_CLONES = [ arQaf arFeh.a arQafDotless ];
+@KAF_CLONES = [ arKaf arNg ]; 
+@KEHEH_CLONES = [ arKeheh arGaf ];
+@MEEM_CLONES = [ arMeem arMeem.a ];
+@NOON_CLONES = [ arNoon arNoonGhunna ];
+@WAW_CLONES = [ arWaw arWawHamza arOe arU arYu arYuKIR arVe arOeKIR arHamzaWaw arHamzaU ];
+@YEH_CLONES = [ arYeh arYehHamza arYehFAR arE arHamzaYeh arAlefMaksura ];
+@YEHBARREE_CLONES = [ arYehBarree arYehBarreeHamza ];
+
+@ISOL1 = [ @BEH_CLONES @HAH_CLONES @SEEN_CLONES @SAD_CLONES @TAH_CLONES @AIN_CLONES @FEH_CLONES @QAF_CLONES @KAF_CLONES @KEHEH_CLONES arKaf.z arLam @MEEM_CLONES @NOON_CLONES arHeh arHehDoachashmee arHehGoal @YEH_CLONES ];
+@ISOL2 = [ @ISOL1 @ALEF_CLONES @DAL_CLONES @REH_CLONES arTehMarbuta arTehMarbutaGoal arHehGoalHamza arHehYeh arAe @WAW_CLONES @YEHBARREE_CLONES ];
+
+# initial forms
+@BEH_I_CLONES = [ arBeh.i arTeh.i arTheh.i arTteh.i arPeh.i arAlefMaksura.i ];
+@HAH_I_CLONES = [ arHah.i arJeem.i arKhah.i arTcheh.i ];
+@SEEN_I_CLONES = [ arSeen.i arSheen.i ];
+@SAD_I_CLONES = [ arSad.i arDad.i ];
+@TAH_I_CLONES = [ arTah.i arZah.i ];
+@AIN_I_CLONES = [ arAin.i arGhain.i ];
+@FEH_I_CLONES = [ arFeh.i arVeh.i arFehDotless.i ];
+@QAF_I_CLONES = [ arQaf.i arFeh.i arFehDotless.i ];
+@KAF_I_CLONES = [ arKaf.i arNg.i ]; 
+@KEHEH_I_CLONES = [ arKaf.i arGaf.i ];
+@KAF_I_CLONES_SHORT = [ arKaf.is arNg.is arGaf.is ];
+@LAM_I_CLONES = [ arLam.i ];
+@MEEM_I_CLONES = [ arMeem.i arMeem.i ];
+@NOON_I_CLONES = [ arNoon.i arNoon.i ];
+@HEH_I_CLONES = [ arHeh.i ];
+@YEH_I_CLONES = [ arYeh.i arYehHamza.i arYeh.i arE.i arHamzaYeh.i arAlefMaksura.i ];
+
+@INITS = [ @BEH_I_CLONES @HAH_I_CLONES @SEEN_I_CLONES @SAD_I_CLONES @TAH_I_CLONES @AIN_I_CLONES @FEH_I_CLONES @QAF_I_CLONES @KAF_I_CLONES @KEHEH_I_CLONES arKaf.iz arLam.i @MEEM_I_CLONES @NOON_I_CLONES arHeh.i arHeh.i arHehGoal.i @YEH_I_CLONES ];
+#@ALL_I_CLONES = [@BEH_I_CLONES @HAH_I_CLONES @SEEN_I_CLONES @SAD_I_CLONES @TAH_I_CLONES @AIN_I_CLONES @FEH_I_CLONES @QAF_I_CLONES @KAF_I_CLONES @KEHEH_I_CLONES @LAM_I_CLONES @MEEM_I_CLONES @NOON_I_CLONES @HEH_I_CLONES @YEH_I_CLONES arHehGoal.ic ]; # arHehGoal.i # UNUSED
+
+# medial forms
+@BEH_M_CLONES = [ arBeh.m arTeh.m arTheh.m arTteh.m arPeh.m arAlefMaksura.m ];
+@HAH_M_CLONES = [ arHah.m arJeem.m arKhah.m arTcheh.m ];
+@SEEN_M_CLONES = [ arSeen.m arSheen.m ];
+@SAD_M_CLONES = [ arSad.m arDad.m ];
+@TAH_M_CLONES = [ arTah.m arZah.m ];
+@AIN_M_CLONES = [ arAin.m arGhain.m ];
+@FEH_M_CLONES = [ arFeh.m arVeh.m arFehDotless.m ];
+@QAF_M_CLONES = [ arQaf.m arFeh.m arFehDotless.m ];
+@KAF_M_CLONES = [ arKaf.m arNg.m ];
+@KEHEH_M_CLONES = [ arKaf.m arGaf.m ];
+#@KAF_M_CLONES_SHORT = [ arKaf.ms arNg.ms arGaf.ms ];	# UNUSED
+@LAM_M_CLONES = [ arLam.m ];
+@MEEM_M_CLONES = [ arMeem.m  arMeem.m ];
+@NOON_M_CLONES = [ arNoon.m arNoon.m ];
+@HEH_M_CLONES = [ arHeh.m arHehGoal.m ];
+@YEH_M_CLONES = [ arYeh.m arYehHamza.m arYeh.m arE.m arHamzaYeh arAlefMaksura.m ];
+@ALL_M_CLONES = [@BEH_M_CLONES @HAH_M_CLONES @SEEN_M_CLONES @SAD_M_CLONES @TAH_M_CLONES @AIN_M_CLONES @FEH_M_CLONES @KAF_M_CLONES @LAM_M_CLONES @MEEM_M_CLONES @NOON_M_CLONES @HEH_M_CLONES @YEH_M_CLONES arHehDoachashmee.m ];# arHehDoachashmee.m
+
+@MEDIS = [ @BEH_M_CLONES @HAH_M_CLONES @SEEN_M_CLONES@SAD_M_CLONES@TAH_M_CLONES @AIN_M_CLONES @FEH_M_CLONES @QAF_M_CLONES @KAF_M_CLONES @KEHEH_M_CLONES arKaf.mz arLam.m @MEEM_M_CLONES @NOON_M_CLONES arHeh.m arHehDoachashmee.m arHehGoal.m @YEH_M_CLONES ];
+
+# final forms
+@ALEF_F_CLONES = [ arAlef.f arAlefMadda.f arAlefHamza.f arAlefHamzaBelow.f arAlefWasla.f ];
+@BEH_F_CLONES = [ arBeh.f arTeh.f arTheh.f arTteh.f arPeh.f arBehDotless.f ];
+@HAH_F_CLONES = [ arHah.f arJeem.f arKhah.f arTcheh.f ];
+@DAL_F_CLONES = [ arDal.f arThal.f arDdal.f ];
+@REH_F_CLONES = [ arReh.f arZain.f arRreh.f arJeh.f ];
+@SEEN_F_CLONES = [ arSeen.f arSheen.f ];
+@SAD_F_CLONES = [ arSad.f arDad.f ];
+@TAH_F_CLONES = [ arTah.f arZah.f ];
+@AIN_F_CLONES = [ arAin.f arGhain.f ];
+@FEH_F_CLONES = [ arFeh.f arVeh.f arFehDotless.f ];
+@QAF_F_CLONES = [ arQaf.f arFeh.fa arQafDotless.f ];
+@KAF_F_CLONES = [ arKaf.f arNg.f ];
+@KEHEH_F_CLONES = [ arKeheh.f arGaf.f ];
+@MEEM_F_CLONES = [ arMeem.f  arMeem.f ];
+@NOON_F_CLONES = [ arNoon.f arNoonGhunna.f ];
+@WAW_F_CLONES = [ arWaw.f arWawHamza.f arOe.f arU.f arYu.f arYuKIR.f arVe.f arOeKIR.f arHamzaWaw arHamzaU ];
+@YEH_F_CLONES = [ arYeh.f arYehHamza.f arAlefMaksura.f arE.f arHamzaYeh arAlefMaksura.f ];
+@YEH_F_LIGA = [ arAlefMaksura.f arYehHamza.f arYeh.f arE.f ];
+@YEHBARREE_F_CLONES = [ arYehBarree.f arYehBarreeHamza.f ];
+@YEHBARREE_F_CLONES_ALT = [ arYehBarree.fa arYehBarreeHamza.fa ];
+
+@FINAS = [ @BEH_F_CLONES @HAH_F_CLONES @SEEN_F_CLONES @SAD_F_CLONES @TAH_F_CLONES @AIN_F_CLONES @FEH_F_CLONES @QAF_F_CLONES @KAF_F_CLONES @KEHEH_F_CLONES arKaf.fz arLam.f @MEEM_F_CLONES @NOON_F_CLONES arHeh.f arHehDoachashmee.f arHehGoal.f @YEH_F_CLONES @ALEF_F_CLONES @DAL_F_CLONES @REH_F_CLONES arTehMarbuta.f arTehMarbutaGoal.f arHehGoalHamza.f arHehYeh.f arAe.f @WAW_F_CLONES @YEHBARREE_F_CLONES ];
+
+#--------------------------------------
+# Justification Alternates
+@JALT1 = [ @BEH_CLONES @SEEN_CLONES @SAD_CLONES @FEH_CLONES @QAF_CLONES @KAF_CLONES @KEHEH_CLONES arLam @NOON_CLONES @YEH_CLONES @BEH_F_CLONES @SEEN_F_CLONES @SAD_F_CLONES @FEH_F_CLONES @QAF_F_CLONES @KAF_F_CLONES @KEHEH_F_CLONES arLam.f @NOON_F_CLONES arYeh.f arYehHamza.f arE.f arAlefMaksura.f ];
+@JALT2 = [ arBeh.j arTeh.j arTheh.j arTteh.j arPeh.j arBehDotless.j arSeen.j arSheen.j arSad.j arDad.j arFeh.j arVeh.j arFehDotless.j arQaf.j arFeh.ja arQafDotless.j arKaf.j arNg.j arKeheh.j arGaf.j arLam.j arNoon.j arNoonGhunna.j arYeh.j arYehHamza.j arAlefMaksura.j arE.j arHamzaYeh arAlefMaksura.j arBeh.fj arTeh.fj arTheh.fj arTteh.fj arPeh.fj arBehDotless.fj arSeen.fj arSheen.fj arSad.fj arDad.fj arFeh.fj arVeh.fj arFehDotless.fj arQaf.fj arFeh.fja arQafDotless.fj arKaf.fj arNg.fj arKeheh.fj arGaf.fj arLam.fj arNoon.fj arNoonGhunna.fj arYeh.fj arYehHamza.fj arE.fj arAlefMaksura.fj ];
+# UPDATE TO MATCH OTHER JALT CLASSES @JALT3 = [ arBeh.s arBeh.fs arTeh.s arTeh.fs arTheh.s arTheh.fs arTteh.s arTteh.fs arPeh.s arPeh.fs arSeen.s arSeen.fs arSheen.s arSheen.fs arSad.s arSad.fs arDad.s arDad.fs arFeh.s arFeh.fs arVeh.s arVeh.fs arQaf.s arQaf.fs arKaf.s arKaf.fs arNg.s arNg.fs arKeheh.s arKeheh.fs arGaf.s arGaf.fs arLam.s arLam.fs arNoonGhunna.s arNoonGhunna.fs arNoon.s arNoon.fs arAlefMaksura.s arAlefMaksura.fs arYehHamza.s arYehHamza.fs arYeh.s arYeh.fs arE.s arE.fs arBehDotless.s arBehDotless.fs arFehDotless.s arFehDotless.fs arQafDotless.s arQafDotless.fs ];
+
+@JALT_LIGS1 = [arSeenAlefMaksura arSeenAlefMaksura.f arSadAlefMaksura arSadAlefMaksura.f arFehDotlessAlefMaksura arKafAlefMaksura arKafAlefMaksura.f arLamAlefMaksura arLamAlefMaksura.f arAlefMaksuraNoonGhunna.f arAlefMaksuraAlefMaksura arAlefMaksuraAlefMaksura.f arHehGoalAlefMaksura];
+@JALT_LIGS2 = [arSeenAlefMaksura.j arSeenAlefMaksura.fj arSadAlefMaksura.j arSadAlefMaksura.fj arFehDotlessAlefMaksura.j arKafAlefMaksura.j arKafAlefMaksura.fj arLamAlefMaksura.j arLamAlefMaksura.fj arAlefMaksuraNoonGhunna.fj arAlefMaksuraAlefMaksura.j arAlefMaksuraAlefMaksura.fj arHehGoalAlefMaksura.j];
+#@JALT_LIGS3 = [ arSeenAlefMaksura.s arSeenAlefMaksura.fs arSeenYehHamza.s arSeenYehHamza.fs arSeenYeh.s arSeenYeh.fs arSeenE.s arSeenE.fs arSheenAlefMaksura.s arSheenAlefMaksura.fs arSheenYehHamza.s arSheenYehHamza.fs arSheenYeh.s arSheenYeh.fs arSheenE.s arSheenE.fs arSadAlefMaksura.s arSadAlefMaksura.fs arSadYehHamza.s arSadYehHamza.fs arSadYeh.s arSadYeh.fs arSadE.s arSadE.fs arDadAlefMaksura.s arDadAlefMaksura.fs arDadYehHamza.s arDadYehHamza.fs arDadYeh.s arDadYeh.fs arDadE.s arDadE.fs arFehDotlessAlefMaksura.s arFehAlefMaksura.s arFehYehHamza.s arFehYeh.s arFehE.s arVehAlefMaksura.s arVehYehHamza.s arVehYeh.s arVehE.s arQafAlefMaksura.s arQafYehHamza.s arQafYeh.s arQafE.s arKafAlefMaksura.s arKafAlefMaksura.fs arKafYehHamza.s arKafYehHamza.fs arKafYeh.s arKafYeh.fs arKafE.s arKafE.fs arNgAlefMaksura.s arNgAlefMaksura.fs arNgYehHamza.s arNgYehHamza.fs arNgYeh.s arNgYeh.fs arNgE.s arNgE.fs arGafAlefMaksura.s arGafAlefMaksura.fs arGafYehHamza.s arGafYehHamza.fs arGafYeh.s arGafYeh.fs arGafE.s arGafE.fs arLamAlefMaksura.s arLamAlefMaksura.fs arLamYehHamza.s arLamYehHamza.fs arLamYeh.s arLamYeh.fs arLamE.s arLamE.fs arAlefMaksuraNoonGhunna.fs arBehNoonGhunna.fs arTehNoonGhunna.fs arThehNoonGhunna.fs arTtehNoonGhunna.fs arPehNoonGhunna.fs arNoonNoonGhunna.fs arYehHamzaNoonGhunna.fs arYehNoonGhunna.fs arAlefMaksuraNoon.fs arBehNoon.fs arTehNoon.fs arThehNoon.fs arTtehNoon.fs arPehNoon.fs arNoonNoon.fs arYehHamzaNoon.fs arYehNoon.fs arENoon.fs arAlefMaksuraAlefMaksura.s arAlefMaksuraAlefMaksura.fs arAlefMaksuraYehHamza.s arAlefMaksuraYehHamza.fs arAlefMaksuraYeh.s arAlefMaksuraYeh.fs arAlefMaksuraE.s arAlefMaksuraE.fs arBehAlefMaksura.s arBehAlefMaksura.fs arBehYehHamza.s arBehYehHamza.fs arBehYeh.s arBehYeh.fs arBehE.s arBehE.fs arTehAlefMaksura.s arTehAlefMaksura.fs arTehYehHamza.s arTehYehHamza.fs arTehYeh.s arTehYeh.fs arTehE.s arTehE.fs arThehAlefMaksura.s arThehAlefMaksura.fs arThehYehHamza.s arThehYehHamza.fs arThehYeh.s arThehYeh.fs arThehE.s arThehE.fs arTtehAlefMaksura.s arTtehAlefMaksura.fs arTtehYehHamza.s arTtehYehHamza.fs arTtehYeh.s arTtehYeh.fs arTtehE.s arTtehE.fs arPehAlefMaksura.s arPehAlefMaksura.fs arPehYehHamza.s arPehYehHamza.fs arPehE.s arPehE.fs arNoonAlefMaksura.s arNoonAlefMaksura.fs arNoonYehHamza.s arNoonYehHamza.fs arNoonYeh.s arNoonYeh.fs arNoonE.s arNoonE.fs arHehGoalAlefMaksura.s arHehGoalYehHamza.s arHehGoalYeh.s arHehGoalE.s arYehHamzaAlefMaksura.s arYehHamzaAlefMaksura.fs arYehHamzaYeh.s arYehHamzaYeh.fs arYehHamzaE.s arYehHamzaE.fs arYehAlefMaksura.s arYehAlefMaksura.fs arYehYeh.s arYehYeh.fs ];
+
+#--------------------------------------
+# Morphology Groups
+@DISCONNECT = [ 
+@ALEF_CLONES @ALEF_F_CLONES 
+@DAL_CLONES @DAL_F_CLONES 
+@REH_CLONES @REH_F_CLONES 
+@WAW_CLONES @WAW_F_CLONES 
+@YEHBARREE_CLONES @YEHBARREE_F_CLONES
+arHamza arHamzaHigh arHamzaAlef
+arTehMarbuta arTehMarbuta.f arTehMarbutaGoal arTehMarbutaGoal.f
+arAe arAe.f arHehYeh arHehYeh.f ];
+
+@ASCENDERS_F = [
+@ALEF_F_CLONES
+@KAF_F_CLONES 
+arLam.m arLam.f ]; 
 
 @TEETH_DOTS_BELOW = [
 arBeh.m arPeh.m arAlefMaksura.m arYeh.m arE.m
@@ -43,26 +137,44 @@ arReh.f arZain.f
 arAlefMaksuraReh.f arAlefMaksuraNoonGhunna.f arAlefMaksuraAlefMaksura.f arAlefMaksuraAlefMaksura.fj arAlefMaksuraNoonGhunna.fj ];
 
 @TEETH_DOTS_ABOVE = [
-arTeh.m arTheh.m arTteh.m arNoon.m arYehHamza.m arYehHamzaAbove.m ];
+arTeh.m arTheh.m arTteh.m 
+arNoon.m 
+arYehHamza.m arHamzaYeh ];
 
 @TEETH_WIDE = [
-arBeh.f arBeh.fj arTeh.f arTeh.fj arTheh.f arTheh.fj arTteh.f arTteh.fj arPeh.f arPeh.fj arBehDotless.f arBehDotless.fj
-arSeen.m arSheen.m arSeen.f arSheen.f arSeen.fj arSheen.fj
-arNoonGhunna.f arNoonGhunna.fj arNoon.f arNoon.fj
+arBeh.f arBeh.fj arTeh.f arTeh.fj arTheh.f arTheh.fj arTteh.f arTteh.fj arPeh.f arPeh.fj arBehDotless.f arBehDotless.fj 
+arSeen.m arSheen.m arSeen.f arSheen.f arSeen.fj arSheen.fj 
+arNoon.f arNoon.fj arNoonGhunna.f arNoonGhunna.fj 
 arSeenReh.f arSeenAlefMaksura.f arSeenAlefMaksura.fj ];
 
-@HAH_AIN_REGULAR = [ arHah arJeem arKhah arTcheh arAin arGhain ];
+@HAH_AIN_CCMP = [ arHah arJeem arKhah arTcheh arAin arGhain ];
 @HAH_AIN_DEEP = [ arHah.a arJeem.a arKhah.a arTcheh.a arAin.a arGhain.a ];
 
-@KAF = [ arKaf.i arKaf.m arGaf.i arGaf.m arNg.i arNg.m ];
-@KAF_SHORT_CALT = [ arKaf.is arKaf.ms arGaf.is arGaf.ms arNg.is arNg.ms ];
-@KAF_LONG_CALT = [ arKaf.il arKaf.ml arGaf.il arGaf.ml arNg.il arNg.ml ];
+@NG_CALT = [ arNg.i arNg.m ];
+@NG_CALT_LONG = [ arNg.il arNg.ml ];
+@KAF_CALT = [ arKaf.i arKaf.m arGaf.i arGaf.m @NG_CALT ];
+@KAF_CALT_SHORT = [ arKaf.is arKaf.ms arGaf.is arGaf.ms arNg.is arNg.ms ];
+@KAF_CALT_LONG = [ arKaf.il arKaf.ml arGaf.il arGaf.ml @NG_CALT_LONG ];
 
+@PRE_YEHBARREE_YEH_I = [ arBeh.i arPeh.i arYeh.i ];
+@PRE_YEHBARREE_HAH_I = [ arJeem.i arTcheh.i ];
+@PRE_YEHBARREE_YEH_M = [ arBeh.m arPeh.m arYeh.m ];
+@PRE_YEHBARREE_HAH_M = [ arJeem.m arTcheh.m ];
+@PRE_YEHBARREE_NO_HEHGOAL_I = [ @PRE_YEHBARREE_YEH_I @PRE_YEHBARREE_HAH_I ];
+@PRE_YEHBARREE_M = [ @PRE_YEHBARREE_YEH_M @PRE_YEHBARREE_HAH_M ];
+
+@NARROW_PRE_YEHBARREE = [@ALEF_CLONES @BEH_I_CLONES @LAM_I_CLONES @NOON_I_CLONES @YEH_I_CLONES @LAM_M_CLONES @ALEF_F_CLONES @BEH_M_CLONES @NOON_M_CLONES @YEH_M_CLONES arHehGoal.i arHehGoal.ia ];
+@KAF_KEHEH_M_CLONES = [ @KAF_M_CLONES @KEHEH_M_CLONES ];
+
+#--------------------------------------
+# Latin Classes
 @LETTERS_LATN_4_MARK_CASE = [ A-Z AE Ccedilla Lslash Oslash OE Eth Dcroat Tbar b d f h k l lslash eth thorn dcroat klinebelow dtail philatin esh glottalstop glottalstopreversed dezh tesh theta florin ];
 
 @MARKS_LATN_CMB_LC = [ gravecmb acutecmb circumflexcmb caroncmb tildecmb dieresiscmb macroncmb brevecmb ringcmb hungarumlautcmb dotaccentcmb ];
-@MARKS_LATN_CMB_CASE = [ gravecmb.cap acutecmb.cap circumflexcmb.cap caroncmb.cap tildecmb.cap dieresiscmb.cap macroncmb.cap brevecmb.cap ringcmb.cap hungarumlautcmb.cap dotaccentcmb.cap ];
+@MARKS_LATN_CMB_UC = [ gravecmb.cap acutecmb.cap circumflexcmb.cap caroncmb.cap tildecmb.cap dieresiscmb.cap macroncmb.cap brevecmb.cap ringcmb.cap hungarumlautcmb.cap dotaccentcmb.cap ];
 
+#--------------------------------------
+# Figures Classes
 @FIGURES_ARAB = [ arZero arOne arTwo arThree arFour arFive arSix arSeven arEight arNine arZeroFAR arOneFAR arTwoFAR arThreeFAR arFourFAR arFiveFAR arSixFAR arSevenFAR arEightFAR arNineFAR ];
 @FIGURES_ARAB_TNUM = [ arZero.tnum arOne.tnum arTwo.tnum arThree.tnum arFour.tnum arFive.tnum arSix.tnum arSeven.tnum arEight.tnum arNine.tnum arZeroFAR.tnum arOneFAR.tnum arTwoFAR.tnum arThreeFAR.tnum arFourFAR.tnum arFiveFAR.tnum arSixFAR.tnum arSevenFAR.tnum arEightFAR.tnum arNineFAR.tnum ];
 
@@ -75,11 +187,30 @@ arSeenReh.f arSeenAlefMaksura.f arSeenAlefMaksura.fj ];
 @ZERO_LATN = [ zero zero.pnum ];
 @ZERO_LATN_SLASH = [ zero.0 zero.0p ];
 
+#--------------------------------------
+# Punctuation Classes
 @PUNCTUATION_LATN_TO_SMALL = [ parenleft parenright period comma ];
 @PUNCTUATION_LATN_NUMERATOR = [ parenleft.numr parenright.numr period.numr comma.numr ];
 @PUNCTUATION_LATN_DENOMINATOR = [ parenleft.dnom parenright.dnom period.dnom comma.dnom ];
 @PUNCTUATION_LATN_SUPERIOR = [ parenleft.sups parenright.sups period.sups comma.sups ];
 @PUNCTUATION_LATN_INFERIOR = [ parenleft.subs parenright.subs period.subs comma.subs ];
+
+#--------------------------------------
+
+@LIGS_YEHBARREE = [arHahYehBarree arHahYehBarree.f arSeenYehBarree arSeenYehBarree.f arSadYehBarree arSadYehBarree.f arTahYehBarree arTahYehBarree.f arAinYehBarree arAinYehBarree.f arFehDotlessYehBarree arFehDotlessYehBarree.f arKafYehBarree arKafYehBarree.f arLamYehBarree arLamYehBarree.f arMeemYehBarree arMeemYehBarree.f arHehYehBarree arHehYehBarree.f arHehYehBarree.fa arAlefMaksuraYehBarree arAlefMaksuraYehBarree.f arHehGoalYehBarree arHehGoalYehBarree.f];
+@LIGS_YEHBARREE_F = [arHahYehBarree.f arSeenYehBarree.f arSadYehBarree.f arTahYehBarree.f arAinYehBarree.f arFehDotlessYehBarree.f arKafYehBarree.f arLamYehBarree.f arMeemYehBarree.f arHehYehBarree.f arHehYehBarree.fa arAlefMaksuraYehBarree.f arHehGoalYehBarree.f];
+@LIGS_YEHBARREE_SHORT = [arHahYehBarree.s arHahYehBarree.fs arSeenYehBarree.s arSeenYehBarree.fs arSadYehBarree.s arSadYehBarree.fs arTahYehBarree.s arTahYehBarree.fs arAinYehBarree.s arAinYehBarree.fs arFehDotlessYehBarree.s arFehDotlessYehBarree.fs arKafYehBarree.s arKafYehBarree.fs arLamYehBarree.s arLamYehBarree.fs arMeemYehBarree.s arMeemYehBarree.fs arHehYehBarree.s arHehYehBarree.fs arHehYehBarree.fsa arAlefMaksuraYehBarree.s arAlefMaksuraYehBarree.fs arHehGoalYehBarree.s arHehGoalYehBarree.fs];
+
+@HEHGOAL_I_ALTERNATE = [ arAlef.f arAlefMadda.f arAlefHamza.f arAlefWasla.f arDal.f arThal.f arDdal.f arReh.f arZain.f arRreh.f arJeh.f arLam.m arLam.f ];
+@REH_WAW_CLONES_ALL = [ @REH_CLONES @REH_F_CLONES @WAW_CLONES @WAW_F_CLONES ];
+@ARABIC_DESCENDERS = [ @REH_WAW_CLONES_ALL @QAF_CLONES @QAF_F_CLONES arHehDoachashmee.f arHehGoal.i arHehGoal.ia arHehGoal.m @YEHBARREE_F_CLONES @YEHBARREE_F_CLONES_ALT ]; # @BEH_I_CLONES @BEH_M_CLONES @YEH_I_CLONES @YEH_M_CLONES
+
+@YEHBARREE_F = [ arYehBarree.f arYehBarree.fa ];
+@YEHBARREEHAMZA_F = [ arYehBarreeHamza.f arYehBarreeHamza.fa ];
+@LIGS_YEHBARREE_ALL = [arHahYehBarree arHahYehBarree.f arSeenYehBarree arSeenYehBarree.f arSadYehBarree arSadYehBarree.f arTahYehBarree arTahYehBarree.f arAinYehBarree arAinYehBarree.f arFehDotlessYehBarree arFehDotlessYehBarree.f arKafYehBarree arKafYehBarree.f arLamYehBarree arLamYehBarree.f arMeemYehBarree arMeemYehBarree.f arHehYehBarree arHehYehBarree.f arHehYehBarree.fa arAlefMaksuraYehBarree arAlefMaksuraYehBarree.f arHehGoalYehBarree arHehGoalYehBarree.f arHahYehBarree.s arHahYehBarree.fs arSeenYehBarree.s arSeenYehBarree.fs arSadYehBarree.s arSadYehBarree.fs arTahYehBarree.s arTahYehBarree.fs arAinYehBarree.s arAinYehBarree.fs arFehDotlessYehBarree.s arFehDotlessYehBarree.fs arKafYehBarree.s arKafYehBarree.fs arLamYehBarree.s arLamYehBarree.fs arMeemYehBarree.s arMeemYehBarree.fs arHehYehBarree.s arHehYehBarree.fs arHehYehBarree.fsa arAlefMaksuraYehBarree.s arAlefMaksuraYehBarree.fs arHehGoalYehBarree.s arHehGoalYehBarree.fs];
+@LIGS_YEHBARREE_DEEP = [arHehGoalYehBarree.f arHehYehBarree.fa arHehGoalYehBarree.fs arHehYehBarree.fsa];
+@LIGS_YEHBARREE_STD = [arHahYehBarree arHahYehBarree.f arSeenYehBarree arSeenYehBarree.f arSadYehBarree arSadYehBarree.f arTahYehBarree arTahYehBarree.f arAinYehBarree arAinYehBarree.f arFehDotlessYehBarree arFehDotlessYehBarree.f arKafYehBarree arKafYehBarree.f arLamYehBarree arLamYehBarree.f arMeemYehBarree arMeemYehBarree.f arHehYehBarree arHehYehBarree.f arAlefMaksuraYehBarree arAlefMaksuraYehBarree.f arHehGoalYehBarree arHahYehBarree.s arHahYehBarree.fs arSeenYehBarree.s arSeenYehBarree.fs arSadYehBarree.s arSadYehBarree.fs arTahYehBarree.s arTahYehBarree.fs arAinYehBarree.s arAinYehBarree.fs arFehDotlessYehBarree.s arFehDotlessYehBarree.fs arKafYehBarree.s arKafYehBarree.fs arLamYehBarree.s arLamYehBarree.fs arMeemYehBarree.s arMeemYehBarree.fs arHehYehBarree.s arHehYehBarree.fs arAlefMaksuraYehBarree.s arAlefMaksuraYehBarree.fs arHehGoalYehBarree.s];
+@LIGS_YEHBARREE_NO_HEH_FA = [arHahYehBarree arHahYehBarree.f arSeenYehBarree arSeenYehBarree.f arSadYehBarree arSadYehBarree.f arTahYehBarree arTahYehBarree.f arAinYehBarree arAinYehBarree.f arFehDotlessYehBarree arFehDotlessYehBarree.f arKafYehBarree arKafYehBarree.f arLamYehBarree arLamYehBarree.f arMeemYehBarree arMeemYehBarree.f arHehYehBarree arHehYehBarree.f arAlefMaksuraYehBarree arAlefMaksuraYehBarree.f arHehGoalYehBarree arHehGoalYehBarree.f arHahYehBarree.s arHahYehBarree.fs arSeenYehBarree.s arSeenYehBarree.fs arSadYehBarree.s arSadYehBarree.fs arTahYehBarree.s arTahYehBarree.fs arAinYehBarree.s arAinYehBarree.fs arFehDotlessYehBarree.s arFehDotlessYehBarree.fs arKafYehBarree.s arKafYehBarree.fs arLamYehBarree.s arLamYehBarree.fs arMeemYehBarree.s arMeemYehBarree.fs arHehYehBarree.s arHehYehBarree.fs arAlefMaksuraYehBarree.s arAlefMaksuraYehBarree.fs arHehGoalYehBarree.s arHehGoalYehBarree.fs];
 
 #--------------------------------------
 feature aalt {
@@ -103,8 +234,8 @@ feature aalt {
 
 
 #--------------------------------------
-lookup MARKS_CMB_CASE {
-	sub @MARKS_LATN_CMB_LC by @MARKS_LATN_CMB_CASE;
+lookup MARKS_CMB_CASE { # referenced in ccmp feature
+	sub @MARKS_LATN_CMB_LC by @MARKS_LATN_CMB_UC;
 } MARKS_CMB_CASE;
 
 feature ccmp {
@@ -114,7 +245,7 @@ script DFLT;
 
 lookup SWAP_DIACRITICS {
 	sub @LETTERS_LATN_4_MARK_CASE @MARKS_LATN_CMB_LC' lookup MARKS_CMB_CASE;
-	sub @MARKS_LATN_CMB_CASE @MARKS_LATN_CMB_LC' lookup MARKS_CMB_CASE;
+	sub @MARKS_LATN_CMB_UC @MARKS_LATN_CMB_LC' lookup MARKS_CMB_CASE;
 } SWAP_DIACRITICS;
 
 script arab;
@@ -158,9 +289,9 @@ lookup COMPOSE_DIACRITICS_2 {
 
 lookup HAH_AIN_DECENDERS { # deepens Hah and Ain when preceeded by Reh
 	lookupflag IgnoreMarks RightToLeft;
-	ignore sub @INIT_MEDI1 @HAH_AIN_REGULAR';
-	ignore sub @HAH_AIN_REGULAR' [ @INIT_MEDI1 @FINA1 ];
-	sub [ arReh arZain arRreh arJeh ] @HAH_AIN_REGULAR' by @HAH_AIN_DEEP;
+	ignore sub @ISOL1 @HAH_AIN_CCMP';
+	ignore sub @HAH_AIN_CCMP' [ @ISOL1 @ISOL2 ];
+	sub [ arReh arZain arRreh arJeh ] @HAH_AIN_CCMP' by @HAH_AIN_DEEP;
 } HAH_AIN_DECENDERS;
 
 	language ARA include_dflt;
@@ -174,6 +305,753 @@ lookup HAH_AIN_DECENDERS { # deepens Hah and Ain when preceeded by Reh
 		lookup HAH_AIN_DECENDERS;
 
 } ccmp;
+
+#--------------------------------------
+lookup PUNCTUATION_ARAB {
+	sub [ period colon guilsinglleft guilsinglright guillemotleft guillemotright ] by [ arPeriod arColon guilsinglleft.a guilsinglright.a guillemotleft.a guillemotright.a ];
+} PUNCTUATION_ARAB;
+
+lookup MEEM_A {
+	sub arMeem by arMeem.a;
+} MEEM_A;
+
+lookup UKK_LOCL {
+	sub arFeh by arFeh.a;
+	sub arMeem by arMeem.a;
+	sub arDamma by arDamma.a;
+} UKK_LOCL;
+
+lookup FIGURES_URDU {
+	sub [ arFourFAR arSixFAR arSevenFAR arFourFAR.tnum arSixFAR.tnum arSevenFAR.tnum ] by [ arFourURD arSix arSevenURD arFourURD.tnum arSix.tnum arSevenURD.tnum ];
+} FIGURES_URDU;
+
+feature locl {
+
+script arab;
+	language dflt;
+		lookup PUNCTUATION_ARAB;
+
+	language ARA include_dflt; # Arabic
+
+	language FAR include_dflt; # Farsi
+		lookup MEEM_A;
+
+	language KAZ include_dflt; # Kazakh
+		lookup UKK_LOCL;
+
+	language KIR include_dflt; # Kirgiz
+		lookup UKK_LOCL;
+
+	language URD include_dflt; # Urdu
+		lookup FIGURES_URDU;
+		lookup MEEM_A;
+
+	language UYG include_dflt; # Uyghur
+		lookup UKK_LOCL;
+	
+} locl;
+
+#--------------------------------------
+feature isol {
+
+script arab;
+	language ARA; # Arabic
+		lookupflag IgnoreMarks;
+		ignore sub @DISCONNECT arHeh'; # heh after a non-joiner stays ring
+		sub arHeh' by arHeh.s; # lone heh uses double loop to avoid confusion with arFive
+
+	language UYG; # Uyghur
+		sub arHeh by arHeh.s;
+
+} isol;
+
+#--------------------------------------
+feature fina {
+#lookupflag IgnoreMarks;
+
+#script arab;
+#	language dflt;
+		lookup FINA_DFLT {
+			sub @ISOL2 by @FINAS;
+#			sub arFeh.a by arFeh.fa;
+#			sub arMeem.a by arMeem.f;
+		} FINA_DFLT;
+	
+#	language ARA include_dflt; # Arabic
+#	language FAR include_dflt;
+#	language KAZ include_dflt;
+#	language KIR include_dflt;
+#	language URD include_dflt;
+	
+#	language UYG exclude_dflt; # FIX!!! is this needed? if not, this can all be simplified?
+#		sub arHeh by arHeh.fa;
+#		lookup FINA_DFLT;
+} fina;
+
+#--------------------------------------
+feature medi {
+#lookupflag IgnoreMarks;
+
+	sub @ISOL1 by @MEDIS;
+#	sub arFeh.a by arFeh.m;
+#	sub arMeem.a by arMeem.m;
+} medi;
+
+#--------------------------------------
+feature init {
+#lookupflag IgnoreMarks;
+
+	sub @ISOL1 by @INITS;
+#	sub arFeh.a by arFeh.i;
+#	sub arMeem.a by arMeem.i;
+} init;
+
+#--------------------------------------
+
+
+lookup DECOMPOSE_RLIG_ALEF {
+    sub arAlefMadda.f by arAlef.f arMadda;
+    sub arAlefHamza.f by arAlef.f arHamzaAbove;
+    sub arAlefHamzaBelow.f by arAlef.f arHamzaBelow;
+    sub arAlefWasla.f by arAlef.f arWasla;
+} DECOMPOSE_RLIG_ALEF;
+
+
+lookup DECOMPOSE_RLIG {
+    lookupflag IgnoreMarks;
+    sub [arLam.i arLam.m] [arAlefMadda.f arAlefHamza.f arAlefHamzaBelow.f arAlefWasla.f]' lookup DECOMPOSE_RLIG_ALEF;
+} DECOMPOSE_RLIG;
+
+
+feature rlig {
+    lookup DECOMPOSE_RLIG;
+    lookup COMPOSE_RLIG {
+        lookupflag IgnoreMarks;
+        sub arLam.m arAlef.f by arLamAlef.f;
+        sub arLam.i arAlef.f by arLamAlef;
+    } COMPOSE_RLIG;
+
+} rlig;
+
+
+#--------------------------------------
+lookup DECOMPOSE_YEHBARREE_HEAD_MULTIPLE {
+    lookupflag IgnoreMarks;
+    sub arBeh.i by arAlefMaksura.i B1;
+    sub arBeh.m by arAlefMaksura.m B1;
+    sub arDad.i by arSad.i A1;
+    sub arDad.m by arSad.m A1;
+    sub arFeh.i by arFehDotless.i A1;
+    sub arFeh.m by arFehDotless.m A1;
+    sub arGaf.i by arKaf.i arStroke;
+    sub arGaf.m by arKaf.m arStroke;
+    sub arGhain.i by arAin.i A1;
+    sub arGhain.m by arAin.m A1;
+    sub arJeem.i by arHah.i B1;
+    sub arJeem.m by arHah.m B1;
+    sub arKhah.i by arHah.i A1;
+    sub arKhah.m by arHah.m A1;
+    sub arNg.i by arKaf.i A3.UKK;
+    sub arNg.m by arKaf.m A3.UKK;
+    sub arNoon.i by arAlefMaksura.i A1;
+    sub arNoon.m by arAlefMaksura.m A1;
+    sub arPeh.i by arAlefMaksura.i B3;
+    sub arPeh.m by arAlefMaksura.m B3;
+    sub arQaf.i by arFehDotless.i A2;
+    sub arQaf.m by arFehDotless.m A2;
+    sub arSheen.i by arSeen.i A3;
+    sub arSheen.m by arSeen.m A3;
+    sub arTcheh.i by arHah.i B3;
+    sub arTcheh.m by arHah.m B3;
+    sub arTeh.i by arAlefMaksura.i A2;
+    sub arTeh.m by arAlefMaksura.m A2;
+    sub arTheh.i by arAlefMaksura.i A3;
+    sub arTheh.m by arAlefMaksura.m A3;
+    sub arTteh.i by arAlefMaksura.i arTahAbove;
+    sub arTteh.m by arAlefMaksura.m arTahAbove;
+    sub arVeh.i by arFehDotless.i A3;
+    sub arVeh.m by arFehDotless.m A3;
+    sub arYeh.i by arAlefMaksura.i B2;
+    sub arYeh.m by arAlefMaksura.m B2;
+    sub arYehHamza.i by arAlefMaksura.i arHamzaAbove;
+    sub arYehHamza.m by arAlefMaksura.m arHamzaAbove;
+    sub arZah.i by arTah.i A1;
+    sub arZah.m by arTah.m A1;
+} DECOMPOSE_YEHBARREE_HEAD_MULTIPLE;
+
+lookup DECOMPOSE_HEHGOAL_PRE_YEHBARREE {
+    lookupflag IgnoreMarks;
+    sub arHehGoal.i by arHehGoal.ia B6;
+} DECOMPOSE_HEHGOAL_PRE_YEHBARREE;
+
+#--------------------------------------
+feature calt {
+
+script DFLT;
+	language dflt;
+
+		lookup HEHGOAL_I_PRE_ASCENDER { # calt
+			lookupflag IgnoreMarks;
+			sub arHehGoal.i' @HEHGOAL_I_ALTERNATE by arHehGoal.ic;
+			sub arHehGoal.i' arAlefMaksura.m arNoonGhunna.f by arHehGoal.ic;
+		} HEHGOAL_I_PRE_ASCENDER;
+
+		lookup KAF_LONG { # calt
+			lookupflag RightToLeft;
+		# lengthens Kaf when followed by premarked teeth/final TehMarbuta, HehYeh
+			sub @KAF_CALT' @MARKS_ALL_ARAB @MARKS_ALL_ARAB @MARKS_ALL_ARAB [@TEETH_DOTS_ABOVE arTehMarbuta.f arHehYeh.f ] by @KAF_CALT_LONG;
+			sub @KAF_CALT' @MARKS_ALL_ARAB @MARKS_ALL_ARAB [@TEETH_DOTS_ABOVE arTehMarbuta.f arHehYeh.f ] by @KAF_CALT_LONG;
+			sub @KAF_CALT' @MARKS_ALL_ARAB [@TEETH_DOTS_ABOVE arTehMarbuta.f arHehYeh.f ] by @KAF_CALT_LONG;
+			sub @KAF_CALT' [@TEETH_DOTS_ABOVE arTehMarbuta.f arHehYeh.f ] by @KAF_CALT_LONG;
+
+		# lengthens Ng when followed by premarked Alef WAS [ arNg.i arNg.m arNg.is arNg.ms ]
+			sub @NG_CALT' @MARKS_ALL_ARAB @MARKS_ALL_ARAB @MARKS_ALL_ARAB [ arAlefMadda.f arAlefHamza.f arAlefWasla.f ] by @NG_CALT_LONG;
+			sub @NG_CALT' @MARKS_ALL_ARAB @MARKS_ALL_ARAB [ arAlefMadda.f arAlefHamza.f arAlefWasla.f ] by @NG_CALT_LONG;
+			sub @NG_CALT' @MARKS_ALL_ARAB [ arAlefMadda.f arAlefHamza.f arAlefWasla.f ] by @NG_CALT_LONG;
+			sub @NG_CALT' [ arAlefMadda.f arAlefHamza.f arAlefWasla.f ] by @NG_CALT_LONG;
+
+		# lengthens Kaf when followed by teeth + marks above
+			sub @KAF_CALT' @MARKS_ALL_ARAB @MARKS_ALL_ARAB @TEETH_DOTS_BELOW @MARKS_ALL_ARAB @MARKS_ABOVE_ARAB by @KAF_CALT_LONG;
+			sub @KAF_CALT' @MARKS_ALL_ARAB @MARKS_ALL_ARAB @TEETH_DOTS_BELOW @MARKS_ABOVE_ARAB by @KAF_CALT_LONG;
+			sub @KAF_CALT' @MARKS_ALL_ARAB @TEETH_DOTS_BELOW @MARKS_ALL_ARAB @MARKS_ABOVE_ARAB by @KAF_CALT_LONG;
+			sub @KAF_CALT' @MARKS_ALL_ARAB @TEETH_DOTS_BELOW @MARKS_ABOVE_ARAB by @KAF_CALT_LONG;
+			sub @KAF_CALT' @TEETH_DOTS_BELOW @MARKS_ALL_ARAB @MARKS_ABOVE_ARAB by @KAF_CALT_LONG;
+			sub @KAF_CALT' @TEETH_DOTS_BELOW @MARKS_ABOVE_ARAB by @KAF_CALT_LONG;
+
+		# lengthens Ng when followed by ASCENDERS_F + marks above WAS [ arNg.i arNg.m arNg.is arNg.ms ]
+			sub @NG_CALT' @MARKS_ALL_ARAB @MARKS_ALL_ARAB @ASCENDERS_F @MARKS_ALL_ARAB @MARKS_ABOVE_ARAB by @NG_CALT_LONG;
+			sub @NG_CALT' @MARKS_ALL_ARAB @MARKS_ALL_ARAB @ASCENDERS_F @MARKS_ABOVE_ARAB by @NG_CALT_LONG;
+			sub @NG_CALT' @MARKS_ALL_ARAB @ASCENDERS_F @MARKS_ALL_ARAB @MARKS_ABOVE_ARAB by @NG_CALT_LONG;
+			sub @NG_CALT' @MARKS_ALL_ARAB @ASCENDERS_F @MARKS_ABOVE_ARAB by @NG_CALT_LONG;
+			sub @NG_CALT' @ASCENDERS_F @MARKS_ALL_ARAB @MARKS_ABOVE_ARAB by @NG_CALT_LONG;
+			sub @NG_CALT' @ASCENDERS_F @MARKS_ABOVE_ARAB by @NG_CALT_LONG;
+		} KAF_LONG;
+
+		lookup KAF_SHORT { # calt
+			lookupflag IgnoreMarks RightToLeft;
+			sub @KAF_CALT' @ASCENDERS_F by @KAF_CALT_SHORT;
+			sub @KAF_CALT' @TEETH_WIDE by @KAF_CALT_SHORT;
+		} KAF_SHORT;
+
+		lookup ALEF_F_LONG { # calt
+#			lookupflag RightToLeft MarkAttachmentType [arHamzaBelow];
+			lookupflag RightToLeft IgnoreMarks;
+			sub [ arPeh.i arYeh.i ] arAlefHamzaBelow.f' by arKashida.s arAlefHamzaBelow.f;
+		} ALEF_F_LONG;
+
+		lookup ALTERNATES_YEHBARREE { # swaps non-coliding Yeh Barree in context
+			lookupflag IgnoreMarks;
+
+			sub [ @ARABIC_DESCENDERS @PRE_YEHBARREE_YEH_I ] [ @NARROW_PRE_YEHBARREE @KAF_I_CLONES_SHORT ] @NARROW_PRE_YEHBARREE @YEHBARREE_F_CLONES' by @YEHBARREE_F_CLONES_ALT; # swaps non-coliding Yeh Barree after Reh/Waw + double narrow chararacters
+			sub @ARABIC_DESCENDERS [ @NARROW_PRE_YEHBARREE @AIN_I_CLONES @AIN_M_CLONES @FEH_I_CLONES @FEH_M_CLONES @KAF_I_CLONES @KEHEH_I_CLONES @HEH_I_CLONES ] @YEHBARREE_F_CLONES' by @YEHBARREE_F_CLONES_ALT; # swaps non-coliding Yeh Barree after Reh/Waw + tooth
+			sub [ @REH_CLONES @REH_F_CLONES ] [ @MEEM_I_CLONES ] @YEHBARREE_F_CLONES' by @YEHBARREE_F_CLONES_ALT; # swaps non-coliding Yeh Barree after Reh + Meem
+			sub [ @PRE_YEHBARREE_YEH_I @PRE_YEHBARREE_YEH_M ] [ @AIN_M_CLONES @FEH_M_CLONES ] @YEHBARREE_F_CLONES' by @YEHBARREE_F_CLONES_ALT; # swaps non-coliding Yeh Barree after initial Yeh + medial Feh
+
+		} ALTERNATES_YEHBARREE;
+
+		lookup DEEPEN_DOTS_PRE_YEHBARREE { # calt
+			lookupflag IgnoreMarks;
+
+		# two before final Yeh Barree
+			sub [ @PRE_YEHBARREE_NO_HEHGOAL_I @PRE_YEHBARREE_M ]' lookup DECOMPOSE_YEHBARREE_HEAD_MULTIPLE @NARROW_PRE_YEHBARREE @YEHBARREE_F_CLONES;
+			sub arHehGoal.i' lookup DECOMPOSE_HEHGOAL_PRE_YEHBARREE @NARROW_PRE_YEHBARREE @YEHBARREE_F_CLONES;
+			sub [ @PRE_YEHBARREE_YEH_I @PRE_YEHBARREE_YEH_M ]' lookup DECOMPOSE_YEHBARREE_HEAD_MULTIPLE @KAF_KEHEH_M_CLONES @YEHBARREE_F_CLONES;
+
+		# one before final Yeh Barree (arHehGoal.i stays intact for COMPOSE_YEHBARREE_LIGA; Q6)
+			sub [ @PRE_YEHBARREE_NO_HEHGOAL_I @PRE_YEHBARREE_M ]' lookup DECOMPOSE_YEHBARREE_HEAD_MULTIPLE @YEHBARREE_F_CLONES;
+
+		} DEEPEN_DOTS_PRE_YEHBARREE;
+
+		lookup ALTERNATES_PRE_YEHBARREE { # calt
+			lookupflag IgnoreMarks;
+
+		# two before Yeh Barree
+			sub arHeh.m' [ @KAF_M_CLONES @KEHEH_M_CLONES @NARROW_PRE_YEHBARREE ] @YEHBARREE_F_CLONES by arHehDoachashmee.m; # swaps non-descending medial Heh before Yeh Barree
+			sub arHehGoal.m @LAM_M_CLONES @YEHBARREE_F_CLONES' by @YEHBARREE_F_CLONES_ALT; # swaps non-coliding Yeh Barree after Heh Goal + Lam
+
+		# one before Yeh Barree
+			sub arHeh.m' @YEHBARREE_F_CLONES by arHehDoachashmee.m; # swaps non-descending medial Heh before Yeh Barree
+			sub arHehGoal.m @YEHBARREE_F_CLONES' by @YEHBARREE_F_CLONES_ALT; # swaps non-coliding Yeh Barree after Heh Goal
+
+		} ALTERNATES_PRE_YEHBARREE;
+
+script arab;
+	language dflt;
+		lookup HEHGOAL_I_PRE_ASCENDER;
+		lookup KAF_LONG;
+		lookup KAF_SHORT;
+		lookup ALEF_F_LONG;
+		lookup ALTERNATES_YEHBARREE;
+		lookup DEEPEN_DOTS_PRE_YEHBARREE;
+		lookup ALTERNATES_PRE_YEHBARREE;
+
+	language FAR include_dflt;
+	language URD include_dflt;
+	language UYG include_dflt;
+	language KAZ include_dflt;
+	language KIR include_dflt;
+
+	language ARA include_dflt;
+		lookup THEOGRAPH_1 { # calt
+			lookupflag 0;
+			sub arAlef arFatha arLam.i arKasra arLam.m [ arHeh.f arHehGoal.f ] by arAllah;
+			sub arAlef arLam.i arLam.m arShaddaAlefAbove [ arHeh.f arHehGoal.f ] by arAllah;
+		} THEOGRAPH_1;
+		lookup THEOGRAPH_2 { # calt
+			lookupflag IgnoreMarks;
+			sub arAlef arLam.i arLam.m [ arHeh.f arHehGoal.f ] by arAllah;
+			sub arLam.i arLam.m [ arHeh.f arHehGoal.f ] by arLamLamHeh;
+		} THEOGRAPH_2;
+
+} calt;
+
+#--------------------------------------
+lookup DECOMPOSE_YEHBARREE_HEAD_SINGLE {
+    lookupflag IgnoreMarks;
+    sub arHehDoachashmee.m by arHeh.m;
+} DECOMPOSE_YEHBARREE_HEAD_SINGLE;
+
+
+lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE {
+    lookupflag IgnoreMarks;
+    sub arYehBarreeHamza.f by arYehBarree.f arHamzaAbove;
+    sub arYehBarreeHamza.fa by arYehBarree.f arHamzaAbove;
+} DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+
+
+lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE {
+    lookupflag IgnoreMarks;
+    sub arYehBarree.fa by arYehBarree.f;
+} DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+
+
+lookup DECOMPOSE_INIT {
+    lookupflag 0;
+    sub arBeh.i by arAlefMaksura.i B1;
+    sub arDad.i by arSad.i A1;
+    sub arE.i by arAlefMaksura.i B8;
+    sub arFeh.i by arFehDotless.i A1;
+    sub arGaf.i by arKaf.i arStroke;
+    sub arNg.i by arKaf.i A3.UKK;
+    sub arNoon.i by arAlefMaksura.i A1;
+    sub arPeh.i by arAlefMaksura.i B3;
+    sub arQaf.i by arFehDotless.i A2;
+    sub arSheen.i by arSeen.i A3;
+    sub arTeh.i by arAlefMaksura.i A2;
+    sub arTheh.i by arAlefMaksura.i A3;
+    sub arTteh.i by arAlefMaksura.i arTahAbove;
+    sub arVeh.i by arFehDotless.i A3;
+    sub arYeh.i by arAlefMaksura.i B2;
+    sub arYehHamza.i by arAlefMaksura.i arHamzaAbove;
+} DECOMPOSE_INIT;
+
+lookup DECOMPOSE_MEDI {
+    lookupflag 0;
+    sub arBeh.m by arAlefMaksura.m B1;
+    sub arDad.m by arSad.m A1;
+    sub arE.m by arAlefMaksura.m B8;
+    sub arGaf.m by arKaf.m arStroke;
+    sub arNg.m by arKaf.m A3.UKK;
+    sub arNoon.m by arAlefMaksura.m A1;
+    sub arPeh.m by arAlefMaksura.m B3;
+    sub arSheen.m by arSeen.m A3;
+    sub arTeh.m by arAlefMaksura.m A2;
+    sub arTheh.m by arAlefMaksura.m A3;
+    sub arTteh.m by arAlefMaksura.m arTahAbove;
+    sub arYeh.m by arAlefMaksura.m B2;
+    sub arYehHamza.m by arAlefMaksura.m arHamzaAbove;
+} DECOMPOSE_MEDI;
+
+lookup DECOMPOSE_FINA {
+    lookupflag 0;
+    sub arE.f by arAlefMaksura.f B8;
+    sub arJeh.f by arReh.f A3;
+    sub arNoon.f by arNoonGhunna.f A1;
+    sub arRreh.f by arReh.f arTahAbove;
+    sub arYeh.f by arAlefMaksura.f B2;
+    sub arYehHamza.f by arAlefMaksura.f arHamzaAbove;
+    sub arZain.f by arReh.f A1;
+} DECOMPOSE_FINA;
+
+feature liga {
+    lookup DECOMPOSE_YEHBARREE_TAIL_CONTEXT {
+        lookupflag IgnoreMarks;
+        sub arAin.i arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arAin.i arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arAin.i arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arAin.m arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arAin.m arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arAin.m arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arAlefMaksura.i arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arAlefMaksura.i arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arAlefMaksura.i arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arAlefMaksura.m arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arAlefMaksura.m arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arAlefMaksura.m arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arBeh.i arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arBeh.i arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arBeh.i arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arBeh.m arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arBeh.m arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arBeh.m arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arDad.i arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arDad.i arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arDad.i arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arDad.m arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arDad.m arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arDad.m arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arFeh.i arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arFeh.i arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arFeh.i arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arFeh.m arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arFeh.m arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arFeh.m arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arFehDotless.i arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arFehDotless.i arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arFehDotless.i arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arFehDotless.m arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arFehDotless.m arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arFehDotless.m arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arGaf.i arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arGaf.i arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arGaf.i arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arGaf.m arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arGaf.m arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arGaf.m arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arGhain.i arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arGhain.i arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arGhain.i arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arGhain.m arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arGhain.m arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arGhain.m arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arHah.i arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arHah.i arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arHah.i arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arHah.m arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arHah.m arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arHah.m arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arHeh.i arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arHeh.i arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arHeh.i arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arHeh.m arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arHeh.m arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arHeh.m arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arHehDoachashmee.m arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arHehDoachashmee.m arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arHehDoachashmee.m arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arHehGoal.i arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arHehGoal.i arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arHehGoal.i arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arHehGoal.m arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arHehGoal.m arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arHehGoal.m arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arJeem.i arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arJeem.i arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arJeem.i arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arJeem.m arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arJeem.m arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arJeem.m arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arKaf.i arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arKaf.i arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arKaf.i arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arKaf.m arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arKaf.m arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arKaf.m arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arKhah.i arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arKhah.i arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arKhah.i arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arKhah.m arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arKhah.m arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arKhah.m arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arLam.i arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arLam.i arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arLam.i arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arLam.m arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arLam.m arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arLam.m arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arMeem.i arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arMeem.i arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arMeem.i arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arMeem.m arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arMeem.m arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arMeem.m arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arNg.i arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arNg.i arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arNg.i arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arNg.m arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arNg.m arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arNg.m arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arNoon.i arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arNoon.i arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arNoon.i arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arNoon.m arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arNoon.m arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arNoon.m arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arPeh.i arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arPeh.i arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arPeh.i arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arPeh.m arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arPeh.m arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arPeh.m arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arQaf.i arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arQaf.i arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arQaf.i arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arQaf.m arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arQaf.m arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arQaf.m arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arSad.i arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arSad.i arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arSad.i arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arSad.m arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arSad.m arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arSad.m arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arSeen.i arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arSeen.i arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arSeen.i arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arSeen.m arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arSeen.m arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arSeen.m arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arSheen.i arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arSheen.i arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arSheen.i arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arSheen.m arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arSheen.m arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arSheen.m arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arTah.i arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arTah.i arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arTah.i arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arTah.m arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arTah.m arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arTah.m arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arTcheh.i arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arTcheh.i arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arTcheh.i arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arTcheh.m arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arTcheh.m arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arTcheh.m arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arTeh.i arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arTeh.i arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arTeh.i arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arTeh.m arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arTeh.m arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arTeh.m arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arTheh.i arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arTheh.i arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arTheh.i arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arTheh.m arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arTheh.m arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arTheh.m arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arTteh.i arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arTteh.i arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arTteh.i arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arTteh.m arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arTteh.m arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arTteh.m arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arVeh.i arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arVeh.i arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arVeh.i arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arVeh.m arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arVeh.m arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arVeh.m arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arYeh.i arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arYeh.i arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arYeh.i arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arYeh.m arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arYeh.m arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arYeh.m arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arYehHamza.i arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arYehHamza.i arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arYehHamza.i arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arYehHamza.m arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arYehHamza.m arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arYehHamza.m arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arZah.i arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arZah.i arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arZah.i arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arZah.m arYehBarree.fa' lookup DECOMPOSE_YEHBARREE_TAIL_SINGLE;
+        sub arZah.m arYehBarreeHamza.f' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+        sub arZah.m arYehBarreeHamza.fa' lookup DECOMPOSE_YEHBARREE_TAIL_MULTIPLE;
+    } DECOMPOSE_YEHBARREE_TAIL_CONTEXT;
+
+    lookup DECOMPOSE_YEHBARREE_HEAD_CONTEXT {
+        lookupflag IgnoreMarks;
+        sub arBeh.i' lookup DECOMPOSE_YEHBARREE_HEAD_MULTIPLE arYehBarree.f;
+        sub arBeh.m' lookup DECOMPOSE_YEHBARREE_HEAD_MULTIPLE arYehBarree.f;
+        sub arDad.i' lookup DECOMPOSE_YEHBARREE_HEAD_MULTIPLE arYehBarree.f;
+        sub arDad.m' lookup DECOMPOSE_YEHBARREE_HEAD_MULTIPLE arYehBarree.f;
+        sub arFeh.i' lookup DECOMPOSE_YEHBARREE_HEAD_MULTIPLE arYehBarree.f;
+        sub arFeh.m' lookup DECOMPOSE_YEHBARREE_HEAD_MULTIPLE arYehBarree.f;
+        sub arGaf.i' lookup DECOMPOSE_YEHBARREE_HEAD_MULTIPLE arYehBarree.f;
+        sub arGaf.m' lookup DECOMPOSE_YEHBARREE_HEAD_MULTIPLE arYehBarree.f;
+        sub arGhain.i' lookup DECOMPOSE_YEHBARREE_HEAD_MULTIPLE arYehBarree.f;
+        sub arGhain.m' lookup DECOMPOSE_YEHBARREE_HEAD_MULTIPLE arYehBarree.f;
+        sub arHehDoachashmee.m' lookup DECOMPOSE_YEHBARREE_HEAD_SINGLE arYehBarree.f;
+        sub arJeem.i' lookup DECOMPOSE_YEHBARREE_HEAD_MULTIPLE arYehBarree.f;
+        sub arJeem.m' lookup DECOMPOSE_YEHBARREE_HEAD_MULTIPLE arYehBarree.f;
+        sub arKhah.i' lookup DECOMPOSE_YEHBARREE_HEAD_MULTIPLE arYehBarree.f;
+        sub arKhah.m' lookup DECOMPOSE_YEHBARREE_HEAD_MULTIPLE arYehBarree.f;
+        sub arNg.i' lookup DECOMPOSE_YEHBARREE_HEAD_MULTIPLE arYehBarree.f;
+        sub arNg.m' lookup DECOMPOSE_YEHBARREE_HEAD_MULTIPLE arYehBarree.f;
+        sub arNoon.i' lookup DECOMPOSE_YEHBARREE_HEAD_MULTIPLE arYehBarree.f;
+        sub arNoon.m' lookup DECOMPOSE_YEHBARREE_HEAD_MULTIPLE arYehBarree.f;
+        sub arPeh.i' lookup DECOMPOSE_YEHBARREE_HEAD_MULTIPLE arYehBarree.f;
+        sub arPeh.m' lookup DECOMPOSE_YEHBARREE_HEAD_MULTIPLE arYehBarree.f;
+        sub arQaf.i' lookup DECOMPOSE_YEHBARREE_HEAD_MULTIPLE arYehBarree.f;
+        sub arQaf.m' lookup DECOMPOSE_YEHBARREE_HEAD_MULTIPLE arYehBarree.f;
+        sub arSheen.i' lookup DECOMPOSE_YEHBARREE_HEAD_MULTIPLE arYehBarree.f;
+        sub arSheen.m' lookup DECOMPOSE_YEHBARREE_HEAD_MULTIPLE arYehBarree.f;
+        sub arTcheh.i' lookup DECOMPOSE_YEHBARREE_HEAD_MULTIPLE arYehBarree.f;
+        sub arTcheh.m' lookup DECOMPOSE_YEHBARREE_HEAD_MULTIPLE arYehBarree.f;
+        sub arTeh.i' lookup DECOMPOSE_YEHBARREE_HEAD_MULTIPLE arYehBarree.f;
+        sub arTeh.m' lookup DECOMPOSE_YEHBARREE_HEAD_MULTIPLE arYehBarree.f;
+        sub arTheh.i' lookup DECOMPOSE_YEHBARREE_HEAD_MULTIPLE arYehBarree.f;
+        sub arTheh.m' lookup DECOMPOSE_YEHBARREE_HEAD_MULTIPLE arYehBarree.f;
+        sub arTteh.i' lookup DECOMPOSE_YEHBARREE_HEAD_MULTIPLE arYehBarree.f;
+        sub arTteh.m' lookup DECOMPOSE_YEHBARREE_HEAD_MULTIPLE arYehBarree.f;
+        sub arVeh.i' lookup DECOMPOSE_YEHBARREE_HEAD_MULTIPLE arYehBarree.f;
+        sub arVeh.m' lookup DECOMPOSE_YEHBARREE_HEAD_MULTIPLE arYehBarree.f;
+        sub arYeh.i' lookup DECOMPOSE_YEHBARREE_HEAD_MULTIPLE arYehBarree.f;
+        sub arYeh.m' lookup DECOMPOSE_YEHBARREE_HEAD_MULTIPLE arYehBarree.f;
+        sub arYehHamza.i' lookup DECOMPOSE_YEHBARREE_HEAD_MULTIPLE arYehBarree.f;
+        sub arYehHamza.m' lookup DECOMPOSE_YEHBARREE_HEAD_MULTIPLE arYehBarree.f;
+        sub arZah.i' lookup DECOMPOSE_YEHBARREE_HEAD_MULTIPLE arYehBarree.f;
+        sub arZah.m' lookup DECOMPOSE_YEHBARREE_HEAD_MULTIPLE arYehBarree.f;
+    } DECOMPOSE_YEHBARREE_HEAD_CONTEXT;
+
+    lookup COMPOSE_YEHBARREE_LIGA {
+        lookupflag IgnoreMarks;
+        sub arAin.i arYehBarree.f by arAinYehBarree;
+        sub arAin.m arYehBarree.f by arAinYehBarree.f;
+        sub arAlefMaksura.i arYehBarree.f by arAlefMaksuraYehBarree;
+        sub arAlefMaksura.m arYehBarree.f by arAlefMaksuraYehBarree.f;
+        sub arFehDotless.i arYehBarree.f by arFehDotlessYehBarree;
+        sub arFehDotless.m arYehBarree.f by arFehDotlessYehBarree.f;
+        sub arHah.i arYehBarree.f by arHahYehBarree;
+        sub arHah.m arYehBarree.f by arHahYehBarree.f;
+        sub arHeh.i arYehBarree.f by arHehYehBarree;
+        sub arHeh.m arYehBarree.f by arHehYehBarree.f;
+        sub arHehGoal.i arYehBarree.f by arHehGoalYehBarree;
+        sub arHehGoal.m arYehBarree.f by arHehGoalYehBarree.f;
+        sub arKaf.i arYehBarree.f by arKafYehBarree;
+        sub arKaf.m arYehBarree.f by arKafYehBarree.f;
+        sub arLam.i arYehBarree.f by arLamYehBarree;
+        sub arLam.m arYehBarree.f by arLamYehBarree.f;
+        sub arMeem.i arYehBarree.f by arMeemYehBarree;
+        sub arMeem.m arYehBarree.f by arMeemYehBarree.f;
+        sub arSad.i arYehBarree.f by arSadYehBarree;
+        sub arSad.m arYehBarree.f by arSadYehBarree.f;
+        sub arSeen.i arYehBarree.f by arSeenYehBarree;
+        sub arSeen.m arYehBarree.f by arSeenYehBarree.f;
+        sub arTah.i arYehBarree.f by arTahYehBarree;
+        sub arTah.m arYehBarree.f by arTahYehBarree.f;
+    } COMPOSE_YEHBARREE_LIGA;
+
+    lookup DEEPEN_DOTS_PRE_YEHBARREE_LIGA {
+        # liga
+        lookupflag IgnoreMarks;
+        # two before Yeh Barree ligs
+        sub [ @PRE_YEHBARREE_YEH_I @PRE_YEHBARREE_YEH_M ]' lookup DECOMPOSE_YEHBARREE_HEAD_MULTIPLE @NARROW_PRE_YEHBARREE @LIGS_YEHBARREE;
+        # one before Yeh Barree ligs
+        sub [ @PRE_YEHBARREE_NO_HEHGOAL_I @PRE_YEHBARREE_M ]' lookup DECOMPOSE_YEHBARREE_HEAD_MULTIPLE @LIGS_YEHBARREE;
+        sub arHehGoal.i' lookup DECOMPOSE_HEHGOAL_PRE_YEHBARREE @LIGS_YEHBARREE;
+    } DEEPEN_DOTS_PRE_YEHBARREE_LIGA;
+
+    lookup HEHDOACHASHMEE_PRE_YEHBARREE_LIGA {
+        # liga
+        lookupflag IgnoreMarks;
+        # three before Yeh Barree ligs
+        ignore sub arHeh.m' @NARROW_PRE_YEHBARREE @NARROW_PRE_YEHBARREE [arHah.m arJeem.m arKhah.m arTcheh.m arSeen.m arSheen.m arSad.m arDad.m arTah.m arZah.m] @YEHBARREE_F_CLONES;
+        sub arHeh.m' @NARROW_PRE_YEHBARREE @NARROW_PRE_YEHBARREE @LIGS_YEHBARREE_F by arHehDoachashmee.m;
+        # two before Yeh Barree ligs
+        sub arHeh.m' [arKaf.m arNg.m arGaf.m arLam.m] @YEHBARREE_F_CLONES by arHehDoachashmee.m;
+        sub arHeh.m' [arBeh.i arTeh.i arTheh.i arTteh.i arPeh.i arAlefMaksura.i arHah.i arJeem.i arKhah.i arTcheh.i arSeen.i arSheen.i arSad.i arDad.i arTah.i arZah.i arAin.i arGhain.i arFeh.i arVeh.i arFehDotless.i arQaf.i arKaf.i arNg.i arGaf.i arKaf.iz arLam.i arMeem.i arNoon.i arHeh.i arHehGoal.i arHehGoal.ia arYeh.i arYehHamza.i arE.i arHamzaYeh.i arBeh.m arTeh.m arTheh.m arTteh.m arPeh.m arAlefMaksura.m arHah.m arJeem.m arKhah.m arTcheh.m arSeen.m arSheen.m arSad.m arDad.m arTah.m arZah.m arAin.m arGhain.m arFeh.m arVeh.m arFehDotless.m arKaf.m arNg.m arLam.m arMeem.m arNoon.m arHeh.m arHehGoal.m arYeh.m arYehHamza.m arE.m arHamzaYeh arHehDoachashmee.m arAlef arAlefMadda arAlefHamza arAlefHamzaBelow arAlefWasla arAlef.f arAlefMadda.f arAlefHamza.f arAlefHamzaBelow.f arAlefWasla.f arDal arThal arDdal arDal.f arThal.f arDdal.f] @LIGS_YEHBARREE by arHehDoachashmee.m;
+        # one before Yeh Barree ligs
+        sub arHeh.m' @LIGS_YEHBARREE by arHehDoachashmee.m;
+    } HEHDOACHASHMEE_PRE_YEHBARREE_LIGA;
+
+    lookup REPLACE_YEHBARREE_SHORT_LIGA {
+        # liga
+        lookupflag IgnoreMarks;
+        sub @REH_WAW_CLONES_ALL [arBeh.i arPeh.i arYeh.i arKaf.is arNg.is arGaf.is] @ALEF_F_CLONES @LIGS_YEHBARREE' by @LIGS_YEHBARREE_SHORT;
+        sub @REH_WAW_CLONES_ALL [arKaf.i arNg.i arGaf.i] arKashida.s @LIGS_YEHBARREE' by @LIGS_YEHBARREE_SHORT;
+        ignore sub @REH_WAW_CLONES_ALL [arHah.i arJeem.i arKhah.i arTcheh.i arSeen.i arSheen.i arSad.i arDad.i arTah.i arZah.i arAin.i arGhain.i arHeh.i] @LIGS_YEHBARREE';
+        sub @REH_WAW_CLONES_ALL [arBeh.i arTeh.i arTheh.i arTteh.i arPeh.i arAlefMaksura.i arHah.i arJeem.i arKhah.i arTcheh.i arSeen.i arSheen.i arSad.i arDad.i arTah.i arZah.i arAin.i arGhain.i arFeh.i arVeh.i arFehDotless.i arQaf.i arKaf.i arNg.i arGaf.i arKaf.iz arLam.i arMeem.i arNoon.i arHeh.i arHehGoal.i arHehGoal.ia arYeh.i arYehHamza.i arE.i arHamzaYeh.i arAlef arAlefMadda arAlefHamza arAlefHamzaBelow arAlefWasla arDal arThal arDdal arKaf.is arNg.is arGaf.is arHehGoal.ic] @LIGS_YEHBARREE' by @LIGS_YEHBARREE_SHORT;
+        sub @LIGS_YEHBARREE arLam.i @LIGS_YEHBARREE' by @LIGS_YEHBARREE_SHORT;
+        sub arHehGoal.ic @ALEF_F_CLONES @LIGS_YEHBARREE' by @LIGS_YEHBARREE_SHORT;
+        sub @LIGS_YEHBARREE_ALL @NARROW_PRE_YEHBARREE @LIGS_YEHBARREE' by @LIGS_YEHBARREE_SHORT;
+        sub [@ARABIC_DESCENDERS @LIGS_YEHBARREE_ALL space] @LIGS_YEHBARREE' by @LIGS_YEHBARREE_SHORT;
+        # when immediately following a descending glyph
+    } REPLACE_YEHBARREE_SHORT_LIGA;
+
+    lookup REPLACE_YEHBARREE_SHORT_LIGA_DOTTED {
+        # liga (Q7: mark-presence equivalence for decomposed Beh/Peh/Yeh)
+        lookupflag UseMarkFilteringSet [B1 B2 B3];
+        sub @REH_WAW_CLONES_ALL arAlefMaksura.i [B1 B2 B3] @ALEF_F_CLONES @LIGS_YEHBARREE' by @LIGS_YEHBARREE_SHORT;
+        sub arAlefMaksura.i [B1 B2 B3] arAlefMaksura.m [B1 B2 B3] @LIGS_YEHBARREE' by @LIGS_YEHBARREE_SHORT;
+    } REPLACE_YEHBARREE_SHORT_LIGA_DOTTED;
+
+    lookup DECOMPOSE_LIGA {
+        lookupflag IgnoreMarks;
+
+        # Final Reh
+        sub [ @SEEN_I_CLONES @SAD_I_CLONES ]' lookup DECOMPOSE_INIT @REH_F_CLONES;
+        sub [ @BEH_M_CLONES @SEEN_M_CLONES @SAD_M_CLONES @NOON_M_CLONES @YEH_M_CLONES ]' lookup DECOMPOSE_MEDI @REH_F_CLONES;
+        sub [ @SEEN_I_CLONES @SAD_I_CLONES @BEH_M_CLONES @SEEN_M_CLONES @SAD_M_CLONES @NOON_M_CLONES @YEH_M_CLONES ] @REH_F_CLONES' lookup DECOMPOSE_FINA;
+
+        # Final Noon
+        sub [ @BEH_M_CLONES @NOON_M_CLONES @YEH_M_CLONES ]' lookup DECOMPOSE_MEDI @NOON_F_CLONES;
+        sub [ @BEH_M_CLONES @NOON_M_CLONES @YEH_M_CLONES ] @NOON_F_CLONES' lookup DECOMPOSE_FINA;
+
+        # Final Yeh
+        sub [ @BEH_I_CLONES @SEEN_I_CLONES @SAD_I_CLONES @FEH_I_CLONES @QAF_I_CLONES @KAF_I_CLONES @KEHEH_I_CLONES @LAM_I_CLONES @NOON_I_CLONES @YEH_I_CLONES ]' lookup DECOMPOSE_INIT @YEH_F_LIGA;
+        sub [ @BEH_M_CLONES @SEEN_M_CLONES @SAD_M_CLONES @KAF_M_CLONES @KEHEH_M_CLONES @LAM_M_CLONES @NOON_M_CLONES @YEH_M_CLONES ]' lookup DECOMPOSE_MEDI @YEH_F_LIGA;
+        sub [ @BEH_I_CLONES @SEEN_I_CLONES @SAD_I_CLONES @FEH_I_CLONES @QAF_I_CLONES @KAF_I_CLONES @KEHEH_I_CLONES @LAM_I_CLONES @NOON_I_CLONES @YEH_I_CLONES arHehGoal.i @BEH_M_CLONES @SEEN_M_CLONES @SAD_M_CLONES @KAF_M_CLONES @KEHEH_M_CLONES @LAM_M_CLONES @NOON_M_CLONES @YEH_M_CLONES ] @YEH_F_LIGA' lookup DECOMPOSE_FINA;
+    } DECOMPOSE_LIGA;
+
+    lookup COMPOSE_LIGA {
+        lookupflag IgnoreMarks;
+        sub arAlefMaksura.i arAlefMaksura.f by arAlefMaksuraAlefMaksura;
+        sub arAlefMaksura.m arAlefMaksura.f by arAlefMaksuraAlefMaksura.f;
+        sub arAlefMaksura.m arReh.f by arAlefMaksuraReh.f;
+        sub arAlefMaksura.m arNoonGhunna.f by arAlefMaksuraNoonGhunna.f;
+        sub arSad.i arAlefMaksura.f by arSadAlefMaksura;
+        sub arSad.m arAlefMaksura.f by arSadAlefMaksura.f;
+        sub arSad.i arReh.f by arSadReh;
+        sub arSad.m arReh.f by arSadReh.f;
+        sub arFehDotless.i arAlefMaksura.f by arFehDotlessAlefMaksura;
+        sub arKaf.i arAlefMaksura.f by arKafAlefMaksura;
+        sub arKaf.m arAlefMaksura.f by arKafAlefMaksura.f;
+        sub arHehGoal.i arAlefMaksura.f by arHehGoalAlefMaksura;
+        sub arLam.i arAlefMaksura.f by arLamAlefMaksura;
+        sub arLam.m arAlefMaksura.f by arLamAlefMaksura.f;
+        sub arSeen.i arAlefMaksura.f by arSeenAlefMaksura;
+        sub arSeen.m arAlefMaksura.f by arSeenAlefMaksura.f;
+        sub arSeen.i arReh.f by arSeenReh;
+        sub arSeen.m arReh.f by arSeenReh.f;
+    } COMPOSE_LIGA;
+
+} liga;
+
+
+#--------------------------------------
+feature jalt {
+	lookup JALT {
+		sub @JALT1 by @JALT2;
+		sub @JALT_LIGS1 by @JALT_LIGS2;
+	} JALT;
+} jalt;
+
+#--------------------------------------
+feature dlig {
+	lookup THEOGRAPH_1;
+	lookup THEOGRAPH_2;
+} dlig;
+
+#--------------------------------------
+feature swsh {
+	sub [ arKaf arKaf.i arKaf.m arKaf.f ] by [ arKaf.z arKaf.iz arKaf.mz arKaf.fz ];
+	lookup JALT;
+} swsh;
 
 #--------------------------------------
 feature zero {
@@ -266,774 +1144,10 @@ feature tnum {
 
 #--------------------------------------
 feature case {
-	sub @MARKS_LATN_CMB_LC by @MARKS_LATN_CMB_CASE;
+	sub @MARKS_LATN_CMB_LC by @MARKS_LATN_CMB_UC;
 	sub hlinebelow by H macronbelowcmb;
 	sub tdieresis by T dieresiscmb.cap;
 } case;
-
-#--------------------------------------
-feature isol {
-
-script arab;
-	language ARA;
-		lookupflag IgnoreMarks;
-		ignore sub @DISCONNECT arHeh';
-		sub arHeh' by arHeh.s;
-
-	language UYG;
-		sub arHeh' by arHeh.s;
-
-} isol;
-
-#--------------------------------------
-feature init {
-
-	lookupflag IgnoreMarks;
-	sub @INIT_MEDI1 by @INIT2;
-	sub arMeem.a by arMeem.i;
-
-} init;
-
-#--------------------------------------
-feature medi {
-
-	lookupflag IgnoreMarks;
-	sub @INIT_MEDI1 by @MEDI2;
-	sub arMeem.a by arMeem.m;
-
-} medi;
-
-#--------------------------------------
-feature fina {
-
-script DFLT;
-	language dflt;
-		lookup DFLT_FINA_NO_HEH {
-			sub @FINA1 by @FINA2;
-			sub arMeem.a by arMeem.f;
-		} DFLT_FINA_NO_HEH;
-		sub arHeh by arHeh.f;
-
-script arab;
-	language dflt;
-		lookup DFLT_FINA_NO_HEH;
-		sub arHeh by arHeh.f;
-
-	language ARA include_dflt;
-	language FAR include_dflt;
-	language URD include_dflt;
-	language KAZ include_dflt;
-	language KIR include_dflt;
-	
-	language UYG exclude_dflt;
-		lookup DFLT_FINA_NO_HEH;
-		sub arHeh' by arHehUYG.f;
-
-} fina;
-
-#--------------------------------------
-feature locl {
-
-script arab;
-	language dflt;
-		sub [ period colon guilsinglleft guilsinglright guillemotleft guillemotright ] by [ arPeriod arColon guilsinglleft.a guilsinglright.a guillemotleft.a guillemotright.a ];
-
-	language ARA include_dflt;
-	language UYG include_dflt;
-	language KAZ include_dflt;
-	language KIR include_dflt;
-
-	language FAR include_dflt;
-		sub [ arMeem ] by [ arMeem.a ];
-	
-	language URD include_dflt;
-		sub [ arFourFAR arSixFAR arSevenFAR arFourFAR.tnum arSixFAR.tnum arSevenFAR.tnum ] by [ arFourURD arSix arSevenURD arFourURD.tnum arSix.tnum arSevenURD.tnum ];
-	
-} locl;
-
-#--------------------------------------
-@BEH_I_CLONES = [ arBeh.i arTeh.i arTheh.i arTteh.i arPeh.i ];
-@HAH_I_CLONES = [ arHah.i arJeem.i arKhah.i arTcheh.i ];
-@SEEN_I_CLONES = [ arSeen.i arSheen.i ];
-@SAD_I_CLONES = [ arSad.i arDad.i ];
-@TAH_I_CLONES = [ arTah.i arZah.i ];
-@AIN_I_CLONES = [ arAin.i arGhain.i ];
-@FEH_I_CLONES = [ arFehDotless.i arFeh.i arVeh.i arQaf.i ];
-@KAF_I_CLONES = [ arKaf.i arNg.i arGaf.i ];
-@KAF_I_CLONES_SHORT = [ arKaf.is arNg.is arGaf.is ];
-@LAM_I_CLONES = [ arLam.i ];
-@MEEM_I_CLONES = [ arMeem.i ];
-@NOON_I_CLONES = [ arNoon.i ];
-@HEH_I_CLONES = [ arHeh.i ];
-@YEH_I_CLONES = [ arAlefMaksura.i arYeh.i arYehHamza.i arE.i ];
-
-# lookup DECOMPOSE_INIT { goes here for decomp method
-
-@BEH_M_CLONES = [ arBeh.m arTeh.m arTheh.m arTteh.m arPeh.m ];
-@HAH_M_CLONES = [ arHah.m arJeem.m arKhah.m arTcheh.m ];
-@SEEN_M_CLONES = [ arSeen.m arSheen.m ];
-@SAD_M_CLONES = [ arSad.m arDad.m ];
-@TAH_M_CLONES = [ arTah.m arZah.m ];
-@AIN_M_CLONES = [ arAin.m arGhain.m ];
-@FEH_M_CLONES = [ arFehDotless.m arFeh.m arVeh.m arQaf.m ];
-@KAF_M_CLONES = [ arKaf.m arNg.m arGaf.m ];
-#@KAF_M_CLONES_SHORT = [ arKaf.ms arNg.ms arGaf.ms ];
-@LAM_M_CLONES = [ arLam.m ];
-@MEEM_M_CLONES = [ arMeem.m ];
-@NOON_M_CLONES = [ arNoon.m ];
-@HEH_M_CLONES = [ arHeh.m arHehGoal.m ];
-@YEH_M_CLONES = [ arAlefMaksura.m arYeh.m arYehHamza.m arE.m ];
-
-# lookup DECOMPOSE_FINA { goes here for decomp method
-
-@ALEF_F_CLONES = [ arAlef.f arAlefMadda.f arAlefHamza.f arAlefHamzaBelow.f arAlefWasla.f ];
-@REH_F_CLONES = [ arReh.f arZain.f arRreh.f arJeh.f ];
-@NOON_F_CLONES = [ arNoonGhunna.f arNoon.f ];
-@YEH_F_CLONES = [ arAlefMaksura.f arYeh.f arYehHamza.f arE.f ];
-@YEHBARREE_F_CLONES = [ arYehBarree.f arYehBarreeHamza.f ];
-@YEHBARREE_F_CLONES_ALT = [ arYehBarree.fa arYehBarreeHamza.fa ];
-
-# lookup DECOMPOSE_MEDI { goes here for decomp method
-# lookup DECOMPOSE_FINA { goes here for decomp method
-# lookup DECOMPOSE_RLIG { goes here for decomp method
-# lookup DECOMPOSE_LIGA { goes here for decomp method
-
-@PRE_YEHBARREE_YEH_I = [ arBeh.i arPeh.i arYeh.i ];
-@PRE_YEHBARREE_HAH_I = [ arJeem.i arTcheh.i ];
-@PRE_YEHBARREE_YEH_M = [ arBeh.m arPeh.m arYeh.m ];
-@PRE_YEHBARREE_HAH_M = [ arJeem.m arTcheh.m ];
-@PRE_YEHBARREE_I = [@PRE_YEHBARREE_YEH_I @PRE_YEHBARREE_HAH_I arHehGoal.i ];
-@PRE_YEHBARREE_M = [@PRE_YEHBARREE_YEH_M @PRE_YEHBARREE_HAH_M ];
-@PRE_YEHBARREE_YEH_ID = [ arBeh.id arPeh.id arYeh.id ];
-@PRE_YEHBARREE_HAH_ID = [ arJeem.id arTcheh.id ];
-@PRE_YEHBARREE_YEH_MD = [ arBeh.md arPeh.md arYeh.md ];
-@PRE_YEHBARREE_HAH_MD = [ arJeem.md arTcheh.md ];
-@PRE_YEHBARREE_ID = [@PRE_YEHBARREE_YEH_ID @PRE_YEHBARREE_HAH_ID arHehGoal.id ];
-@PRE_YEHBARREE_MD = [@PRE_YEHBARREE_YEH_MD @PRE_YEHBARREE_HAH_MD ];
-@PRE_YEHBARREE_YEH_IG = [ arBeh.ig arPeh.ig arYeh.ig ];
-@PRE_YEHBARREE_YEH_MG = [ arBeh.mg arPeh.mg arYeh.mg ];
-@ALL_I_CLONES = [@BEH_I_CLONES @HAH_I_CLONES @SEEN_I_CLONES @SAD_I_CLONES @TAH_I_CLONES @AIN_I_CLONES @FEH_I_CLONES @KAF_I_CLONES @LAM_I_CLONES @MEEM_I_CLONES @NOON_I_CLONES @HEH_I_CLONES @YEH_I_CLONES arHehGoal.ic ]; # arHehGoal.i
-@ALL_M_CLONES = [@BEH_M_CLONES @HAH_M_CLONES @SEEN_M_CLONES @SAD_M_CLONES @TAH_M_CLONES @AIN_M_CLONES @FEH_M_CLONES @KAF_M_CLONES @LAM_M_CLONES @MEEM_M_CLONES @NOON_M_CLONES @HEH_M_CLONES @YEH_M_CLONES arHeh.mc ];# arHehDoachashmee.m
-@ALEF_CLONES = [ arAlef arAlefMadda arAlefHamza arAlefHamzaBelow arAlefWasla ];
-@DAL_CLONES = [ arDal arThal arDdal ];
-@DAL_F_CLONES = [ arDal.f arThal.f arDdal.f ];
-@REH_CLONES = [ arReh arZain arRreh arJeh ];
-@QAF_CLONES = [ arQaf arQafDotless ];
-@QAF_F_CLONES = [ arQaf.f arQafDotless.f ];
-@WAW_CLONES = [ arWaw arWawHamza arOe arU arYu arYuKIR arVe arOeKIR arWawHamzaHigh arUHamzaAbove ];
-@WAW_F_CLONES = [ arWaw.f arWawHamza.f arOe.f arU.f arYu.f arYuKIR.f arVe.f arOeKIR.f arWawHamzaHigh.f arUHamzaAbove.f ];
-@NARROW_PRE_YEHBARREE = [@ALEF_CLONES @BEH_I_CLONES @LAM_I_CLONES @NOON_I_CLONES @YEH_I_CLONES @LAM_M_CLONES @ALEF_F_CLONES @BEH_M_CLONES @NOON_M_CLONES @YEH_M_CLONES arHehGoal.i ];
-@LIGS_YEHBARREE = [ arHahYehBarree arHahYehBarree.f arJeemYehBarree arJeemYehBarree.f arKhahYehBarree arKhahYehBarree.f arTchehYehBarree arTchehYehBarree.f arHahYehBarreeHamza arHahYehBarreeHamza.f arJeemYehBarreeHamza arJeemYehBarreeHamza.f arKhahYehBarreeHamza arKhahYehBarreeHamza.f arTchehYehBarreeHamza arTchehYehBarreeHamza.f arSeenYehBarree arSeenYehBarree.f arSheenYehBarree arSheenYehBarree.f arSeenYehBarreeHamza arSeenYehBarreeHamza.f arSheenYehBarreeHamza arSheenYehBarreeHamza.f arSadYehBarree arSadYehBarree.f arDadYehBarree arDadYehBarree.f arSadYehBarreeHamza arSadYehBarreeHamza.f arDadYehBarreeHamza arDadYehBarreeHamza.f arTahYehBarree arTahYehBarree.f arZahYehBarree arZahYehBarree.f arTahYehBarreeHamza arTahYehBarreeHamza.f arZahYehBarreeHamza arZahYehBarreeHamza.f arAinYehBarree arAinYehBarree.f arGhainYehBarree arGhainYehBarree.f arAinYehBarreeHamza arAinYehBarreeHamza.f arGhainYehBarreeHamza arGhainYehBarreeHamza.f arFehDotlessYehBarree arFehDotlessYehBarree.f arFehYehBarree arFehYehBarree.f arVehYehBarree arVehYehBarree.f arQafYehBarree arQafYehBarree.f arFehDotlessYehBarreeHamza arFehDotlessYehBarreeHamza.f arFehYehBarreeHamza arFehYehBarreeHamza.f arVehYehBarreeHamza arVehYehBarreeHamza.f arQafYehBarreeHamza arQafYehBarreeHamza.f arKafYehBarree arKafYehBarree.f arNgYehBarree arNgYehBarree.f arGafYehBarree arGafYehBarree.f arKafYehBarreeHamza arKafYehBarreeHamza.f arNgYehBarreeHamza arNgYehBarreeHamza.f arGafYehBarreeHamza arGafYehBarreeHamza.f arLamYehBarree arLamYehBarree.f arLamYehBarreeHamza arLamYehBarreeHamza.f arMeemYehBarree arMeemYehBarree.f arMeemYehBarreeHamza arMeemYehBarreeHamza.f arHehYehBarree arHehYehBarree.f arHehYehBarree.fa arHehYehBarreeHamza arHehYehBarreeHamza.f arHehYehBarreeHamza.fa arAlefMaksuraYehBarree arAlefMaksuraYehBarree.f arBehYehBarree arBehYehBarree.f arTehYehBarree arTehYehBarree.f arThehYehBarree arThehYehBarree.f arTtehYehBarree arTtehYehBarree.f arPehYehBarree arPehYehBarree.f arNoonYehBarree arNoonYehBarree.f arYehYehBarree arYehYehBarree.f arYehHamzaYehBarree arYehHamzaYehBarree.f arAlefMaksuraYehBarreeHamza arAlefMaksuraYehBarreeHamza.f arBehYehBarreeHamza arBehYehBarreeHamza.f arTehYehBarreeHamza arTehYehBarreeHamza.f arThehYehBarreeHamza arThehYehBarreeHamza.f arTtehYehBarreeHamza arTtehYehBarreeHamza.f arPehYehBarreeHamza arPehYehBarreeHamza.f arNoonYehBarreeHamza arNoonYehBarreeHamza.f arYehYehBarreeHamza arYehYehBarreeHamza.f arYehHamzaYehBarreeHamza arYehHamzaYehBarreeHamza.f arHehGoalYehBarree arHehGoalYehBarree.f arHehGoalYehBarreeHamza arHehGoalYehBarreeHamza.f ];
-@LIGS_YEHBARREE_F = [ arHahYehBarree.f arJeemYehBarree.f arKhahYehBarree.f arTchehYehBarree.f arHahYehBarreeHamza.f arJeemYehBarreeHamza.f arKhahYehBarreeHamza.f arTchehYehBarreeHamza.f arSeenYehBarree.f arSheenYehBarree.f arSeenYehBarreeHamza.f arSheenYehBarreeHamza.f arSadYehBarree.f arDadYehBarree.f arSadYehBarreeHamza.f arDadYehBarreeHamza.f arTahYehBarree.f arZahYehBarree.f arTahYehBarreeHamza.f arZahYehBarreeHamza.f arAinYehBarree.f arGhainYehBarree.f arAinYehBarreeHamza.f arGhainYehBarreeHamza.f arFehDotlessYehBarree.f arFehYehBarree.f arVehYehBarree.f arQafYehBarree.f arFehDotlessYehBarreeHamza.f arFehYehBarreeHamza.f arVehYehBarreeHamza.f arQafYehBarreeHamza.f arKafYehBarree.f arNgYehBarree.f arGafYehBarree.f arKafYehBarreeHamza.f arNgYehBarreeHamza.f arGafYehBarreeHamza.f arLamYehBarree.f arLamYehBarreeHamza.f arMeemYehBarree.f arMeemYehBarreeHamza.f arHehYehBarree.f arHehYehBarree.fa arHehYehBarreeHamza.f arHehYehBarreeHamza.fa arAlefMaksuraYehBarree.f arBehYehBarree.f arTehYehBarree.f arThehYehBarree.f arTtehYehBarree.f arPehYehBarree.f arNoonYehBarree.f arYehYehBarree.f arYehHamzaYehBarree.f arAlefMaksuraYehBarreeHamza.f arBehYehBarreeHamza.f arTehYehBarreeHamza.f arThehYehBarreeHamza.f arTtehYehBarreeHamza.f arPehYehBarreeHamza.f arNoonYehBarreeHamza.f arYehYehBarreeHamza.f arYehHamzaYehBarreeHamza.f arHehGoalYehBarree.f arHehGoalYehBarreeHamza.f ];
-@LIGS_YEHBARREE_SHORT = [ arHahYehBarree.s arHahYehBarree.fs arJeemYehBarree.s arJeemYehBarree.fs arKhahYehBarree.s arKhahYehBarree.fs arTchehYehBarree.s arTchehYehBarree.fs arHahYehBarreeHamza.s arHahYehBarreeHamza.fs arJeemYehBarreeHamza.s arJeemYehBarreeHamza.fs arKhahYehBarreeHamza.s arKhahYehBarreeHamza.fs arTchehYehBarreeHamza.s arTchehYehBarreeHamza.fs arSeenYehBarree.s arSeenYehBarree.fs arSheenYehBarree.s arSheenYehBarree.fs arSeenYehBarreeHamza.s arSeenYehBarreeHamza.fs arSheenYehBarreeHamza.s arSheenYehBarreeHamza.fs arSadYehBarree.s arSadYehBarree.fs arDadYehBarree.s arDadYehBarree.fs arSadYehBarreeHamza.s arSadYehBarreeHamza.fs arDadYehBarreeHamza.s arDadYehBarreeHamza.fs arTahYehBarree.s arTahYehBarree.fs arZahYehBarree.s arZahYehBarree.fs arTahYehBarreeHamza.s arTahYehBarreeHamza.fs arZahYehBarreeHamza.s arZahYehBarreeHamza.fs arAinYehBarree.s arAinYehBarree.fs arGhainYehBarree.s arGhainYehBarree.fs arAinYehBarreeHamza.s arAinYehBarreeHamza.fs arGhainYehBarreeHamza.s arGhainYehBarreeHamza.fs arFehDotlessYehBarree.s arFehDotlessYehBarree.fs arFehYehBarree.s arFehYehBarree.fs arVehYehBarree.s arVehYehBarree.fs arQafYehBarree.s arQafYehBarree.fs arFehDotlessYehBarreeHamza.s arFehDotlessYehBarreeHamza.fs arFehYehBarreeHamza.s arFehYehBarreeHamza.fs arVehYehBarreeHamza.s arVehYehBarreeHamza.fs arQafYehBarreeHamza.s arQafYehBarreeHamza.fs arKafYehBarree.s arKafYehBarree.fs arNgYehBarree.s arNgYehBarree.fs arGafYehBarree.s arGafYehBarree.fs arKafYehBarreeHamza.s arKafYehBarreeHamza.fs arNgYehBarreeHamza.s arNgYehBarreeHamza.fs arGafYehBarreeHamza.s arGafYehBarreeHamza.fs arLamYehBarree.s arLamYehBarree.fs arLamYehBarreeHamza.s arLamYehBarreeHamza.fs arMeemYehBarree.s arMeemYehBarree.fs arMeemYehBarreeHamza.s arMeemYehBarreeHamza.fs arHehYehBarree.s arHehYehBarree.fs arHehYehBarree.fsa arHehYehBarreeHamza.s arHehYehBarreeHamza.fs arHehYehBarreeHamza.fsa arAlefMaksuraYehBarree.s arAlefMaksuraYehBarree.fs arBehYehBarree.s arBehYehBarree.fs arTehYehBarree.s arTehYehBarree.fs arThehYehBarree.s arThehYehBarree.fs arTtehYehBarree.s arTtehYehBarree.fs arPehYehBarree.s arPehYehBarree.fs arNoonYehBarree.s arNoonYehBarree.fs arYehYehBarree.s arYehYehBarree.fs arYehHamzaYehBarree.s arYehHamzaYehBarree.fs arAlefMaksuraYehBarreeHamza.s arAlefMaksuraYehBarreeHamza.fs arBehYehBarreeHamza.s arBehYehBarreeHamza.fs arTehYehBarreeHamza.s arTehYehBarreeHamza.fs arThehYehBarreeHamza.s arThehYehBarreeHamza.fs arTtehYehBarreeHamza.s arTtehYehBarreeHamza.fs arPehYehBarreeHamza.s arPehYehBarreeHamza.fs arNoonYehBarreeHamza.s arNoonYehBarreeHamza.fs arYehYehBarreeHamza.s arYehYehBarreeHamza.fs arYehHamzaYehBarreeHamza.s arYehHamzaYehBarreeHamza.fs arHehGoalYehBarree.s arHehGoalYehBarree.fs arHehGoalYehBarreeHamza.s arHehGoalYehBarreeHamza.fs ];
-
-# lookup DECOMPOSE_PRE_YEHBARREE { goes here for decomp method
-# lookup DECOMPOSE_PRE_YEHBARREE_LIGA { goes here for decomp method
-# lookup HEHDOACHASHMEE_PRE_YEHBARREE_LIGA { goes here for decomp method
-
-#--------------------------------------
-feature rlig {
-
-lookup COMPOSE_RLIG {
-	lookupflag IgnoreMarks;
-	sub arLam.m arAlef.f by arLamAlef.f;
-	sub arLam.m arAlefMadda.f by arLamAlefMadda.f; 
-	sub arLam.m arAlefHamza.f by arLamAlefHamza.f; 
-	sub arLam.m arAlefHamzaBelow.f by arLamAlefHamzaBelow.f; 
-	sub arLam.m arAlefWasla.f by arLamAlefWasla.f; 
-	sub arLam.i arAlef.f by arLamAlef;
-	sub arLam.i arAlefMadda.f by arLamAlefMadda; 
-	sub arLam.i arAlefHamza.f by arLamAlefHamza; 
-	sub arLam.i arAlefHamzaBelow.f by arLamAlefHamzaBelow; 
-	sub arLam.i arAlefWasla.f by arLamAlefWasla; 
-} COMPOSE_RLIG;
-
-} rlig;
-
-#--------------------------------------
-@HEHGOAL_I_ALTERNATE = [ arAlef.f arAlefMadda.f arAlefHamza.f arAlefWasla.f arDal.f arThal.f arDdal.f arReh.f arZain.f arRreh.f arJeh.f arLam.m arLam.f ];
-@REH_WAW_CLONES_ALL = [ @REH_CLONES @REH_F_CLONES @WAW_CLONES @WAW_F_CLONES ];
-@ARABIC_DESCENDERS = [ @REH_WAW_CLONES_ALL @QAF_CLONES @QAF_F_CLONES arHehDoachashmee.f arHehGoal.i arHehGoal.m @YEHBARREE_F_CLONES @YEHBARREE_F_CLONES_ALT ]; # @BEH_I_CLONES @BEH_M_CLONES @YEH_I_CLONES @YEH_M_CLONES
-
-feature calt {
-
-script DFLT;
-	language dflt;
-
-#		lookup DECOMPOSE_PRE_YEHBARREE; goes here for decomp method
-#		lookup HEHDOACHASHMEE_PRE_YEHBARREE_LIGA; goes here for decomp method
-
-		lookup HEHGOAL_I_PRE_ASCENDER { # calt
-			lookupflag IgnoreMarks;
-			sub arHehGoal.i' @HEHGOAL_I_ALTERNATE by arHehGoal.ic;
-			sub arHehGoal.i' arAlefMaksura.m arNoonGhunna.f by arHehGoal.ic;
-		} HEHGOAL_I_PRE_ASCENDER;
-
-		lookup KAF_LONG { # calt
-			lookupflag RightToLeft;
-		# lengthens Kaf when followed by premarked teeth/final TehMarbuta, HehYeh
-			sub @KAF' @MARKS_ALL_ARAB @MARKS_ALL_ARAB @MARKS_ALL_ARAB [@TEETH_DOTS_ABOVE arTehMarbuta.f arHehYeh.f ] by @KAF_LONG_CALT;
-			sub @KAF' @MARKS_ALL_ARAB @MARKS_ALL_ARAB [@TEETH_DOTS_ABOVE arTehMarbuta.f arHehYeh.f ] by @KAF_LONG_CALT;
-			sub @KAF' @MARKS_ALL_ARAB [@TEETH_DOTS_ABOVE arTehMarbuta.f arHehYeh.f ] by @KAF_LONG_CALT;
-			sub @KAF' [@TEETH_DOTS_ABOVE arTehMarbuta.f arHehYeh.f ] by @KAF_LONG_CALT;
-
-		# lengthens Ng when followed by premarked Alef WAS [ arNg.i arNg.m arNg.is arNg.ms ]
-			sub [ arNg.i arNg.m ]' @MARKS_ALL_ARAB @MARKS_ALL_ARAB @MARKS_ALL_ARAB [ arAlefMadda.f arAlefHamza.f arAlefWasla.f arAlefHamzaHigh.f ] by [ arNg.il arNg.ml ];
-			sub [ arNg.i arNg.m ]' @MARKS_ALL_ARAB @MARKS_ALL_ARAB [ arAlefMadda.f arAlefHamza.f arAlefWasla.f arAlefHamzaHigh.f ] by [ arNg.il arNg.ml ];
-			sub [ arNg.i arNg.m ]' @MARKS_ALL_ARAB [ arAlefMadda.f arAlefHamza.f arAlefWasla.f arAlefHamzaHigh.f ] by [ arNg.il arNg.ml ];
-			sub [ arNg.i arNg.m ]' [ arAlefMadda.f arAlefHamza.f arAlefWasla.f arAlefHamzaHigh.f ] by [ arNg.il arNg.ml ];
-
-		# lengthens Kaf when followed by teeth + marks above
-			sub @KAF' @MARKS_ALL_ARAB @MARKS_ALL_ARAB @TEETH_DOTS_BELOW @MARKS_ALL_ARAB @MARKS_ABOVE_ARAB by @KAF_LONG_CALT;
-			sub @KAF' @MARKS_ALL_ARAB @MARKS_ALL_ARAB @TEETH_DOTS_BELOW @MARKS_ABOVE_ARAB by @KAF_LONG_CALT;
-			sub @KAF' @MARKS_ALL_ARAB @TEETH_DOTS_BELOW @MARKS_ALL_ARAB @MARKS_ABOVE_ARAB by @KAF_LONG_CALT;
-			sub @KAF' @MARKS_ALL_ARAB @TEETH_DOTS_BELOW @MARKS_ABOVE_ARAB by @KAF_LONG_CALT;
-			sub @KAF' @TEETH_DOTS_BELOW @MARKS_ALL_ARAB @MARKS_ABOVE_ARAB by @KAF_LONG_CALT;
-			sub @KAF' @TEETH_DOTS_BELOW @MARKS_ABOVE_ARAB by @KAF_LONG_CALT;
-
-		# lengthens Ng when followed by ascenders + marks above WAS [ arNg.i arNg.m arNg.is arNg.ms ]
-			sub [ arNg.i arNg.m ]' @MARKS_ALL_ARAB @MARKS_ALL_ARAB @ASCENDERS @MARKS_ALL_ARAB @MARKS_ABOVE_ARAB by [ arNg.il arNg.ml ];
-			sub [ arNg.i arNg.m ]' @MARKS_ALL_ARAB @MARKS_ALL_ARAB @ASCENDERS @MARKS_ABOVE_ARAB by [ arNg.il arNg.ml ];
-			sub [ arNg.i arNg.m ]' @MARKS_ALL_ARAB @ASCENDERS @MARKS_ALL_ARAB @MARKS_ABOVE_ARAB by [ arNg.il arNg.ml ];
-			sub [ arNg.i arNg.m ]' @MARKS_ALL_ARAB @ASCENDERS @MARKS_ABOVE_ARAB by [ arNg.il arNg.ml ];
-			sub [ arNg.i arNg.m ]' @ASCENDERS @MARKS_ALL_ARAB @MARKS_ABOVE_ARAB by [ arNg.il arNg.ml ];
-			sub [ arNg.i arNg.m ]' @ASCENDERS @MARKS_ABOVE_ARAB by [ arNg.il arNg.ml ];
-		} KAF_LONG;
-
-		lookup KAF_SHORT { # calt
-			lookupflag IgnoreMarks RightToLeft;
-			sub @KAF' @ASCENDERS by @KAF_SHORT_CALT;
-			sub @KAF' @TEETH_WIDE by @KAF_SHORT_CALT;
-		} KAF_SHORT;
-
-		lookup ALTERNATES_YEHBARREE { # swaps non-coliding Yeh Barree in context
-			lookupflag IgnoreMarks;
-
-			sub [ @ARABIC_DESCENDERS @PRE_YEHBARREE_YEH_I ] [ @NARROW_PRE_YEHBARREE @KAF_I_CLONES_SHORT ] @NARROW_PRE_YEHBARREE @YEHBARREE_F_CLONES' by @YEHBARREE_F_CLONES_ALT; # swaps non-coliding Yeh Barree after Reh/Waw + double narrow chararacters
-			sub @ARABIC_DESCENDERS [ @NARROW_PRE_YEHBARREE @AIN_I_CLONES @AIN_M_CLONES @FEH_I_CLONES @FEH_M_CLONES @KAF_I_CLONES @HEH_I_CLONES ] @YEHBARREE_F_CLONES' by @YEHBARREE_F_CLONES_ALT; # swaps non-coliding Yeh Barree after Reh/Waw + tooth
-			sub [ @REH_CLONES @REH_F_CLONES ] [ @MEEM_I_CLONES ] @YEHBARREE_F_CLONES' by @YEHBARREE_F_CLONES_ALT; # swaps non-coliding Yeh Barree after Reh + Meem
-			sub [ @PRE_YEHBARREE_YEH_I @PRE_YEHBARREE_YEH_M ] [ @AIN_M_CLONES @FEH_M_CLONES ] @YEHBARREE_F_CLONES' by @YEHBARREE_F_CLONES_ALT; # swaps non-coliding Yeh Barree after initial Yeh + medial Feh
-
-		} ALTERNATES_YEHBARREE;
-
-		lookup DEEPEN_DOTS_PRE_YEHBARREE { # calt
-			lookupflag IgnoreMarks;
-
-		# two before final Yeh Barree
-			sub [ @PRE_YEHBARREE_I @PRE_YEHBARREE_M ]' @NARROW_PRE_YEHBARREE @YEHBARREE_F_CLONES by [ @PRE_YEHBARREE_ID @PRE_YEHBARREE_MD ];
-			sub [ @PRE_YEHBARREE_YEH_I @PRE_YEHBARREE_YEH_M ]' @KAF_M_CLONES @YEHBARREE_F_CLONES by [ @PRE_YEHBARREE_YEH_ID @PRE_YEHBARREE_YEH_MD ];
-
-		# one before final Yeh Barree
-		#	sub @PRE_YEHBARREE_YEH_I' @YEHBARREE_F_CLONES by @PRE_YEHBARREE_YEH_ID;
-			sub [ @PRE_YEHBARREE_I @PRE_YEHBARREE_M ]' @YEHBARREE_F_CLONES by [ @PRE_YEHBARREE_ID @PRE_YEHBARREE_MD ];
-
-		} DEEPEN_DOTS_PRE_YEHBARREE;
-
-		lookup ALTERNATES_PRE_YEHBARREE { # calt
-			lookupflag IgnoreMarks;
-
-		# two before Yeh Barree
-			sub arHeh.m' [ @KAF_M_CLONES @NARROW_PRE_YEHBARREE ] @YEHBARREE_F_CLONES by arHeh.mc; # swaps non-descending medial Heh before Yeh Barree
-			sub arHehGoal.m @LAM_M_CLONES @YEHBARREE_F_CLONES' by @YEHBARREE_F_CLONES_ALT; # swaps non-coliding Yeh Barree after Heh Goal + Lam
-
-		# one before Yeh Barree
-			sub arHeh.m' @YEHBARREE_F_CLONES by arHeh.mc; # swaps non-descending medial Heh before Yeh Barree
-			sub arHehGoal.m @YEHBARREE_F_CLONES' by @YEHBARREE_F_CLONES_ALT; # swaps non-coliding Yeh Barree after Heh Goal
-
-		} ALTERNATES_PRE_YEHBARREE;
-
-script arab;
-	language dflt;
-# 		lookup DECOMPOSE_PRE_YEHBARREE; goes here for decomp method
-# 		lookup HEHDOACHASHMEE_PRE_YEHBARREE_LIGA; goes here for decomp method
-		lookup HEHGOAL_I_PRE_ASCENDER;
-		lookup KAF_LONG;
-		lookup KAF_SHORT;
-		lookup ALTERNATES_YEHBARREE;
-		lookup DEEPEN_DOTS_PRE_YEHBARREE;
-		lookup ALTERNATES_PRE_YEHBARREE;
-
-	language FAR include_dflt;
-	language URD include_dflt;
-	language UYG include_dflt;
-	language KAZ include_dflt;
-	language KIR include_dflt;
-
-	language ARA include_dflt;
-		lookup THEOGRAPH { # calt
-			lookupflag 0;
-			sub arAlef arFatha arLam.i arKasra arLam.m [ arHeh.f arHehGoal.f ] by arAllah;
-			sub arAlef arLam.i arLam.m arShaddaAlefAbove [ arHeh.f arHehGoal.f ] by arAllah;
-			sub arAlef arLam.i arLam.m [ arHeh.f arHehGoal.f ] by arAllah;
-			sub arLam.i arLam.m [ arHeh.f arHehGoal.f ] by arLamLamHeh;
-		} THEOGRAPH;
-
-} calt;
-
-#--------------------------------------
-feature liga {
-
-#	lookup DECOMPOSE_PRE_YEHBARREE_LIGA; goes here for decomp method
-#	lookup DECOMPOSE_LIGA; goes here for decomp method
-
-@YEHBARREE_F = [ arYehBarree.f arYehBarree.fa ];
-@YEHBARREEHAMZA_F = [ arYehBarreeHamza.f arYehBarreeHamza.fa ];
-@LIGS_YEHBARREE_ALL = [ @LIGS_YEHBARREE @LIGS_YEHBARREE_SHORT ];
-
-lookup COMPOSE_YEHBARREE_LIGA { # liga
-	lookupflag IgnoreMarks;
-
-	sub arHah.i @YEHBARREE_F by arHahYehBarree;
-	sub arHah.m @YEHBARREE_F by arHahYehBarree.f;
-	sub [ arJeem.i arJeem.id ] @YEHBARREE_F by arJeemYehBarree;
-	sub [ arJeem.m arJeem.md ] @YEHBARREE_F by arJeemYehBarree.f;
-	sub arKhah.i @YEHBARREE_F by arKhahYehBarree;
-	sub arKhah.m @YEHBARREE_F by arKhahYehBarree.f;
-	sub [ arTcheh.i arTcheh.id ] @YEHBARREE_F by arTchehYehBarree;
-	sub [ arTcheh.m arTcheh.md ] @YEHBARREE_F by arTchehYehBarree.f;
-	sub arHah.i @YEHBARREEHAMZA_F by arHahYehBarreeHamza;
-	sub arHah.m @YEHBARREEHAMZA_F by arHahYehBarreeHamza.f;
-	sub arJeem.i @YEHBARREEHAMZA_F by arJeemYehBarreeHamza;
-	sub arJeem.m @YEHBARREEHAMZA_F by arJeemYehBarreeHamza.f;
-	sub arKhah.i @YEHBARREEHAMZA_F by arKhahYehBarreeHamza;
-	sub arKhah.m @YEHBARREEHAMZA_F by arKhahYehBarreeHamza.f;
-	sub arTcheh.i @YEHBARREEHAMZA_F by arTchehYehBarreeHamza;
-	sub arTcheh.m @YEHBARREEHAMZA_F by arTchehYehBarreeHamza.f;
-	sub arSeen.i @YEHBARREE_F by arSeenYehBarree;
-	sub arSeen.m @YEHBARREE_F by arSeenYehBarree.f;
-	sub arSheen.i @YEHBARREE_F by arSheenYehBarree;
-	sub arSheen.m @YEHBARREE_F by arSheenYehBarree.f;
-	sub arSeen.i @YEHBARREEHAMZA_F by arSeenYehBarreeHamza;
-	sub arSeen.m @YEHBARREEHAMZA_F by arSeenYehBarreeHamza.f;
-	sub arSheen.i @YEHBARREEHAMZA_F by arSheenYehBarreeHamza;
-	sub arSheen.m @YEHBARREEHAMZA_F by arSheenYehBarreeHamza.f;
-	sub arSad.i @YEHBARREE_F by arSadYehBarree;
-	sub arSad.m @YEHBARREE_F by arSadYehBarree.f;
-	sub arDad.i @YEHBARREE_F by arDadYehBarree;
-	sub arDad.m @YEHBARREE_F by arDadYehBarree.f;
-	sub arSad.i @YEHBARREEHAMZA_F by arSadYehBarreeHamza;
-	sub arSad.m @YEHBARREEHAMZA_F by arSadYehBarreeHamza.f;
-	sub arDad.i @YEHBARREEHAMZA_F by arDadYehBarreeHamza;
-	sub arDad.m @YEHBARREEHAMZA_F by arDadYehBarreeHamza.f;
-	sub arTah.i @YEHBARREE_F by arTahYehBarree;
-	sub arTah.m @YEHBARREE_F by arTahYehBarree.f;
-	sub arZah.i @YEHBARREE_F by arZahYehBarree;
-	sub arZah.m @YEHBARREE_F by arZahYehBarree.f;
-	sub arTah.i @YEHBARREEHAMZA_F by arTahYehBarreeHamza;
-	sub arTah.m @YEHBARREEHAMZA_F by arTahYehBarreeHamza.f;
-	sub arZah.i @YEHBARREEHAMZA_F by arZahYehBarreeHamza;
-	sub arZah.m @YEHBARREEHAMZA_F by arZahYehBarreeHamza.f;
-	sub arAin.i @YEHBARREE_F by arAinYehBarree;
-	sub arAin.m @YEHBARREE_F by arAinYehBarree.f;
-	sub arGhain.i @YEHBARREE_F by arGhainYehBarree;
-	sub arGhain.m @YEHBARREE_F by arGhainYehBarree.f;
-	sub arAin.i @YEHBARREEHAMZA_F by arAinYehBarreeHamza;
-	sub arAin.m @YEHBARREEHAMZA_F by arAinYehBarreeHamza.f;
-	sub arGhain.i @YEHBARREEHAMZA_F by arGhainYehBarreeHamza;
-	sub arGhain.m @YEHBARREEHAMZA_F by arGhainYehBarreeHamza.f;
-	sub arFehDotless.i @YEHBARREE_F by arFehDotlessYehBarree;
-	sub arFehDotless.m @YEHBARREE_F by arFehDotlessYehBarree.f;
-	sub arFeh.i @YEHBARREE_F by arFehYehBarree;
-	sub arFeh.m @YEHBARREE_F by arFehYehBarree.f;
-	sub arVeh.i @YEHBARREE_F by arVehYehBarree;
-	sub arVeh.m @YEHBARREE_F by arVehYehBarree.f;
-	sub arQaf.i @YEHBARREE_F by arQafYehBarree;
-	sub arQaf.m @YEHBARREE_F by arQafYehBarree.f;
-	sub arFehDotless.i @YEHBARREEHAMZA_F by arFehDotlessYehBarreeHamza;
-	sub arFehDotless.m @YEHBARREEHAMZA_F by arFehDotlessYehBarreeHamza.f;
-	sub arFeh.i @YEHBARREEHAMZA_F by arFehYehBarreeHamza;
-	sub arFeh.m @YEHBARREEHAMZA_F by arFehYehBarreeHamza.f;
-	sub arVeh.i @YEHBARREEHAMZA_F by arVehYehBarreeHamza;
-	sub arVeh.m @YEHBARREEHAMZA_F by arVehYehBarreeHamza.f;
-	sub arQaf.i @YEHBARREEHAMZA_F by arQafYehBarreeHamza;
-	sub arQaf.m @YEHBARREEHAMZA_F by arQafYehBarreeHamza.f;
-	sub arKaf.i @YEHBARREE_F by arKafYehBarree;
-	sub arKaf.m @YEHBARREE_F by arKafYehBarree.f;
-	sub arNg.i @YEHBARREE_F by arNgYehBarree;
-	sub arNg.m @YEHBARREE_F by arNgYehBarree.f;
-	sub arGaf.i @YEHBARREE_F by arGafYehBarree;
-	sub arGaf.m @YEHBARREE_F by arGafYehBarree.f;
-	sub arKaf.i @YEHBARREEHAMZA_F by arKafYehBarreeHamza;
-	sub arKaf.m @YEHBARREEHAMZA_F by arKafYehBarreeHamza.f;
-	sub arNg.i @YEHBARREEHAMZA_F by arNgYehBarreeHamza;
-	sub arNg.m @YEHBARREEHAMZA_F by arNgYehBarreeHamza.f;
-	sub arGaf.i @YEHBARREEHAMZA_F by arGafYehBarreeHamza;
-	sub arGaf.m @YEHBARREEHAMZA_F by arGafYehBarreeHamza.f;
-	sub arLam.i @YEHBARREE_F by arLamYehBarree;
-	sub arLam.m @YEHBARREE_F by arLamYehBarree.f;
-	sub arLam.i @YEHBARREEHAMZA_F by arLamYehBarreeHamza;
-	sub arLam.m @YEHBARREEHAMZA_F by arLamYehBarreeHamza.f;
-	sub arMeem.i @YEHBARREE_F by arMeemYehBarree;
-	sub arMeem.m @YEHBARREE_F by arMeemYehBarree.f;
-	sub arMeem.i @YEHBARREEHAMZA_F by arMeemYehBarreeHamza;
-	sub arMeem.m @YEHBARREEHAMZA_F by arMeemYehBarreeHamza.f;
-	sub arHeh.i @YEHBARREE_F by arHehYehBarree;
-	sub [ arHeh.m arHeh.mc ] @YEHBARREE_F by arHehYehBarree.f;
-	sub arHeh.i @YEHBARREEHAMZA_F by arHehYehBarreeHamza;
-	sub [ arHeh.m arHeh.mc ] @YEHBARREEHAMZA_F by arHehYehBarreeHamza.f;
-	sub arAlefMaksura.i @YEHBARREE_F by arAlefMaksuraYehBarree;
-	sub arAlefMaksura.m @YEHBARREE_F by arAlefMaksuraYehBarree.f;
-	sub [ arBeh.i arBeh.id ] @YEHBARREE_F by arBehYehBarree;
-	sub [ arBeh.m arBeh.md ] @YEHBARREE_F by arBehYehBarree.f;
-	sub arTeh.i @YEHBARREE_F by arTehYehBarree;
-	sub arTeh.m @YEHBARREE_F by arTehYehBarree.f;
-	sub arTheh.i @YEHBARREE_F by arThehYehBarree;
-	sub arTheh.m @YEHBARREE_F by arThehYehBarree.f;
-	sub arTteh.i @YEHBARREE_F by arTtehYehBarree;
-	sub arTteh.m @YEHBARREE_F by arTtehYehBarree.f;
-	sub [ arPeh.i arPeh.id ] @YEHBARREE_F by arPehYehBarree;
-	sub [ arPeh.m arPeh.md ] @YEHBARREE_F by arPehYehBarree.f;
-	sub arNoon.i @YEHBARREE_F by arNoonYehBarree;
-	sub arNoon.m @YEHBARREE_F by arNoonYehBarree.f;
-	sub [ arYeh.i arYeh.id ] @YEHBARREE_F by arYehYehBarree;
-	sub [ arYeh.m arYeh.md ] @YEHBARREE_F by arYehYehBarree.f;
-	sub arYehHamza.i @YEHBARREE_F by arYehHamzaYehBarree;
-	sub arYehHamza.m @YEHBARREE_F by arYehHamzaYehBarree.f;
-	sub arAlefMaksura.i @YEHBARREEHAMZA_F by arAlefMaksuraYehBarreeHamza;
-	sub arAlefMaksura.m @YEHBARREEHAMZA_F by arAlefMaksuraYehBarreeHamza.f;
-	sub [ arBeh.i arBeh.id ] @YEHBARREEHAMZA_F by arBehYehBarreeHamza;
-	sub [ arBeh.m arBeh.md ] @YEHBARREEHAMZA_F by arBehYehBarreeHamza.f;
-	sub arTeh.i @YEHBARREEHAMZA_F by arTehYehBarreeHamza;
-	sub arTeh.m @YEHBARREEHAMZA_F by arTehYehBarreeHamza.f;
-	sub arTheh.i @YEHBARREEHAMZA_F by arThehYehBarreeHamza;
-	sub arTheh.m @YEHBARREEHAMZA_F by arThehYehBarreeHamza.f;
-	sub arTteh.i @YEHBARREEHAMZA_F by arTtehYehBarreeHamza;
-	sub arTteh.m @YEHBARREEHAMZA_F by arTtehYehBarreeHamza.f;
-	sub [ arPeh.i arPeh.id ] @YEHBARREEHAMZA_F by arPehYehBarreeHamza;
-	sub [ arPeh.m arPeh.md ] @YEHBARREEHAMZA_F by arPehYehBarreeHamza.f;
-	sub arNoon.i @YEHBARREEHAMZA_F by arNoonYehBarreeHamza;
-	sub arNoon.m @YEHBARREEHAMZA_F by arNoonYehBarreeHamza.f;
-	sub [ arYeh.i arYeh.id ] @YEHBARREEHAMZA_F by arYehYehBarreeHamza;
-	sub [ arYeh.m arYeh.md ] @YEHBARREEHAMZA_F by arYehYehBarreeHamza.f;
-	sub arYehHamza.i @YEHBARREEHAMZA_F by arYehHamzaYehBarreeHamza;
-	sub arYehHamza.m @YEHBARREEHAMZA_F by arYehHamzaYehBarreeHamza.f;
-	sub [ arHehGoal.i arHehGoal.id ] @YEHBARREE_F by arHehGoalYehBarree;
-	sub arHehGoal.m @YEHBARREE_F by arHehGoalYehBarree.f;
-	sub [ arHehGoal.i arHehGoal.id ] @YEHBARREEHAMZA_F by arHehGoalYehBarreeHamza;
-	sub arHehGoal.m @YEHBARREEHAMZA_F by arHehGoalYehBarreeHamza.f;
-
-} COMPOSE_YEHBARREE_LIGA;
-
-	lookup DEEPEN_DOTS_PRE_YEHBARREE_LIGA { # liga
-		lookupflag IgnoreMarks;
-
-	# two before Yeh Barree ligs
-		sub [ @PRE_YEHBARREE_YEH_I @PRE_YEHBARREE_YEH_M ]' @NARROW_PRE_YEHBARREE @LIGS_YEHBARREE by [ @PRE_YEHBARREE_YEH_ID @PRE_YEHBARREE_YEH_MD ];
-
-	# one before Yeh Barree ligs
-		sub [ @PRE_YEHBARREE_YEH_I @PRE_YEHBARREE_YEH_M arHehGoal.i ]' [ arHehGoalYehBarree.f arHehGoalYehBarreeHamza.f arHehYehBarree.fa arHehYehBarreeHamza.fa ] by [ @PRE_YEHBARREE_YEH_IG @PRE_YEHBARREE_YEH_MG arHehGoal.ig ];
-		sub [ @PRE_YEHBARREE_I @PRE_YEHBARREE_M ]' @LIGS_YEHBARREE by [ @PRE_YEHBARREE_ID @PRE_YEHBARREE_MD ];
-
-	} DEEPEN_DOTS_PRE_YEHBARREE_LIGA;
-
-	lookup HEHDOACHASHMEE_PRE_YEHBARREE_LIGA { # liga
-		lookupflag IgnoreMarks;
-	# three before Yeh Barree ligs
-		ignore sub [ arHeh.m ]' @NARROW_PRE_YEHBARREE @NARROW_PRE_YEHBARREE [@HAH_M_CLONES @SEEN_M_CLONES @SAD_M_CLONES @TAH_M_CLONES ] @YEHBARREE_F_CLONES;
-		sub [ arHeh.m ]' @NARROW_PRE_YEHBARREE @NARROW_PRE_YEHBARREE @LIGS_YEHBARREE_F by arHeh.mc;
-	
-	# two before Yeh Barree ligs
-		sub [ arHeh.m ]' [ @KAF_M_CLONES @LAM_M_CLONES ] @YEHBARREE_F_CLONES by arHeh.mc;
-		sub [ arHeh.m ]' [@ALL_I_CLONES @ALL_M_CLONES @ALEF_CLONES @ALEF_F_CLONES @DAL_CLONES @DAL_F_CLONES ] @LIGS_YEHBARREE by arHeh.mc;
-	
-	# one before Yeh Barree ligs
-		sub [ arHeh.m ]' @LIGS_YEHBARREE by arHeh.mc;
-	 
-	} HEHDOACHASHMEE_PRE_YEHBARREE_LIGA;
-
-	lookup REPLACE_YEHBARREE_SHORT_LIGA { # liga
-		lookupflag IgnoreMarks;
-
-		sub @REH_WAW_CLONES_ALL [@PRE_YEHBARREE_YEH_I @KAF_I_CLONES_SHORT ] @ALEF_F_CLONES @LIGS_YEHBARREE' by @LIGS_YEHBARREE_SHORT;
-		sub @REH_WAW_CLONES_ALL @KAF_I_CLONES arKashida.s @LIGS_YEHBARREE' by @LIGS_YEHBARREE_SHORT;
-		ignore sub @REH_WAW_CLONES_ALL [ @HAH_I_CLONES @SEEN_I_CLONES @SAD_I_CLONES @TAH_I_CLONES @AIN_I_CLONES @HEH_I_CLONES ] @LIGS_YEHBARREE';
-		sub @REH_WAW_CLONES_ALL [ @ALEF_CLONES @DAL_CLONES @ALL_I_CLONES @PRE_YEHBARREE_YEH_ID @KAF_I_CLONES_SHORT ] @LIGS_YEHBARREE' by @LIGS_YEHBARREE_SHORT;
-		sub @LIGS_YEHBARREE arLam.i @LIGS_YEHBARREE' by @LIGS_YEHBARREE_SHORT;
-		sub arHehGoal.ic @ALEF_F_CLONES @LIGS_YEHBARREE' by @LIGS_YEHBARREE_SHORT;
-		sub @LIGS_YEHBARREE_ALL @NARROW_PRE_YEHBARREE @LIGS_YEHBARREE' by @LIGS_YEHBARREE_SHORT;
-		sub @PRE_YEHBARREE_YEH_I @PRE_YEHBARREE_YEH_MD @LIGS_YEHBARREE' by @LIGS_YEHBARREE_SHORT;
-		sub [ @ARABIC_DESCENDERS @LIGS_YEHBARREE_ALL space ] @LIGS_YEHBARREE' by @LIGS_YEHBARREE_SHORT; # when immediately following a descending glyph
-
-	} REPLACE_YEHBARREE_SHORT_LIGA;
-
-	lookup COMPOSE_LIGA { # liga
-		lookupflag IgnoreMarks;
-
-		sub arAlefMaksura.m arReh.f by arAlefMaksuraReh.f;
-		sub arAlefMaksura.m arZain.f by arAlefMaksuraZain.f;
-		sub arAlefMaksura.m arRreh.f by arAlefMaksuraRreh.f;
-		sub arAlefMaksura.m arJeh.f by arAlefMaksuraJeh.f;
-		sub arBeh.m arReh.f by arBehReh.f;
-		sub arBeh.m arZain.f by arBehZain.f;
-		sub arBeh.m arRreh.f by arBehRreh.f;
-		sub arBeh.m arJeh.f by arBehJeh.f;
-		sub arTeh.m arReh.f by arTehReh.f;
-		sub arTeh.m arZain.f by arTehZain.f;
-		sub arTeh.m arRreh.f by arTehRreh.f;
-		sub arTeh.m arJeh.f by arTehJeh.f;
-		sub arTheh.m arReh.f by arThehReh.f;
-		sub arTheh.m arZain.f by arThehZain.f;
-		sub arTheh.m arRreh.f by arThehRreh.f;
-		sub arTheh.m arJeh.f by arThehJeh.f;
-		sub arTteh.m arReh.f by arTtehReh.f;
-		sub arTteh.m arZain.f by arTtehZain.f;
-		sub arTteh.m arRreh.f by arTtehRreh.f;
-		sub arTteh.m arJeh.f by arTtehJeh.f;
-		sub arPeh.m arReh.f by arPehReh.f;
-		sub arPeh.m arZain.f by arPehZain.f;
-		sub arPeh.m arRreh.f by arPehRreh.f;
-		sub arPeh.m arJeh.f by arPehJeh.f;
-		sub arNoon.m arReh.f by arNoonReh.f;
-		sub arNoon.m arZain.f by arNoonZain.f;
-		sub arNoon.m arRreh.f by arNoonRreh.f;
-		sub arNoon.m arJeh.f by arNoonJeh.f;
-		sub arYehHamza.m arReh.f by arYehHamzaReh.f;
-		sub arYehHamza.m arZain.f by arYehHamzaZain.f;
-		sub arYehHamza.m arRreh.f by arYehHamzaRreh.f;
-		sub arYehHamza.m arJeh.f by arYehHamzaJeh.f;
-		sub arYeh.m arReh.f by arYehReh.f;
-		sub arYeh.m arZain.f by arYehZain.f;
-		sub arYeh.m arRreh.f by arYehRreh.f;
-		sub arYeh.m arJeh.f by arYehJeh.f;
-		sub arE.m arReh.f by arEReh.f;
-		sub arE.m arZain.f by arEZain.f;
-		sub arE.m arJeh.f by arEJeh.f;
-	
-		sub arAlefMaksura.m arNoonGhunna.f by arAlefMaksuraNoonGhunna.f;
-		sub arBeh.m arNoonGhunna.f by arBehNoonGhunna.f;
-		sub arTeh.m arNoonGhunna.f by arTehNoonGhunna.f;
-		sub arTheh.m arNoonGhunna.f by arThehNoonGhunna.f;
-		sub arTteh.m arNoonGhunna.f by arTtehNoonGhunna.f;
-		sub arPeh.m arNoonGhunna.f by arPehNoonGhunna.f;
-		sub arNoon.m arNoonGhunna.f by arNoonNoonGhunna.f;
-		sub arYehHamza.m arNoonGhunna.f by arYehHamzaNoonGhunna.f;
-		sub arYeh.m arNoonGhunna.f by arYehNoonGhunna.f;
-		sub arAlefMaksura.m arNoon.f by arAlefMaksuraNoon.f;
-		sub arBeh.m arNoon.f by arBehNoon.f;
-		sub arTeh.m arNoon.f by arTehNoon.f;
-		sub arTheh.m arNoon.f by arThehNoon.f;
-		sub arTteh.m arNoon.f by arTtehNoon.f;
-		sub arPeh.m arNoon.f by arPehNoon.f;
-		sub arNoon.m arNoon.f by arNoonNoon.f;
-		sub arYehHamza.m arNoon.f by arYehHamzaNoon.f;
-		sub arYeh.m arNoon.f by arYehNoon.f;
-		sub arE.m arNoon.f by arENoon.f;
-
-		sub arAlefMaksura.m arAlefMaksura.f by arAlefMaksuraAlefMaksura.f;
-		sub arAlefMaksura.m arYehHamza.f by arAlefMaksuraYehHamza.f;
-		sub arAlefMaksura.m arYeh.f by arAlefMaksuraYeh.f;
-		sub arAlefMaksura.m arE.f by arAlefMaksuraE.f;
-		sub arBeh.m arAlefMaksura.f by arBehAlefMaksura.f;
-		sub arBeh.m arYehHamza.f by arBehYehHamza.f;
-		sub arBeh.m arYeh.f by arBehYeh.f;
-		sub arBeh.m arE.f by arBehE.f;
-		sub arTeh.m arAlefMaksura.f by arTehAlefMaksura.f;
-		sub arTeh.m arYehHamza.f by arTehYehHamza.f;
-		sub arTeh.m arYeh.f by arTehYeh.f;
-		sub arTeh.m arE.f by arTehE.f;
-		sub arTheh.m arAlefMaksura.f by arThehAlefMaksura.f;
-		sub arTheh.m arYehHamza.f by arThehYehHamza.f;
-		sub arTheh.m arYeh.f by arThehYeh.f;
-		sub arTheh.m arE.f by arThehE.f;
-		sub arTteh.m arAlefMaksura.f by arTtehAlefMaksura.f;
-		sub arTteh.m arYehHamza.f by arTtehYehHamza.f;
-		sub arTteh.m arYeh.f by arTtehYeh.f;
-		sub arTteh.m arE.f by arTtehE.f;
-		sub arPeh.m arAlefMaksura.f by arPehAlefMaksura.f;
-		sub arPeh.m arYehHamza.f by arPehYehHamza.f;
-		sub arPeh.m arE.f by arPehE.f;
-		sub arNoon.m arAlefMaksura.f by arNoonAlefMaksura.f;
-		sub arNoon.m arYehHamza.f by arNoonYehHamza.f;
-		sub arNoon.m arYeh.f by arNoonYeh.f;
-		sub arNoon.m arE.f by arNoonE.f;
-		sub arYehHamza.m arAlefMaksura.f by arYehHamzaAlefMaksura.f;
-		sub arYehHamza.m arYeh.f by arYehHamzaYeh.f;
-		sub arYehHamza.m arE.f by arYehHamzaE.f;
-		sub arYeh.m arAlefMaksura.f by arYehAlefMaksura.f;
-		sub arYeh.m arYeh.f by arYehYeh.f;
-
-		sub arAlefMaksura.i arAlefMaksura.f by arAlefMaksuraAlefMaksura;
-		sub arAlefMaksura.i arYehHamza.f by arAlefMaksuraYehHamza;
-		sub arAlefMaksura.i arYeh.f by arAlefMaksuraYeh;
-		sub arAlefMaksura.i arE.f by arAlefMaksuraE;
-		sub arBeh.i arAlefMaksura.f by arBehAlefMaksura;
-		sub arBeh.i arYehHamza.f by arBehYehHamza;
-		sub arBeh.i arYeh.f by arBehYeh;
-		sub arBeh.i arE.f by arBehE;
-		sub arTeh.i arAlefMaksura.f by arTehAlefMaksura;
-		sub arTeh.i arYehHamza.f by arTehYehHamza;
-		sub arTeh.i arYeh.f by arTehYeh;
-		sub arTeh.i arE.f by arTehE;
-		sub arTheh.i arAlefMaksura.f by arThehAlefMaksura;
-		sub arTheh.i arYehHamza.f by arThehYehHamza;
-		sub arTheh.i arYeh.f by arThehYeh;
-		sub arTheh.i arE.f by arThehE;
-		sub arTteh.i arAlefMaksura.f by arTtehAlefMaksura;
-		sub arTteh.i arYehHamza.f by arTtehYehHamza;
-		sub arTteh.i arYeh.f by arTtehYeh;
-		sub arTteh.i arE.f by arTtehE;
-		sub arPeh.i arAlefMaksura.f by arPehAlefMaksura;
-		sub arPeh.i arYehHamza.f by arPehYehHamza;
-		sub arPeh.i arE.f by arPehE;
-		sub arNoon.i arAlefMaksura.f by arNoonAlefMaksura;
-		sub arNoon.i arYehHamza.f by arNoonYehHamza;
-		sub arNoon.i arYeh.f by arNoonYeh;
-		sub arNoon.i arE.f by arNoonE;
-		sub arYehHamza.i arAlefMaksura.f by arYehHamzaAlefMaksura;
-		sub arYehHamza.i arYeh.f by arYehHamzaYeh;
-		sub arYehHamza.i arE.f by arYehHamzaE;
-		sub arYeh.i arAlefMaksura.f by arYehAlefMaksura;
-		sub arYeh.i arYeh.f by arYehYeh;
-
-		sub arFehDotless.i arAlefMaksura.f by arFehDotlessAlefMaksura;
-		sub arFeh.i arAlefMaksura.f by arFehAlefMaksura;
-		sub arFeh.i arYehHamza.f by arFehYehHamza;
-		sub arFeh.i arYeh.f by arFehYeh;
-		sub arFeh.i arE.f by arFehE;
-		sub arVeh.i arAlefMaksura.f by arVehAlefMaksura;
-		sub arVeh.i arYehHamza.f by arVehYehHamza;
-		sub arVeh.i arYeh.f by arVehYeh;
-		sub arVeh.i arE.f by arVehE;
-		sub arQaf.i arAlefMaksura.f by arQafAlefMaksura;
-		sub arQaf.i arYehHamza.f by arQafYehHamza;
-		sub arQaf.i arYeh.f by arQafYeh;
-		sub arQaf.i arE.f by arQafE;
-
-		sub arKaf.m arAlefMaksura.f by arKafAlefMaksura.f;
-		sub arKaf.m arYehHamza.f by arKafYehHamza.f;
-		sub arKaf.m arYeh.f by arKafYeh.f;
-		sub arKaf.m arE.f by arKafE.f;
-		sub arNg.m arAlefMaksura.f by arNgAlefMaksura.f;
-		sub arNg.m arYehHamza.f by arNgYehHamza.f;
-		sub arNg.m arYeh.f by arNgYeh.f;
-		sub arNg.m arE.f by arNgE.f;
-		sub arGaf.m arAlefMaksura.f by arGafAlefMaksura.f;
-		sub arGaf.m arYehHamza.f by arGafYehHamza.f;
-		sub arGaf.m arYeh.f by arGafYeh.f;
-		sub arGaf.m arE.f by arGafE.f;
-
-		sub arKaf.i arAlefMaksura.f by arKafAlefMaksura;
-		sub arKaf.i arYehHamza.f by arKafYehHamza;
-		sub arKaf.i arYeh.f by arKafYeh;
-		sub arKaf.i arE.f by arKafE;
-		sub arNg.i arAlefMaksura.f by arNgAlefMaksura;
-		sub arNg.i arYehHamza.f by arNgYehHamza;
-		sub arNg.i arYeh.f by arNgYeh;
-		sub arNg.i arE.f by arNgE;
-		sub arGaf.i arAlefMaksura.f by arGafAlefMaksura;
-		sub arGaf.i arYehHamza.f by arGafYehHamza;
-		sub arGaf.i arYeh.f by arGafYeh;
-		sub arGaf.i arE.f by arGafE;
-
-		sub arSeen.m arReh.f by arSeenReh.f;
-		sub arSeen.m arZain.f by arSeenZain.f;
-		sub arSeen.m arRreh.f by arSeenRreh.f;
-		sub arSeen.m arJeh.f by arSeenJeh.f;
-		sub arSheen.m arReh.f by arSheenReh.f;
-		sub arSheen.m arZain.f by arSheenZain.f;
-		sub arSheen.m arRreh.f by arSheenRreh.f;
-		sub arSheen.m arJeh.f by arSheenJeh.f;
-
-		sub arSeen.i arReh.f by arSeenReh;
-		sub arSeen.i arZain.f by arSeenZain;
-		sub arSeen.i arRreh.f by arSeenRreh;
-		sub arSeen.i arJeh.f by arSeenJeh;
-		sub arSheen.i arReh.f by arSheenReh;
-		sub arSheen.i arZain.f by arSheenZain;
-		sub arSheen.i arRreh.f by arSheenRreh;
-		sub arSheen.i arJeh.f by arSheenJeh;
-
-		sub arSeen.m arAlefMaksura.f by arSeenAlefMaksura.f;
-		sub arSeen.m arYehHamza.f by arSeenYehHamza.f;
-		sub arSeen.m arYeh.f by arSeenYeh.f;
-		sub arSeen.m arE.f by arSeenE.f;
-		sub arSheen.m arAlefMaksura.f by arSheenAlefMaksura.f;
-		sub arSheen.m arYehHamza.f by arSheenYehHamza.f;
-		sub arSheen.m arYeh.f by arSheenYeh.f;
-		sub arSheen.m arE.f by arSheenE.f;
-
-		sub arSeen.i arAlefMaksura.f by arSeenAlefMaksura;
-		sub arSeen.i arYehHamza.f by arSeenYehHamza;
-		sub arSeen.i arYeh.f by arSeenYeh;
-		sub arSeen.i arE.f by arSeenE;
-		sub arSheen.i arAlefMaksura.f by arSheenAlefMaksura;
-		sub arSheen.i arYehHamza.f by arSheenYehHamza;
-		sub arSheen.i arYeh.f by arSheenYeh;
-		sub arSheen.i arE.f by arSheenE;
-
-		sub arSad.m arReh.f by arSadReh.f;
-		sub arSad.m arZain.f by arSadZain.f;
-		sub arSad.m arRreh.f by arSadRreh.f;
-		sub arSad.m arJeh.f by arSadJeh.f;
-		sub arDad.m arReh.f by arDadReh.f;
-		sub arDad.m arZain.f by arDadZain.f;
-		sub arDad.m arRreh.f by arDadRreh.f;
-		sub arDad.m arJeh.f by arDadJeh.f;
-
-		sub arSad.i arReh.f by arSadReh;
-		sub arSad.i arZain.f by arSadZain;
-		sub arSad.i arRreh.f by arSadRreh;
-		sub arSad.i arJeh.f by arSadJeh;
-		sub arDad.i arReh.f by arDadReh;
-		sub arDad.i arZain.f by arDadZain;
-		sub arDad.i arRreh.f by arDadRreh;
-		sub arDad.i arJeh.f by arDadJeh;
-
-		sub arSad.m arAlefMaksura.f by arSadAlefMaksura.f;
-		sub arSad.m arYehHamza.f by arSadYehHamza.f;
-		sub arSad.m arYeh.f by arSadYeh.f;
-		sub arSad.m arE.f by arSadE.f;
-		sub arDad.m arAlefMaksura.f by arDadAlefMaksura.f;
-		sub arDad.m arYehHamza.f by arDadYehHamza.f;
-		sub arDad.m arYeh.f by arDadYeh.f;
-		sub arDad.m arE.f by arDadE.f;
-
-		sub arSad.i arAlefMaksura.f by arSadAlefMaksura;
-		sub arSad.i arYehHamza.f by arSadYehHamza;
-		sub arSad.i arYeh.f by arSadYeh;
-		sub arSad.i arE.f by arSadE;
-		sub arDad.i arAlefMaksura.f by arDadAlefMaksura;
-		sub arDad.i arYehHamza.f by arDadYehHamza;
-		sub arDad.i arYeh.f by arDadYeh;
-		sub arDad.i arE.f by arDadE;
-
-		sub arLam.m arAlefMaksura.f by arLamAlefMaksura.f;
-		sub arLam.m arYehHamza.f by arLamYehHamza.f;
-		sub arLam.m arYeh.f by arLamYeh.f;
-		sub arLam.m arE.f by arLamE.f;
-
-		sub arLam.i arAlefMaksura.f by arLamAlefMaksura;
-		sub arLam.i arYehHamza.f by arLamYehHamza;
-		sub arLam.i arYeh.f by arLamYeh;
-		sub arLam.i arE.f by arLamE;
-
-		sub arHehGoal.i arAlefMaksura.f by arHehGoalAlefMaksura;
-		sub arHehGoal.i arYehHamza.f by arHehGoalYehHamza;
-		sub arHehGoal.i arYeh.f by arHehGoalYeh;
-		sub arHehGoal.i arE.f by arHehGoalE;
-	
-	} COMPOSE_LIGA;
-
-} liga;
-
-#--------------------------------------
-feature jalt {
-	lookup JALT {
-		sub @JALT1 by @JALT2;
-		sub @JALT_LIGS1 by @JALT_LIGS2;
-	} JALT;
-} jalt;
-
-#--------------------------------------
-feature dlig {
-	lookup THEOGRAPH;
-} dlig;
-
-#--------------------------------------
-feature swsh {
-	sub [ arKaf arKaf.i arKaf.m arKaf.f ] by [ arKaf.z arKaf.iz arKaf.mz arKaf.fz ];
-	lookup JALT;
-} swsh;
 
 #--------------------------------------
 feature ss01 {
@@ -1079,28 +1193,32 @@ feature ss03 {
 		name 1 0 0 "Looped Meem"; # Mac English
 	};
 
-	lookup MEEM_A {
-		sub arMeem by arMeem.a;
-	} MEEM_A;
+	lookup MEEM_A;
 } ss03;
 
 #--------------------------------------
 feature ss04 {
-	featureNames {
-		name 3 1 0x0409 "Descending Heh-Barree Yeh ligatures (\0647\06D2)"; # English US: "Descending Heh-Barree Yeh ligatures (ھے)"
-		name 3 1 0x0809 "Descending Heh-Barree Yeh ligatures (\0647\06D2)"; # English GB
-		name 1 0 0 "Descending Heh-Barree Yeh ligatures"; # Mac English
-	};
+        featureNames {
+        name "Descending Heh-Barree Yeh ligatures (هے)";
+        # English US: "Descending Heh-Barree Yeh ligatures (ھے)"
+        name 3 1 2057 "Descending Heh-Barree Yeh ligatures (هے)";
+        # English GB
+        name 1 "Descending Heh-Barree Yeh ligatures";
+        # Mac English
+    };
 
-	@HEHYEHBARREE = [ arHehYehBarree.f arHehYehBarreeHamza.f ];
-	@HEHYEHBARREE_DEEP = [ arHehYehBarree.fa arHehYehBarreeHamza.fa ];
-	@HEHYEHBARREE_DEEP_SHORT = [ arHehYehBarree.fsa arHehYehBarreeHamza.fsa ];
-	
-	sub @HEHYEHBARREE by @HEHYEHBARREE_DEEP;
-	sub @PRE_YEHBARREE_YEH_MD' @NARROW_PRE_YEHBARREE @HEHYEHBARREE_DEEP by @PRE_YEHBARREE_YEH_M;
-	sub [ @PRE_YEHBARREE_YEH_ID @PRE_YEHBARREE_YEH_MD @PRE_YEHBARREE_HAH_ID @PRE_YEHBARREE_HAH_MD ]' @HEHYEHBARREE_DEEP by [ @PRE_YEHBARREE_YEH_IG @PRE_YEHBARREE_YEH_MG @PRE_YEHBARREE_HAH_I @PRE_YEHBARREE_HAH_M ];
-	sub [ @PRE_YEHBARREE_HAH_I @PRE_YEHBARREE_HAH_M ] @HEHYEHBARREE_DEEP' by @HEHYEHBARREE_DEEP_SHORT;
+    @HEHYEHBARREE = [arHehYehBarree.f];
+    @HEHYEHBARREE_DEEP = [arHehYehBarree.fa];
+    @HEHYEHBARREE_DEEP_SHORT = [arHehYehBarree.fsa];
+    lookup SS04_HEH_YEHBARREE_DEEP {
+        sub arHehYehBarree.f by arHehYehBarree.fa;
+    } SS04_HEH_YEHBARREE_DEEP;
+    lookup SS04_HEH_YEHBARREE_SHORT {
+        lookupflag UseMarkFilteringSet [B1 B3];
+        sub [arHah.i arHah.m] [B1 B3] arHehYehBarree.fa' by arHehYehBarree.fsa;
+    } SS04_HEH_YEHBARREE_SHORT;
 } ss04;
+
 
 #--------------------------------------
 feature salt {
@@ -1108,7 +1226,7 @@ feature salt {
 	lookup KASHIDA {
 		sub arKashida from [ arKashida.s arKashida.l ];
 	} KASHIDA;
-	sub [ arYehBarree.f arYehBarreeHamza.f ] by [ arYehBarree.fa arYehBarreeHamza.fa ];
+	sub [ arHehDoachashmee.f arYehBarree.f arYehBarreeHamza.f ] by [ arHehDoachashmee.fa arYehBarree.fa arYehBarreeHamza.fa ];
 } salt;
 
 #-------------------------------------------

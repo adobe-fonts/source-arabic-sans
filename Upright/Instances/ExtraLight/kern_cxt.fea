@@ -1,0 +1,9 @@
+# inlcuded by /SourceArabicSans/familyGPOS.fea
+
+lookup CXT_kern useExtension {
+lookupflag RightToLeft;
+
+pos [ @REH_CLONES @REH_F_CLONES ]' <100 0 100 0> @MARKS_ABOVE_ARAB @DAL_CLONES @MARKS_BELOW_ARAB;
+pos [ @REH_CLONES @REH_F_CLONES ]' <100 0 100 0> @DAL_CLONES @MARKS_BELOW_ARAB;
+
+} CXT_kern;

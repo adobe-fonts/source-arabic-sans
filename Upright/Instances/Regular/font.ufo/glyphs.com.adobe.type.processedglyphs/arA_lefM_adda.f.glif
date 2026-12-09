@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arAlefMadda.f" format="2">
-	<advance width="240"/>
+	<unicode hex="FE82"/>
+	<advance width="239"/>
 	<outline>
 		<contour>
 			<point name="hintRef0000" x="239" y="0" type="curve"/>
@@ -20,30 +21,30 @@
 			<point x="159" y="0"/>
 		</contour>
 		<contour>
-			<point x="20" y="739" type="line"/>
-			<point x="24" y="765"/>
-			<point x="38" y="774"/>
-			<point x="64" y="774" type="curve"/>
-			<point x="95" y="774"/>
-			<point x="134" y="759"/>
-			<point x="170" y="759" type="curve"/>
-			<point x="216" y="759"/>
-			<point x="235" y="781"/>
-			<point x="238" y="827" type="curve"/>
-			<point x="202" y="832" type="line"/>
-			<point name="hintRef0001" x="200" y="816"/>
-			<point x="191" y="810"/>
-			<point x="174" y="810" type="curve"/>
-			<point name="hintRef0002" x="145" y="810"/>
-			<point x="95" y="826"/>
-			<point x="54" y="826" type="curve"/>
-			<point x="10" y="826"/>
-			<point x="-18" y="801"/>
-			<point x="-22" y="746" type="curve"/>
+			<point x="20" y="745" type="line"/>
+			<point x="24" y="771"/>
+			<point x="38" y="780"/>
+			<point x="64" y="780" type="curve"/>
+			<point x="95" y="780"/>
+			<point x="134" y="765"/>
+			<point x="170" y="765" type="curve"/>
+			<point x="216" y="765"/>
+			<point x="235" y="787"/>
+			<point x="238" y="834" type="curve"/>
+			<point x="202" y="839" type="line"/>
+			<point name="hintRef0001" x="200" y="823"/>
+			<point x="191" y="816"/>
+			<point x="174" y="816" type="curve"/>
+			<point name="hintRef0002" x="145" y="816"/>
+			<point x="95" y="833"/>
+			<point x="54" y="833" type="curve"/>
+			<point x="10" y="833"/>
+			<point x="-18" y="808"/>
+			<point x="-22" y="753" type="curve"/>
 		</contour>
 	</outline>
-	<anchor name="aboveAR" x="111" y="887"/>
-	<anchor name="belowAR" x="155" y="-180"/>
+	<anchor name="aboveAR" x="111" y="780"/>
+	<anchor name="belowAR" x="155" y="-42"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -57,9 +58,9 @@
 						<array>
 							<string>hstem 0 84</string>
 							<string>hstem 718 -20</string>
-							<string>hstem 774 52</string>
+							<string>hstem 780 53</string>
 							<string>vstem -22 42</string>
-							<string>vstem 84.5 70.5</string>
+							<string>vstem 84 71</string>
 							<string>vstem 202 36</string>
 						</array>
 					</dict>
@@ -70,8 +71,8 @@
 						<array>
 							<string>hstem 0 84</string>
 							<string>hstem 718 -20</string>
-							<string>hstem 759 51</string>
-							<string>vstem 84.5 70.5</string>
+							<string>hstem 765 51</string>
+							<string>vstem 84 71</string>
 							<string>vstem 202 36</string>
 						</array>
 					</dict>
@@ -82,14 +83,14 @@
 						<array>
 							<string>hstem 0 84</string>
 							<string>hstem 718 -20</string>
-							<string>hstem 774 52</string>
+							<string>hstem 780 53</string>
 							<string>vstem -22 42</string>
-							<string>vstem 84.5 70.5</string>
+							<string>vstem 84 71</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>182772d57dc8a797c33f9f764b1039848fdbb5a12a7d8838bcf14244fc413fdcc140cba01956aec9383913865c7f00ab8fd66b057c32649453c7d316992f5006</string>
+				<string>58669c2f8ca8586387e6fe2fe03df3740c82ae3763e0b70f72bb02f85b4bfe0cb20b9cc6617bb1854e3d6b0390f0e8a173961881b787fe457aa7ee9ce5478d2c</string>
 			</dict>
 		</dict>
 	</lib>

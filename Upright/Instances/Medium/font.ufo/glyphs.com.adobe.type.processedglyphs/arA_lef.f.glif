@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arAlef.f" format="2">
+	<unicode hex="FE8E"/>
 	<advance width="248"/>
 	<outline>
 		<contour>
@@ -21,7 +22,7 @@
 		</contour>
 	</outline>
 	<anchor name="aboveAR" x="115" y="730"/>
-	<anchor name="belowAR" x="159" y="-180"/>
+	<anchor name="belowAR" x="159" y="-10"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -35,7 +36,7 @@
 						<array>
 							<string>hstem 0 101</string>
 							<string>hstem 716 -20</string>
-							<string>vstem 81.5 85.5</string>
+							<string>vstem 82 85</string>
 						</array>
 					</dict>
 				</array>

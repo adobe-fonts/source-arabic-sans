@@ -4,8 +4,8 @@
 	<advance width="439"/>
 	<outline>
 		<contour>
-			<point x="57" y="-237" type="line"/>
-			<point x="270" y="-210"/>
+			<point x="124" y="-237" type="curve" smooth="yes"/>
+			<point x="292" y="-237"/>
 			<point x="384" y="-76"/>
 			<point x="384" y="153" type="curve" smooth="yes"/>
 			<point x="384" y="293"/>
@@ -20,15 +20,23 @@
 			<point x="265" y="53"/>
 			<point x="296" y="61"/>
 			<point x="326" y="72" type="curve"/>
-			<point x="307" y="-59"/>
-			<point x="223" y="-140"/>
-			<point x="35" y="-163" type="curve"/>
-		</contour>
-		<contour>
-			<point x="98" y="-60" type="line"/>
-			<point x="300" y="-59" type="line"/>
+			<point x="308" y="-57"/>
+			<point x="244" y="-160"/>
+			<point x="129" y="-160" type="curve" smooth="yes"/>
+			<point x="82" y="-160"/>
+			<point x="54" y="-135"/>
+			<point x="54" y="-110" type="curve" smooth="yes"/>
+			<point x="54" y="-79"/>
+			<point x="83" y="-60"/>
+			<point x="163" y="-60" type="curve" smooth="yes"/>
+			<point x="313" y="-59" type="line"/>
 			<point x="338" y="-15" type="line"/>
-			<point x="98" y="-15" type="line"/>
+			<point x="172" y="-15" type="line" smooth="yes"/>
+			<point x="51" y="-15"/>
+			<point x="-1" y="-50"/>
+			<point x="-1" y="-120" type="curve" smooth="yes"/>
+			<point x="-1" y="-184"/>
+			<point x="53" y="-237"/>
 		</contour>
 		<contour>
 			<point x="228" y="127" type="curve" smooth="yes"/>
@@ -49,6 +57,6 @@
 			<point x="267" y="127"/>
 		</contour>
 	</outline>
-	<anchor name="aboveAR" x="191" y="615"/>
-	<anchor name="belowAR" x="230" y="-284"/>
+	<anchor name="aboveAR" x="195" y="457"/>
+	<anchor name="belowAR" x="230" y="-197"/>
 </glyph>

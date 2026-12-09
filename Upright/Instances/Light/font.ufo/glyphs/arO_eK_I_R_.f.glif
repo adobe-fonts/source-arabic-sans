@@ -1,12 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arOeKIR.f" format="2">
+	<unicode hex="FBE1"/>
 	<advance width="414"/>
 	<outline>
 		<contour>
-			<point x="46" y="-274" type="line"/>
-			<point x="222" y="-250"/>
-			<point x="324" y="-147"/>
-			<point x="350" y="0" type="curve"/>
+			<point x="111" y="-274" type="curve" smooth="yes"/>
+			<point x="248" y="-274"/>
+			<point x="331" y="-155"/>
+			<point x="352" y="0" type="curve"/>
 			<point x="414" y="0" type="line" smooth="yes"/>
 			<point x="430" y="0"/>
 			<point x="437" y="12"/>
@@ -14,8 +15,8 @@
 			<point x="437" y="34"/>
 			<point x="429" y="45"/>
 			<point x="414" y="45" type="curve" smooth="yes"/>
-			<point x="413" y="45"/>
-			<point x="355" y="45"/>
+			<point x="394" y="45"/>
+			<point x="374" y="45"/>
 			<point x="348" y="44" type="curve"/>
 			<point x="354" y="31" type="line"/>
 			<point x="356" y="53"/>
@@ -31,15 +32,23 @@
 			<point x="122" y="0"/>
 			<point x="208" y="0" type="curve" smooth="yes"/>
 			<point x="316" y="0" type="line"/>
-			<point x="294" y="-122"/>
-			<point x="209" y="-212"/>
-			<point x="36" y="-232" type="curve"/>
-		</contour>
-		<contour>
-			<point x="95" y="-114" type="line"/>
-			<point x="283" y="-113" type="line"/>
+			<point x="296" y="-122"/>
+			<point x="236" y="-231"/>
+			<point x="114" y="-231" type="curve" smooth="yes"/>
+			<point x="65" y="-231"/>
+			<point x="37" y="-204"/>
+			<point x="37" y="-175" type="curve" smooth="yes"/>
+			<point x="37" y="-138"/>
+			<point x="72" y="-114"/>
+			<point x="165" y="-114" type="curve" smooth="yes"/>
+			<point x="301" y="-113" type="line"/>
 			<point x="313" y="-83" type="line"/>
-			<point x="95" y="-83" type="line"/>
+			<point x="169" y="-83" type="line" smooth="yes"/>
+			<point x="52" y="-83"/>
+			<point x="3" y="-118"/>
+			<point x="3" y="-181" type="curve" smooth="yes"/>
+			<point x="3" y="-229"/>
+			<point x="46" y="-274"/>
 		</contour>
 		<contour>
 			<point x="212" y="44" type="curve" smooth="yes"/>
@@ -60,6 +69,6 @@
 			<point x="244" y="44"/>
 		</contour>
 	</outline>
-	<anchor name="aboveAR" x="183" y="546"/>
-	<anchor name="belowAR" x="230" y="-310"/>
+	<anchor name="aboveAR" x="184" y="372"/>
+	<anchor name="belowAR" x="230" y="-228"/>
 </glyph>

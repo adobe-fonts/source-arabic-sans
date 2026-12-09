@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arTcheh.m" format="2">
+	<unicode hex="FB7D"/>
 	<advance width="626"/>
 	<outline>
 		<contour>
@@ -7,7 +8,8 @@
 			<point x="154" y="0"/>
 			<point x="297" y="104"/>
 			<point x="421" y="169" type="curve"/>
-			<point x="420" y="164"/>
+			<point x="420" y="165" type="line"/>
+			<point x="420" y="161"/>
 			<point x="420" y="159"/>
 			<point x="420" y="156" type="curve"/>
 			<point x="420" y="56"/>
@@ -47,7 +49,7 @@
 			<point x="239" y="295"/>
 			<point x="286" y="288"/>
 			<point x="457" y="219" type="curve"/>
-			<point name="hintRef0001" x="344" y="185"/>
+			<point x="344" y="185"/>
 			<point x="184" y="45"/>
 			<point x="0" y="45" type="curve"/>
 			<point x="-13" y="45"/>
@@ -91,19 +93,9 @@
 							<string>vstem 420 30</string>
 						</array>
 					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintRef0001</string>
-						<key>stems</key>
-						<array>
-							<string>hstem 0 45</string>
-							<string>hstem 295 41</string>
-							<string>vstem 420 30</string>
-						</array>
-					</dict>
 				</array>
 				<key>id</key>
-				<string>d0dafb73db00bcc2d553339616406e4cb5c6158d189b4066615f52e06a07b0c37cc67fa234b1dd63a856e3684d514a39139b0068d3b66924b1de5dcbe225f22a</string>
+				<string>b9f62c236bcc3e3a64782beeef2af0b0e5d6a8ba8080f3a29cb2b21e8d6a4b9e123df6a0c49ebb3f8e995bc3fc905ef9d1d416896def2398f09ab4d93c86a891</string>
 			</dict>
 		</dict>
 	</lib>

@@ -1,0 +1,16 @@
+# ignore macOS metadata and build folder:
+.DS_Store
+target/
+
+# ignore font binaries in main branch:
+Source*.otf
+Source*.ttf
+
+# ignore background, processed glyphs & hashmap in masters.
+# Unfortunately, it is not possible to entirely ignore layers, because
+# tracebacks are thrown when the layer folders are missing.
+Upright/Sources/*/SourceArabicSans-*.ufo/glyphs.com.adobe.type.processedGlyphs/*.glif
+Upright/Sources/*/SourceArabicSans-*.ufo/glyphs.com.adobe.type.processedGlyphs/contents.plist
+Upright/Sources/*/SourceArabicSans-*.ufo/glyphs.background/*.glif
+Upright/Sources/*/SourceArabicSans-*.ufo/glyphs.background/contents.plist
+Upright/Sources/*/SourceArabicSans-*.ufo/data/com.adobe.type.processedHashMap

@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arSeen.f" format="2">
+	<unicode hex="FEB2"/>
 	<advance width="1023"/>
 	<outline>
 		<contour>
@@ -19,14 +20,16 @@
 			<point x="627" y="0"/>
 			<point x="658" y="28"/>
 			<point x="683" y="88" type="curve"/>
-			<point x="695" y="29"/>
-			<point x="732" y="0"/>
+			<point x="684" y="84" type="line"/>
+			<point x="696" y="28"/>
+			<point x="733" y="0"/>
 			<point x="780" y="0" type="curve"/>
 			<point x="834" y="0"/>
 			<point x="867" y="30"/>
 			<point x="892" y="99" type="curve"/>
-			<point x="909" y="31"/>
-			<point x="958" y="0"/>
+			<point x="893" y="94" type="line"/>
+			<point x="911" y="30"/>
+			<point x="959" y="0"/>
 			<point x="1023" y="0" type="curve"/>
 			<point x="1039" y="0"/>
 			<point x="1047" y="11"/>
@@ -34,13 +37,13 @@
 			<point x="1047" y="34"/>
 			<point x="1039" y="45"/>
 			<point x="1023" y="45" type="curve"/>
-			<point name="hintRef0002" x="963" y="45"/>
+			<point x="963" y="45"/>
 			<point x="915" y="76"/>
 			<point x="915" y="158" type="curve"/>
 			<point x="915" y="185"/>
 			<point x="915" y="211"/>
 			<point x="921" y="243" type="curve"/>
-			<point x="889" y="245" type="line"/>
+			<point name="hintRef0002" x="889" y="245" type="line"/>
 			<point x="879" y="120"/>
 			<point x="846" y="45"/>
 			<point x="780" y="45" type="curve"/>
@@ -107,6 +110,7 @@
 							<string>hstem 0 45</string>
 							<string>vstem 58 37</string>
 							<string>vstem 487 37</string>
+							<string>vstem 684 25</string>
 							<string>vstem 892 23</string>
 						</array>
 					</dict>
@@ -125,7 +129,7 @@
 					</dict>
 				</array>
 				<key>id</key>
-				<string>9ac2bf2c3b0db9cf7a0dba7cb9ec3e9ebe170a62e25a864ceedead35708c8f77499b8cbb8b5189d5f2e3fb1380f2f407dc7acb7ed7e85ca16f84dd9f60c89373</string>
+				<string>267fd3479e281fd0812bb17cec4b3b1292222ff63a86a5f4eb1fdfa7622e70b758e05e8e7959e27272cdf95048e5de2aac2c51a42f57a2d1998e310ac9d39b85</string>
 			</dict>
 		</dict>
 	</lib>

@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="peso" format="2">
+	<unicode hex="20B1"/>
 	<advance width="472"/>
 	<outline>
 		<contour>
@@ -13,8 +14,9 @@
 			<point x="456" y="388" type="line"/>
 			<point x="456" y="416" type="line"/>
 			<point x="386" y="416" type="line"/>
-			<point x="389" y="430"/>
-			<point x="390" y="446"/>
+			<point x="386" y="418" type="line"/>
+			<point x="389" y="432"/>
+			<point x="390" y="447"/>
 			<point x="390" y="462" type="curve"/>
 			<point x="390" y="474"/>
 			<point x="389" y="485"/>
@@ -36,17 +38,6 @@
 			<point x="98" y="388" type="line"/>
 		</contour>
 		<contour>
-			<point x="358" y="462" type="curve"/>
-			<point x="358" y="445"/>
-			<point x="356" y="430"/>
-			<point x="354" y="416" type="curve"/>
-			<point x="128" y="416" type="line"/>
-			<point x="128" y="496" type="line"/>
-			<point x="356" y="496" type="line"/>
-			<point x="357" y="486"/>
-			<point x="358" y="474"/>
-		</contour>
-		<contour>
 			<point x="128" y="612" type="line"/>
 			<point x="166" y="612" type="line"/>
 			<point x="263" y="612"/>
@@ -61,6 +52,18 @@
 			<point x="320" y="327"/>
 			<point x="258" y="298"/>
 			<point x="166" y="298" type="curve"/>
+		</contour>
+		<contour>
+			<point x="356" y="491" type="line"/>
+			<point x="357" y="482"/>
+			<point x="358" y="472"/>
+			<point x="358" y="462" type="curve"/>
+			<point x="358" y="445"/>
+			<point x="356" y="430"/>
+			<point x="354" y="416" type="curve"/>
+			<point x="128" y="416" type="line"/>
+			<point x="128" y="496" type="line"/>
+			<point x="356" y="496" type="line"/>
 		</contour>
 	</outline>
 	<lib>
@@ -85,7 +88,7 @@
 					</dict>
 				</array>
 				<key>id</key>
-				<string>884871e31d342c29dc0142eb46b4551712dc060012322b952c1a441aa6565005b9edf521f338e76969b3effc70e1124b6ca3c39c9ade16a85595170554bbcf21</string>
+				<string>cd613ee925e1e87ed2a80f8d350688bdc6784aceb2dad7452307e4e3a8ce8fa24f59e63ad3ad2a9008ad6a2592d9d43dd8fe1b28bd1ecd08dbb6c4b62c59470a</string>
 			</dict>
 		</dict>
 	</lib>

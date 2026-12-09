@@ -11,12 +11,12 @@
 			<point x="738" y="0"/>
 			<point x="763" y="26"/>
 			<point x="763" y="59" type="curve"/>
-			<point x="763" y="92"/>
+			<point name="hintRef0001" x="763" y="92"/>
 			<point x="737" y="118"/>
 			<point x="702" y="118" type="curve"/>
-			<point x="697" y="118"/>
-			<point x="670" y="118"/>
-			<point x="645" y="117" type="curve"/>
+			<point x="688" y="118"/>
+			<point x="675" y="118"/>
+			<point x="645" y="116" type="curve"/>
 			<point x="645" y="119" type="line"/>
 			<point x="645" y="263"/>
 			<point x="567" y="366"/>
@@ -24,7 +24,7 @@
 			<point x="383" y="366"/>
 			<point x="298" y="264"/>
 			<point x="298" y="147" type="curve"/>
-			<point x="298" y="52"/>
+			<point name="hintRef0002" x="298" y="52"/>
 			<point x="361" y="0"/>
 			<point x="453" y="0" type="curve"/>
 			<point x="560" y="0" type="line"/>
@@ -78,9 +78,35 @@
 							<string>vstem 572 73</string>
 						</array>
 					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -238 117</string>
+							<string>hstem 0 118</string>
+							<string>hstem 260 106</string>
+							<string>vstem 48 84</string>
+							<string>vstem 298 72</string>
+							<string>vstem 572 73</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0002</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -238 117</string>
+							<string>hstem 0 113</string>
+							<string>hstem 260 106</string>
+							<string>vstem 48 84</string>
+							<string>vstem 298 72</string>
+							<string>vstem 572 73</string>
+						</array>
+					</dict>
 				</array>
 				<key>id</key>
-				<string>d2e09ef1ef95a9a7c8fa0affccc1e486bf94d7e5fa3dffc75d040c9c96dd2d22152692b4fbc949bfdd2b46dad8ae08cafd2a88e80dcd91fa98a6d44fae25d2aa</string>
+				<string>d1d93abd86e408f7b34660c26ac9d52d9efcbdb7e83423722e88d7303313d52b000676b5761fe4771f2795d81c686e4ab450a080a0e56c995d63692ddbb4639b</string>
 			</dict>
 		</dict>
 	</lib>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arSheen.j" format="2">
-	<advance width="1882"/>
+	<advance width="1878"/>
 	<outline>
 		<contour>
 			<point name="hintRef0000" x="691" y="-262" type="curve"/>
@@ -19,8 +19,9 @@
 			<point x="1553" y="0"/>
 			<point x="1584" y="28"/>
 			<point x="1609" y="90" type="curve"/>
-			<point x="1621" y="30"/>
-			<point x="1662" y="0"/>
+			<point x="1610" y="85" type="line"/>
+			<point x="1623" y="28"/>
+			<point x="1664" y="0"/>
 			<point x="1715" y="0" type="curve"/>
 			<point x="1759" y="0"/>
 			<point x="1788" y="28"/>
@@ -38,13 +39,13 @@
 			<point x="1785" y="83"/>
 			<point x="1762" y="45"/>
 			<point x="1715" y="45" type="curve"/>
-			<point name="hintRef0001" x="1668" y="45"/>
+			<point x="1668" y="45"/>
 			<point x="1635" y="74"/>
 			<point x="1635" y="147" type="curve"/>
 			<point x="1635" y="165"/>
 			<point x="1635" y="187"/>
 			<point x="1639" y="214" type="curve"/>
-			<point x="1607" y="217" type="line"/>
+			<point name="hintRef0001" x="1607" y="217" type="line"/>
 			<point x="1597" y="121"/>
 			<point x="1570" y="45"/>
 			<point x="1502" y="45" type="curve"/>
@@ -101,7 +102,7 @@
 							<string>hstem -262 44</string>
 							<string>hstem 0 45</string>
 							<string>vstem 1413 37</string>
-							<string>vstem 1609 26</string>
+							<string>vstem 1610 25</string>
 							<string>vstem 1785 35</string>
 						</array>
 					</dict>
@@ -119,7 +120,7 @@
 					</dict>
 				</array>
 				<key>id</key>
-				<string>002b185932cf31432a04bceae978601f8b436c6226fd7813e5cb879bbba4085c4c291533f196ca139e2dafa9e0bf4fa6be68083b0c57560dcf259c45ad22535d</string>
+				<string>90f76ed1eefa13648d3765e25c8193c27464acdbb0c74da5a47b2d717c3ea4b96350ba0c4e6d26844177b05266250adde439b1cc99b7aece43b828641af7c86e</string>
 			</dict>
 		</dict>
 	</lib>

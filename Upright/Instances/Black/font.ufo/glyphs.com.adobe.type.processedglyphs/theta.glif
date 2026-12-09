@@ -18,22 +18,24 @@
 			<point x="140" y="-12"/>
 		</contour>
 		<contour>
+			<point x="211" y="416" type="line"/>
+			<point x="218" y="550"/>
+			<point x="247" y="570"/>
 			<point x="280" y="570" type="curve"/>
-			<point name="hintRef0001" x="313" y="570"/>
+			<point x="313" y="570"/>
 			<point x="342" y="550"/>
 			<point x="349" y="414" type="curve"/>
 			<point x="211" y="414" type="line"/>
-			<point x="218" y="550"/>
-			<point x="247" y="570"/>
 		</contour>
 		<contour>
 			<point x="280" y="126" type="curve"/>
-			<point name="hintRef0002" x="247" y="126"/>
+			<point x="247" y="126"/>
 			<point x="218" y="155"/>
 			<point x="212" y="286" type="curve"/>
-			<point x="348" y="286" type="line"/>
-			<point x="342" y="155"/>
-			<point x="313" y="126"/>
+			<point name="hintRef0001" x="348" y="286" type="line"/>
+			<point x="348" y="277" type="line"/>
+			<point x="340" y="154"/>
+			<point x="312" y="126"/>
 		</contour>
 	</outline>
 	<lib>
@@ -51,24 +53,12 @@
 							<string>hstem 286 128</string>
 							<string>hstem 570 138</string>
 							<string>vstem 44 168</string>
-							<string>vstem 348 168</string>
-						</array>
-					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintRef0001</string>
-						<key>stems</key>
-						<array>
-							<string>hstem -12 138</string>
-							<string>hstem 286 128</string>
-							<string>hstem 570 138</string>
-							<string>vstem 44 167</string>
 							<string>vstem 349 167</string>
 						</array>
 					</dict>
 					<dict>
 						<key>pointTag</key>
-						<string>hintRef0002</string>
+						<string>hintRef0001</string>
 						<key>stems</key>
 						<array>
 							<string>hstem -12 138</string>
@@ -80,7 +70,7 @@
 					</dict>
 				</array>
 				<key>id</key>
-				<string>e8f09c87c31e917c21ced92569e6f35ffa5189ddc4684006466d664aaad1302ca0d723cee7aad1abc60368528f59fb6454fa1a540cc8246ff0287d53dc9a0690</string>
+				<string>2f94bba3611d4b79f3f887dfe2dada28e958edb3c61ebe0782b7d6cc5e2cebb6e0e3bbf64dfe9061924af90bb6e5c68745bd2e2e20fd9578089b34586b5d3853</string>
 			</dict>
 		</dict>
 	</lib>

@@ -3,20 +3,20 @@
 	<unicode hex="064D"/>
 	<outline>
 		<contour>
-			<point name="hintRef0000" x="-117" y="-242" type="line"/>
-			<point x="157" y="-182" type="line"/>
-			<point x="142" y="-122" type="line"/>
-			<point x="-131" y="-182" type="line"/>
+			<point name="hintRef0000" x="-117" y="-380" type="line"/>
+			<point x="157" y="-320" type="line"/>
+			<point x="142" y="-260" type="line"/>
+			<point x="-131" y="-320" type="line"/>
 		</contour>
 		<contour>
-			<point x="-114" y="-118" type="line"/>
-			<point x="159" y="-58" type="line"/>
-			<point x="145" y="2" type="line"/>
-			<point x="-129" y="-58" type="line"/>
+			<point x="-114" y="-256" type="line"/>
+			<point x="159" y="-196" type="line"/>
+			<point x="145" y="-136" type="line"/>
+			<point x="-129" y="-196" type="line"/>
 		</contour>
 	</outline>
-	<anchor name="_belowAR" x="0" y="0"/>
-	<anchor name="belowAR" x="20" y="-260"/>
+	<anchor name="_belowAR" x="0" y="-8"/>
+	<anchor name="belowAR" x="20" y="-276"/>
 	<lib>
 		<dict>
 			<key>com.adobe.type.autohint.v2</key>
@@ -28,13 +28,13 @@
 						<string>hintRef0000</string>
 						<key>stems</key>
 						<array>
-							<string>hstem -242 244</string>
+							<string>hstem -175 -21</string>
 							<string>vstem -131 290</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>w0l-117-242l157-182l142-122l-131-182l-114-118l159-58l1452l-129-58</string>
+				<string>w0l-117-380l157-320l142-260l-131-320l-114-256l159-196l145-136l-129-196</string>
 			</dict>
 		</dict>
 	</lib>

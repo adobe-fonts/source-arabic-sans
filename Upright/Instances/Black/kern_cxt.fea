@@ -1,0 +1,8 @@
+# inlcuded by /SourceArabicSans/familyGPOS.fea
+
+lookup CXT_kern useExtension {
+lookupflag RightToLeft;
+
+pos arReh.f' <100 0 100 0> arDal @MARKS_BELOW_ARAB;
+
+} CXT_kern;

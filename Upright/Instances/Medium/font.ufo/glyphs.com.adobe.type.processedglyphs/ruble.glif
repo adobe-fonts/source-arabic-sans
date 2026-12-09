@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="ruble" format="2">
+	<unicode hex="20BD"/>
 	<advance width="505"/>
 	<outline>
 		<contour>
@@ -23,8 +24,8 @@
 			<point x="42" y="272" type="line"/>
 			<point x="122" y="272" type="line"/>
 			<point x="122" y="210" type="line"/>
-			<point name="hintRef0001" x="42" y="205" type="line"/>
-			<point name="hintRef0002" x="42" y="155" type="line"/>
+			<point x="42" y="205" type="line"/>
+			<point x="42" y="155" type="line"/>
 			<point x="122" y="155" type="line"/>
 		</contour>
 		<contour>
@@ -48,32 +49,6 @@
 					<dict>
 						<key>pointTag</key>
 						<string>hintRef0000</string>
-						<key>stems</key>
-						<array>
-							<string>hstem 21 -21</string>
-							<string>hstem 155 55</string>
-							<string>hstem 272 55</string>
-							<string>hstem 559 78</string>
-							<string>vstem 122 99</string>
-							<string>vstem 380 93</string>
-						</array>
-					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintRef0001</string>
-						<key>stems</key>
-						<array>
-							<string>hstem 21 -21</string>
-							<string>hstem 155 52.5</string>
-							<string>hstem 272 55</string>
-							<string>hstem 559 78</string>
-							<string>vstem 122 99</string>
-							<string>vstem 380 93</string>
-						</array>
-					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintRef0002</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 21 -21</string>

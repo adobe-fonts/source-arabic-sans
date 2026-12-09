@@ -1,5 +1,6 @@
 include (../../../familyTables.fea);
 
+#--------------------------------------
 table OS/2 {
 	include (../os2.fea);
 	include (../../../familyOS2.fea);
@@ -9,5 +10,6 @@ table name {
 	include (../../../../familynameIDs.fea);
 } name;
 
+#--------------------------------------
 include (../../../familyGSUB.fea);
 include (../../../familyGPOS.fea);

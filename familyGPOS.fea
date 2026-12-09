@@ -1,9 +1,11 @@
 # inlcuded by /SourceArabicSans/features.fea
 
-#include (../markclasses.fea);
-#
+include (../markclasses.fea);
+include (../mark-pre.fea);
+
 feature mark {
 	include (../mark.fea);
+	include (../mark-ctx.fea);
 } mark;
 
 
@@ -12,9 +14,10 @@ feature mkmk {
 } mkmk;
 
 
+include (../kern-ctx-pre.fea);
+
 feature kern {
-lookupflag IgnoreMarks;
-#    lookup KERN useExtension { #I had to comment these out because there are lookups in the kern.fea file that would result in nested lookups
+	lookupflag IgnoreMarks;
 	include (../kern.fea);
-#    } KERN;
+	include (../kern-ctx.fea);
 } kern;

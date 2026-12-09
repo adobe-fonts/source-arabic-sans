@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="peso" format="2">
+	<unicode hex="20B1"/>
 	<advance width="497"/>
 	<outline>
 		<contour>
@@ -27,12 +28,12 @@
 			<point x="204" y="638" type="curve"/>
 			<point x="83" y="638" type="line"/>
 			<point x="83" y="514" type="line"/>
-			<point name="hintRef0001" x="10" y="509" type="line"/>
-			<point name="hintRef0002" x="10" y="472" type="line"/>
+			<point x="10" y="509" type="line"/>
+			<point x="10" y="472" type="line"/>
 			<point x="83" y="472" type="line"/>
 			<point x="83" y="406" type="line"/>
-			<point name="hintRef0003" x="10" y="401" type="line"/>
-			<point name="hintRef0004" x="10" y="364" type="line"/>
+			<point x="10" y="401" type="line"/>
+			<point x="10" y="364" type="line"/>
 			<point x="83" y="364" type="line"/>
 		</contour>
 		<contour>
@@ -72,59 +73,6 @@
 					<dict>
 						<key>pointTag</key>
 						<string>hintRef0000</string>
-						<key>stems</key>
-						<array>
-							<string>hstem 21 -21</string>
-							<string>hstem 238 57</string>
-							<string>hstem 364 42</string>
-							<string>hstem 472 42</string>
-							<string>hstem 581 57</string>
-							<string>vstem 83 79</string>
-							<string>vstem 345 78</string>
-						</array>
-					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintRef0001</string>
-						<key>stems</key>
-						<array>
-							<string>hstem 21 -21</string>
-							<string>hstem 238 57</string>
-							<string>hstem 364 42</string>
-							<string>hstem 472 39.5</string>
-							<string>hstem 581 57</string>
-							<string>vstem 83 79</string>
-						</array>
-					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintRef0002</string>
-						<key>stems</key>
-						<array>
-							<string>hstem 21 -21</string>
-							<string>hstem 238 57</string>
-							<string>hstem 364 42</string>
-							<string>hstem 472 42</string>
-							<string>hstem 581 57</string>
-							<string>vstem 83 79</string>
-						</array>
-					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintRef0003</string>
-						<key>stems</key>
-						<array>
-							<string>hstem 21 -21</string>
-							<string>hstem 238 57</string>
-							<string>hstem 364 39.5</string>
-							<string>hstem 472 42</string>
-							<string>hstem 581 57</string>
-							<string>vstem 83 79</string>
-						</array>
-					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintRef0004</string>
 						<key>stems</key>
 						<array>
 							<string>hstem 21 -21</string>

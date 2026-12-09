@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arQaf.f" format="2">
+	<unicode hex="FED6"/>
 	<advance width="697"/>
 	<outline>
 		<contour>
@@ -11,14 +12,15 @@
 			<point x="728" y="0"/>
 			<point x="749" y="23"/>
 			<point x="749" y="50" type="curve"/>
-			<point x="749" y="79"/>
+			<point name="hintRef0001" x="749" y="79"/>
 			<point x="728" y="101"/>
 			<point x="697" y="101" type="curve"/>
-			<point x="693" y="101"/>
-			<point x="661" y="101"/>
+			<point x="682" y="101"/>
+			<point x="666" y="101"/>
 			<point x="638" y="100" type="curve"/>
-			<point x="638" y="104"/>
-			<point x="638" y="107"/>
+			<point x="638" y="103" type="line"/>
+			<point x="638" y="106"/>
+			<point x="638" y="108"/>
 			<point x="638" y="110" type="curve"/>
 			<point x="638" y="252"/>
 			<point x="562" y="352"/>
@@ -26,7 +28,7 @@
 			<point x="385" y="352"/>
 			<point x="304" y="256"/>
 			<point x="304" y="142" type="curve"/>
-			<point x="304" y="48"/>
+			<point name="hintRef0002" x="304" y="48"/>
 			<point x="366" y="1"/>
 			<point x="456" y="0" type="curve"/>
 			<point x="565" y="0" type="line"/>
@@ -92,9 +94,35 @@
 							<string>vstem 575 63</string>
 						</array>
 					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0001</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -239 101</string>
+							<string>hstem 0 101</string>
+							<string>hstem 261 91</string>
+							<string>vstem 50 74</string>
+							<string>vstem 304 63</string>
+							<string>vstem 575 63</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0002</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -239 101</string>
+							<string>hstem 0 97</string>
+							<string>hstem 261 91</string>
+							<string>vstem 50 74</string>
+							<string>vstem 304 63</string>
+							<string>vstem 575 63</string>
+						</array>
+					</dict>
 				</array>
 				<key>id</key>
-				<string>ff37f401af882e8a984bccbcfa6f81c5374a60b7a96e73982de59f5441859adb23e0c63dc5d5279feed0dfeb1df291a57c6e7ceb4e9bac8f4782c1047d23cf19</string>
+				<string>a9bb3fd9136888aee18d3748e67d5000a99dbc91d8a225937c88ac6925f33fb2f812f1496df6166a6480340898dae58115af03f7678611148c92cc0a693d94d3</string>
 			</dict>
 		</dict>
 	</lib>

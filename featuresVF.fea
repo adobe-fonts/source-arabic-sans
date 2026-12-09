@@ -1,10 +1,36 @@
-include (../../../familyTables.fea);
+include (familyTables.fea);
+include (Upright/locations.fea);
+
+table OS/2 {
+	XHeight 478;
+	WeightClass 200;
+	include (familyOS2.fea);
+} OS/2;
 
 table name {
-	include (../nameIDs.fea);
-	include (../../../familynameIDs.fea);
-	include (../../../familynameIDsVF.fea);
+	include (Upright/Sources/nameIDs.fea);
+	include (familynameIDs.fea);
+	include (familynameIDsVF.fea);
 } name;
 
-include (../../../familyGSUB.fea);
-include (../STAT.fea);
+include (familyGSUB.fea);
+include (Upright/Sources/STAT.fea);
+
+include (Upright/markclasses.fea);
+include (Upright/mark-pre.fea);
+
+feature mark {
+	include (Upright/mark.fea);
+	include (Upright/mark-ctx.fea);
+} mark;
+
+feature mkmk {
+	include (Upright/mkmk.fea);
+} mkmk;
+
+include (Upright/kern-ctx-pre.fea);
+
+feature kern {
+	include (Upright/kern.fea);
+	include (Upright/kern-ctx.fea);
+} kern;

@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arJeem.m" format="2">
+	<unicode hex="FEA0"/>
 	<advance width="626"/>
 	<outline>
 		<contour>
@@ -7,7 +8,8 @@
 			<point x="154" y="0"/>
 			<point x="297" y="104"/>
 			<point x="421" y="169" type="curve"/>
-			<point x="420" y="164"/>
+			<point x="420" y="165" type="line"/>
+			<point x="420" y="161"/>
 			<point x="420" y="159"/>
 			<point x="420" y="156" type="curve"/>
 			<point x="420" y="56"/>
@@ -47,7 +49,7 @@
 			<point x="239" y="295"/>
 			<point x="286" y="288"/>
 			<point x="457" y="219" type="curve"/>
-			<point name="hintRef0001" x="344" y="185"/>
+			<point x="344" y="185"/>
 			<point x="184" y="45"/>
 			<point x="0" y="45" type="curve"/>
 			<point x="-13" y="45"/>
@@ -79,19 +81,9 @@
 							<string>vstem 420 30</string>
 						</array>
 					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintRef0001</string>
-						<key>stems</key>
-						<array>
-							<string>hstem 0 45</string>
-							<string>hstem 295 41</string>
-							<string>vstem 420 30</string>
-						</array>
-					</dict>
 				</array>
 				<key>id</key>
-				<string>c9ccbc7d7bf9a10e3c4a8a3364634f8e5ad5d4809bf39f9b8387b037367dae19cec9339601fabf1e5f4483b7f041c6aafe640538cd776c1552d1ee2304927d50</string>
+				<string>139c51017ab783bf5e53bd16e5f26ce34c011737ae212dceae93df51726bcd301f90dee7e816bc220778565b8bdae080043d6a4f2342ef26e9d643bec826de66</string>
 			</dict>
 		</dict>
 	</lib>

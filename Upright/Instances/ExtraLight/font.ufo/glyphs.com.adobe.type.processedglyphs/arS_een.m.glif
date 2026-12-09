@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arSeen.m" format="2">
+	<unicode hex="FEB4"/>
 	<advance width="666"/>
 	<outline>
 		<contour>
@@ -13,14 +14,16 @@
 			<point x="279" y="0"/>
 			<point x="308" y="29"/>
 			<point x="334" y="91" type="curve"/>
-			<point x="343" y="30"/>
-			<point x="379" y="0"/>
+			<point x="335" y="85" type="line"/>
+			<point x="345" y="28"/>
+			<point x="380" y="0"/>
 			<point x="426" y="0" type="curve"/>
 			<point x="480" y="0"/>
 			<point x="512" y="31"/>
 			<point x="536" y="103" type="curve"/>
-			<point x="550" y="32"/>
-			<point x="599" y="0"/>
+			<point x="537" y="98" type="line"/>
+			<point x="552" y="31"/>
+			<point x="600" y="0"/>
 			<point x="666" y="0" type="curve"/>
 			<point x="678" y="0"/>
 			<point x="682" y="8"/>
@@ -34,7 +37,7 @@
 			<point x="554" y="174"/>
 			<point x="554" y="200"/>
 			<point x="560" y="232" type="curve"/>
-			<point name="hintRef0001" x="538" y="234" type="line"/>
+			<point x="538" y="234" type="line"/>
 			<point x="528" y="108"/>
 			<point x="494" y="30"/>
 			<point x="426" y="30" type="curve"/>
@@ -44,7 +47,7 @@
 			<point x="354" y="152"/>
 			<point x="354" y="174"/>
 			<point x="358" y="202" type="curve"/>
-			<point name="hintRef0002" x="336" y="204" type="line"/>
+			<point x="336" y="204" type="line"/>
 			<point x="326" y="110"/>
 			<point x="298" y="30"/>
 			<point x="228" y="30" type="curve"/>
@@ -54,7 +57,7 @@
 			<point x="156" y="152"/>
 			<point x="156" y="162"/>
 			<point x="160" y="190" type="curve"/>
-			<point name="hintRef0003" x="138" y="192" type="line"/>
+			<point name="hintRef0001" x="138" y="192" type="line"/>
 			<point x="134" y="158"/>
 			<point x="128" y="136"/>
 			<point x="110" y="98" type="curve"/>
@@ -91,28 +94,6 @@
 						<key>stems</key>
 						<array>
 							<string>hstem 0 30</string>
-							<string>vstem 135 21</string>
-							<string>vstem 334 20</string>
-							<string>vstem 538 22</string>
-						</array>
-					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintRef0002</string>
-						<key>stems</key>
-						<array>
-							<string>hstem 0 30</string>
-							<string>vstem 135 21</string>
-							<string>vstem 336 18</string>
-							<string>vstem 536 18</string>
-						</array>
-					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintRef0003</string>
-						<key>stems</key>
-						<array>
-							<string>hstem 0 30</string>
 							<string>vstem 138 18</string>
 							<string>vstem 334 20</string>
 							<string>vstem 536 18</string>
@@ -120,7 +101,7 @@
 					</dict>
 				</array>
 				<key>id</key>
-				<string>993734ed479329d12ba81a5f8bd87a4e8b8511dea7a9b3ae371f487f76e2446bcdb57381fbc33e0ab12545abcb018f32c84f73bc3c5aefb0f3c9f3548fa2f464</string>
+				<string>719893edd4099ee1bb069e183d5375632cc6e146b1ec6ee78a11ad21be9de6d6570446dc4af883b5248a9f5534f2ea4b231cc6c0cca0280f858d235dbd57ea87</string>
 			</dict>
 		</dict>
 	</lib>

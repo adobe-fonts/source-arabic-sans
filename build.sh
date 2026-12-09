@@ -1,25 +1,31 @@
+#!/usr/bin/env bash
 # Copyright 2024 Adobe
 # All Rights Reserved.
 
 # NOTICE: Adobe permits you to use, modify, and distribute this file in accordance with 
 # the terms of the Adobe license agreement accompanying it.
 
-#!/usr/bin/env sh
-
-set -e
+set -euo pipefail
 
 family=SourceArabicSans
 upright_weights=(Black Bold ExtraLight Light Medium Regular Semibold)
 # italic_weights=(BlackIt BoldIt ExtraLightIt LightIt MediumIt It SemiboldIt)
 
+for tool in makeotf otf2ttf ttfcomponentizer; do
+    if ! command -v "$tool" >/dev/null 2>&1; then
+        echo "Error: required AFDKO tool '$tool' not found on PATH." >&2
+        exit 1
+    fi
+done
+
 # get absolute path to bash script
 DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" >/dev/null && pwd )"
 
 # clean existing build artifacts
-rm -rf $DIR/target/
+rm -rf "$DIR/target/"
 otf_dir="$DIR/target/OTF"
 ttf_dir="$DIR/target/TTF"
-mkdir -p $otf_dir $ttf_dir
+mkdir -p "$otf_dir" "$ttf_dir"
 
 
 function build_font {
@@ -29,18 +35,21 @@ function build_font {
     font_ufo=$font_dir/font.ufo
     ps_name=$family-$2
     echo $ps_name
+    # makeinstancesufo copies the default master's features.fea (the VF entry point)
+    # into every instance, so restore the instance's own entry point before building
+    echo 'include (../../../../features.fea);' > "$font_ufo/features.fea"
     echo "Building OTF ..."
     # -r is for "release mode" (subroutinization + applied glyph order)
     # -gs is for filtering the output font to contain only glyphs in the GOADB
-    makeotf -f $font_ufo -r -gs -omitMacNames
+    makeotf -f "$font_ufo" -r -gs -omitMacNames
     echo "Building TTF ..."
-    otf2ttf $font_dir/$ps_name.otf
+    otf2ttf "$font_dir/$ps_name.otf"
     echo "Componentizing TTF ..."
-    ttfcomponentizer $font_dir/$ps_name.ttf
+    ttfcomponentizer "$font_dir/$ps_name.ttf"
 
     # move font files to target directory
-    mv $font_dir/$ps_name.otf $otf_dir
-    mv $font_dir/$ps_name.ttf $ttf_dir
+    mv "$font_dir/$ps_name.otf" "$otf_dir"
+    mv "$font_dir/$ps_name.ttf" "$ttf_dir"
     echo "Done with $ps_name"
     echo ""
     echo ""

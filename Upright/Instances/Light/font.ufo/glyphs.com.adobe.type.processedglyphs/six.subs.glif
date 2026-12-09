@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="six.subs" format="2">
+	<unicode hex="2086"/>
 	<advance width="362"/>
 	<outline>
 		<contour>
@@ -27,8 +28,9 @@
 			<point name="hintRef0001" x="155" y="71"/>
 			<point x="120" y="55"/>
 			<point x="88" y="26" type="curve"/>
-			<point x="94" y="148"/>
-			<point x="154" y="197"/>
+			<point x="89" y="33" type="line"/>
+			<point x="96" y="150"/>
+			<point x="155" y="197"/>
 			<point x="212" y="197" type="curve"/>
 			<point x="240" y="197"/>
 			<point x="261" y="187"/>
@@ -37,7 +39,7 @@
 			<point x="275" y="220"/>
 			<point x="251" y="230"/>
 			<point x="213" y="230" type="curve"/>
-			<point x="128" y="230"/>
+			<point name="hintRef0002" x="128" y="230"/>
 			<point x="50" y="169"/>
 			<point x="50" y="8" type="curve"/>
 			<point x="50" y="-114"/>
@@ -74,9 +76,21 @@
 							<string>vstem 279 38</string>
 						</array>
 					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0002</string>
+						<key>stems</key>
+						<array>
+							<string>hstem -184 33</string>
+							<string>hstem 39 32</string>
+							<string>hstem 197 33</string>
+							<string>vstem 50 39</string>
+							<string>vstem 279 38</string>
+						</array>
+					</dict>
 				</array>
 				<key>id</key>
-				<string>706ebcbe5c9e4dadca8d00814eb969f7cda422c3e8198ca41f659ee2e0c2abc0f559a782942ce8e68aa3eaa59cb816fd55b39574b26aeb249b877caa68fc67ab</string>
+				<string>a4be5c79dbdfb3783818c183fbdf7d7ae5469a8f273343b44717831a175fd860cdeea499e865081986d8f73619d8994424a97d394573b7ac09d41ff0f3857d09</string>
 			</dict>
 		</dict>
 	</lib>

@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arTheh.f" format="2">
+	<unicode hex="FE9A"/>
 	<advance width="934"/>
 	<outline>
 		<contour>
@@ -7,8 +8,9 @@
 			<point x="564" y="-12"/>
 			<point x="707" y="31"/>
 			<point x="763" y="117" type="curve"/>
-			<point name="hintRef0001" x="777" y="34"/>
-			<point x="836" y="0"/>
+			<point x="763" y="114" type="line"/>
+			<point name="hintRef0001" x="778" y="34"/>
+			<point x="837" y="0"/>
 			<point x="934" y="0" type="curve"/>
 			<point x="958" y="0"/>
 			<point x="977" y="17"/>
@@ -22,11 +24,11 @@
 			<point x="817" y="223"/>
 			<point x="816" y="252"/>
 			<point x="822" y="303" type="curve"/>
-			<point x="762" y="306" type="line"/>
+			<point name="hintRef0002" x="762" y="306" type="line"/>
 			<point x="754" y="235"/>
 			<point x="742" y="198"/>
 			<point x="709" y="159" type="curve"/>
-			<point name="hintRef0002" x="659" y="99"/>
+			<point x="659" y="99"/>
 			<point x="544" y="72"/>
 			<point x="370" y="72" type="curve"/>
 			<point x="195" y="72"/>
@@ -74,7 +76,7 @@
 						<array>
 							<string>hstem -12 84</string>
 							<string>vstem 53 62</string>
-							<string>vstem 762 60</string>
+							<string>vstem 763 54</string>
 						</array>
 					</dict>
 					<dict>
@@ -84,7 +86,7 @@
 						<array>
 							<string>hstem 0 84</string>
 							<string>vstem 53 62</string>
-							<string>vstem 762 60</string>
+							<string>vstem 763 54</string>
 						</array>
 					</dict>
 					<dict>
@@ -94,11 +96,12 @@
 						<array>
 							<string>hstem -12 84</string>
 							<string>vstem 53 62</string>
+							<string>vstem 762 60</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>fad1fc9c9b20a8beff9979514531e2f142614714a24fe9e842640e6bc72d7172f5b32af37f994c90acd33dc756bfcbec0a0ef147dea3b882c5c7eddf370ab108</string>
+				<string>e2ce26c8417963b169923d55158a9b6bd0533eebabed6ef03f6676072081b2b0afffa8dbf85bf9993a3bdf5861f19ca202ae96793e5b5c4c3a57f3b14441eb10</string>
 			</dict>
 		</dict>
 	</lib>

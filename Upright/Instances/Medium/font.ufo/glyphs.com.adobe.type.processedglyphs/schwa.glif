@@ -18,7 +18,7 @@
 			<point x="137" y="410"/>
 			<point x="176" y="423"/>
 			<point x="223" y="423" type="curve"/>
-			<point name="hintRef0001" x="294" y="423"/>
+			<point x="294" y="423"/>
 			<point x="352" y="377"/>
 			<point x="363" y="276" type="curve"/>
 			<point x="41" y="276" type="line"/>
@@ -29,13 +29,14 @@
 			<point x="110" y="-12"/>
 		</contour>
 		<contour>
+			<point x="363" y="206" type="line"/>
+			<point x="353" y="107"/>
+			<point x="297" y="66"/>
 			<point x="239" y="66" type="curve"/>
 			<point x="165" y="66"/>
 			<point x="123" y="121"/>
 			<point x="123" y="207" type="curve"/>
-			<point name="hintRef0002" x="364" y="207" type="line"/>
-			<point x="354" y="108"/>
-			<point x="297" y="66"/>
+			<point x="364" y="207" type="line"/>
 		</contour>
 	</outline>
 	<lib>
@@ -53,36 +54,12 @@
 							<string>hstem 207 69</string>
 							<string>hstem 423 78</string>
 							<string>vstem 37 86</string>
-							<string>vstem 364 94</string>
-						</array>
-					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintRef0001</string>
-						<key>stems</key>
-						<array>
-							<string>hstem -12 78</string>
-							<string>hstem 207 69</string>
-							<string>hstem 423 78</string>
-							<string>vstem 37 86</string>
 							<string>vstem 363 95</string>
-						</array>
-					</dict>
-					<dict>
-						<key>pointTag</key>
-						<string>hintRef0002</string>
-						<key>stems</key>
-						<array>
-							<string>hstem -12 78</string>
-							<string>hstem 207 69</string>
-							<string>hstem 423 78</string>
-							<string>vstem 37 86</string>
-							<string>vstem 364 94</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>44eb03cf669ce076a36b326a4ffb2461d971ba09c1e70d3ab08a94541e054e4e68272815ef1bd8b350e3e7cd870cb525a5775dd987df6332f729b76840940bf0</string>
+				<string>8d702c9db8685f080a2299fcd886bec5638e88d892613260c9243772641450b96f274503012bb5d5fc59276029c3574c6e526425410366964eebcd577c686dfd</string>
 			</dict>
 		</dict>
 	</lib>

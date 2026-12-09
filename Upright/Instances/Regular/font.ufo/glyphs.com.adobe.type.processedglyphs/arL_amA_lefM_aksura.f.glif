@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arLamAlefMaksura.f" format="2">
+	<unicode hex="FC86"/>
 	<advance width="816"/>
 	<outline>
 		<contour>
@@ -13,8 +14,9 @@
 			<point x="629" y="57"/>
 			<point x="657" y="83"/>
 			<point x="673" y="117" type="curve"/>
-			<point x="691" y="36"/>
-			<point x="752" y="0"/>
+			<point x="674" y="115" type="line"/>
+			<point x="692" y="35"/>
+			<point x="753" y="0"/>
 			<point x="816" y="0" type="curve"/>
 			<point x="840" y="0"/>
 			<point x="859" y="17"/>
@@ -68,6 +70,7 @@
 							<string>hstem 718 -20</string>
 							<string>vstem 53 62</string>
 							<string>vstem 571 61</string>
+							<string>vstem 674 57</string>
 						</array>
 					</dict>
 					<dict>
@@ -96,7 +99,7 @@
 					</dict>
 				</array>
 				<key>id</key>
-				<string>371774c75d711356076141d195e479df01fdd2a7eccfedaae3247962153e3cd84c4d07df2642591e73a1906a6b9026eab4c86cfbca01a7bfea408314a67c0fcc</string>
+				<string>4c9886e03b8b64559aaa9e05672200a690128b9e51d3d5ca48106aa91cda69316f558d268ad5e1062330944e492d193dc49419c55567ab5c71874e2176c12846</string>
 			</dict>
 		</dict>
 	</lib>

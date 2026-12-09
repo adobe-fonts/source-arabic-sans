@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arPeh.f" format="2">
+	<unicode hex="FB57"/>
 	<advance width="934"/>
 	<outline>
 		<contour>
@@ -7,8 +8,9 @@
 			<point x="564" y="-12"/>
 			<point x="707" y="31"/>
 			<point x="763" y="117" type="curve"/>
-			<point name="hintRef0001" x="777" y="34"/>
-			<point x="836" y="0"/>
+			<point x="763" y="114" type="line"/>
+			<point name="hintRef0001" x="778" y="34"/>
+			<point x="837" y="0"/>
 			<point x="934" y="0" type="curve"/>
 			<point x="958" y="0"/>
 			<point x="977" y="17"/>
@@ -22,11 +24,11 @@
 			<point x="817" y="223"/>
 			<point x="816" y="252"/>
 			<point x="822" y="303" type="curve"/>
-			<point x="762" y="306" type="line"/>
+			<point name="hintRef0002" x="762" y="306" type="line"/>
 			<point x="754" y="235"/>
 			<point x="742" y="198"/>
 			<point x="709" y="159" type="curve"/>
-			<point name="hintRef0002" x="659" y="99"/>
+			<point x="659" y="99"/>
 			<point x="544" y="72"/>
 			<point x="370" y="72" type="curve"/>
 			<point x="195" y="72"/>
@@ -74,7 +76,7 @@
 						<array>
 							<string>hstem -12 84</string>
 							<string>vstem 53 62</string>
-							<string>vstem 762 60</string>
+							<string>vstem 763 54</string>
 						</array>
 					</dict>
 					<dict>
@@ -84,7 +86,7 @@
 						<array>
 							<string>hstem 0 84</string>
 							<string>vstem 53 62</string>
-							<string>vstem 762 60</string>
+							<string>vstem 763 54</string>
 						</array>
 					</dict>
 					<dict>
@@ -94,11 +96,12 @@
 						<array>
 							<string>hstem -12 84</string>
 							<string>vstem 53 62</string>
+							<string>vstem 762 60</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>306ce3cec1c4f9a7b89383425aac751aff2f0879ce74e1d22dd528fcf0f62a008e2a99ca221c67fd746c10228e5480c30d8d60d4c7220ff259c56d6e900e252b</string>
+				<string>efa2175875766002ca5b99858e1ae4bc486ef1e38c6cd05fb07fc8591ee99c58b6e215c0265d490e6f8c9fabffa2c64ad58ffe507bf47af26c6dce01d061e101</string>
 			</dict>
 		</dict>
 	</lib>

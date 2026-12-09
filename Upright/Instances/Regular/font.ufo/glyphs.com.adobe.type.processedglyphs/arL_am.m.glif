@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arLam.m" format="2">
+	<unicode hex="FEE0"/>
 	<advance width="240"/>
 	<outline>
 		<contour>
@@ -7,7 +8,8 @@
 			<point x="49" y="0"/>
 			<point x="92" y="19"/>
 			<point x="115" y="69" type="curve"/>
-			<point x="143" y="19"/>
+			<point x="116" y="66" type="line"/>
+			<point x="145" y="18"/>
 			<point x="189" y="0"/>
 			<point x="237" y="0" type="curve"/>
 			<point x="262" y="0"/>
@@ -45,12 +47,12 @@
 						<array>
 							<string>hstem 0 84</string>
 							<string>hstem 718 -20</string>
-							<string>vstem 82.5 71.5</string>
+							<string>vstem 82 72</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>11b5c97d57f631c26dbf81e5894dc18d285c4c64d4436bbe596b5085457eb8422772a73ff43929b144726300c989a8572446e81cc82ff38def85ba66b51c9831</string>
+				<string>58871f943300c15172e57615a3d5547cec36405fec28e38956cb24199e98ef39a74294c555daf7d0edece377525c06c0346b5c6640bb5aa2b4902ae9cc76a545</string>
 			</dict>
 		</dict>
 	</lib>

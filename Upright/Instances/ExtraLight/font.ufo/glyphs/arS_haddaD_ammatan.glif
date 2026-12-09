@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arShaddaDammatan" format="2">
+	<unicode hex="FC5E"/>
 	<outline>
 		<component base="arShadda"/>
-		<component base="arDammatan" yOffset="220"/>
+		<component base="arDammatan" xOffset="-10" yOffset="220"/>
 	</outline>
-	<anchor name="_aboveAR" x="0" y="740"/>
-	<anchor name="aboveAR" x="-10" y="1220"/>
+	<anchor name="_aboveAR" x="0" y="640"/>
+	<anchor name="aboveAR" x="-20" y="1120"/>
 </glyph>

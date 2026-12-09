@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arSeenReh.f" format="2">
+	<unicode hex="FD2A"/>
 	<advance width="926"/>
 	<outline>
 		<contour>
@@ -19,14 +20,16 @@
 			<point x="530" y="0"/>
 			<point x="561" y="28"/>
 			<point x="586" y="88" type="curve"/>
-			<point x="598" y="29"/>
-			<point x="635" y="0"/>
+			<point x="587" y="84" type="line"/>
+			<point x="599" y="28"/>
+			<point x="636" y="0"/>
 			<point x="683" y="0" type="curve"/>
 			<point x="737" y="0"/>
 			<point x="770" y="30"/>
 			<point x="795" y="99" type="curve"/>
-			<point x="811" y="31"/>
-			<point x="860" y="0"/>
+			<point x="796" y="94" type="line"/>
+			<point x="813" y="30"/>
+			<point x="861" y="0"/>
 			<point x="926" y="0" type="curve"/>
 			<point x="942" y="0"/>
 			<point x="950" y="11"/>
@@ -50,7 +53,7 @@
 			<point x="612" y="165"/>
 			<point x="612" y="187"/>
 			<point x="616" y="214" type="curve"/>
-			<point x="584" y="217" type="line"/>
+			<point name="hintRef0002" x="584" y="217" type="line"/>
 			<point x="574" y="121"/>
 			<point x="547" y="45"/>
 			<point x="479" y="45" type="curve"/>
@@ -84,7 +87,8 @@
 							<string>hstem 158 31</string>
 							<string>vstem 154 37</string>
 							<string>vstem 352 36</string>
-							<string>vstem 795 23</string>
+							<string>vstem 586 26</string>
+							<string>vstem 796 22</string>
 						</array>
 					</dict>
 					<dict>
@@ -95,14 +99,25 @@
 							<string>hstem 0 45</string>
 							<string>hstem 158 31</string>
 							<string>vstem 154 37</string>
+							<string>vstem 586 26</string>
+							<string>vstem 792 26</string>
+						</array>
+					</dict>
+					<dict>
+						<key>pointTag</key>
+						<string>hintRef0002</string>
+						<key>stems</key>
+						<array>
+							<string>hstem 0 45</string>
+							<string>hstem 158 31</string>
+							<string>vstem 154 37</string>
 							<string>vstem 352 36</string>
 							<string>vstem 584 28</string>
-							<string>vstem 792 26</string>
 						</array>
 					</dict>
 				</array>
 				<key>id</key>
-				<string>7efe2e2e6f613b86ae7800a988540a9f564af922b30e5aff0878ccbe93411fc63a219e3f43debb92044bb0641ecbf4f24d8666c6bc4e7cead477a8399940611c</string>
+				<string>a9aa34ffbe8d030d68cc9804611de0a212621f7a4f97f0359314af874a5de7386e5735c627c3469fa2f387cffdf3a995010b9bfbb863591b2972793ac4d1a5fd</string>
 			</dict>
 		</dict>
 	</lib>

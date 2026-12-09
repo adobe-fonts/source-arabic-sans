@@ -5,7 +5,9 @@
 		<contour>
 			<point x="60" y="-282" type="line"/>
 			<point x="86" y="-280" type="line"/>
-			<point x="86" y="-34" type="line" smooth="yes"/>
+			<point x="86" y="-198"/>
+			<point x="86" y="-116"/>
+			<point x="86" y="-34" type="curve"/>
 			<point x="86" y="5"/>
 			<point x="106" y="46"/>
 			<point x="142" y="46" type="curve" smooth="yes"/>
@@ -47,6 +49,6 @@
 			<point x="396" y="18"/>
 		</contour>
 	</outline>
-	<anchor name="aboveAR" x="260" y="520"/>
-	<anchor name="belowAR" x="380" y="-180"/>
+	<anchor name="aboveAR" x="260" y="420"/>
+	<anchor name="belowAR" x="380" y="-80"/>
 </glyph>

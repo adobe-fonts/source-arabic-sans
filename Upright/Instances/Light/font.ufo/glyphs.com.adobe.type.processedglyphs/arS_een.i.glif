@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="arSeen.i" format="2">
+	<unicode hex="FEB3"/>
 	<advance width="610"/>
 	<outline>
 		<contour>
@@ -13,8 +14,9 @@
 			<point x="285" y="0"/>
 			<point x="316" y="28"/>
 			<point x="341" y="90" type="curve"/>
-			<point x="353" y="30"/>
-			<point x="394" y="0"/>
+			<point x="342" y="85" type="line"/>
+			<point x="355" y="28"/>
+			<point x="396" y="0"/>
 			<point x="447" y="0" type="curve"/>
 			<point x="491" y="0"/>
 			<point x="520" y="28"/>
@@ -32,13 +34,13 @@
 			<point x="517" y="83"/>
 			<point x="494" y="45"/>
 			<point x="447" y="45" type="curve"/>
-			<point name="hintRef0001" x="400" y="45"/>
+			<point x="400" y="45"/>
 			<point x="367" y="74"/>
 			<point x="367" y="147" type="curve"/>
 			<point x="367" y="165"/>
 			<point x="367" y="187"/>
 			<point x="371" y="214" type="curve"/>
-			<point x="339" y="217" type="line"/>
+			<point name="hintRef0001" x="339" y="217" type="line"/>
 			<point x="329" y="121"/>
 			<point x="302" y="45"/>
 			<point x="234" y="45" type="curve"/>
@@ -75,7 +77,7 @@
 						<array>
 							<string>hstem 0 45</string>
 							<string>vstem 136 28</string>
-							<string>vstem 341 26</string>
+							<string>vstem 342 25</string>
 							<string>vstem 517 35</string>
 						</array>
 					</dict>
@@ -92,7 +94,7 @@
 					</dict>
 				</array>
 				<key>id</key>
-				<string>2e341c3e95f0bd8ba26ce9caee7756e607036169e70fb1e856893733b4b7c43184526b8a1451145b565970fd562094f90897d2f8b821656b80b4ee559a47236c</string>
+				<string>19c03bf5d2afbb64d6f056761ab5298fce937d58cdbe4812d068626c2d75423e826116f1bcc35d81738ecccb80a7639c5c674ed47b2fd175dab239034721c4cf</string>
 			</dict>
 		</dict>
 	</lib>
